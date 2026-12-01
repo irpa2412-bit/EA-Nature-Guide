@@ -86,6 +86,8 @@ def ingest(db,path,max_species):
  for row in rows:
   if row["extinct"] or row["domestic"]:continue
   entry=ix.get(norm(row["name"]));key=entry[0] if entry else None
+  if key and db.execute("SELECT scientific_name FROM taxa WHERE gbif_key=?",(key,)).fetchone():
+   entry=None;key=None
   gbif_c={c for c in COUNTRIES if key and key in facets[c]}
   mdd_c=row["countries"];present=mdd_c|gbif_c
   if not present:continue
