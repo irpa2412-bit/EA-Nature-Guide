@@ -1,21 +1,58 @@
 name: Data quality report
+
 on:
   workflow_dispatch:
     inputs:
       max_species:
-        description: Maximum GBIF mammal species to enumerate
+        description: Maximum MDD mammal species to inspect (0 = all)
         required: true
-        default: '2000'
+        default: '6904'
+  push:
+    paths:
+      - 'data-pipeline/**'
+      - 'data/**'
+  schedule:
+    - cron: '17 3 * * 1'
+
 permissions:
-  contents: read
+  contents: write
+
 jobs:
   quality:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
       - uses: actions/setup-python@v5
-        with: {python-version: '3.12'}
-      - run: pip install -r data-pipeline/requirements.txt
-      - run: python data-pipeline/mammals.py --out data/nature.sqlite --max-species ${{ inputs.max_species }}
-      - uses: actions/upload-artifact@v4
-        with: {name: mammal-data-quality, path: data/nature.sqlite.quality.json}
+        with:
+          python-version: '3.12'
+      - name: Restore pinned MDD cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/mdd
+          key: mdd-v2.5-533e662fd5b8f66a5f56c191e7efac44
+      - name: Install pipeline dependencies
+        run: pip install -r data-pipeline/requirements.txt
+      - name: Import East African mammals and build report
+        env:
+          MAX_SPECIES: ${{ inputs.max_species || '6904' }}
+        run: python data-pipeline/mammals.py --out data/nature.sqlite --max-species "$MAX_SPECIES" --mdd-cache .cache/mdd
+      - name: Upload machine-readable report
+        uses: actions/upload-artifact@v4
+        with:
+          name: east-african-mammal-data-quality
+          path: |
+            data/nature.sqlite.quality.json
+            docs/MAMMAL_DATA_QUALITY.md
+          if-no-files-found: error
+          retention-days: 90
+      - name: Commit measured summary
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/MAMMAL_DATA_QUALITY.md
+          if ! git diff --cached --quiet; then
+            git commit -m "docs: publish measured East African mammal data quality"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
