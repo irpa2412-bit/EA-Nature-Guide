@@ -1,0 +1,7 @@
+import './style.css';
+const root=document.querySelector<HTMLDivElement>('#app');
+if(!root) throw new Error('Application root #app is missing');
+root.innerHTML=`<header class="hero"><p class="eyebrow">FIELD GUIDE · EAST AFRICA</p><h1>Know the wild<br><em>around you.</em></h1><p class="intro">A source-led nature guide designed for the field — including when you are offline.</p><div class="region">Kenya · Tanzania · Uganda · Rwanda · Burundi</div></header><main><section class="search" aria-label="Species search"><label for="species-search">Explore species</label><input id="species-search" type="search" placeholder="Search a common or scientific name" disabled/><p class="hint">Species catalogue is being assembled from verified biodiversity sources.</p></section><section class="cards"><article><span>01</span><h2>Mammals</h2><p>Priority catalogue in development.</p></article><article><span>02</span><h2>Birds & insects</h2><p>Next catalogue groups.</p></article><article><span>03</span><h2>Plants & habitats</h2><p>Regional flora and ecology.</p></article></section><footer><span id="network-status">Checking connection…</span><span>Built for curious minds and careful naturalists.</span></footer></main>`;
+const status=document.querySelector<HTMLElement>('#network-status');
+const update=()=>{if(status)status.textContent=navigator.onLine?'Online · offline cache available':'Offline · cached guide shell available';};
+window.addEventListener('online',update);window.addEventListener('offline',update);update();
