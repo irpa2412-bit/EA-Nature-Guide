@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite*
+.env
+.env.*
+!.env.example
+data/raw/
+data/processed/
+models/*.onnx
+models/*.tflite
