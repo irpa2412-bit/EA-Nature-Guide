@@ -1,0 +1,14 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE IF NOT EXISTS sources(id INTEGER PRIMARY KEY,title TEXT NOT NULL,author TEXT,url TEXT NOT NULL UNIQUE,licence TEXT,retrieved_at TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS taxa(id INTEGER PRIMARY KEY,scientific_name TEXT NOT NULL UNIQUE,rank TEXT NOT NULL,kingdom TEXT,class TEXT,"order" TEXT,family TEXT,genus TEXT,gbif_key INTEGER UNIQUE,inat_taxon_id INTEGER);
+CREATE TABLE IF NOT EXISTS common_names(id INTEGER PRIMARY KEY,taxon_id INTEGER NOT NULL REFERENCES taxa(id) ON DELETE CASCADE,name TEXT NOT NULL,language TEXT NOT NULL CHECK(language IN('en','sw','other')),source_id INTEGER NOT NULL REFERENCES sources(id),UNIQUE(taxon_id,name,language,source_id));
+CREATE TABLE IF NOT EXISTS distribution(id INTEGER PRIMARY KEY,taxon_id INTEGER NOT NULL REFERENCES taxa(id) ON DELETE CASCADE,country TEXT NOT NULL,region TEXT,park TEXT,months_present TEXT,source_id INTEGER NOT NULL REFERENCES sources(id),UNIQUE(taxon_id,country,region,park,source_id));
+CREATE TABLE IF NOT EXISTS traits(id INTEGER PRIMARY KEY,taxon_id INTEGER NOT NULL REFERENCES taxa(id) ON DELETE CASCADE,size TEXT,diet TEXT,habitat TEXT,activity TEXT,social_structure TEXT,lifespan TEXT,source_id INTEGER NOT NULL REFERENCES sources(id));
+CREATE TABLE IF NOT EXISTS conservation(id INTEGER PRIMARY KEY,taxon_id INTEGER NOT NULL REFERENCES taxa(id) ON DELETE CASCADE,iucn_status TEXT,population_trend TEXT,source_id INTEGER NOT NULL REFERENCES sources(id),retrieved_at TEXT NOT NULL,UNIQUE(taxon_id,source_id));
+CREATE TABLE IF NOT EXISTS facts(id INTEGER PRIMARY KEY,taxon_id INTEGER NOT NULL REFERENCES taxa(id) ON DELETE CASCADE,category TEXT NOT NULL,text TEXT NOT NULL,source_id INTEGER NOT NULL REFERENCES sources(id),confidence REAL CHECK(confidence IS NULL OR(confidence>=0 AND confidence<=1)));
+CREATE TABLE IF NOT EXISTS relationships(id INTEGER PRIMARY KEY,taxon_a INTEGER NOT NULL REFERENCES taxa(id),taxon_b INTEGER NOT NULL REFERENCES taxa(id),type TEXT NOT NULL CHECK(type IN('predator_of','prey_of','pollinates','hosts','symbiont','competes_with','disperses_seed_of')),source_id INTEGER NOT NULL REFERENCES sources(id),CHECK(taxon_a<>taxon_b));
+CREATE TABLE IF NOT EXISTS media(id INTEGER PRIMARY KEY,taxon_id INTEGER NOT NULL REFERENCES taxa(id) ON DELETE CASCADE,url_or_path TEXT NOT NULL,licence TEXT NOT NULL,author TEXT NOT NULL,attribution TEXT NOT NULL,source_id INTEGER NOT NULL REFERENCES sources(id),UNIQUE(taxon_id,url_or_path));
+CREATE INDEX IF NOT EXISTS idx_taxa_class ON taxa(class);
+CREATE INDEX IF NOT EXISTS idx_distribution_country ON distribution(country);
+CREATE INDEX IF NOT EXISTS idx_facts_taxon ON facts(taxon_id);
+CREATE INDEX IF NOT EXISTS idx_media_taxon ON media(taxon_id);
