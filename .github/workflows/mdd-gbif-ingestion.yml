@@ -35,6 +35,19 @@ jobs:
           key: mdd-v2.5-533e662fd5b8f66a5f56c191e7efac44
       - name: Install pipeline dependencies
         run: pip install -r data-pipeline/requirements.txt
+      - name: Resume MDD download and verify checksum
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          mkdir -p .cache/mdd
+          url="https://zenodo.org/records/21654811/files/MDD_v2.5_6904species.csv?download=1"
+          part=".cache/mdd/MDD_v2.5_6904species.csv.part"
+          final=".cache/mdd/MDD_v2.5_6904species.csv"
+          if [ ! -f "$final" ] || ! echo "533e662fd5b8f66a5f56c191e7efac44  $final" | md5sum -c --status; then
+            curl --fail --location --retry 5 --retry-all-errors --retry-delay 10 --continue-at - "$url" --output "$part"
+            echo "533e662fd5b8f66a5f56c191e7efac44  $part" | md5sum --check
+            mv "$part" "$final"
+          fi
       - name: Retry ingestion using checksum-verified cached MDD
         env:
           MAX_SPECIES: ${{ inputs.max_species || '6904' }}
