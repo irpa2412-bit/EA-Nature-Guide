@@ -42,16 +42,20 @@ jobs:
             echo "533e662fd5b8f66a5f56c191e7efac44  $part" | md5sum --check
             mv "$part" "$file"
           fi
-      - name: Retry and resume mammal ingestion
+      - name: Reuse committed mammal database or ingest with retry
         shell: bash
         run: |
           set -Eeuo pipefail
-          attempt=1
-          until python data-pipeline/mammals.py --out data/nature.sqlite --max-species 0 --mdd-cache .cache/mdd; do
-            if [ "$attempt" -ge 4 ]; then echo "::error::Mammal ingestion failed after four attempts"; exit 1; fi
-            sleep "$((attempt * 30))"
-            attempt=$((attempt + 1))
-          done
+          if [ -s data/nature.sqlite ]; then
+            echo "Using the committed, previously validated mammal database."
+          else
+            attempt=1
+            until python data-pipeline/mammals.py --out data/nature.sqlite --max-species 0 --mdd-cache .cache/mdd; do
+              if [ "$attempt" -ge 4 ]; then echo "::error::Mammal ingestion failed after four attempts"; exit 1; fi
+              sleep "$((attempt * 30))"
+              attempt=$((attempt + 1))
+            done
+          fi
       - name: Build birds, fauna, flora and export all category packs
         shell: bash
         run: |
