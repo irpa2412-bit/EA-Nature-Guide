@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Enrich species with sourced, openly licensed common names and publish coverage gaps."""
 from __future__ import annotations
-import concurrent.futures, csv, json, re, threading, time
+import concurrent.futures, csv, json, re, threading, time, unicodedata
 from pathlib import Path
 import requests
 
@@ -28,7 +28,9 @@ def get(url,params=None):
     return {}
 
 def clean(v):
-    return re.sub(r"\s+"," ",str(v or "")).strip()
+    value = unicodedata.normalize("NFC", str(v or ""))
+    value = "".join(c for c in value if unicodedata.category(c) not in {"Cc", "Cf", "Cs"})
+    return re.sub(r"\s+", " ", value).strip()
 
 def language_code(value):
     code=clean(value).lower()
@@ -48,8 +50,9 @@ def license_for_dataset(key,cache):
 def add(out,name,lang,source,licence):
     name=clean(name);lang=language_code(lang)
     if not name or not lang or lang in {"und","unknown"} or lang not in ({"en","sw"}|EA_LANG) or licence not in OPEN:return
-    key=(name.casefold(),lang)
-    if key not in {(x["name"].casefold(),x["language"]) for x in out}:
+    key=("".join(c for c in unicodedata.normalize("NFD",name).casefold() if unicodedata.category(c)!="Mn"),lang)
+    existing={("".join(c for c in unicodedata.normalize("NFD",x["name"]).casefold() if unicodedata.category(c)!="Mn"),x["language"]) for x in out}
+    if key not in existing:
         out.append({"name":name,"language":lang,"source":source,"licence":licence,"primary":False})
 
 def wikidata_names(scientific):
@@ -95,7 +98,7 @@ def mdd_common_name(scientific):
 
 def enrich_record(record,category,dataset_licences):
     names=[]
-    scientific=clean(record.get("scientific_name",""))
+    scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
     if category=="mammals":
         mdd=mdd_common_name(scientific)
         if mdd:add(names,mdd,"en","Mammal Diversity Database v2.5 (CC-BY-4.0)","CC-BY-4.0")
@@ -140,7 +143,7 @@ def main():
         any_names=sum(bool(r["names"]) for r in records)
         english=sum(bool(r["primary_english_name"]) for r in records)
         swahili=sum(bool(r["primary_swahili_name"]) for r in records)
-        missing=[{"scientific_name":r["scientific_name"],"gbif_key":r.get("gbif_key"),"category":category,"status":"no common name found"} for r in records if not r["names"]]
+        missing=[{"scientific_name":r["scientific_name"],"gbif_key":r.get("gbif_key"),"category":category,"status":"no common name found"} for r in records if not r.get("names")]
         coverage[category]={"species":len(records),"any":any_names,"english":english,"swahili":swahili,"missing":len(missing)}
         obj["name_coverage"]=coverage[category]
         path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
