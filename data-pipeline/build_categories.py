@@ -33,7 +33,15 @@ def get(path,params=None):
    if attempt==5:raise
    time.sleep(min(60,3*(2**attempt)))
 def license_name(v):
- return OPEN.get(str(v or "").strip()) or OPEN.get(str(v or "").strip().upper())
+ raw=str(v or "").strip()
+ if not raw:return None
+ token=raw.upper().replace("-","_").replace(" ","_")
+ if token in {"CC0","CC0_1_0","CC_ZERO_1_0"}:return "CC0"
+ if token in {"CC_BY_4_0","CCBY4.0"}:return "CC-BY-4.0"
+ uri=raw.lower().split("?",1)[0].split("#",1)[0].rstrip("/")
+ if "/licenses/by/4.0" in uri:return "CC-BY-4.0"
+ if "/publicdomain/zero/1.0" in uri:return "CC0"
+ return None
 def checklist_sources():
  out={}
  for code in COUNTRIES:
