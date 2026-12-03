@@ -16,7 +16,7 @@ describe('Private sighting capture and identification',()=>{
  it('shows common names only in identification and My Safari List',()=>{
   const s=read('../src/sightings.ts');
   expect(s).toContain('function hasCommonName');expect(s).toContain('function namePair');
-  expect(s).toContain('My Safari List');expect(s).toContain('totals[c]+\' seen\'');
+  expect(s).toContain('My Safari List');expect(s).toContain('totals[c]+' seen</span>'');
   expect(s).toContain('selected.filter(({species})=>hasCommonName(species!)).slice(0,5)');
   expect(s).not.toContain("+'</em><small>'+esc(match.category)");
   expect(s).not.toContain("<em>'+esc(x.species.scientific_name)");
