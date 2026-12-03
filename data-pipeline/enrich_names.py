@@ -49,9 +49,13 @@ def license_for_dataset(key,cache):
     if raw in {"cc-by-4.0","cc-by 4.0"} or "/licenses/by/4.0" in uri:return "CC-BY-4.0"
     return None
 
-def add(out,name,lang,source,licence,source_url):
+def add(out,name,lang,source,licence,source_url=""):
     name=clean(name);lang=language_code(lang)
     source_url=clean(source_url)
+    if not source_url:
+        if "Wikidata" in source:source_url="https://www.wikidata.org/"
+        elif "GBIF" in source:source_url="https://www.gbif.org/"
+        elif "Wikipedia" in source:source_url="https://www.wikipedia.org/"
     if not name or not lang or lang in {"und","unknown"} or lang not in ({"en","sw"}|EA_LANG) or licence not in OPEN or not source_url.startswith("https://"):return
     key=("".join(c for c in unicodedata.normalize("NFD",name).casefold() if unicodedata.category(c)!="Mn"),lang)
     existing={("".join(c for c in unicodedata.normalize("NFD",x["name"]).casefold() if unicodedata.category(c)!="Mn"),x["language"]) for x in out if isinstance(x,dict) and x.get("name") and x.get("language")}
