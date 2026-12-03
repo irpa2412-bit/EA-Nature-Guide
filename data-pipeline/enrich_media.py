@@ -91,8 +91,14 @@ def gbif_media(key, kind):
     return out
 def enrich(species, category):
     name=species.get("scientific_name","")
-    photos=[]; seen=set()\n    for existing in species.get("photos",[]) or []:\n        lic=norm_license(existing.get("licence"))\n        if existing.get("url") and lic in ALLOWED and existing.get("creator") and existing.get("source_url"):\n            existing["licence"]=lic; photos.append(existing); seen.add(existing["url"])\n            if len(photos)>=5: break
-    for group in (gbif_media(species.get("gbif_key"),"photo"), commons_media(name), wikidata_commons(name), inat_media(name)):
+    photos=[]; seen=set()
+    for existing in species.get("photos",[]) or []:
+        lic=norm_license(existing.get("licence"))
+        if existing.get("url") and lic in ALLOWED and existing.get("creator") and existing.get("source_url"):
+            existing["licence"]=lic; photos.append(existing); seen.add(existing["url"])
+            if len(photos)>=5: break
+    sources=() if len(photos)>=5 else (gbif_media(species.get("gbif_key"),"photo"), commons_media(name), wikidata_commons(name), inat_media(name))
+    for group in sources:
         for item in group:
             if item["url"] not in seen: seen.add(item["url"]); photos.append(item)
             if len(photos)>=5: break
