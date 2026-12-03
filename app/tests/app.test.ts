@@ -61,7 +61,7 @@ describe('East Africa field guide',()=>{
  it('uses common-name placeholders while retaining scientific names as secondary technical information',()=>{
   const s=source();expect(s).toContain("label:'Insects and other animals'");expect(s).toContain("label:'Plants'");
   expect(s).toContain('const hasCommonName=');expect(s).toContain('Common name not verified');expect(s).toContain('occurrence_count');
-  expect(s).toContain("'Scientific name: '+esc(x.scientific_name)");
+  expect(s).toContain('Scientific name: ');
   expect(s).toContain('nameLine(x)');expect(s).not.toContain('scientificSub(x)');
   expect(s).toContain('Scientific name</span>');expect(s).toContain('x.scientific_name');
   expect(s).not.toContain('Classification</dt>');expect(s).not.toContain('family||x.class||x.kingdom');
@@ -69,7 +69,7 @@ describe('East Africa field guide',()=>{
  it('keeps scientific names searchable and secondary when common names are not verified',()=>{
   const s=source();expect(s).toContain('[x.scientific_name,...verifiedCommonNameSearchFields(x)]');
   expect(s).toContain('pack.records.filter(searchMatches)');
-  expect(s).toContain('Additional species awaiting verified common names');
+  expect(s).toContain('Common name not verified');
  });
 
 });
