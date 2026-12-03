@@ -1,0 +1,44 @@
+name: Build offline BioCLIP identification pack
+on:
+  push:
+    branches: ['feat/**']
+    paths:
+      - 'data/categories/**'
+      - 'app/public/data/categories/**'
+      - 'data-pipeline/build_identification_pack.py'
+      - 'data-pipeline/requirements-identification.txt'
+      - '.github/workflows/build-identification-pack.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bioclip-pack-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build-pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r data-pipeline/requirements-identification.txt
+      - run: python data-pipeline/build_identification_pack.py
+      - name: Show model size and per-category accuracy
+        run: |
+          du -h app/public/identification-pack/*
+          cat app/public/identification-pack/manifest.json
+          cat app/public/identification-pack/evaluation.json
+      - name: Commit generated model and embeddings
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/public/identification-pack
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "build: generate quantised BioCLIP identification pack"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((attempt * 4))
+          done
+          exit 1
