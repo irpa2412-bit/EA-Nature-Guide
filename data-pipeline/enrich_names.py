@@ -36,7 +36,7 @@ def license_for_dataset(key,cache):
     return None
 def add(out,name,lang,source,licence):
     name=clean(name);lang=clean(lang).lower()
-    if not name or not lang or licence not in OPEN:return
+    if not name or not lang or lang in {"und","unknown"} or licence not in OPEN:return
     key=(name.casefold(),lang)
     if key not in {(x["name"].casefold(),x["language"]) for x in out}:
         out.append({"name":name,"language":lang,"source":source,"licence":licence,"primary":False})
