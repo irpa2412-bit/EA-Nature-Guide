@@ -6,20 +6,26 @@ ROOT=Path(__file__).resolve().parents[1]
 allowed={"CC0","CC-BY","CC-BY-SA","CC-BY-4.0","CC-BY-SA-4.0","CC-BY-3.0","CC-BY-SA-3.0","CC-BY-2.0","CC-BY-SA-2.0"}
 errors=[]; totals={}
 for category in ("mammals","birds","fauna","flora"):
-    path=ROOT/"app/public/data/categories"/f"{category}.json"
-    if not path.exists(): errors.append(f"missing category data: {path}"); continue
-    pack=json.loads(path.read_text()); records=pack.get("records",[])
-    photos=sounds=0
-    for i,sp in enumerate(records):
-        for kind in ("photos","sounds"):
-            for j,item in enumerate(sp.get(kind,[]) or []):
-                missing=[k for k in ("licence","creator","source_url") if not item.get(k)]
-                if missing: errors.append(f"{category}[{i}].{kind}[{j}] missing {','.join(missing)}")
-                if item.get("licence") not in allowed: errors.append(f"{category}[{i}].{kind}[{j}] disallowed licence {item.get('licence')!r}")
-                if not str(item.get("source_url","")).startswith(("http://","https://")): errors.append(f"{category}[{i}].{kind}[{j}] invalid source URL")
-            if kind=="photos": photos+=len(sp.get(kind,[]) or [])
-            else: sounds+=len(sp.get(kind,[]) or [])
-    totals[category]={"species":len(records),"species_with_photos":sum(bool(x.get("photos")) for x in records),"photo_items":photos,"species_with_sounds":sum(bool(x.get("sounds")) for x in records),"sound_items":sounds}
+    loaded=[]
+    for rel in ("data/categories","app/public/data/categories"):
+        path=ROOT/rel/f"{category}.json"
+        if not path.exists(): errors.append(f"missing category data: {path}"); continue
+        pack=json.loads(path.read_text()); records=pack.get("records",[]); loaded.append((rel,records))
+        photos=sounds=0
+        for i,sp in enumerate(records):
+            for kind in ("photos","sounds"):
+                items=sp.get(kind,[]) or []
+                for j,item in enumerate(items):
+                    missing=[k for k in ("licence","creator","source_url") if not item.get(k)]
+                    if missing: errors.append(f"{rel}/{category}[{i}].{kind}[{j}] missing {','.join(missing)}")
+                    if item.get("licence") not in allowed: errors.append(f"{rel}/{category}[{i}].{kind}[{j}] disallowed licence {item.get('licence')!r}")
+                    if not str(item.get("source_url","")).startswith(("http://","https://")): errors.append(f"{rel}/{category}[{i}].{kind}[{j}] invalid source URL")
+                if kind=="photos": photos+=len(items)
+                else: sounds+=len(items)
+        if rel=="app/public/data/categories":
+            totals[category]={"species":len(records),"species_with_photos":sum(bool(x.get("photos")) for x in records),"photo_items":photos,"species_with_sounds":sum(bool(x.get("sounds")) for x in records),"sound_items":sounds}
+    if len(loaded)==2 and loaded[0][1]!=loaded[1][1]:
+        errors.append(f"{category}: source and deployed category records differ")
 print(json.dumps(totals,indent=2))
 if errors:
     print("\n".join("ERROR: "+e for e in errors)); raise SystemExit(1)
