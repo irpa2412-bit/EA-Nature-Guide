@@ -3,6 +3,7 @@
 from __future__ import annotations
 import concurrent.futures, csv, json, re, threading, time, unicodedata
 from pathlib import Path
+from urllib.parse import quote
 import requests
 
 CATEGORIES=("mammals","birds","fauna","flora")
@@ -41,19 +42,21 @@ def license_for_dataset(key,cache):
     if key not in cache:
         d=get("https://api.gbif.org/v1/dataset/"+str(key))
         cache[key]=d.get("license") if d else None
-    raw=str(cache[key] or "").upper().replace("_","-")
-    if "CC0" in raw or "PUBLICDOMAIN/ZERO" in raw:return "CC0-1.0"
-    if "CC-BY-SA-4.0" in raw or "LICENSES/BY-SA/4.0" in raw:return "CC-BY-SA-4.0"
-    if "CC-BY-4.0" in raw or "LICENSES/BY/4.0" in raw:return "CC-BY-4.0"
+    raw=str(cache[key] or "").strip().lower().replace("_","-")
+    uri=raw.split("?",1)[0].split("#",1)[0].rstrip("/")
+    if raw in {"cc0","cc0-1.0","cc-zero-1.0"} or "/publicdomain/zero/1.0" in uri:return "CC0-1.0"
+    if raw in {"cc-by-sa-4.0","cc-by-sa 4.0"} or "/licenses/by-sa/4.0" in uri:return "CC-BY-SA-4.0"
+    if raw in {"cc-by-4.0","cc-by 4.0"} or "/licenses/by/4.0" in uri:return "CC-BY-4.0"
     return None
 
-def add(out,name,lang,source,licence):
+def add(out,name,lang,source,licence,source_url):
     name=clean(name);lang=language_code(lang)
-    if not name or not lang or lang in {"und","unknown"} or lang not in ({"en","sw"}|EA_LANG) or licence not in OPEN:return
+    source_url=clean(source_url)
+    if not name or not lang or lang in {"und","unknown"} or lang not in ({"en","sw"}|EA_LANG) or licence not in OPEN or not source_url.startswith("https://"):return
     key=("".join(c for c in unicodedata.normalize("NFD",name).casefold() if unicodedata.category(c)!="Mn"),lang)
-    existing={("".join(c for c in unicodedata.normalize("NFD",x["name"]).casefold() if unicodedata.category(c)!="Mn"),x["language"]) for x in out}
+    existing={("".join(c for c in unicodedata.normalize("NFD",x["name"]).casefold() if unicodedata.category(c)!="Mn"),x["language"]) for x in out if isinstance(x,dict) and x.get("name") and x.get("language")}
     if key not in existing:
-        out.append({"name":name,"language":lang,"source":source,"licence":licence,"primary":False})
+        out.append({"name":name,"language":lang,"source":source,"source_url":source_url,"licence":licence,"primary":False})
 
 def wikidata_names(scientific):
     query_name=scientific.replace("_"," ")
@@ -101,25 +104,25 @@ def enrich_record(record,category,dataset_licences):
     scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
     if category=="mammals":
         mdd=mdd_common_name(scientific)
-        if mdd:add(names,mdd,"en","Mammal Diversity Database v2.5 (CC-BY-4.0)","CC-BY-4.0")
+        if mdd:add(names,mdd,"en","Mammal Diversity Database v2.5","CC-BY-4.0","https://zenodo.org/records/21654811")
     key=record.get("gbif_key")
     if key:
         data=get("https://api.gbif.org/v1/species/"+str(key)+"/vernacularNames")
         for row in data.get("results",[]):
             lang=language_code(row.get("language") or "und")
             lic=license_for_dataset(row.get("datasetKey"),dataset_licences)
-            if lic:add(names,row.get("vernacularName"),lang,"GBIF vernacular names API",lic)
+            if lic and row.get("datasetKey"):add(names,row.get("vernacularName"),lang,"GBIF vernacular names API",lic,"https://www.gbif.org/dataset/"+str(row["datasetKey"]))
     wdid=None
     wiki_titles={}
     if not any(x["language"]=="en" for x in names) or not any(x["language"]=="sw" for x in names):
         wnames,wdid,wiki_titles=wikidata_names(scientific)
-        for name,lang in wnames:add(names,name,lang,"Wikidata labels/aliases (CC0-1.0)","CC0-1.0")
+        for name,lang in wnames:add(names,name,lang,"Wikidata labels and aliases","CC0-1.0","https://www.wikidata.org/wiki/"+str(wdid))
     if not any(x["language"]=="en" for x in names):
         title=wiki_titles.get("en") or wikipedia_title(scientific,"en")
-        if title:add(names,title,"en","English Wikipedia page title (CC-BY-SA-4.0)","CC-BY-SA-4.0")
+        if title:add(names,title,"en","English Wikipedia","CC-BY-SA-4.0","https://en.wikipedia.org/wiki/"+quote(title.replace(" ","_"),safe="()'!"))
     if not any(x["language"]=="sw" for x in names):
         title=wiki_titles.get("sw") or wikipedia_title(scientific,"sw")
-        if title:add(names,title,"sw","Swahili Wikipedia page title (CC-BY-SA-4.0)","CC-BY-SA-4.0")
+        if title:add(names,title,"sw","Swahili Wikipedia","CC-BY-SA-4.0","https://sw.wikipedia.org/wiki/"+quote(title.replace(" ","_"),safe="()'!"))
     for lang in ("en","sw"):
         primary=next((x for x in names if x["language"]==lang),None)
         if primary:primary["primary"]=True
@@ -137,7 +140,17 @@ def main():
     for category in CATEGORIES:
         path=Path("data/categories")/(category+".json")
         obj=json.loads(path.read_text(encoding="utf-8"))
-        records=obj["records"]
+        records=obj.get("records")
+        if not isinstance(records,list):
+            raise ValueError(f"{category}: records must be a list")
+        for record in records:
+            if not isinstance(record,dict) or not clean(record.get("scientific_name")):
+                raise ValueError(f"{category}: every record must be an object with a scientific_name")
+            record["names"]=[]
+            record["common_names"]=[]
+            record["primary_english_name"]=None
+            record["primary_swahili_name"]=None
+            record["name_status"]="no common name found"
         with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
             list(pool.map(lambda r:enrich_record(r,category,dataset_licences),records))
         any_names=sum(bool(r["names"]) for r in records)
