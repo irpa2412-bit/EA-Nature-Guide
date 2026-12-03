@@ -1,15 +1,6 @@
 name: Four-category validation
 on:
-  workflow_dispatch:
-  push:
-    branches: [main, 'feat/**']
-    paths:
-      - 'app/**'
-      - 'data/**'
-      - 'data-pipeline/**'
-      - '.github/workflows/four-category-validation.yml'
-  pull_request:
-    branches: [main]
+  workflow_call:
 permissions:
   contents: read
 jobs:
