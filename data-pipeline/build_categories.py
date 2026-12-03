@@ -65,14 +65,14 @@ def occurrence_records(config):
      source={"title":"GBIF occurrence "+str(occ_key),"url":"https://www.gbif.org/occurrence/"+str(occ_key),"licence":lic,"attribution":holder,"dataset_key":o.get("datasetKey"),"country":country}
      item=by_key.setdefault(str(key),{"gbif_key":int(key),"scientific_name":name,"common_names":[],"kingdom":o.get("kingdom"),"phylum":o.get("phylum"),"class":cls,"order":o.get("order"),"family":o.get("family"),"genus":o.get("genus"),"countries":set(),"sources":{},"photos":{}})
      item["countries"].add(country)
-     item["sources"][str(occ_key)]=source
+     item["sources"].setdefault(country,source)
      for v in (o.get("vernacularName",[]) if isinstance(o.get("vernacularName"),list) else []):
       if v and v not in item["common_names"]:item["common_names"].append(v)
      for media in o.get("media",[]):
       mlic=license_name(media.get("license"))
       creator=(media.get("creator") or "").strip()
       url=(media.get("identifier") or "").strip()
-      if mlic and creator and url:
+      if mlic and creator and url and len(item["photos"])<3:
        item["photos"][url]={"url":url,"licence":mlic,"creator":creator,"attribution":creator+" — "+mlic+" — GBIF occurrence "+str(occ_key),"source_url":"https://www.gbif.org/occurrence/"+str(occ_key)}
      counts["accepted"]+=1
     if len(rows)<300:break
@@ -111,7 +111,7 @@ def main():
   records,counts=occurrence_records(cfg);packs[cat]=write(cat,records,checks,counts,out)
  report={"generated_at":datetime.now(timezone.utc).isoformat(),"countries":list(COUNTRIES.values()),"licences_allowed":["CC0","CC-BY-4.0"],"counts":{k:v["record_count"] for k,v in packs.items()},"checklist_sources":len(checks),"categories":{}}
  for k,v in packs.items():
-  report["categories"][k]={"records":v["record_count"],"records_without_source_or_licence":sum(1 for x in v["records"] if not x.get("sources") or not x.get("licences")),"records_without_attribution":sum(1 for x in v["records"] if not x.get("attribution")),"photos":sum(len(x.get("photos",[])) for x in v["records"]),"records_with_photos":sum(bool(x.get("photos")) for x in v["records"])}
+  report["categories"][k]={"records":v["record_count"],"records_without_source_or_licence":sum(1 for x in v["records"] if not x.get("sources") or not x.get("licences")),"records_without_attribution":sum(1 for x in v["records"] if not x.get("attribution")),"photos":sum(len(x.get("photos",[])) for x in v["records"]),"records_with_photos":sum(bool(x.get("photos")) for x in v["records"]),"query_counts":v.get("occurrence_query_counts",{})}
  Path("data/quality-reports").mkdir(parents=True,exist_ok=True)
  Path("data/quality-reports/four-category-quality.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
  lines=["# Four-category data quality report","", "Generated: "+report["generated_at"],"","| Category | Records | Missing source/licence | Missing attribution | Records with licensed photos |","|---|---:|---:|---:|---:|"]
