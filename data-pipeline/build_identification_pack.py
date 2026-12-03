@@ -74,7 +74,7 @@ for category in ('mammals','birds','fauna','flora'):
   sample_scores=matrix@sample_query; sample_rank={}
   for row,entry in enumerate(index): sample_rank[entry['species_index']]=max(sample_rank.get(entry['species_index'],-2),float(sample_scores[row]))
   sample_top5=min(5,len(sample_rank))
- evaluation[category]={'sample_photo_top5_count':sample_top5,'held_out_photo_count':len(heldout),'top1_accuracy':round(top1/len(heldout),4) if heldout else None,'top5_accuracy':round(top5/len(heldout),4) if heldout else None,'accuracy_note':'Held-out second catalogue photo per species; null means no eligible two-photo species.'}
+ evaluation[category]={'sample_photo_top5_count':sample_top5,'held_out_photo_count':len(heldout),'top1_accuracy':round(top1/len(heldout),4) if heldout else None,'top5_accuracy':round(top5/len(heldout),4) if heldout else None,'accuracy_note':'Held-out second catalogue photo per species; null means no eligible two-photo species. Similarity scores are not calibrated probabilities.','confidence_label':('Low confidence' if heldout and top5/len(heldout)<0.6 else ('Evaluated' if heldout else 'Insufficient held-out photos'))}
  manifest['files'][category]={'index':f'{category}.index.json','vectors':f'{category}.vectors.bin','species':len(records),'embedding_rows':len(index)}
 manifest['model_bytes']=quant.stat().st_size
 manifest['embedding_bytes']=sum((OUT/f).stat().st_size for c in manifest['files'].values() for f in (c['index'],c['vectors']))
