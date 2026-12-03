@@ -1,0 +1,42 @@
+name: Deploy optional identification Worker
+on:
+  push:
+    branches: ['feat/east-africa-media-experience-20261203','main']
+    paths:
+      - 'worker/**'
+      - 'wrangler.toml'
+      - '.github/workflows/deploy-identification-worker.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm install --global wrangler
+      - name: Deploy Worker and bind provider credentials
+        run: wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PLANTNET_API_KEY: ${{ secrets.PLANTNET_API_KEY }}
+          INAT_TOKEN: ${{ secrets.INAT_TOKEN }}
+      - name: Configure provider secrets in Worker
+        if: ${{ secrets.PLANTNET_API_KEY != '' || secrets.INAT_TOKEN != '' }}
+        run: |
+          if [ -n "$PLANTNET_API_KEY" ]; then printf '%s' "$PLANTNET_API_KEY" | wrangler secret put PLANTNET_API_KEY; fi
+          if [ -n "$INAT_TOKEN" ]; then printf '%s' "$INAT_TOKEN" | wrangler secret put INAT_TOKEN; fi
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PLANTNET_API_KEY: ${{ secrets.PLANTNET_API_KEY }}
+          INAT_TOKEN: ${{ secrets.INAT_TOKEN }}
+  pending:
+    if: ${{ secrets.CLOUDFLARE_API_TOKEN == '' || secrets.CLOUDFLARE_ACCOUNT_ID == '' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Worker deployment pending; Cloudflare credentials are not configured."
