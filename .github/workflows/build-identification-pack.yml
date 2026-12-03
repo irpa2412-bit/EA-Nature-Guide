@@ -1,7 +1,7 @@
 name: Build offline BioCLIP identification pack
 on:
   push:
-    branches: ['feat/**']
+    branches: [main, 'feat/**']
     paths:
       - 'data/categories/**'
       - 'app/public/data/categories/**'
@@ -33,7 +33,15 @@ jobs:
           cat app/public/identification-pack/evaluation.json
       - name: Validate generated model pack
         run: python data-pipeline/validate_identification_pack.py
+      - name: Upload optional offline identification pack artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ea-nature-guide-identification-pack
+          path: app/public/identification-pack/*
+          if-no-files-found: error
+          retention-days: 90
       - name: Publish compact model pack as versioned release assets
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

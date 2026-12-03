@@ -22,11 +22,25 @@ jobs:
         with:
           node-version: 22
       - name: Fetch optional BioCLIP release assets for same-origin static hosting
+        if: github.event_name != 'workflow_run'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           mkdir -p app/public/identification-pack
-          gh release download identification-pack-latest --repo irpa2412-bit/EA-Nature-Guide --dir app/public/identification-pack --clobber
+          if gh release download identification-pack-latest --repo irpa2412-bit/EA-Nature-Guide --dir app/public/identification-pack --clobber; then
+            echo "Downloaded the latest versioned identification pack."
+          else
+            echo "Identification release assets are not available; the app will deploy without the optional offline model pack."
+          fi
+      - name: Fetch validated identification pack artifact from the completed main-branch model build
+        if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'
+        uses: actions/download-artifact@v4
+        with:
+          name: ea-nature-guide-identification-pack
+          path: app/public/identification-pack
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: ${{ github.repository }}
+          run-id: ${{ github.event.workflow_run.id }}
       - name: Generate lockfile for clean install
         run: npm install --package-lock-only
         working-directory: app
