@@ -1,6 +1,6 @@
 # East African mammal data quality
 
-Generated: 2026-12-03T05:15:52.239736+00:00
+Generated: 2026-12-03T06:52:41.611492+00:00
 
 ## Measured coverage
 
