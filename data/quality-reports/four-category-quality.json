@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:55:25.040156+00:00",
+  "generated_at": "2026-12-03T07:34:39.318580+00:00",
   "countries": [
     "Kenya",
     "Tanzania",
@@ -13,9 +13,9 @@
   ],
   "counts": {
     "mammals": 815,
-    "birds": 0,
-    "fauna": 0,
-    "flora": 0
+    "birds": 830,
+    "fauna": 875,
+    "flora": 2896
   },
   "checklist_sources": 0,
   "categories": {
@@ -30,45 +30,45 @@
       }
     },
     "birds": {
-      "records": 0,
+      "records": 830,
       "records_without_source_or_licence": 0,
       "records_without_attribution": 0,
-      "photos": 0,
-      "records_with_photos": 0,
+      "photos": 1414,
+      "records_with_photos": 536,
       "query_counts": {
         "queried": 14772,
-        "accepted": 0,
-        "rejected_licence": 14359,
+        "accepted": 14354,
+        "rejected_licence": 0,
         "rejected_taxon": 413,
-        "rejected_attribution": 0
+        "rejected_attribution": 5
       }
     },
     "fauna": {
-      "records": 0,
+      "records": 875,
       "records_without_source_or_licence": 0,
       "records_without_attribution": 0,
-      "photos": 0,
-      "records_with_photos": 0,
+      "photos": 846,
+      "records_with_photos": 416,
       "query_counts": {
         "queried": 15000,
-        "accepted": 0,
-        "rejected_licence": 3345,
+        "accepted": 3273,
+        "rejected_licence": 0,
         "rejected_taxon": 11655,
-        "rejected_attribution": 0
+        "rejected_attribution": 72
       }
     },
     "flora": {
-      "records": 0,
+      "records": 2896,
       "records_without_source_or_licence": 0,
       "records_without_attribution": 0,
-      "photos": 0,
-      "records_with_photos": 0,
+      "photos": 2371,
+      "records_with_photos": 1139,
       "query_counts": {
         "queried": 15000,
-        "accepted": 0,
-        "rejected_licence": 11621,
+        "accepted": 9574,
+        "rejected_licence": 0,
         "rejected_taxon": 3379,
-        "rejected_attribution": 0
+        "rejected_attribution": 2047
       }
     }
   }
