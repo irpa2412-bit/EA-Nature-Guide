@@ -4,17 +4,17 @@ export default defineConfig({
   base: process.env.CAPACITOR_BUILD ? './' : (process.env.GITHUB_ACTIONS ? '/EA-Nature-Guide/' : '/'),
   plugins: [VitePWA({
     registerType: 'autoUpdate',
-    includeAssets: ['favicon.svg','icon-192.svg','icon-512.svg','maskable-512.svg','apple-touch-icon.svg'],
+    includeAssets: ['favicon.svg','icon-192.png','icon-512.png','maskable-512.png','apple-touch-icon.png','download.html'],
     manifest: {
       id: './', name:'East Africa Nature Guide', short_name:'EA Nature',
       description:'Offline-first East African field guide with source-attributed open biodiversity media.',
       theme_color:'#244b37', background_color:'#f6f7f2', display:'standalone',
       start_url:'./', scope:'./',
       icons:[
-        {src:'icon-192.svg',sizes:'192x192',type:'image/svg+xml',purpose:'any'},
-        {src:'icon-512.svg',sizes:'512x512',type:'image/svg+xml',purpose:'any'},
-        {src:'maskable-512.svg',sizes:'512x512',type:'image/svg+xml',purpose:'maskable'},
-        {src:'apple-touch-icon.svg',sizes:'180x180',type:'image/svg+xml',purpose:'any'}
+        {src:'icon-192.png',sizes:'192x192',type:'image/png',purpose:'any'},
+        {src:'icon-512.png',sizes:'512x512',type:'image/png',purpose:'any'},
+        {src:'maskable-512.png',sizes:'512x512',type:'image/png',purpose:'maskable'},
+        {src:'apple-touch-icon.png',sizes:'180x180',type:'image/png',purpose:'any'}
       ]
     },
     workbox: {
