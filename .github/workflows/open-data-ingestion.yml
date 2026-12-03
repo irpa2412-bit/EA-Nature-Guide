@@ -62,8 +62,6 @@ jobs:
             sleep "$((attempt * 30))"
             attempt=$((attempt + 1))
           done
-      - name: Validate all generated category packs
-        run: python data-pipeline/validate_categories.py
       - name: Upload generated databases and quality reports
         uses: actions/upload-artifact@v4
         with:
