@@ -14,7 +14,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: mdd-gbif-ingestion-${{ github.ref }}
+  group: mdd-gbif-ingestion-${{ github.run_id }}
   cancel-in-progress: false
 jobs:
   ingest:
