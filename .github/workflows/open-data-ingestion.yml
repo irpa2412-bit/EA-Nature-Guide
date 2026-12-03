@@ -4,7 +4,10 @@ on:
   push:
     branches: [main, 'feat/east-africa-four-category-guide']
     paths:
-      - 'data-pipeline/**'
+      - 'data-pipeline/mammals.py'
+      - 'data-pipeline/build_categories.py'
+      - 'data-pipeline/requirements.txt'
+      - 'data-pipeline/schema.sql'
       - '.github/workflows/open-data-ingestion.yml'
 permissions:
   contents: write
