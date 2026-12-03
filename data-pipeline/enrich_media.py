@@ -119,14 +119,34 @@ def enrich(species, category):
     return species
 def main():
     ap=argparse.ArgumentParser();ap.add_argument("--root",default=str(ROOT));ap.add_argument("--limit",type=int,default=0);args=ap.parse_args()
-    root=Path(args.root)
+    root=Path(args.root);coverage={}
     for category in CATEGORIES:
-        path=root/"app/public/data/categories"/f"{category}.json"
+        path=root/"data/categories"/f"{category}.json"
         if not path.exists():continue
         pack=json.loads(path.read_text()); records=pack.get("records",[])
         for i,item in enumerate(records):
             if args.limit and i>=args.limit:break
             enrich(item,category)
-        pack["records"]=records;path.write_text(json.dumps(pack,ensure_ascii=False,separators=(",",":"))+"\n")
-        print(f"{category}: enriched {min(len(records),args.limit) if args.limit else len(records)} records")
+        pack["records"]=records
+        text=json.dumps(pack,ensure_ascii=False,separators=(",",":"))+"\\n"
+        path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text)
+        public=root/"app/public/data/categories"/f"{category}.json"
+        public.parent.mkdir(parents=True,exist_ok=True);public.write_text(text)
+        coverage[category]={
+            "species":len(records),
+            "species_with_photos":sum(bool(x.get("photos")) for x in records),
+            "photo_items":sum(len(x.get("photos",[]) or []) for x in records),
+            "species_without_photos":sum(not bool(x.get("photos")) for x in records),
+            "species_with_sounds":sum(bool(x.get("sounds")) for x in records),
+            "sound_items":sum(len(x.get("sounds",[]) or []) for x in records),
+            "species_without_sounds":sum(not bool(x.get("sounds")) for x in records)
+        }
+        print(f"{category}: {coverage[category]}")
+    report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_species_with_photos":sum(x["species_with_photos"] for x in coverage.values()),"total_photo_items":sum(x["photo_items"] for x in coverage.values()),"total_species_with_sounds":sum(x["species_with_sounds"] for x in coverage.values()),"total_sound_items":sum(x["sound_items"] for x in coverage.values()),"allowed_licences":sorted(ALLOWED)}
+    quality=root/"data/quality-reports";quality.mkdir(parents=True,exist_ok=True)
+    (quality/"media-coverage.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\\n")
+    lines=["# Open-licensed media coverage","", "| Category | Species | With photos | Photo items | With sounds | Sound items | No photo |","|---|---:|---:|---:|---:|---:|---:|"]
+    for cat,v in coverage.items():lines.append(f"| {cat.title()} | {v['species']} | {v['species_with_photos']} | {v['photo_items']} | {v['species_with_sounds']} | {v['sound_items']} | {v['species_without_photos']} |")
+    lines += ["","Allowed media licences: CC0, CC-BY and CC-BY-SA only. Each item retains its creator, licence and source URL. Media files are not downloaded into the repository."]
+    docs=root/"docs";docs.mkdir(parents=True,exist_ok=True);(docs/"MEDIA_COVERAGE.md").write_text("\\n".join(lines)+"\\n")
 if __name__=="__main__":main()
