@@ -7,15 +7,11 @@ on:
         description: Maximum MDD mammal species to inspect (0 = all)
         required: true
         default: '6904'
-  push:
-    paths:
-      - 'data-pipeline/**'
-      - 'data/**'
   schedule:
     - cron: '17 3 * * 1'
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   quality:
@@ -47,12 +43,3 @@ jobs:
             docs/MAMMAL_DATA_QUALITY.md
           if-no-files-found: error
           retention-days: 90
-      - name: Commit measured summary
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/MAMMAL_DATA_QUALITY.md
-          if ! git diff --cached --quiet; then
-            git commit -m "docs: publish measured East African mammal data quality"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
-          fi
