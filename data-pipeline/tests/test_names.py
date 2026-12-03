@@ -24,4 +24,16 @@ class CommonNameTests(unittest.TestCase):
   names=[]
   module.add(names,"unknown","und","GBIF","CC0-1.0")
   self.assertEqual(names,[])
+ def test_mdd_v25_main_common_name_field_is_used(self):
+  import tempfile
+  csv_text=("sciName,mainCommonName,otherCommonNames\\n"
+            "Acinonyx_jubatus,Cheetah,\\n"
+            "Damaliscus_lunatus,Common Tsessebe,Topi|Tsessebe\\n")
+  with tempfile.NamedTemporaryFile("w",encoding="utf-8",newline="",delete=False) as handle:
+   handle.write(csv_text); path=handle.name
+  try:
+   self.assertEqual(module.mdd_common_name("Acinonyx_jubatus",path),"Cheetah")
+   self.assertEqual(module.mdd_common_name("Damaliscus_lunatus",path),"Common Tsessebe")
+  finally:
+   Path(path).unlink(missing_ok=True)
 if __name__=="__main__":unittest.main()
