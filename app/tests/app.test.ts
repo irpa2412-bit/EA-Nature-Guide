@@ -8,6 +8,7 @@ const sightingsSource=()=>readFileSync(new URL('../src/sightings.ts',import.meta
 const identifySource=()=>readFileSync(new URL('../src/identification.ts',import.meta.url),'utf8');
 const workerSource=()=>readFileSync(new URL('../src/identification-worker.ts',import.meta.url),'utf8');
 describe('East Africa field guide',()=>{
+ it('puts camera search inside the shared catalogue search bar and renders the live tally on home',()=>{const s=source();expect(s).toContain('id="search-camera-button"');expect(s).toContain('aria-label="Search by camera photo"');expect(s).toContain('id="live-tally"');expect(s).toContain('search-with-camera');});
  it('provides four catalogue categories and accessible search',()=>{
   const s=source();expect(s).toContain('FIELD GUIDE');
   for(const id of ['mammals','birds','fauna','flora'])expect(s).toContain("id:'"+id+"'");
