@@ -34,7 +34,7 @@ def license_for_dataset(key,cache):
     if "CC-BY-SA-4.0" in raw or "LICENSES/BY-SA/4.0" in raw:return "CC-BY-SA-4.0"
     if "CC-BY-4.0" in raw or "LICENSES/BY/4.0" in raw:return "CC-BY-4.0"
     return None
-def add(out,name,lang,source,licence):
+def language_code(value):\n    code=clean(value).lower()\n    return {"eng":"en","swa":"sw","kin":"rw","run":"rn","lug":"lg","som":"so","amh":"am","orm":"om","tir":"ti"}.get(code,code)\ndef add(out,name,lang,source,licence):
     name=clean(name);lang=clean(lang).lower()
     if not name or not lang or lang in {"und","unknown"} or licence not in OPEN:return
     key=(name.casefold(),lang)
@@ -89,7 +89,7 @@ def enrich_record(record,category,dataset_licences):
     if key:
         data=get("https://api.gbif.org/v1/species/"+str(key)+"/vernacularNames")
         for row in data.get("results",[]):
-            lang=clean(row.get("language") or "und").lower()
+            lang=language_code(row.get("language") or "und")
             dataset=row.get("sourceTaxonKey") or row.get("datasetKey") or row.get("source")
             lic=license_for_dataset(row.get("datasetKey") or row.get("sourceTaxonKey"),dataset_licences)
             if not lic and row.get("source") and "gbif.org" in str(row.get("source")):lic=None
