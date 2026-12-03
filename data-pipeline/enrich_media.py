@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Enrich category packs with links to openly licensed media; never downloads media files."""
 from __future__ import annotations
-import argparse, json, os, re, time
+import argparse, concurrent.futures, json, os, re, time
 from pathlib import Path
 from urllib.parse import quote
 import requests
@@ -124,9 +124,9 @@ def main():
         path=root/"data/categories"/f"{category}.json"
         if not path.exists():continue
         pack=json.loads(path.read_text()); records=pack.get("records",[])
-        for i,item in enumerate(records):
-            if args.limit and i>=args.limit:break
-            enrich(item,category)
+        selected=records[:args.limit] if args.limit else records
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+            list(pool.map(lambda item:enrich(item,category),selected))
         pack["records"]=records
         text=json.dumps(pack,ensure_ascii=False,separators=(",",":"))+"\n"
         path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text)
