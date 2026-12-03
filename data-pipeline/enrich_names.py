@@ -88,18 +88,22 @@ def wikipedia_title(scientific,lang):
             return title
     return None
 
-def mdd_common_name(scientific):
-    path=Path(".cache/mdd/MDD_v2.5_6904species.csv")
+def mdd_common_name(scientific, csv_path=None):
+    # MDD v2.5 uses the exact camelCase field "mainCommonName".
+    # This is the curated primary vernacular name, documented by MDD as
+    # following the Handbook of the Mammals of the World conventions.
+    path=Path(csv_path) if csv_path else Path(".cache/mdd/MDD_v2.5_6904species.csv")
     if not path.is_file():return None
     try:
         with path.open(encoding="utf-8-sig",newline="") as handle:
             reader=csv.DictReader(handle);fields=reader.fieldnames or []
-            sci=next((x for x in ("binomial","sciName","scientificName","scientific_name") if x in fields),None)
-            common=next((x for x in ("MDD_commonName","commonName","common_name","EnglishName","english_name","common_name_english") if x in fields),None)
+            sci=next((x for x in ("sciName","sci_name","binomial","scientificName","scientific_name") if x in fields),None)
+            common=next((x for x in ("mainCommonName","main_common_name","MDD_commonName","commonName","common_name","EnglishName","english_name","common_name_english") if x in fields),None)
             if not sci or not common:return None
             for row in reader:
                 if clean(row.get(sci)).replace("_"," ").casefold()==scientific.replace("_"," ").casefold():
-                    return clean(row.get(common))
+                    value=clean(row.get(common))
+                    return value or None
     except Exception:return None
     return None
 
