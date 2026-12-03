@@ -41,7 +41,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       - name: Set configured provider secrets
-        if: steps.gate.outputs.ready == 'true' && (env.PLANTNET_API_KEY != '' || env.INAT_TOKEN != '')
+        if: steps.gate.outputs.ready == 'true'
         run: |
           if [ -n "$PLANTNET_API_KEY" ]; then printf '%s' "$PLANTNET_API_KEY" | wrangler secret put PLANTNET_API_KEY; fi
           if [ -n "$INAT_TOKEN" ]; then printf '%s' "$INAT_TOKEN" | wrangler secret put INAT_TOKEN; fi
@@ -55,7 +55,7 @@ jobs:
         run: |
           url=$(grep -Eo 'https://[A-Za-z0-9.-]+workers.dev' worker-deploy.log | head -n 1 || true)
           if [ -n "$url" ]; then
-            python -c "from pathlib import Path; p=Path('app/index.html'); s=p.read_text(); import re; s=re.sub(r'(<meta name=\"ea-identify-worker\" content=\")[^\"]*(\"/>)',r'\\1'+ '$url' +r'\\2',s); p.write_text(s)"
+            python -c "from pathlib import Path; p=Path('app/index.html'); s=p.read_text(); old='<meta name=\\\"ea-identify-worker\\\" content=\\\"\\\"/>'; new='<meta name=\\\"ea-identify-worker\\\" content=\\\"'+ '$url' +'\\\"/>'; p.write_text(s.replace(old,new))"
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add app/index.html
