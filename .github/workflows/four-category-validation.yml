@@ -52,7 +52,8 @@ jobs:
           else
             failures+=("Mammal database integrity (data/nature.sqlite missing)")
           fi
-          run_check "Four category provenance and integrity" python data-pipeline/validate_categories.py\n          run_check "Common-name provenance, coverage, missing ledgers and search integrity" python data-pipeline/validate_names.py
+          run_check "Four category provenance and integrity" python data-pipeline/validate_categories.py
+          run_check "Common-name provenance, coverage, missing ledgers and search integrity" python data-pipeline/validate_names.py
           if [ "${#failures[@]}" -gt 0 ]; then
             {
               echo "## Consolidated validation failures"
