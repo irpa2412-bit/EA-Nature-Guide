@@ -1,0 +1,22 @@
+{
+  "category": "birds",
+  "generated_at": "2026-12-03T06:53:41.068581+00:00",
+  "countries": [
+    "Kenya",
+    "Tanzania",
+    "Uganda",
+    "Rwanda",
+    "Burundi"
+  ],
+  "record_count": 0,
+  "record_method": "GBIF occurrence records with explicit CC0 or CC-BY licence; unique species aggregated from occurrences",
+  "occurrence_query_counts": {
+    "queried": 14772,
+    "accepted": 0,
+    "rejected_licence": 14359,
+    "rejected_taxon": 413,
+    "rejected_attribution": 0
+  },
+  "checklist_sources": [],
+  "records": []
+}

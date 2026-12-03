@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-12-03T06:55:25.040156+00:00",
+  "countries": [
+    "Kenya",
+    "Tanzania",
+    "Uganda",
+    "Rwanda",
+    "Burundi"
+  ],
+  "licences_allowed": [
+    "CC0",
+    "CC-BY-4.0"
+  ],
+  "counts": {
+    "mammals": 815,
+    "birds": 0,
+    "fauna": 0,
+    "flora": 0
+  },
+  "checklist_sources": 0,
+  "categories": {
+    "mammals": {
+      "records": 815,
+      "records_without_source_or_licence": 0,
+      "records_without_attribution": 0,
+      "photos": 524,
+      "records_with_photos": 56,
+      "query_counts": {
+        "source": "MDD v2.5"
+      }
+    },
+    "birds": {
+      "records": 0,
+      "records_without_source_or_licence": 0,
+      "records_without_attribution": 0,
+      "photos": 0,
+      "records_with_photos": 0,
+      "query_counts": {
+        "queried": 14772,
+        "accepted": 0,
+        "rejected_licence": 14359,
+        "rejected_taxon": 413,
+        "rejected_attribution": 0
+      }
+    },
+    "fauna": {
+      "records": 0,
+      "records_without_source_or_licence": 0,
+      "records_without_attribution": 0,
+      "photos": 0,
+      "records_with_photos": 0,
+      "query_counts": {
+        "queried": 15000,
+        "accepted": 0,
+        "rejected_licence": 3345,
+        "rejected_taxon": 11655,
+        "rejected_attribution": 0
+      }
+    },
+    "flora": {
+      "records": 0,
+      "records_without_source_or_licence": 0,
+      "records_without_attribution": 0,
+      "photos": 0,
+      "records_with_photos": 0,
+      "query_counts": {
+        "queried": 15000,
+        "accepted": 0,
+        "rejected_licence": 11621,
+        "rejected_taxon": 3379,
+        "rejected_attribution": 0
+      }
+    }
+  }
+}
