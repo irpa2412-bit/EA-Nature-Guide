@@ -64,8 +64,9 @@ def wikidata_names(scientific):
             if label:names.append((label,lang))
             for alias in entity.get("aliases",{}).get(lang,[]):
                 names.append((alias.get("value"),lang))
-        return names,hit["id"]
-    return [],None
+        wiki_titles={lang:entity.get("sitelinks",{}).get(key,{}).get("title") for lang,key in (("en","enwiki"),("sw","swwiki"))}
+        return names,hit["id"],wiki_titles
+    return [],None,{}
 
 def wikipedia_title(scientific,lang):
     query_name=scientific.replace("_"," ")
@@ -106,8 +107,9 @@ def enrich_record(record,category,dataset_licences):
             lic=license_for_dataset(row.get("datasetKey"),dataset_licences)
             if lic:add(names,row.get("vernacularName"),lang,"GBIF vernacular names API",lic)
     wdid=None
+    wiki_titles={}
     if not any(x["language"]=="en" for x in names) or not any(x["language"]=="sw" for x in names):
-        wnames,wdid=wikidata_names(scientific)
+        wnames,wdid,wiki_titles=wikidata_names(scientific)
         for name,lang in wnames:add(names,name,lang,"Wikidata labels/aliases (CC0-1.0)","CC0-1.0")
     if not any(x["language"]=="en" for x in names):
         title=wiki_titles.get("en") or wikipedia_title(scientific,"en")
