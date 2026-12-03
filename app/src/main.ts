@@ -6,7 +6,7 @@ import {downloadIdentificationPack,deleteIdentificationPack,identificationInstal
 type Media={url:string;licence:string;creator:string;attribution:string;source_url:string;recording_type?:string};
 type Source={title:string;url:string;licence:string;attribution:string;country?:string};
 type CommonName={name:string;language:string;source:string;licence:string;primary:boolean};
-type Species={my_sighting?:boolean;gbif_key:number|null;scientific_name:string;common_names:string[];names?:CommonName[];primary_english_name?:string|null;primary_swahili_name?:string|null;kingdom?:string;class?:string;order?:string;family?:string;genus?:string;countries:string[];sources:Source[];licences:string[];attribution:string;photos:Media[];sounds?:Media[];status?:string;range?:string[];facts?:string[]};
+type Species={my_sighting?:boolean;category?:string;gbif_key:number|null;scientific_name:string;common_names:string[];names?:CommonName[];primary_english_name?:string|null;primary_swahili_name?:string|null;kingdom?:string;class?:string;order?:string;family?:string;genus?:string;countries:string[];sources:Source[];licences:string[];attribution:string;photos:Media[];sounds?:Media[];status?:string;range?:string[];facts?:string[]};
 type Pack={category:string;generated_at:string;record_count:number;record_method:string;checklist_sources:Source[];records:Species[]};
 const categories=[{id:'mammals',label:'Mammals',sub:'Wild mammals'},{id:'birds',label:'Birds',sub:'Birdlife of East Africa'},{id:'fauna',label:'Insects and other animals',sub:'Insects and other animals'},{id:'flora',label:'Plants',sub:'Trees, flowers and other plants'}];
 const root=document.querySelector<HTMLDivElement>('#app');if(!root)throw new Error('Application root #app is missing');
