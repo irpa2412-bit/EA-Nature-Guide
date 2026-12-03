@@ -29,6 +29,19 @@ jobs:
           key: mdd-v2.5-533e662fd5b8f66a5f56c191e7efac44
       - name: Install Python dependencies
         run: pip install -r data-pipeline/requirements.txt
+      - name: Download MDD with retry and byte-range resume
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          mkdir -p .cache/mdd
+          url="https://zenodo.org/records/21654811/files/MDD_v2.5_6904species.csv?download=1"
+          file=".cache/mdd/MDD_v2.5_6904species.csv"
+          part="$file.part"
+          if [ ! -f "$file" ] || ! echo "533e662fd5b8f66a5f56c191e7efac44  $file" | md5sum -c --status; then
+            curl --fail --location --retry 5 --retry-all-errors --retry-delay 10 --continue-at - "$url" --output "$part"
+            echo "533e662fd5b8f66a5f56c191e7efac44  $part" | md5sum --check
+            mv "$part" "$file"
+          fi
       - name: Retry and resume mammal ingestion
         shell: bash
         run: |
@@ -69,7 +82,7 @@ jobs:
           set -Eeuo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/nature.sqlite data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md
+          git add -f data/nature.sqlite && git add data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md
           if ! git diff --cached --quiet; then
             git commit -m "data: refresh open-licensed East African nature catalogues"
             git push origin "HEAD:${GITHUB_REF_NAME}"
