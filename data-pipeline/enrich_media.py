@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""Enrich category packs with links to openly licensed media; never downloads media files."""
+from __future__ import annotations
+import argparse, concurrent.futures, json, os, re, time
+from pathlib import Path
+from urllib.parse import quote
+import requests
+
+ROOT = Path(__file__).resolve().parents[1]
+CATEGORIES = ("mammals", "birds", "fauna", "flora")
+ALLOWED = {"CC0", "CC-BY", "CC-BY-SA"}
+SESSION = requests.Session()
+SESSION.headers.update({"User-Agent": "EA-Nature-Guide/1.0 (open biodiversity education; contact: irpa.or.tz)"})
+CACHE = Path(".cache/media")
+def get_json(url, params=None):
+    key = re.sub(r"[^a-zA-Z0-9]+", "_", url + json.dumps(params or {}, sort_keys=True))[:180] + ".json"
+    path = CACHE / key
+    if path.exists():
+        try: return json.loads(path.read_text())
+        except Exception: path.unlink(missing_ok=True)
+    for attempt in range(5):
+        try:
+            r = SESSION.get(url, params=params, timeout=25)
+            if r.status_code in (429, 500, 502, 503, 504): raise requests.HTTPError(str(r.status_code))
+            r.raise_for_status()
+            data = r.json()
+            CACHE.mkdir(parents=True, exist_ok=True); path.write_text(json.dumps(data))
+            return data
+        except Exception:
+            if attempt == 4: return {}
+            time.sleep(2 ** attempt)
+    return {}
+def norm_license(value):
+    # GBIF and Commons expose both short labels and canonical deed/legalcode URLs.
+    s = re.sub(r"/+", "/", str(value or "").strip().lower().replace("_", "-"))
+    s = s.split("?", 1)[0].split("#", 1)[0].rstrip("/")
+    if "creativecommons.org/publicdomain/zero" in s or s in ("cc0", "cc-zero", "public domain", "cc0-1.0"): return "CC0"
+    if "creativecommons.org/licenses/by-sa/" in s or re.fullmatch(r"cc[- ]by[- ]sa(?:[- ]?[0-9.]+)?", s) or s.startswith("cc by-sa"): return "CC-BY-SA"
+    if "creativecommons.org/licenses/by/" in s or re.fullmatch(r"cc[- ]by(?:[- ]?[0-9.]+)?", s) or s in ("cc-by", "cc by", "by"): return "CC-BY"
+    return ""
+def commons_media(name, limit=5, audio=False):
+    data = get_json("https://commons.wikimedia.org/w/api.php", {"action":"query","format":"json","generator":"search","gsrsearch":('filetype:audio "' if audio else 'filetype:bitmap "')+name+'"',"gsrnamespace":6,"gsrlimit":12,"prop":"imageinfo","iiprop":"url|extmetadata","iiurlwidth":1000})
+    out=[]
+    for page in (data.get("query",{}).get("pages",{}) or {}).values():
+        info=(page.get("imageinfo") or [{}])[0]; meta=info.get("extmetadata",{})
+        lic=norm_license((meta.get("LicenseShortName") or {}).get("value")) or norm_license((meta.get("LicenseUrl") or {}).get("value"))
+        author=re.sub("<[^>]+>","", (meta.get("Artist") or {}).get("value","")).strip()
+        url=info.get("thumburl") or info.get("url"); source=info.get("descriptionurl") or info.get("url")
+        if lic and author and url and source:
+            out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":source})
+        if len(out)>=limit: break
+    return out
+def wikidata_commons(name):
+    data=get_json("https://www.wikidata.org/w/api.php",{"action":"wbsearchentities","search":name,"language":"en","format":"json","limit":1})
+    hits=data.get("search",[])
+    hit=next((h for h in hits if h.get("label","").casefold()==name.casefold()),None)
+    if not hit:return []
+    ent=get_json("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":hit["id"],"props":"claims|labels","languages":"en","format":"json"}).get("entities",{}).get(hit["id"],{})
+    claims=ent.get("claims",{})
+    for prop in ("P18",):
+        vals=claims.get(prop,[])
+        for v in vals[:5]:
+            filename=v.get("mainsnak",{}).get("datavalue",{}).get("value")
+            if not filename:continue
+            title="File:"+filename
+            meta=get_json("https://commons.wikimedia.org/w/api.php",{"action":"query","format":"json","titles":title,"prop":"imageinfo","iiprop":"url|extmetadata","iiurlwidth":1000})
+            for p in (meta.get("query",{}).get("pages",{}) or {}).values():
+                ii=(p.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata",{}); lic=norm_license((m.get("LicenseShortName") or {}).get("value")) or norm_license((m.get("LicenseUrl") or {}).get("value")); author=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()
+                if lic and author and ii.get("url"):
+                    return [{"url":ii["url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":ii.get("descriptionurl",ii["url"])}]
+    return []
+def inat_media(name):
+    data=get_json("https://api.inaturalist.org/v1/taxa",{"q":name,"per_page":5})
+    for taxon in data.get("results",[]):
+        if taxon.get("name","").lower()!=name.lower(): continue
+        photos=[]
+        for p in taxon.get("default_photo") and [taxon["default_photo"]] or []:
+            lic=norm_license(p.get("license_code"))
+            author=p.get("attribution") or p.get("attribution_name")
+            if lic and author and p.get("medium_url"):
+                photos.append({"url":p["medium_url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · iNaturalist","source_url":p.get("original_url") or f"https://www.inaturalist.org/taxa/{taxon['id']}"})
+        return photos
+    return []
+def gbif_media(key, kind):
+    if not key:return []
+    data=get_json("https://api.gbif.org/v1/occurrence/search",{"taxonKey":key,"mediaType":"StillImage" if kind=="photo" else "Sound","limit":300})
+    out=[]
+    for row in data.get("results",[]):
+        for m in row.get("media",[]):
+            lic=norm_license(m.get("license")); author=m.get("creator") or m.get("publisher"); url=m.get("identifier")
+            if lic and author and url:
+                out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · GBIF","source_url":m.get("references") or f"https://www.gbif.org/occurrence/{row.get('key')}"})
+            if len(out)>=5:return out
+    return out
+def enrich(species, category):
+    name=species.get("scientific_name","")
+    photos=[]; seen=set()
+    for existing in species.get("photos",[]) or []:
+        lic=norm_license(existing.get("licence"))
+        if existing.get("url") and lic in ALLOWED and existing.get("creator") and existing.get("source_url"):
+            existing["licence"]=lic; photos.append(existing); seen.add(existing["url"])
+            if len(photos)>=5: break
+    sources=() if len(photos)>=5 else (gbif_media(species.get("gbif_key"),"photo"), commons_media(name), wikidata_commons(name), inat_media(name))
+    for group in sources:
+        for item in group:
+            if item["url"] not in seen: seen.add(item["url"]); photos.append(item)
+            if len(photos)>=5: break
+        if len(photos)>=5: break
+    species["photos"]=photos[:5]
+    sounds=[]
+    if category in ("birds","mammals"):
+        sounds=gbif_media(species.get("gbif_key"),"sound")
+        sounds += [x for x in commons_media(name,5,audio=True) if re.search(r"\.(ogg|oga|wav|mp3|flac)(?:$|\?)",x["url"],re.I)]
+        # Xeno-canto is intentionally gated on a configured API secret.
+        token=os.getenv("XENO_CANTO_API_KEY")
+        if token and not sounds:
+            d=get_json("https://xeno-canto.org/api/3/recordings",{"query":"sp:"+name,"key":token})
+            for rec in d.get("recordings",[]):
+                lic=norm_license(rec.get("lic")); author=rec.get("rec") or rec.get("aut")
+                if lic and author:sounds.append({"url":rec.get("file"),"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Xeno-canto","source_url":rec.get("sono") or "https://xeno-canto.org"})
+    species["sounds"]=[dict(x,recording_type="field recording") for x in sounds if x.get("url") and x.get("licence") in ALLOWED and x.get("creator") and x.get("source_url")][:5]
+    return species
+def main():
+    ap=argparse.ArgumentParser();ap.add_argument("--root",default=str(ROOT));ap.add_argument("--limit",type=int,default=0);args=ap.parse_args()
+    root=Path(args.root);coverage={}
+    for category in CATEGORIES:
+        path=root/"data/categories"/f"{category}.json"
+        if not path.exists():continue
+        pack=json.loads(path.read_text()); records=pack.get("records",[])
+        selected=records[:args.limit] if args.limit else records
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+            list(pool.map(lambda item:enrich(item,category),selected))
+        pack["records"]=records
+        text=json.dumps(pack,ensure_ascii=False,separators=(",",":"))+"\n"
+        path.parent.mkdir(parents=True,exist_ok=True);path.write_text(text)
+        public=root/"app/public/data/categories"/f"{category}.json"
+        public.parent.mkdir(parents=True,exist_ok=True);public.write_text(text)
+        coverage[category]={
+            "species":len(records),
+            "species_with_photos":sum(bool(x.get("photos")) for x in records),
+            "photo_items":sum(len(x.get("photos",[]) or []) for x in records),
+            "species_without_photos":sum(not bool(x.get("photos")) for x in records),
+            "species_with_sounds":sum(bool(x.get("sounds")) for x in records),
+            "sound_items":sum(len(x.get("sounds",[]) or []) for x in records),
+            "species_without_sounds":sum(not bool(x.get("sounds")) for x in records)
+        }
+        print(f"{category}: {coverage[category]}")
+    report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_species_with_photos":sum(x["species_with_photos"] for x in coverage.values()),"total_photo_items":sum(x["photo_items"] for x in coverage.values()),"total_species_with_sounds":sum(x["species_with_sounds"] for x in coverage.values()),"total_sound_items":sum(x["sound_items"] for x in coverage.values()),"allowed_licences":sorted(ALLOWED)}
+    quality=root/"data/quality-reports";quality.mkdir(parents=True,exist_ok=True)
+    (quality/"media-coverage.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
+    lines=["# Open-licensed media coverage","", "| Category | Species | With photos | Photo items | With sounds | Sound items | No photo |","|---|---:|---:|---:|---:|---:|---:|"]
+    for cat,v in coverage.items():lines.append(f"| {cat.title()} | {v['species']} | {v['species_with_photos']} | {v['photo_items']} | {v['species_with_sounds']} | {v['sound_items']} | {v['species_without_photos']} |")
+    lines += ["","Allowed media licences: CC0, CC-BY and CC-BY-SA only. Each item retains its creator, licence and source URL. Media files are not downloaded into the repository."]
+    docs=root/"docs";docs.mkdir(parents=True,exist_ok=True);(docs/"MEDIA_COVERAGE.md").write_text("\n".join(lines)+"\n")
+if __name__=="__main__":main()

@@ -21,6 +21,23 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+      - name: Lighthouse PWA audit against the built /EA-Nature-Guide/ app
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          npm run preview -- --host 127.0.0.1 > /tmp/ea-nature-preview.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          ready=0
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/EA-Nature-Guide/ >/dev/null; then ready=1; break; fi
+            sleep 1
+          done
+          if [ "$ready" -ne 1 ]; then cat /tmp/ea-nature-preview.log; exit 1; fi
+          npx --yes lighthouse@11.7.1 http://127.0.0.1:4173/EA-Nature-Guide/ --only-categories=pwa --chrome-flags="--headless --no-sandbox" --output=json --output-path=/tmp/ea-nature-lighthouse-pwa.json
+      - name: Validate built PWA, service worker and public installation assets
+        run: python ../data-pipeline/validate_media_pwa.py data-pipeline/build_identification_pack.py data-pipeline/validate_identification_pack.py
+        working-directory: app
   pipeline:
     runs-on: ubuntu-latest
     steps:
@@ -29,4 +46,47 @@ jobs:
         with: {python-version: '3.12'}
       - run: pip install -r data-pipeline/requirements.txt
       - run: python -m unittest discover -s data-pipeline/tests -v
-      - run: python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py
+      - run: python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/enrich_media.py data-pipeline/enrich_names.py data-pipeline/validate_names.py data-pipeline/validate_media_pwa.py
+      - name: Validate common-name provenance, coverage, missing-name ledgers and search integrity
+        id: names
+        continue-on-error: true
+        run: python data-pipeline/validate_names.py
+      - name: Validate all category media attribution and licences
+        id: media
+        if: always()
+        continue-on-error: true
+        run: python data-pipeline/validate_media_pwa.py
+      - name: Consolidate data validation result
+        if: always()
+        env:
+          NAMES_OUTCOME: ${{ steps.names.outcome }}
+          MEDIA_OUTCOME: ${{ steps.media.outcome }}
+        run: |
+          failures=()
+          if [ "$NAMES_OUTCOME" = "failure" ]; then failures+=("Common-name provenance and coverage"); fi
+          if [ "$MEDIA_OUTCOME" = "failure" ]; then failures+=("Media attribution and licence integrity"); fi
+          if [ "${#failures[@]}" -gt 0 ]; then
+            printf 'Validation failures: %s\n' "${failures[@]}"
+            exit 1
+          fi
+          echo "Both common-name and media integrity validations passed."
+
+  optional-secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Report optional online identification credentials without exposing values
+        shell: bash
+        run: |
+          report() {
+            name="$1"; value="$2"
+            if [ -n "$value" ]; then printf '%s: yes\n' "$name"; else printf '%s: no\n' "$name"; fi
+          }
+          report PLANTNET_API_KEY "$PLANTNET_API_KEY"
+          report INAT_TOKEN "$INAT_TOKEN"
+          report CLOUDFLARE_API_TOKEN "$CLOUDFLARE_API_TOKEN"
+          report CLOUDFLARE_ACCOUNT_ID "$CLOUDFLARE_ACCOUNT_ID"
+        env:
+          PLANTNET_API_KEY: ${{ secrets.PLANTNET_API_KEY }}
+          INAT_TOKEN: ${{ secrets.INAT_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

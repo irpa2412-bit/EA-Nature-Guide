@@ -1,0 +1,86 @@
+name: Build offline BioCLIP identification pack
+on:
+  push:
+    branches: [main, 'feat/**']
+    paths:
+      - 'data/categories/**'
+      - 'app/public/data/categories/**'
+      - 'data-pipeline/build_identification_pack.py'
+      - 'data-pipeline/requirements-identification.txt'
+      - 'data-pipeline/validate_identification_pack.py'
+      - '.github/workflows/build-identification-pack.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bioclip-pack-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  build-pack:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -r data-pipeline/requirements-identification.txt
+      - name: Verify upstream BioCLIP MIT licence
+        run: |
+          curl --fail --location --retry 5 --retry-all-errors https://raw.githubusercontent.com/Imageomics/bioclip/main/LICENSE --output /tmp/bioclip-LICENSE
+          grep -q 'Permission is hereby granted, free of charge' /tmp/bioclip-LICENSE
+          grep -q 'Copyright (c) 2023-2024 Imageomics Institute' /tmp/bioclip-LICENSE
+          curl --fail --location --retry 5 --retry-all-errors https://huggingface.co/imageomics/bioclip/raw/main/README.md --output /tmp/bioclip-model-card.md
+          grep -Eiq 'License:[[:space:]]*MIT' /tmp/bioclip-model-card.md
+          grep -Eiq '^[[:space:]]*-[[:space:]]*mit[[:space:]]*
+          test -s MODEL_LICENSE.md
+          echo 'BioCLIP upstream licence verified as MIT; see MODEL_LICENSE.md.'
+      - run: python data-pipeline/build_identification_pack.py
+      - name: Show model size and per-category accuracy
+        run: |
+          du -h app/public/identification-pack/*
+          du -b app/public/identification-pack/*
+          cat app/public/identification-pack/manifest.json
+          cat app/public/identification-pack/evaluation.json
+      - name: Validate generated model pack
+        run: python data-pipeline/validate_identification_pack.py
+      - name: Upload optional offline identification pack artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ea-nature-guide-identification-pack
+          path: app/public/identification-pack/*
+          if-no-files-found: error
+          retention-days: 90
+      - name: Publish compact model pack as versioned release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag=identification-pack-latest
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --target "$GITHUB_SHA" --title "EA Nature Guide offline identification pack" --notes "BioCLIP MIT model, quantised ONNX encoder, category embeddings and held-out accuracy report."
+          gh release upload "$tag" app/public/identification-pack/* --clobber
+ /tmp/bioclip-model-card.md
+          test -s MODEL_LICENSE.md
+          echo 'BioCLIP upstream licence verified as MIT; see MODEL_LICENSE.md.'
+      - run: python data-pipeline/build_identification_pack.py
+      - name: Show model size and per-category accuracy
+        run: |
+          du -h app/public/identification-pack/*
+          du -b app/public/identification-pack/*
+          cat app/public/identification-pack/manifest.json
+          cat app/public/identification-pack/evaluation.json
+      - name: Validate generated model pack
+        run: python data-pipeline/validate_identification_pack.py
+      - name: Upload optional offline identification pack artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ea-nature-guide-identification-pack
+          path: app/public/identification-pack/*
+          if-no-files-found: error
+          retention-days: 90
+      - name: Publish compact model pack as versioned release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag=identification-pack-latest
+          gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --target "$GITHUB_SHA" --title "EA Nature Guide offline identification pack" --notes "BioCLIP MIT model, quantised ONNX encoder, category embeddings and held-out accuracy report."
+          gh release upload "$tag" app/public/identification-pack/* --clobber

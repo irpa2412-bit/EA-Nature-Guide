@@ -2,10 +2,13 @@ name: Open biodiversity data ingestion
 on:
   workflow_dispatch:
   push:
-    branches: [main, 'feat/east-africa-four-category-guide']
+    branches: [main, 'feat/east-africa-four-category-guide', 'feat/east-africa-media-experience-20261203']
     paths:
       - 'data-pipeline/mammals.py'
       - 'data-pipeline/build_categories.py'
+      - 'data-pipeline/enrich_media.py'
+      - 'data-pipeline/enrich_names.py'
+      - 'data-pipeline/validate_names.py'
       - 'data-pipeline/requirements.txt'
       - 'data-pipeline/schema.sql'
       - '.github/workflows/open-data-ingestion.yml'
@@ -13,7 +16,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: ingestion-${{ github.ref }}
+  group: ingestion-${{ github.run_id }}
   cancel-in-progress: false
 jobs:
   build-data:
@@ -32,7 +35,8 @@ jobs:
           path: |
             .cache/mdd
             .cache/gbif
-          key: biodiversity-cache-${{ hashFiles('data-pipeline/mammals.py', 'data-pipeline/build_categories.py', 'data-pipeline/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
+            .cache/media
+          key: biodiversity-cache-${{ hashFiles('data-pipeline/mammals.py', 'data-pipeline/build_categories.py', 'data-pipeline/enrich_media.py', 'data-pipeline/enrich_names.py', 'data-pipeline/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             biodiversity-cache-
       - name: Install Python dependencies
@@ -111,6 +115,28 @@ jobs:
             sleep "$((attempt * 30))"
             attempt=$((attempt + 1))
           done
+      - name: PRIORITY 1 — Enrich species with sourced, openly licensed common names
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          for attempt in 1 2 3; do
+            if python data-pipeline/enrich_names.py; then exit 0; fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "::error::Common-name enrichment failed after three attempts"
+              exit 1
+            fi
+            sleep "$((attempt * 20))"
+          done
+      - name: Enrich photos and bird/mammal sounds with open licences
+        env:
+          XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
+        run: |
+          set -Eeuo pipefail
+          for attempt in 1 2 3 4 5; do
+            if python data-pipeline/enrich_media.py; then break; fi
+            if [ "$attempt" -eq 5 ]; then exit 1; fi
+            sleep "$((attempt * 10))"
+          done
       - name: Upload generated category packs and quality reports
         if: always()
         uses: actions/upload-artifact@v4
@@ -120,7 +146,9 @@ jobs:
             data/categories/*.json
             app/public/data/categories/*.json
             data/quality-reports/*.json
+            docs/COMMON_NAME_COVERAGE.md
             docs/FOUR_CATEGORY_DATA_QUALITY.md
+            docs/MEDIA_COVERAGE.md
           if-no-files-found: warn
           retention-days: 90
       - name: Save MDD and GBIF response caches
@@ -130,7 +158,8 @@ jobs:
           path: |
             .cache/mdd
             .cache/gbif
-          key: biodiversity-cache-${{ hashFiles('data-pipeline/mammals.py', 'data-pipeline/build_categories.py', 'data-pipeline/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
+            .cache/media
+          key: biodiversity-cache-${{ hashFiles('data-pipeline/mammals.py', 'data-pipeline/build_categories.py', 'data-pipeline/enrich_media.py', 'data-pipeline/enrich_names.py', 'data-pipeline/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Commit datasets and reports
         shell: bash
         run: |
@@ -138,7 +167,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f data/nature.sqlite
-          git add data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md
+          git add data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MEDIA_COVERAGE.md docs/COMMON_NAME_COVERAGE.md
           if git diff --cached --quiet; then
             echo "No dataset changes."
             exit 0
@@ -189,7 +218,63 @@ jobs:
 
   validate:
     needs: build-data
-    uses: ./.github/workflows/four-category-validation.yml
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Refresh checkout to generated branch tip
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          git fetch origin "$GITHUB_REF_NAME"
+          git checkout --detach "origin/$GITHUB_REF_NAME"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Consolidated validation; collect all failures
+        shell: bash
+        run: |
+          set +e
+          failures=()
+          run_check() {
+            label="$1"; shift
+            echo "::group::$label"
+            "$@"
+            rc=$?
+            echo "::endgroup::"
+            if [ "$rc" -ne 0 ]; then failures+=("$label (exit $rc)"); fi
+          }
+          cd app
+          run_check "App lockfile generation" npm install --package-lock-only
+          run_check "App dependency installation" npm ci
+          run_check "TypeScript lint" npm run lint
+          run_check "Unit tests" npm test
+          run_check "Production PWA build" npm run build
+          cd ..
+          run_check "Python dependencies" pip install -r data-pipeline/requirements.txt
+          run_check "Python unit tests" python -m unittest discover -s data-pipeline/tests -v
+          run_check "Python syntax" python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/build_categories.py data-pipeline/validate_categories.py data-pipeline/enrich_media.py data-pipeline/enrich_names.py data-pipeline/validate_names.py data-pipeline/validate_media_pwa.py
+          if [ -f data/nature.sqlite ]; then
+            run_check "Mammal database integrity" python data-pipeline/validate.py data/nature.sqlite
+          else
+            failures+=("Mammal database integrity (data/nature.sqlite missing)")
+          fi
+          run_check "Four-category provenance and data integrity" python data-pipeline/validate_categories.py
+          run_check "Common-name provenance and coverage" python data-pipeline/validate_names.py
+          run_check "Media attribution, licence and source integrity; PWA manifest and service worker" python data-pipeline/validate_media_pwa.py
+          if [ "${#failures[@]}" -gt 0 ]; then
+            {
+              echo "## Consolidated validation failures"
+              for failure in "${failures[@]}"; do echo "- $failure"; done
+            } >> "$GITHUB_STEP_SUMMARY"
+            printf 'Failures: %s\n' "${failures[@]}"
+            exit 1
+          fi
+          echo "All consolidated checks passed." >> "$GITHUB_STEP_SUMMARY"
 
   deploy:
     if: github.ref == 'refs/heads/main'
