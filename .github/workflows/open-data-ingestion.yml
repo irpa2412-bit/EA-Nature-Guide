@@ -85,7 +85,18 @@ jobs:
           git add -f data/nature.sqlite && git add data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md
           if ! git diff --cached --quiet; then
             git commit -m "data: refresh open-licensed East African nature catalogues"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
+            # Another workflow may have published a report while this build ran.
+            # Rebase the generated data commit onto the current remote tip before pushing.
+            for attempt in 1 2 3; do
+              git fetch origin "${GITHUB_REF_NAME}"
+              git rebase "origin/${GITHUB_REF_NAME}"
+              if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
+              if [ "$attempt" -eq 3 ]; then
+                echo "::error::Dataset push failed after three fetch/rebase attempts"
+                exit 1
+              fi
+              sleep "$((attempt * 5))"
+            done
           else
             echo "No dataset changes."
           fi
