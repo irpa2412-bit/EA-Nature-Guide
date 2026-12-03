@@ -22,7 +22,9 @@ def main():
      errors.append(f"{cat}[{i}]: common name missing name/language/source/licence")
     if n.get("licence") not in ALLOWED:errors.append(f"{cat}[{i}]: unsupported name licence {n.get('licence')}")
    for lang,field in (("en","primary_english_name"),("sw","primary_swahili_name")):
-    selected=[n for n in names if n.get("language")==lang and n.get("primary") is True]
+    language_names=[n for n in names if n.get("language")==lang]
+    selected=[n for n in language_names if n.get("primary") is True]
+    if language_names and len(selected)!=1:errors.append(f"{cat}[{i}]: exactly one primary {lang} name is required when names exist")
     if len(selected)>1:errors.append(f"{cat}[{i}]: multiple primary {lang} names")
     expected=r.get(field)
     if bool(expected)!=bool(selected):errors.append(f"{cat}[{i}]: {field} does not match primary marker")
