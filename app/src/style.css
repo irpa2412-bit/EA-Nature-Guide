@@ -84,3 +84,6 @@
 .install-steps strong{color:#244b37}.install-steps ol{padding-left:1.3rem;line-height:1.7;color:#425746}.install-steps p{font-size:.8rem;margin:.4rem 0}
 .install-later{display:block;margin:.6rem auto 0;border:0;background:transparent;color:#536b57;text-decoration:underline;padding:.5rem;cursor:pointer}
 @media(max-width:520px){.install-dialog{padding:1.25rem}.toolbar #identify-camera-button{flex-basis:100%;order:-1}}
+
+/* Keep the two essential field actions visible before the catalogue on every device. */
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem;align-items:center}.hero-actions button{border:1px solid #d7e3d2;border-radius:2rem;padding:.85rem 1.15rem;font:700 .9rem system-ui;cursor:pointer;box-shadow:0 2px 8px #0002}.hero-actions .hero-camera{background:#e8f0e2;color:#1d432c}.hero-actions .hero-install{background:#fff;color:#244b37}.hero-actions button:focus-visible,.toolbar button:focus-visible{outline:3px solid #d7b85a;outline-offset:3px}@media(max-width:520px){.hero-actions{display:grid;grid-template-columns:1fr}.hero-actions button{width:100%;min-height:48px}}
