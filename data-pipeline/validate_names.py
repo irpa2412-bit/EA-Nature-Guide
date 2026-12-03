@@ -73,7 +73,7 @@ def main():
                 english += 1
             if record.get("primary_swahili_name"):
                 swahili += 1
-            if not names and record.get("name_status") != "no common name found":
+            if not names and record.get("name_status") not in {"not verified", "no common name found"}:
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: missing-name status is not explicit")
             if names and record.get("name_status") != "found":
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: named species status is not found")
@@ -82,7 +82,7 @@ def main():
                     "scientific_name": record.get("scientific_name"),
                     "gbif_key": record.get("gbif_key"),
                     "category": category,
-                    "status": "no common name found",
+                    "status": record.get("name_status"),
                 })
             indexed = norm(" ".join(
                 [record.get("scientific_name", "")]
