@@ -36,8 +36,8 @@ def norm_license(value):
     if "by-sa" in s: return "CC-BY-SA"
     if re.search(r"creativecommons\.org/licenses/by(?:/|$)", s) or s in ("cc-by", "cc by"): return "CC-BY"
     return ""
-def commons_media(name, limit=5):
-    data = get_json("https://commons.wikimedia.org/w/api.php", {"action":"query","format":"json","generator":"search","gsrsearch":'filetype:bitmap "'+name+'"',"gsrnamespace":6,"gsrlimit":12,"prop":"imageinfo","iiprop":"url|extmetadata","iiurlwidth":1000})
+def commons_media(name, limit=5, audio=False):
+    data = get_json("https://commons.wikimedia.org/w/api.php", {"action":"query","format":"json","generator":"search","gsrsearch":('filetype:audio "' if audio else 'filetype:bitmap "')+name+'"',"gsrnamespace":6,"gsrlimit":12,"prop":"imageinfo","iiprop":"url|extmetadata","iiurlwidth":1000})
     out=[]
     for page in (data.get("query",{}).get("pages",{}) or {}).values():
         info=(page.get("imageinfo") or [{}])[0]; meta=info.get("extmetadata",{})
@@ -101,7 +101,7 @@ def enrich(species, category):
     sounds=[]
     if category in ("birds","mammals"):
         sounds=gbif_media(species.get("gbif_key"),"sound")
-        sounds += [x for x in commons_media(name,5) if re.search(r"\.(ogg|oga|wav|mp3|flac)(?:$|\?)",x["url"],re.I)]
+        sounds += [x for x in commons_media(name,5,audio=True) if re.search(r"\.(ogg|oga|wav|mp3|flac)(?:$|\?)",x["url"],re.I)]
         # Xeno-canto is intentionally gated on a configured API secret.
         token=os.getenv("XENO_CANTO_API_KEY")
         if token and not sounds:
