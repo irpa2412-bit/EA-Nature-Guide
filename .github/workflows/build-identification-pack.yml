@@ -30,6 +30,9 @@ jobs:
           curl --fail --location --retry 5 --retry-all-errors https://raw.githubusercontent.com/Imageomics/bioclip/main/LICENSE --output /tmp/bioclip-LICENSE
           grep -q 'Permission is hereby granted, free of charge' /tmp/bioclip-LICENSE
           grep -q 'Copyright (c) 2023-2024 Imageomics Institute' /tmp/bioclip-LICENSE
+          curl --fail --location --retry 5 --retry-all-errors https://huggingface.co/imageomics/bioclip/raw/main/README.md --output /tmp/bioclip-model-card.md
+          grep -Eiq 'License:[[:space:]]*MIT' /tmp/bioclip-model-card.md
+          grep -Eiq 'license:[[:space:]]*mit' /tmp/bioclip-model-card.md
           test -s MODEL_LICENSE.md
           echo 'BioCLIP upstream licence verified as MIT; see MODEL_LICENSE.md.'
       - run: python data-pipeline/build_identification_pack.py
