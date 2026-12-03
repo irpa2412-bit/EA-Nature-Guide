@@ -65,6 +65,12 @@ function clearOauthCookies(headers: Headers): void {
   headers.append("Set-Cookie", "inat_oauth_state=; Path=/api/inat/; HttpOnly; Secure; SameSite=Lax; Max-Age=0");
 }
 
+function withClearedOauthCookies(response: Response): Response {
+  const headers = new Headers(response.headers);
+  clearOauthCookies(headers);
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+}
+
 async function beginInatOauth(requestUrl: URL, env: Env): Promise<Response> {
   if (!env.INAT_CLIENT_ID) {
     return htmlPage("iNaturalist is not configured", "The Worker does not yet have INAT_CLIENT_ID. Add it as a GitHub repository secret and deploy the Worker first.", 503);
@@ -89,19 +95,16 @@ async function beginInatOauth(requestUrl: URL, env: Env): Promise<Response> {
 }
 
 async function finishInatOauth(request: Request, requestUrl: URL, env: Env): Promise<Response> {
-  const headers = new Headers();
-  clearOauthCookies(headers);
-
   const params = requestUrl.searchParams;
   if (params.has("error")) {
-    return htmlPage("iNaturalist authorization was not completed", "iNaturalist returned an authorization error. Close this page and start the connection again.", 400);
+    return withClearedOauthCookies(htmlPage("iNaturalist authorization was not completed", "iNaturalist returned an authorization error. Close this page and start the connection again.", 400));
   }
   const code = params.get("code");
   const state = params.get("state");
   const savedState = readCookie(request, "inat_oauth_state");
   const verifier = readCookie(request, "inat_pkce_verifier");
   if (!env.INAT_CLIENT_ID || !code || !state || !savedState || !verifier || state !== savedState) {
-    return htmlPage("Authorization check failed", "The authorization session is missing or expired. Start again from the Worker connection link.", 400);
+    return withClearedOauthCookies(htmlPage("Authorization check failed", "The authorization session is missing or expired. Start again from the Worker connection link.", 400));
   }
 
   try {
@@ -120,18 +123,16 @@ async function finishInatOauth(request: Request, requestUrl: URL, env: Env): Pro
       cache: "no-store"
     });
     if (!response.ok) {
-      return htmlPage("iNaturalist token exchange failed", `iNaturalist rejected the authorization-code exchange (HTTP ${response.status}). Check the registered redirect URI and try again.`, 502);
+      return withClearedOauthCookies(htmlPage("iNaturalist token exchange failed", `iNaturalist rejected the authorization-code exchange (HTTP ${response.status}). Check the registered redirect URI and try again.`, 502));
     }
     const payload = await response.json() as { access_token?: unknown };
     if (typeof payload.access_token !== "string" || !payload.access_token) {
-      return htmlPage("iNaturalist token exchange failed", "iNaturalist did not return an OAuth access token. Try the connection again.", 502);
+      return withClearedOauthCookies(htmlPage("iNaturalist token exchange failed", "iNaturalist did not return an OAuth access token. Try the connection again.", 502));
     }
     const page = htmlPage("iNaturalist connected", "Authorization succeeded. This OAuth token is used only by the Worker to request short-lived iNaturalist API JWTs.", 200, payload.access_token);
-    const responseHeaders = new Headers(page.headers);
-    for (const cookie of headers.getSetCookie()) responseHeaders.append("Set-Cookie", cookie);
-    return new Response(page.body, { status: page.status, headers: responseHeaders });
+    return withClearedOauthCookies(page);
   } catch {
-    return htmlPage("iNaturalist connection failed", "The Worker could not complete the secure token exchange. Try again.", 502);
+    return withClearedOauthCookies(htmlPage("iNaturalist connection failed", "The Worker could not complete the secure token exchange. Try again.", 502));
   }
 }
 
