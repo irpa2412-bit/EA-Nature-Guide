@@ -21,11 +21,11 @@ export default defineConfig({
       maximumFileSizeToCacheInBytes:50*1024*1024,
       globPatterns:['**/*.{js,css,html,svg,webmanifest,json}'],
       navigateFallback:'index.html',
-      navigateFallbackDenylist:[/^\\/data\\//],
+      navigateFallbackDenylist:[/^\/data\//],
       runtimeCaching:[
-        {urlPattern:/^https:\\/\\/api\\.gbif\\.org\\//,handler:'NetworkFirst',options:{cacheName:'gbif-api',networkTimeoutSeconds:4,expiration:{maxEntries:100,maxAgeSeconds:86400}}},
-        {urlPattern:/\\/data\\/.*\\.json$/,handler:'CacheFirst',options:{cacheName:'nature-data-packs',expiration:{maxEntries:20,maxAgeSeconds:2592000}}},
-        {urlPattern:/\\.(?:jpg|jpeg|png|webp|ogg|oga|mp3|wav|flac)(?:\\?.*)?$/i,handler:'CacheFirst',options:{cacheName:'nature-media-on-demand',expiration:{maxEntries:100,maxAgeSeconds:2592000},cacheableResponse:{statuses:[0,200]}}}
+        {urlPattern:/^https:\/\/api\.gbif\.org\//,handler:'NetworkFirst',options:{cacheName:'gbif-api',networkTimeoutSeconds:4,expiration:{maxEntries:100,maxAgeSeconds:86400}}},
+        {urlPattern:/\/data\/.*\.json$/,handler:'CacheFirst',options:{cacheName:'nature-data-packs',expiration:{maxEntries:20,maxAgeSeconds:2592000}}},
+        {urlPattern:/\.(?:jpg|jpeg|png|webp|ogg|oga|mp3|wav|flac)(?:\?.*)?$/i,handler:'CacheFirst',options:{cacheName:'nature-media-on-demand',expiration:{maxEntries:100,maxAgeSeconds:2592000},cacheableResponse:{statuses:[0,200]}}}
       ]
     }
   })]
