@@ -55,6 +55,8 @@ for category in ('mammals','birds','fauna','flora'):
  evaluation[category]={'held_out_photo_count':len(heldout),'top1_accuracy':round(top1/len(heldout),4) if heldout else None,'top5_accuracy':round(top5/len(heldout),4) if heldout else None,'accuracy_note':'Held-out second catalogue photo per species; null means no eligible two-photo species.'}
  manifest['files'][category]={'index':f'{category}.index.json','vectors':f'{category}.vectors.bin','species':len(records),'embedding_rows':len(index)}
 manifest['model_bytes']=quant.stat().st_size
+manifest['embedding_bytes']=sum((OUT/f).stat().st_size for c in manifest['files'].values() for f in (c['index'],c['vectors']))
+manifest['pack_bytes']=manifest['model_bytes']+manifest['embedding_bytes']
 (OUT/'manifest.json').write_text(json.dumps(manifest,indent=2))
 (OUT/'evaluation.json').write_text(json.dumps(evaluation,indent=2))
 print(json.dumps({'manifest':manifest,'evaluation':evaluation},indent=2))
