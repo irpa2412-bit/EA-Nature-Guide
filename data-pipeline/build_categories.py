@@ -44,7 +44,7 @@ def occurrence_records(config):
  for code,country in COUNTRIES.items():
   for lic_code in ("CC0_1_0","CC_BY_4_0"):
    for offset in (0,300,600,900,1200):
-    p=get("/occurrence/search",{"taxonKey":config["taxon_key"],"country":code,"license":lic_code,"limit":300,"offset":offset})
+    p=get("/occurrence/search",{"taxonKey":config["taxon_key"],"checklistKey":"d7dddbf4-2cf0-4f39-9b2a-bb099caae36c","country":code,"license":lic_code,"limit":300,"offset":offset})
     rows=p.get("results",[]);counts["queried"]+=len(rows)
     for o in rows:
      name=(o.get("species") or "").strip()
