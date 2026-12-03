@@ -29,8 +29,7 @@ export function initSightings(){
  b.addEventListener('click',()=>void showCapture(host));
  document.querySelector('#search-camera-button')?.addEventListener('click',()=>void showCapture(host,true));
  void renderSightings(host);void renderTally();
- if(!tallyListener){window.addEventListener('sightings-changed',()=>void renderTally());tallyListener=true;}
- window.addEventListener('camera-search-selected',event=>{const detail=(event as CustomEvent<{scientific_name:string}>).detail,match=cameraCandidates.find(x=>x.scientific_name===detail?.scientific_name);if(!match)return;chosen=match;const save=document.querySelector<HTMLButtonElement>('#save-sighting');if(save){save.disabled=!photos.length;save.textContent='Confirm '+primary(match)+' and add to My sightings';}if(captureHost)setCaptureStatus(captureHost,'Unverified identification — '+primary(match)+' selected from the main search list. Confirm to save.');});
+ if(!tallyListener){window.addEventListener('sightings-changed',()=>void renderTally());window.addEventListener('camera-search-selected',event=>{const detail=(event as CustomEvent<{scientific_name:string}>).detail,match=cameraCandidates.find(x=>x.scientific_name===detail?.scientific_name);if(!match)return;chosen=match;const save=document.querySelector<HTMLButtonElement>('#save-sighting');if(save){save.disabled=!photos.length;save.textContent='Confirm '+primary(match)+' and add to My sightings';}if(captureHost)setCaptureStatus(captureHost,'Unverified identification — '+primary(match)+' selected from the main search list. Confirm to save.');});tallyListener=true;}
  window.addEventListener('online',()=>void processQueue().then(()=>renderQueuedLookups(host)));if(navigator.onLine)void processQueue();
 }
 export function openCameraSearch(){if(captureHost)void showCapture(captureHost,true);}

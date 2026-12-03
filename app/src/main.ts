@@ -12,7 +12,7 @@ const categories=[{id:'mammals',label:'Mammals',sub:'Wild mammals'},{id:'birds',
 const root=document.querySelector<HTMLDivElement>('#app');if(!root)throw new Error('Application root #app is missing');
 let active='mammals',pack:Pack|null=null,query='',selected:Species|null=null,visibleLimit=120,language:'en'|'sw'='en',cameraSearchResults:Species[]|null=null;
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]||c));
-const primary=(x:Species)=>language==='sw'?(x.primary_swahili_name||x.primary_english_name||''):(x.primary_english_name||x.primary_swahili_name||'');
+const primary=(x:Species)=>language==='sw'?(x.primary_swahili_name||x.primary_english_name||x.names?.find(n=>n.name)?.name||''):(x.primary_english_name||x.primary_swahili_name||x.names?.find(n=>n.name)?.name||'');
 const hasCommonName=(x:Species)=>Boolean(x.primary_english_name||x.primary_swahili_name||(x.names||[]).some(n=>n.name));
 const occurrenceCount=(x:Species)=>Number((x as Species&{occurrence_count?:number;gbif_occurrence_count?:number}).occurrence_count||(x as Species&{gbif_occurrence_count?:number}).gbif_occurrence_count||x.sources?.length||0);
 const nameLine=(x:Species)=>{const en=x.primary_english_name,sw=x.primary_swahili_name;const pair=en&&sw&&en!==sw?en+' · '+sw:en||sw||'';return (x.my_sighting?'<small class="my-badge">My sighting</small>':'')+(pair?'<small class="name-pair">'+esc(pair)+'</small>':'');};
