@@ -63,7 +63,7 @@ def occurrence_records(config):
      item=by_key.setdefault(str(key),{"gbif_key":int(key),"scientific_name":name,"common_names":[],"kingdom":o.get("kingdom"),"phylum":o.get("phylum"),"class":cls,"order":o.get("order"),"family":o.get("family"),"genus":o.get("genus"),"countries":set(),"sources":{},"photos":{}})
      item["countries"].add(country)
      item["sources"][str(occ_key)]=source
-     for v in o.get("vernacularName",[]) if isinstance(o.get("vernacularName"),list) else []:
+     for v in (o.get("vernacularName",[]) if isinstance(o.get("vernacularName"),list) else []):
       if v and v not in item["common_names"]:item["common_names"].append(v)
      for media in o.get("media",[]):
       mlic=license_name(media.get("license"))
