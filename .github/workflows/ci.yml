@@ -75,13 +75,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Report optional online identification credentials without exposing values
+        shell: bash
         run: |
-          missing=""
-          [ -z "$PLANTNET_API_KEY" ] && missing="$missing PLANTNET_API_KEY"
-          [ -z "$INAT_TOKEN" ] && missing="$missing INAT_TOKEN"
-          [ -z "$CLOUDFLARE_API_TOKEN" ] && missing="$missing CLOUDFLARE_API_TOKEN"
-          [ -z "$CLOUDFLARE_ACCOUNT_ID" ] && missing="$missing CLOUDFLARE_ACCOUNT_ID"
-          if [ -n "$missing" ]; then echo "Missing optional secrets:$missing"; else echo "All optional identification secrets are configured."; fi
+          report() {
+            name="$1"; value="$2"
+            if [ -n "$value" ]; then printf '%s: yes\\n' "$name"; else printf '%s: no\\n' "$name"; fi
+          }
+          report PLANTNET_API_KEY "$PLANTNET_API_KEY"
+          report INAT_TOKEN "$INAT_TOKEN"
+          report CLOUDFLARE_API_TOKEN "$CLOUDFLARE_API_TOKEN"
+          report CLOUDFLARE_ACCOUNT_ID "$CLOUDFLARE_ACCOUNT_ID"
         env:
           PLANTNET_API_KEY: ${{ secrets.PLANTNET_API_KEY }}
           INAT_TOKEN: ${{ secrets.INAT_TOKEN }}
