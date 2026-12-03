@@ -3,7 +3,7 @@
 import json, sqlite3, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
-import requests
+import requests, requests_cache
 
 BASE="https://api.gbif.org/v1"
 COUNTRIES={"KE":"Kenya","TZ":"Tanzania","UG":"Uganda","RW":"Rwanda","BI":"Burundi"}
@@ -13,15 +13,25 @@ CONFIG={
  "fauna":{"taxon_key":1,"label":"Fauna (non-bird, non-mammal animals)","exclude_classes":{"Mammalia","Aves"},"exclude_class_keys":{359,212}},
  "flora":{"taxon_key":6,"label":"Flora","exclude_classes":set()},
 }
-S=requests.Session()
+S=requests_cache.CachedSession(".cache/gbif/categories",backend="sqlite",expire_after=None,allowable_methods=("GET",))
 S.headers.update({"User-Agent":"EA-Nature-Guide/0.3 (https://github.com/irpa2412-bit/EA-Nature-Guide)"})
+_LAST_REQUEST=0.0
 def get(path,params=None):
- for attempt in range(5):
+ global _LAST_REQUEST
+ for attempt in range(6):
+  wait=0.3-(time.monotonic()-_LAST_REQUEST)
+  if wait>0:time.sleep(wait)
   try:
-   r=S.get(BASE+path,params=params,timeout=90);r.raise_for_status();return r.json()
+   r=S.get(BASE+path,params=params,timeout=90);_LAST_REQUEST=time.monotonic()
+   if r.status_code==429 or 500<=r.status_code<=599:
+    retry=r.headers.get("Retry-After")
+    delay=min(90,float(retry)) if retry and retry.isdigit() else min(60,3*(2**attempt))
+    if attempt==5:r.raise_for_status()
+    time.sleep(delay);continue
+   r.raise_for_status();return r.json()
   except requests.RequestException:
-   if attempt==4:raise
-   time.sleep(2**attempt)
+   if attempt==5:raise
+   time.sleep(min(60,3*(2**attempt)))
 def license_name(v):
  return OPEN.get(str(v or "").strip()) or OPEN.get(str(v or "").strip().upper())
 def checklist_sources():
