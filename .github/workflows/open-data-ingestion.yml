@@ -207,6 +207,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Generate lockfile for clean install
+        run: npm install --package-lock-only
+        working-directory: app
       - run: npm ci
         working-directory: app
       - run: npm run build
