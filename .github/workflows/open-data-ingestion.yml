@@ -89,7 +89,7 @@ jobs:
             # Rebase the generated data commit onto the current remote tip before pushing.
             for attempt in 1 2 3; do
               git fetch origin "${GITHUB_REF_NAME}"
-              git rebase "origin/${GITHUB_REF_NAME}"
+              git rebase -X theirs "origin/${GITHUB_REF_NAME}"
               if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
               if [ "$attempt" -eq 3 ]; then
                 echo "::error::Dataset push failed after three fetch/rebase attempts"
