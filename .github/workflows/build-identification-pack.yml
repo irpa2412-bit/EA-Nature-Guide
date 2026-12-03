@@ -41,7 +41,6 @@ jobs:
           if-no-files-found: error
           retention-days: 90
       - name: Publish compact model pack as versioned release assets
-        continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
