@@ -10,4 +10,13 @@ describe('Private sighting capture and identification',()=>{
  it('requires explicit user consent before a photo is sent to an online provider',()=>{const s=read('../src/sightings.ts'),w=read('../../worker/index.ts');expect(s).toContain('window.confirm');expect(s).toContain('form.append(\'photo\',photos[0].original');expect(s).toContain('api/status');expect(w).toContain('PLANTNET_API_KEY');expect(w).toContain('INAT_TOKEN');});
  it('updates a persistent tally from IndexedDB after confirmation and deletion, including per-category counts',()=>{const s=read('../src/sightings.ts');expect(s).toContain('async function renderTally');expect(s).toContain('await all<Sighting>(STORE)');expect(s).toContain('species.get(c)?.size');expect(s).toContain('photosCount');expect(s).toContain('sightings-changed');expect(s).toContain('ea-new-species-session-v1');expect(s).toContain("del(STORE,id)");});
  it('sorts My sightings newest first and filters by category and date',()=>{const s=read('../src/sightings.ts');expect(s).toContain("b.observedAt.localeCompare(a.observedAt)");expect(s).toContain('sighting-category-filter');expect(s).toContain('sighting-date-filter');expect(s).toContain('my-sightings-tally');});
+ it('shows common names only in identification and My Safari List',()=>{
+  const s=read('../src/sightings.ts');
+  expect(s).toContain('function hasCommonName');expect(s).toContain('function namePair');
+  expect(s).toContain('My Safari List');expect(s).toContain('totals[c]+\' seen\'');
+  expect(s).toContain('selected.filter(({species})=>hasCommonName(species!))');
+  expect(s).not.toContain("+'</em><small>'+esc(match.category)");
+  expect(s).not.toContain("<em>'+esc(x.species.scientific_name)");
+ });
+
 });
