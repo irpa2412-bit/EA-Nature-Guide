@@ -116,7 +116,17 @@ jobs:
             attempt=$((attempt + 1))
           done
       - name: PRIORITY 1 — Enrich species with sourced, openly licensed common names
-        run: python data-pipeline/enrich_names.py
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          for attempt in 1 2 3; do
+            if python data-pipeline/enrich_names.py; then exit 0; fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "::error::Common-name enrichment failed after three attempts"
+              exit 1
+            fi
+            sleep "$((attempt * 20))"
+          done
       - name: Enrich photos and bird/mammal sounds with open licences
         env:
           XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
