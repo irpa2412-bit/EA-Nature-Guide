@@ -63,7 +63,7 @@ async function renderSightings(host:HTMLElement){
  const cf=panel.querySelector<HTMLSelectElement>('#sighting-category-filter');if(cf)cf.value=categoryFilter;
  panel.querySelector('#export-sightings')?.addEventListener('click',()=>void exportSightings(rows));
  cf?.addEventListener('change',()=>void renderSightings(host));panel.querySelector<HTMLInputElement>('#sighting-date-filter')?.addEventListener('change',()=>void renderSightings(host));
- panel.querySelectorAll<HTMLButtonElement>('[data-delete-sighting]').forEach(b=>b.addEventListener('click',async()=>{await del(STORE,b.dataset.deleteSighting||'');window.dispatchEvent(new Event('sightings-changed'));await renderSightings(host);}));
+ panel.querySelectorAll<HTMLButtonElement>('[data-delete-sighting]').forEach(b=>b.addEventListener('click',async()=>{const id=b.dataset.deleteSighting||'',removed=rows.find(x=>x.id===id);await del(STORE,id);if(removed){const remaining=await all<Sighting>(STORE),key=removed.category+':'+removed.species.scientific_name.toLocaleLowerCase();if(!remaining.some(x=>x.category+':'+x.species.scientific_name.toLocaleLowerCase()===key)){try{const seen=JSON.parse(sessionStorage.getItem('ea-new-species-session-v1')||'[]') as string[];sessionStorage.setItem('ea-new-species-session-v1',JSON.stringify(seen.filter(x=>x!==key));}catch{}}}window.dispatchEvent(new Event('sightings-changed'));await renderSightings(host);}));
  const tally=panel.querySelector<HTMLElement>('#my-sightings-tally');if(tally)await renderTally(tally);
 }
 
@@ -73,7 +73,6 @@ async function renderTally(target?:HTMLElement){
  for(const c of categories)species.set(c,new Set());
  for(const row of rows)species.get(row.category)?.add(row.species.scientific_name.toLocaleLowerCase());
  const totals:Record<string,number>={};await Promise.all(categories.map(async c=>{try{const response=await fetch(new URL('data/categories/'+c+'.json',document.baseURI));if(!response.ok)throw new Error('catalogue unavailable');const data=await response.json();totals[c]=Number(data.record_count)||data.records?.length||0;}catch{totals[c]=0;}}));
- const allSpecies=new Set(rows.map(x=>x.category+':'+x.species.scientific_name.toLocaleLowerCase()));
  let newSession:string[]=[];try{newSession=JSON.parse(sessionStorage.getItem('ea-new-species-session-v1')||'[]');}catch{}
  const total=[...species.values()].reduce((n,set)=>n+set.size,0),per=categories.map(c=>c[0].toUpperCase()+c.slice(1)+': '+(species.get(c)?.size||0)+' species');
  el.innerHTML='<strong>Live nature tally</strong><span><b>'+total+'</b> species identified by me<br>'+per.join(' · ')+'</span><span><b>'+photosCount+'</b> photos across '+rows.length+' sightings<br><b>'+newSession.length+'</b> new species this session</span>'+categories.map(c=>'<span class="tally-progress">'+c[0].toUpperCase()+c.slice(1)+': '+(species.get(c)?.size||0)+' of '+(totals[c]||'—')+' seen</span>').join('');
