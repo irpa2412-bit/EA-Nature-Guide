@@ -22,4 +22,19 @@ describe('Private sighting capture and identification',()=>{
   expect(s).not.toContain("<em>'+esc(x.species.scientific_name)");
  });
 
+ it('checks all four category photo packs return five local matches and require explicit confirmation',()=>{
+  const s=read('../src/sightings.ts');
+  const identify=s.slice(s.indexOf('async function runOfflineIdentification'),s.indexOf('async function configureOnlinePhoto'));
+  expect(identify).toContain('identifyOffline(photo.analysis,category)');
+  expect(identify).toContain('.slice(0,5)');
+  expect(identify).toContain('camera-search-results');
+  expect(identify).not.toContain('fetch(');
+  expect(s).toContain("if(!chosen||!hasCommonName(chosen)||!photos.length)return");
+  expect(s).toContain("window.dispatchEvent(new Event('sightings-changed'))");
+  expect(s).toContain("window.confirm('This will send the selected photo");
+  const validator=read('../../data-pipeline/validate_identification_pack.py');
+  for(const category of ['mammals','birds','fauna','flora']) expect(validator).toContain(category);
+  expect(validator).toContain('sample_count != 5');
+ });
+
 });
