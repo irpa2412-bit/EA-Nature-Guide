@@ -67,7 +67,17 @@ async function onlinePhotoIdentify(host:HTMLElement,base:string,provider:'plants
  if(!photos.length||!window.confirm('This will send the selected photo to '+(provider==='plants'?'Pl@ntNet':'iNaturalist')+' for identification. Continue?'))return;
  const target=host.querySelector<HTMLElement>('#online-name-results');if(!target)return;target.textContent='Sending photo for online identification…';
  try{
-  const form=new FormData();form.append('photo',photos[0].original,photos[0].name);
+  const form=new FormData();
+  let upload:Blob=photos[0].original,uploadName=photos[0].name;
+  if(provider==='inat'){
+   const bitmap=await createImageBitmap(upload),canvas=document.createElement('canvas');
+   canvas.width=299;canvas.height=299;
+   const context=canvas.getContext('2d');if(!context)throw new Error('Image processing is unavailable');
+   context.drawImage(bitmap,0,0,299,299);bitmap.close();
+   upload=await new Promise<Blob>((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(new Error('Could not prepare iNaturalist photo')),'image/jpeg',.88));
+   uploadName='inat-identification.jpg';
+  }
+  form.append('photo',upload,uploadName);
   const response=await fetch(base+'/api/identify/'+provider,{method:'POST',body:form});if(!response.ok)throw new Error('Provider returned HTTP '+response.status);
   const data=await response.json(),results=(data.results||[]).slice(0,5);
   const suggestions=results.map((item:any)=>({scientific:provider==='plants'?(item.species?.scientificNameWithoutAuthor||item.species?.scientificName||''):(item.taxon?.name||item.name||''),common:provider==='plants'?(item.species?.commonNames||[]).join(' · '):(item.taxon?.preferred_common_name||''),score:Number(item.score||0),photo:provider==='plants'?(item.images?.[0]?.url?.m||item.images?.[0]?.url?.o||''):(item.taxon?.default_photo?.medium_url||'')}));
