@@ -8,7 +8,9 @@ CREATE TABLE IF NOT EXISTS conservation(id INTEGER PRIMARY KEY,taxon_id INTEGER 
 CREATE TABLE IF NOT EXISTS facts(id INTEGER PRIMARY KEY,taxon_id INTEGER NOT NULL REFERENCES taxa(id) ON DELETE CASCADE,category TEXT NOT NULL,text TEXT NOT NULL,source_id INTEGER NOT NULL REFERENCES sources(id),confidence REAL CHECK(confidence IS NULL OR(confidence>=0 AND confidence<=1)));
 CREATE TABLE IF NOT EXISTS relationships(id INTEGER PRIMARY KEY,taxon_a INTEGER NOT NULL REFERENCES taxa(id),taxon_b INTEGER NOT NULL REFERENCES taxa(id),type TEXT NOT NULL CHECK(type IN('predator_of','prey_of','pollinates','hosts','symbiont','competes_with','disperses_seed_of')),source_id INTEGER NOT NULL REFERENCES sources(id),CHECK(taxon_a<>taxon_b));
 CREATE TABLE IF NOT EXISTS media(id INTEGER PRIMARY KEY,taxon_id INTEGER NOT NULL REFERENCES taxa(id) ON DELETE CASCADE,url_or_path TEXT NOT NULL,licence TEXT NOT NULL,author TEXT NOT NULL,attribution TEXT NOT NULL,source_id INTEGER NOT NULL REFERENCES sources(id),UNIQUE(taxon_id,url_or_path));
+CREATE TABLE IF NOT EXISTS manual_review(id INTEGER PRIMARY KEY,taxon_id INTEGER NOT NULL REFERENCES taxa(id) ON DELETE CASCADE,reason TEXT NOT NULL,source_id INTEGER NOT NULL REFERENCES sources(id),UNIQUE(taxon_id,reason,source_id));
 CREATE INDEX IF NOT EXISTS idx_taxa_class ON taxa(class);
 CREATE INDEX IF NOT EXISTS idx_distribution_country ON distribution(country);
 CREATE INDEX IF NOT EXISTS idx_facts_taxon ON facts(taxon_id);
 CREATE INDEX IF NOT EXISTS idx_media_taxon ON media(taxon_id);
+CREATE INDEX IF NOT EXISTS idx_manual_review_taxon ON manual_review(taxon_id);
