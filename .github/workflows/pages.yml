@@ -10,8 +10,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: pages-${{ github.run_id }}
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -21,6 +21,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Fetch optional BioCLIP release assets for same-origin static hosting
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p app/public/identification-pack
+          gh release download identification-pack-latest --repo irpa2412-bit/EA-Nature-Guide --dir app/public/identification-pack --clobber
       - name: Generate lockfile for clean install
         run: npm install --package-lock-only
         working-directory: app
