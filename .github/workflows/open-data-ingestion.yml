@@ -14,7 +14,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: ingestion-${{ github.ref }}
+  group: ingestion-${{ github.run_id }}
   cancel-in-progress: false
 jobs:
   build-data:
