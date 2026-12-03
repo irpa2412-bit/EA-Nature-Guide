@@ -80,7 +80,7 @@ def inat_media(name):
     return []
 def gbif_media(key, kind):
     if not key:return []
-    data=get_json("https://api.gbif.org/v1/occurrence/search",{"taxonKey":key,"mediaType":"StillImage" if kind=="photo" else "Sound","limit":100,"hasCoordinate":"false"})
+    data=get_json("https://api.gbif.org/v1/occurrence/search",{"taxonKey":key,"mediaType":"StillImage" if kind=="photo" else "Sound","limit":100})
     out=[]
     for row in data.get("results",[]):
         for m in row.get("media",[]):
