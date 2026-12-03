@@ -97,7 +97,14 @@ def mammals(dbpath):
  for r in rows:
   countries=sorted(set((r["countries"] or "").split(",")) & set(COUNTRIES.values()))
   if not countries: continue
-  records.append({"gbif_key":r["gbif_key"],"scientific_name":r["scientific_name"],"common_names":[],"kingdom":r["kingdom"],"class":"Mammalia","order":r["order"],"family":r["family"],"genus":r["genus"],"countries":countries,"sources":[{"title":"Mammal Diversity Database v2.5","url":"https://doi.org/10.5281/zenodo.21654811","licence":"CC-BY-4.0","attribution":"Mammal Diversity Database. (2026). Mammal Diversity Database (Version v2.5) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21654811"}],"licences":["CC-BY-4.0"],"attribution":"Mammal Diversity Database (2026), version 2.5, CC-BY-4.0","photos":[]})
+  media=db.execute("""SELECT m.url_or_path,m.licence,m.author,m.attribution,s.url source_url
+    FROM media m JOIN sources s ON s.id=m.source_id
+    WHERE m.taxon_id=? ORDER BY m.id""",(r["id"],)).fetchall()
+  photos=[]
+  for m in media:
+   occurrence=m["attribution"].split("GBIF occurrence ",1)[1] if "GBIF occurrence " in m["attribution"] else ""
+   photos.append({"url":m["url_or_path"],"licence":m["licence"],"creator":m["author"],"attribution":m["attribution"],"source_url":("https://www.gbif.org/occurrence/"+occurrence) if occurrence else m["source_url"]})
+  records.append({"gbif_key":r["gbif_key"],"scientific_name":r["scientific_name"],"common_names":[],"kingdom":r["kingdom"],"class":"Mammalia","order":r["order"],"family":r["family"],"genus":r["genus"],"countries":countries,"sources":[{"title":"Mammal Diversity Database v2.5","url":"https://doi.org/10.5281/zenodo.21654811","licence":"CC-BY-4.0","attribution":"Mammal Diversity Database. (2026). Mammal Diversity Database (Version v2.5) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21654811"}],"licences":["CC-BY-4.0"],"attribution":"Mammal Diversity Database (2026), version 2.5, CC-BY-4.0","photos":photos})
  db.close();return records
 def write(category,records,checks,counts,out):
  obj={"category":category,"generated_at":datetime.now(timezone.utc).isoformat(),"countries":list(COUNTRIES.values()),"record_count":len(records),"record_method":"MDD v2.5 country distribution" if category=="mammals" else "GBIF occurrence records with explicit CC0 or CC-BY licence; unique species aggregated from occurrences","occurrence_query_counts":counts,"checklist_sources":checks,"records":records}
