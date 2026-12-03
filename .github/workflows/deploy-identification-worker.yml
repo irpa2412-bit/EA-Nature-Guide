@@ -50,6 +50,51 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           PLANTNET_API_KEY: ${{ secrets.PLANTNET_API_KEY }}
           INAT_TOKEN: ${{ secrets.INAT_TOKEN }}
+      - name: Smoke-test Pl@ntNet identification through deployed Worker
+        if: steps.gate.outputs.ready == 'true'
+        shell: bash
+        env:
+          PLANTNET_API_KEY: ${{ secrets.PLANTNET_API_KEY }}
+        run: |
+          set -Eeuo pipefail
+          if [ -z "$PLANTNET_API_KEY" ]; then
+            echo "Pl@ntNet smoke test skipped: PLANTNET_API_KEY is not configured."
+            exit 0
+          fi
+          worker_url="$(grep -Eo 'https://[A-Za-z0-9.-]+workers.dev' worker-deploy.log | head -n 1 || true)"
+          if [ -z "$worker_url" ]; then
+            echo "Pl@ntNet smoke test failed: deployed Worker URL was not found."
+            exit 1
+          fi
+          curl --fail --silent --show-error --retry 2 --max-time 30 \
+            https://my.plantnet.org/images/image_1.jpeg \
+            --output /tmp/plantnet-smoke-test.jpeg
+          http_status="$(curl --silent --show-error --max-time 90 \
+            --output /tmp/plantnet-smoke-response.json \
+            --write-out '%{http_code}' \
+            --form 'photo=@/tmp/plantnet-smoke-test.jpeg;type=image/jpeg' \
+            "$worker_url/api/identify/plants")"
+          if [ "$http_status" != "200" ]; then
+            echo "Pl@ntNet smoke test failed: Worker returned HTTP $http_status."
+            exit 1
+          fi
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          payload = json.loads(Path("/tmp/plantnet-smoke-response.json").read_text())
+          results = payload.get("results")
+          if not isinstance(results, list) or not results:
+              raise SystemExit("Pl@ntNet returned HTTP 200 but no identification results.")
+          best = payload.get("bestMatch")
+          if not best:
+              species = results[0].get("species") or {}
+              best = species.get("scientificNameWithoutAuthor") or species.get("scientificName") or "result returned"
+          print(f"Pl@ntNet smoke test passed: {best}; {len(results)} candidate(s) returned.")
+          remaining = payload.get("remainingIdentificationRequests")
+          if isinstance(remaining, int):
+              print(f"Pl@ntNet requests remaining today: {remaining}.")
+          PY
       - name: Configure app Worker URL after deployment
         if: steps.gate.outputs.ready == 'true'
         run: |
