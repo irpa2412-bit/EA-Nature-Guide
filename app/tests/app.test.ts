@@ -13,8 +13,8 @@ describe('East Africa field guide',()=>{
  it('renders English and Kiswahili primary names and indexes all names',()=>{
   const s=source();expect(s).toContain('primary_english_name');expect(s).toContain('primary_swahili_name');expect(s).toContain('id="language-select"');
   expect(s).toContain("language==='sw'");expect(s).toContain("language==='en'");
-  expect(s).toContain('x.names||[]');expect(s).toContain("normalize('NFD')");
-  expect(s).toContain("replace(/[\\u0300-\\u036f]/g,'')");
+  expect(s).toContain('x.names||[]');expect(s).toContain('matchesSearch(query');expect(searchSource()).toContain("normalize('NFD')");
+  expect(searchSource()).toContain("replace(/[\\u0300-\\u036f]/g,'')");
  });
  it('matches English, Kiswahili, scientific and partial names case- and accent-insensitively',()=>{
   const fields=['Lion','Simba','Panthera leo','Éléphant'];
