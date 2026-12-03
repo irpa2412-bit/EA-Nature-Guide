@@ -25,10 +25,18 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install -r data-pipeline/requirements-identification.txt
+      - name: Verify upstream BioCLIP MIT licence
+        run: |
+          curl --fail --location --retry 5 --retry-all-errors https://raw.githubusercontent.com/Imageomics/bioclip/main/LICENSE --output /tmp/bioclip-LICENSE
+          grep -q 'Permission is hereby granted, free of charge' /tmp/bioclip-LICENSE
+          grep -q 'Copyright (c) 2023-2024 Imageomics Institute' /tmp/bioclip-LICENSE
+          test -s MODEL_LICENSE.md
+          echo 'BioCLIP upstream licence verified as MIT; see MODEL_LICENSE.md.'
       - run: python data-pipeline/build_identification_pack.py
       - name: Show model size and per-category accuracy
         run: |
           du -h app/public/identification-pack/*
+          du -b app/public/identification-pack/*
           cat app/public/identification-pack/manifest.json
           cat app/public/identification-pack/evaluation.json
       - name: Validate generated model pack
