@@ -22,7 +22,7 @@ jobs:
       - run: npm test
       - run: npm run build
       - name: Validate built PWA, service worker and public installation assets
-        run: python ../data-pipeline/validate_media_pwa.py
+        run: python ../data-pipeline/validate_media_pwa.py data-pipeline/build_identification_pack.py data-pipeline/validate_identification_pack.py
         working-directory: app
   pipeline:
     runs-on: ubuntu-latest
