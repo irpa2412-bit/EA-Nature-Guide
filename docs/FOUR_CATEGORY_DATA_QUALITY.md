@@ -1,6 +1,6 @@
 # Four-category data quality report
 
-Generated: 2026-12-03T07:34:39.318580+00:00
+Generated: 2026-12-03T07:49:46.818429+00:00
 
 | Category | Records | Missing source/licence | Missing attribution | Records with licensed photos |
 |---|---:|---:|---:|---:|
