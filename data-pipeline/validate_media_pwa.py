@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
-allowed={"CC0","CC-BY","CC-BY-SA"}
+allowed={"CC0","CC-BY","CC-BY-SA","CC-BY-4.0","CC-BY-SA-4.0","CC-BY-3.0","CC-BY-SA-3.0","CC-BY-2.0","CC-BY-SA-2.0"}
 errors=[]; totals={}
 for category in ("mammals","birds","fauna","flora"):
     path=ROOT/"app/public/data/categories"/f"{category}.json"
