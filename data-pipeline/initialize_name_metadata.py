@@ -52,13 +52,13 @@ def main():
             "swahili": swahili, "missing": len(missing),
         }
         obj["name_coverage"] = coverage
-        source.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        source.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         public = Path("app/public/data/categories") / f"{category}.json"
         public.parent.mkdir(parents=True, exist_ok=True)
-        public.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\\n", encoding="utf-8")
+        public.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
         ledger = Path("data/quality-reports") / f"{category}-species-without-common-names.json"
         ledger.parent.mkdir(parents=True, exist_ok=True)
-        ledger.write_text(json.dumps(missing, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+        ledger.write_text(json.dumps(missing, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         summary[category] = coverage
     report = {
         "categories": summary,
@@ -69,7 +69,7 @@ def main():
         "allowed_name_licences": ["CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0"],
     }
     Path("data/quality-reports/common-name-coverage.json").write_text(
-        json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8"
+        json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
