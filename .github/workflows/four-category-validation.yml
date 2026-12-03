@@ -52,12 +52,12 @@ jobs:
             failures+=("Mammal database integrity (data/nature.sqlite missing)")
           fi
           run_check "Four category provenance and integrity" python data-pipeline/validate_categories.py
-          if [ "\${#failures[@]}" -gt 0 ]; then
+          if [ "${#failures[@]}" -gt 0 ]; then
             {
               echo "## Consolidated validation failures"
-              for failure in "\${failures[@]}"; do echo "- $failure"; done
+              for failure in "${failures[@]}"; do echo "- $failure"; done
             } >> "$GITHUB_STEP_SUMMARY"
-            printf 'Failures: %s\n' "\${failures[@]}"
+            printf 'Failures: %s\n' "${failures[@]}"
             exit 1
           fi
           echo "All consolidated checks passed." >> "$GITHUB_STEP_SUMMARY"
