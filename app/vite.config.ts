@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 export default defineConfig({
-  base: process.env.GITHUB_ACTIONS ? '/EA-Nature-Guide/' : '/',
+  base: process.env.CAPACITOR_BUILD ? './' : (process.env.GITHUB_ACTIONS ? '/EA-Nature-Guide/' : '/'),
   plugins: [VitePWA({
     registerType: 'autoUpdate',
     includeAssets: ['favicon.svg','icon-192.svg','icon-512.svg','maskable-512.svg','apple-touch-icon.svg'],
