@@ -57,7 +57,7 @@ describe('East Africa field guide',()=>{
  });
  it('uses visitor category names and hides scientific names from all catalogue cards',()=>{
   const s=source();expect(s).toContain("label:'Insects and other animals'");expect(s).toContain("label:'Plants'");
-  expect(s).toContain('function hasCommonName');expect(s).toContain('More species (no common name yet)');
+  expect(s).toContain('function hasCommonName');expect(s).toContain('More species (no common name yet)');expect(s).toContain('occurrence_count');
   expect(s).toContain('<details class="unnamed-species"');expect(s).toContain('function unnamedRecords');
   expect(s).toContain('nameLine(x)');expect(s).not.toContain('scientificSub(x)');
   expect(s).toContain('Scientific name</span>');expect(s).toContain('x.scientific_name');
