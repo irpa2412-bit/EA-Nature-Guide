@@ -45,7 +45,7 @@ describe('East Africa field guide',()=>{
   expect(s).toContain("addEventListener('popstate'");expect(s).toContain('viewer-close');
  });
  it('preserves offline packs, sound playback, and install prompts',()=>{
-  const s=source();expect(sightingsSource()).toContain('Unverified identification');expect(identifySource()).toContain('identifyOffline');expect(workerSource()).toContain('InferenceSession.create');expect(s).toContain('ea-nature-offline-packs-v1');expect(s).toContain('warmOfflinePacks');
+  const s=source();expect(sightingsSource()).toContain('Unverified identification');expect(sightingsSource()).toContain('window.confirm(\'This will send the selected photo');expect(sightingsSource()).toContain('normalizeSearch(n)');expect(identifySource()).toContain('identifyOffline');expect(workerSource()).toContain('InferenceSession.create');expect(s).toContain('ea-nature-offline-packs-v1');expect(s).toContain('cache.match(url)');
   expect(s).toContain('data-sound');expect(s).toContain('beforeinstallprompt');expect(s).toContain('showOffline');
  });
  it('configures PWA manifest, icons and on-demand media caching',()=>{
