@@ -1,5 +1,6 @@
 import {identifyOffline,identificationInstalled} from './identification';
 import {normalizeSearch} from './search';
+import {hasVerifiedCommonName,primaryCommonName,commonNamePair,verifiedCommonNameSearchFields} from './common-names';
 type LocalSpecies = {category:string;gbif_key:number|null;scientific_name:string;primary_english_name?:string|null;primary_swahili_name?:string|null;names?:{name:string;language:string;source?:string;licence?:string;primary?:boolean}[];photos?:{url:string;licence:string;creator:string;attribution:string;source_url:string}[];sources?:{title:string;url:string;licence:string}[];licences?:string[];status?:string;kingdom?:string;class?:string;order?:string;family?:string;phylum?:string;genus?:string;rank?:string;taxonomicStatus?:string;common_names?:string[]};
 type Photo = {id:string;name:string;type:string;original:Blob;analysis:Blob;preview:string};
 type Sighting = {id:string;createdAt:string;observedAt:string;category:string;species:LocalSpecies;photos:{name:string;type:string;original:Blob}[];notes:string;location?:{lat:number;lon:number};author:string;licence:string};
@@ -16,10 +17,10 @@ async function resize(file:File):Promise<Blob>{const bitmap=await createImageBit
 function stopCamera(){stream?.getTracks().forEach(t=>t.stop());stream=null;}
 function fmt(d:string){return new Date(d).toLocaleString();}
 async function catalogue(category:string):Promise<LocalSpecies[]>{const ids=category==='any'?[...categories]:[category as typeof categories[number]];const out:LocalSpecies[]=[];const cache=await caches.open('ea-nature-offline-packs-v1');for(const id of ids){const url=new URL('data/categories/'+id+'.json',document.baseURI);const saved=await cache.match(url);let response:Response;try{response=await fetch(url);if(!response.ok)throw new Error('Catalogue fetch failed');if(saved)await cache.put(url,response.clone());}catch{if(!saved)continue;response=saved;}try{const p=await response.json();out.push(...(p.records||[]).map((x:LocalSpecies)=>({...x,category:id})));}catch{}}return out;}
-function names(s:LocalSpecies){return [s.scientific_name,s.primary_english_name||'',s.primary_swahili_name||'',...(s.names||[]).map(n=>n.name)];}
-function hasCommonName(s:LocalSpecies){return Boolean(s.primary_english_name||s.primary_swahili_name||(s.names||[]).some(n=>n.name&&n.language&&!['und','unknown'].includes(n.language.toLowerCase())&&n.source&&n.licence));}
-function primary(s:LocalSpecies){return s.primary_english_name||s.primary_swahili_name||s.names?.find(n=>n.name)?.name||'';}
-function namePair(s:LocalSpecies){const en=s.primary_english_name,sw=s.primary_swahili_name;return en&&sw&&en!==sw?en+' · '+sw:en||sw||'';}
+function names(s:LocalSpecies){return [s.scientific_name,...verifiedCommonNameSearchFields(s)];}
+function hasCommonName(s:LocalSpecies){return hasVerifiedCommonName(s);}
+function primary(s:LocalSpecies){return primaryCommonName(s,'en');}
+function namePair(s:LocalSpecies){return commonNamePair(s);}
 function csvCell(v:unknown){return '"'+String(v??'').replace(/"/g,'""')+'"';}
 async function exportSightings(rows:Sighting[]){const {zipSync,strToU8}=await import('fflate');const files:Record<string,Uint8Array>={};const json=rows.map(({photos:ps,...x})=>({...x,photos:ps.map(p=>({name:p.name,type:p.type,path:'photos/'+x.id+'/'+p.name}))}));files['sightings.json']=strToU8(JSON.stringify(json,null,2));files['sightings.csv']=strToU8([['id','observedAt','category','scientific_name','english_name','swahili_name','notes','latitude','longitude','licence'].map(csvCell).join(','),...rows.map(x=>[x.id,x.observedAt,x.category,x.species.scientific_name,x.species.primary_english_name,x.species.primary_swahili_name,x.notes,x.location?.lat,x.location?.lon,x.licence].map(csvCell).join(','))].join('\n'));for(const row of rows)for(let i=0;i<row.photos.length;i++){const p=row.photos[i];files['photos/'+row.id+'/'+String(i+1)+'-'+p.name]=new Uint8Array(await p.original.arrayBuffer());}const zipped=zipSync(files);const blob=new Blob([zipped.buffer.slice(zipped.byteOffset,zipped.byteOffset+zipped.byteLength) as ArrayBuffer],{type:'application/zip'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ea-nature-my-sightings.zip';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);}
 export function initSightings(){
