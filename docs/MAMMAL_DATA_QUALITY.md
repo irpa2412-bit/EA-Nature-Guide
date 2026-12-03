@@ -1,0 +1,286 @@
+# East African mammal data quality
+
+Generated: 2026-12-03T04:18:47.287479+00:00
+
+## Measured coverage
+
+| Metric | Result |
+|---|---:|
+| Imported East African mammal taxa | 815 |
+| Taxa with qualifying licensed photos | 56 (6.87%) |
+| Taxa with 3+ sourced facts | 0 (0.0%) |
+| Taxa requiring manual review | 498 |
+
+## Provenance
+
+- MDD release: v2.5 (https://zenodo.org/records/21654811)
+- Verified file MD5: 533e662fd5b8f66a5f56c191e7efac44
+- GBIF backbone species: 39716
+- GBIF image occurrences sampled: 3828
+
+## Gaps and limitations
+
+- GBIF occurrences prove recorded presence only; no occurrence is not proof of absence.
+- Photo coverage uses up to 900 image-bearing occurrence records per country, not an exhaustive image census.
+- Only CC0, CC-BY and CC-BY-SA media with creator metadata are admitted.
+- No ecological facts are inferred; a taxon counts only with at least three sourced facts rows.
+- MDD/GBIF disagreements, unmatched names and MDD review flags require manual review.
+
+### Pipeline gaps
+
+- No taxa have three or more sourced ecological facts; taxonomy and occurrence records are not ecological facts.
+- 498 taxa require manual review; see flags in JSON.
+
+### Manual-review flags
+
+- **Acomys_cahirinus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Acomys_dimidiatus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Acomys_kempi:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Acomys_percivali:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Acomys_selousi:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Acomys_spinosissimus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Acomys_subspinosus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Addax_nasomaculatus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Aepyceros_melampus:** MDD taxonomic review flag
+- **Aethomys_hindei:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Aethomys_ineptus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Aethomys_nyikae:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Afronycteris_rautenbachi:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Afropipistrellus_crassulus:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Afropipistrellus_grandidieri:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Afropipistrellus_macrocephalus:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Alcelaphus_buselaphus:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution
+- **Alces_alces:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Ammodorcas_clarkei:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Anomalurus_beecrofti:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Anomalurus_pusillus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Antidorcas_marsupialis:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Antilope_cervicapra:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Apodemus_sylvaticus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Arctocephalus_tropicalis:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Arvicanthis_abyssinicus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Arvicanthis_nairobae:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Arvicanthis_neumanni:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Arvicanthis_rufinus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Arvicanthis_somalicus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Asellia_tridens:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Atelerix_sclateri:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Atherurus_africanus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Austronomus_australis:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Balaenoptera_bonaerensis:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Balaenoptera_brydei:** MDD taxonomic review flag; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Balaenoptera_edeni:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Balaenoptera_musculus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Bdeogale_crassicauda:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Beamys_major:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Beatragus_hunteri:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Canis_aureus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Canis_lupaster:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Canis_lupus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Capra_ibex:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Capra_pyrenaica:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Capreolus_capreolus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Caracal_auratus:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Cephalophorus_kivuensis:** MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Cephalophorus_natalensis:** MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Cephalophorus_nigrifrons:** MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Cephalophorus_rubidus:** MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Cephalophorus_rufilatus:** MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Cephalophorus_weynsi:** MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Ceratotherium_simum:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution
+- **Cercocebus_agilis:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Cercocebus_atys:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Cercocebus_galeritus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Cercocebus_torquatus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Cercopithecus_diana:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Cercopithecus_hamlyni:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Cercopithecus_mona:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Cercopithecus_nictitans:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Cercopithecus_petaurista:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Cervus_elaphus:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Cervus_nippon:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Chlorocebus_aethiops:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Chlorocebus_sabaeus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Chlorocebus_tantalus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Chrysochloris_stuhlmanni:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Civettictis_civetta:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Cnephaeus_hottentotus:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Coleura_kibomalandy:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Colobus_guereza:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Colobus_polykomos:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Colobus_vellerosus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Connochaetes_gnou:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Connochaetes_taurinus:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution
+- **Cricetomys_emini:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Cricetomys_gambianus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_attila:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Crocidura_bloyeti:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Crocidura_bottegi:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_cyanea:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Crocidura_dolichura:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_flavescens:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Crocidura_fulvastra:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_fumosa:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_gracilipes:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_hirta:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_lanosa:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_littoralis:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_ludia:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Crocidura_mariquensis:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Crocidura_maurisca:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_monax:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_montis:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_mutesae:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_nana:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Crocidura_nanilla:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_nigricans:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Crocidura_niobe:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_roosevelti:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_russula:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Crocidura_silacea:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Crocidura_somalica:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Crocidura_tarella:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_voi:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crocidura_yankariensis:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Crocidura_zaphiri:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Crossarchus_alexandri:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Crossarchus_obscurus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Cryptomys_hottentotus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Cynopterus_brachyotis:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Dama_dama:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Damaliscus_lunatus:** MDD taxonomic review flag
+- **Damaliscus_pygargus:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Dasymys_incomtus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Dasymys_medius:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Dasymys_montanus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Dasyurus_maculatus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Dasyurus_viverrinus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Dendrohyrax_dorsalis:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Dendrohyrax_validus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Dendromus_insignis:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Dendromus_mesomelas:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Dendromus_mystacalis:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Dendromus_nyasae:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Dendromus_rogersi:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Deomys_ferrugineus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Desmomys_harringtoni:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Diceros_bicornis:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Doryrhina_camerunensis:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Elaphodus_cephalophus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Elephantulus_fuscipes:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Elephantulus_fuscus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Elephantulus_myurus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Elephantulus_rupestris:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Elephas_maximus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Epomophorus_anselli:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Epomophorus_crypturus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Epomophorus_gambianus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Epomophorus_pusillus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Epomops_franqueti:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Equus_africanus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Equus_grevyi:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Equus_quagga:** MDD taxonomic review flag
+- **Equus_zebra:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Erythrocebus_patas:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Eudorcas_rufifrons:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Eudorcas_thomsonii:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution
+- **Eulemur_fulvus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Eumops_auripendulus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Euxerus_erythropus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Felis_lybica:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Felis_silvestris:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Fukomys_hanangensis:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Fukomys_livingstoni:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Fukomys_mechowii:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Fukomys_ochraceocinereus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Fukomys_whytei:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Funisciurus_anerythrus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Funisciurus_carruthersi:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Funisciurus_congicus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Galago_moholi:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Galagoides_demidoff:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Galegeeska_rufescens:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Gazella_bennettii:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Gazella_dorcas:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Gazella_gazella:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Gazella_spekei:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Genetta_angolensis:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Genetta_fieldiana:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Genetta_pardina:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Genetta_piscivora:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Genetta_tigrina:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Gerbilliscus_giffardi:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Gerbilliscus_kempii:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Gerbilliscus_leucogaster:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Gerbilliscus_nigricaudus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Gerbilliscus_phillipsi:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Gerbilliscus_robustus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Gerbillus_gerbillus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Gerbillus_harwoodi:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Gerbillus_nanus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Gerbillus_pyramidum:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Giraffa_camelopardalis:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution
+- **Giraffa_reticulata:** MDD taxonomic review flag
+- **Giraffa_tippelskirchi:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution
+- **Glauconycteris_beatrix:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Glauconycteris_poensis:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Globicephala_macrorhynchus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Gorilla_beringei:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Gorilla_gorilla:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Grammomys_dolichurus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Grammomys_dryas:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Grammomys_macmillani:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Grammomys_polionops:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Grammomys_surdaster:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Grampus_griseus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Graphiurus_christyi:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Graphiurus_lorraineus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Gulo_gulo:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Heliophobius_argenteocinereus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Heliophobius_kapiti:** No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Heliosciurus_mutabilis:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Heliosciurus_ruwenzorii:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Helogale_hirtula:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Helogale_parvula:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Hemiechinus_collaris:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Herpestes_ochraceus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Herpestes_sanguineus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Heterohyrax_brucei:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Hipposideros_beatus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Hipposideros_caffer:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Hippotragus_equinus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Hippotragus_niger:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution
+- **Homo_sapiens:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Hybomys_lunaris:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Hybomys_univittatus:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Hyemoschus_aquaticus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Hylochoerus_meinertzhageni:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution
+- **Hylomyscus_aeta:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Hylomyscus_alleni:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Hylomyscus_anselli:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Hylomyscus_denniae:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Hylomyscus_endorobae:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Hylomyscus_parvus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Hylomyscus_vulcanorum:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Hypsugo_macrotis:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Hypsugo_savii:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Kerivoula_africana:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Kerivoula_argentata:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Kerivoula_cuprosa:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Kerivoula_phalaena:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Kobus_ellipsiprymnus:** MDD taxonomic review flag
+- **Kobus_kob:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution
+- **Kobus_leche:** MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Kobus_vardonii:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Kogia_breviceps:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Laephotis_angolensis:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Laephotis_malagasyensis:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Laephotis_stanleyi:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Lemniscomys_barbarus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Lemniscomys_griselda:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Lemniscomys_rosalia:** GBIF occurrence country extends beyond MDD countryDistribution
+- **Leopardus_pardalis:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Lepus_europaeus:** GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country
+- **Lepus_fagani:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- **Lepus_habessinicus:** MDD lists East African range but GBIF has no occurrence facet; not evidence of absence
+- 248 additional flags are in the workflow JSON artifact.
