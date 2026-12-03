@@ -27,6 +27,8 @@ jobs:
       - run: npm install --package-lock-only
       - run: npm ci
       - run: npm run build
+        env:
+          CAPACITOR_BUILD: 'true'
       - name: Generate Android project
         run: |
           npx cap add android
