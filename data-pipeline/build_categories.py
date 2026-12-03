@@ -95,12 +95,15 @@ def mammals(dbpath):
  WHERE t.class='Mammalia' GROUP BY t.id ORDER BY t.scientific_name""").fetchall()
  records=[]
  for r in rows:
-  records.append({"gbif_key":r["gbif_key"],"scientific_name":r["scientific_name"],"common_names":[],"kingdom":r["kingdom"],"class":"Mammalia","order":r["order"],"family":r["family"],"genus":r["genus"],"countries":sorted(set((r["countries"] or "").split(",")) & set(COUNTRIES.values())),"sources":[{"title":"Mammal Diversity Database v2.5","url":"https://doi.org/10.5281/zenodo.21654811","licence":"CC-BY-4.0","attribution":"Mammal Diversity Database. (2026). Mammal Diversity Database (Version v2.5) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21654811"}],"licences":["CC-BY-4.0"],"attribution":"Mammal Diversity Database (2026), version 2.5, CC-BY-4.0","photos":[]})
+  countries=sorted(set((r["countries"] or "").split(",")) & set(COUNTRIES.values()))
+  if not countries: continue
+  records.append({"gbif_key":r["gbif_key"],"scientific_name":r["scientific_name"],"common_names":[],"kingdom":r["kingdom"],"class":"Mammalia","order":r["order"],"family":r["family"],"genus":r["genus"],"countries":countries,"sources":[{"title":"Mammal Diversity Database v2.5","url":"https://doi.org/10.5281/zenodo.21654811","licence":"CC-BY-4.0","attribution":"Mammal Diversity Database. (2026). Mammal Diversity Database (Version v2.5) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21654811"}],"licences":["CC-BY-4.0"],"attribution":"Mammal Diversity Database (2026), version 2.5, CC-BY-4.0","photos":[]})
  db.close();return records
 def write(category,records,checks,counts,out):
  obj={"category":category,"generated_at":datetime.now(timezone.utc).isoformat(),"countries":list(COUNTRIES.values()),"record_count":len(records),"record_method":"MDD v2.5 country distribution" if category=="mammals" else "GBIF occurrence records with explicit CC0 or CC-BY licence; unique species aggregated from occurrences","occurrence_query_counts":counts,"checklist_sources":checks,"records":records}
  path=out/(category+".json");path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
- (Path("app/public/data/categories")/(category+".json")).write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
+ public=Path("app/public/data/categories")/(category+".json");public.parent.mkdir(parents=True,exist_ok=True)
+ public.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
  return obj
 def main():
  out=Path("data/categories");out.mkdir(parents=True,exist_ok=True)
