@@ -48,9 +48,28 @@ jobs:
       - run: python -m unittest discover -s data-pipeline/tests -v
       - run: python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/enrich_media.py data-pipeline/enrich_names.py data-pipeline/validate_names.py data-pipeline/validate_media_pwa.py
       - name: Validate common-name provenance, coverage, missing-name ledgers and search integrity
+        id: names
+        continue-on-error: true
         run: python data-pipeline/validate_names.py
       - name: Validate all category media attribution and licences
+        id: media
+        if: always()
+        continue-on-error: true
         run: python data-pipeline/validate_media_pwa.py
+      - name: Consolidate data validation result
+        if: always()
+        env:
+          NAMES_OUTCOME: ${{ steps.names.outcome }}
+          MEDIA_OUTCOME: ${{ steps.media.outcome }}
+        run: |
+          failures=()
+          [ "$NAMES_OUTCOME" = "failure" ] && failures+=("Common-name provenance and coverage")
+          [ "$MEDIA_OUTCOME" = "failure" ] && failures+=("Media attribution and licence integrity")
+          if [ "${#failures[@]}" -gt 0 ]; then
+            printf 'Validation failures: %s\\n' "${failures[@]}"
+            exit 1
+          fi
+          echo "Both common-name and media integrity validations passed."
 
   optional-secrets:
     runs-on: ubuntu-latest
