@@ -40,7 +40,7 @@ def checklist_sources():
  return list(out.values())
 def occurrence_records(config):
  by_key={}
- counts={"queried":0,"accepted":0,"rejected_licence":0,"rejected_taxon":0}
+ counts={"queried":0,"accepted":0,"rejected_licence":0,"rejected_taxon":0,"rejected_attribution":0}
  for code,country in COUNTRIES.items():
   for lic_code in ("CC0_1_0","CC_BY_4_0"):
    for offset in (0,300,600,900,1200):
@@ -58,8 +58,11 @@ def occurrence_records(config):
      if not lic:
       counts["rejected_licence"]+=1;continue
      occ_key=o.get("key")
+     holder=(o.get("rightsHolder") or o.get("recordedBy") or "").strip()
+     if not holder:
+      counts["rejected_attribution"]+=1;continue
      if not occ_key:continue
-     source={"title":"GBIF occurrence "+str(occ_key),"url":"https://www.gbif.org/occurrence/"+str(occ_key),"licence":lic,"attribution":o.get("rightsHolder") or o.get("recordedBy") or "Data publisher credited by GBIF","dataset_key":o.get("datasetKey"),"country":country}
+     source={"title":"GBIF occurrence "+str(occ_key),"url":"https://www.gbif.org/occurrence/"+str(occ_key),"licence":lic,"attribution":holder,"dataset_key":o.get("datasetKey"),"country":country}
      item=by_key.setdefault(str(key),{"gbif_key":int(key),"scientific_name":name,"common_names":[],"kingdom":o.get("kingdom"),"phylum":o.get("phylum"),"class":cls,"order":o.get("order"),"family":o.get("family"),"genus":o.get("genus"),"countries":set(),"sources":{},"photos":{}})
      item["countries"].add(country)
      item["sources"][str(occ_key)]=source
