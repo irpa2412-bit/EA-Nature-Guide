@@ -42,9 +42,7 @@ export function verifiedCommonNames(species: CommonNameSpecies): { en: string; s
     const rows = verified.filter(entry => normalizedLanguage(entry.language) === language);
     const primary = rows.find(entry => entry.primary === true);
     const selected = primary ?? rows[0];
-    // A denormalized primary field is accepted only when backed by the same
-    // independently sourced and licensed name record.
-    if (legacy && selected && selected.name?.trim() === legacy.trim()) return legacy.trim();
+    // The source record, not a denormalized display field, is authoritative.
     return selected?.name?.trim() ?? '';
   };
   return {
