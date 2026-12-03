@@ -37,13 +37,13 @@ jobs:
             if [ "$rc" -ne 0 ]; then failures+=("$label (exit $rc)"); fi
           }
           cd app
-          npm install --package-lock-only
-          npm ci
+          run_check "App lockfile generation" npm install --package-lock-only
+          run_check "App dependency installation" npm ci
           run_check "Lint" npm run lint
           run_check "Unit tests" npm test
           run_check "Production build" npm run build
           cd ..
-          pip install -r data-pipeline/requirements.txt
+          run_check "Python dependency installation" pip install -r data-pipeline/requirements.txt
           run_check "Python unit tests" python -m unittest discover -s data-pipeline/tests -v
           run_check "Python syntax" python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/build_categories.py data-pipeline/validate_categories.py
           if [ -f data/nature.sqlite ]; then
