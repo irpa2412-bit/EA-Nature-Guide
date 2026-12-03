@@ -16,7 +16,7 @@ class ImageEncoder(torch.nn.Module):
  def __init__(self,m): super().__init__(); self.m=m
  def forward(self,x): return torch.nn.functional.normalize(self.m.encode_image(x),dim=-1)
 fp=OUT/'vision-fp32.onnx'
-torch.onnx.export(ImageEncoder(model).eval(),torch.zeros(1,3,224,224),str(fp),input_names=['pixel_values'],output_names=['image_embedding'],opset_version=17,dynamic_axes={'pixel_values':{0:'batch'},'image_embedding':{0:'batch'}})
+torch.onnx.export(ImageEncoder(model).eval(),torch.zeros(1,3,224,224),str(fp),input_names=['pixel_values'],output_names=['image_embedding'],opset_version=17,dynamic_axes={'pixel_values':{0:'batch'},'image_embedding':{0:'batch'}},dynamo=False)
 quant=OUT/'bioclip-vision-int8.onnx'
 quantize_dynamic(str(fp),str(quant),weight_type=QuantType.QInt8,op_types_to_quantize=['MatMul','Gemm']); fp.unlink(missing_ok=True)
 def load_photo(job):
