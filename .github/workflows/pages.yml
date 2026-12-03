@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Build offline BioCLIP identification pack", "Android APK release"]
+    workflows: ["Build offline BioCLIP identification pack", "Android APK release", "Open biodiversity data ingestion"]
     types: [completed]
     branches: [main]
 
