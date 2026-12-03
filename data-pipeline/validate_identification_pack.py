@@ -30,6 +30,7 @@ for category in ('mammals','birds','fauna','flora'):
  for row in rows:
   if row.get('species_index',-1)<0 or row['species_index']>=len(records): errors.append(f'{category}: out-of-range species index')
  metric=evaluation.get(category,{})
+ if int(metric.get('sample_photo_top5_count',0)) not in (0,5): errors.append(f'{category}: sample photo did not return five matches')
  samples=int(metric.get('held_out_photo_count',0))
  if samples and (metric.get('top1_accuracy') is None or metric.get('top5_accuracy') is None): errors.append(f'{category}: held-out accuracy missing despite {samples} samples')
  print(f"{category}: {len(text_ids)}/{len(expected)} species; embeddings={len(rows)}; held-out={samples}; top1={metric.get('top1_accuracy')}; top5={metric.get('top5_accuracy')}")
