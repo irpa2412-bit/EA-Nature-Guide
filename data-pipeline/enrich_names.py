@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Enrich species with sourced, openly licensed common names and publish coverage gaps."""
 from __future__ import annotations
-import concurrent.futures, csv, json, re, time
+import concurrent.futures, csv, json, re, threading, time
 from pathlib import Path
 import requests
 
