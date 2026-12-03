@@ -5,6 +5,7 @@ from pathlib import Path
 CATEGORIES=("mammals","birds","fauna","flora")
 COUNTRIES={"Kenya","Tanzania","Uganda","Rwanda","Burundi"}
 ALLOWED={"CC0","CC-BY-4.0","CC-BY"}
+PHOTO_ALLOWED=ALLOWED|{"CC-BY-SA"}
 def main():
  errors=[];summary={}
  for cat in CATEGORIES:
@@ -31,9 +32,8 @@ def main():
    for s in sources or []:
     if not s.get("url") or not s.get("title") or s.get("licence") not in ALLOWED or not s.get("attribution"):errors.append(label+": incomplete or non-open source entry")
    for photo in r.get("photos",[]):
-    if not photo.get("url") or not photo.get("creator") or not photo.get("attribution") or photo.get("licence") not in ALLOWED:errors.append(label+": photo has unclear licence or missing creator")
+    if not photo.get("url") or not photo.get("creator") or not photo.get("attribution") or photo.get("licence") not in PHOTO_ALLOWED:errors.append(label+": photo has unclear licence or missing creator")
   if obj.get("record_count")!=len(records):errors.append(cat+": record_count does not match records length")
-  if not records:errors.append(cat+": category pack is empty; refuse to publish an unpopulated category")
   if not records:errors.append(cat+": category pack is empty; refuse to publish an unpopulated category")
   public=Path("app/public/data/categories")/(cat+".json")
   if not public.is_file():errors.append(cat+": missing offline public pack")
