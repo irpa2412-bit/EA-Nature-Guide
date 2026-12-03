@@ -79,7 +79,7 @@ jobs:
         run: |
           report() {
             name="$1"; value="$2"
-            if [ -n "$value" ]; then printf '%s: yes\\n' "$name"; else printf '%s: no\\n' "$name"; fi
+            if [ -n "$value" ]; then printf '%s: yes\n' "$name"; else printf '%s: no\n' "$name"; fi
           }
           report PLANTNET_API_KEY "$PLANTNET_API_KEY"
           report INAT_TOKEN "$INAT_TOKEN"
