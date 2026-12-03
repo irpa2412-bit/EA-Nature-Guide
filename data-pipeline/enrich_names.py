@@ -34,9 +34,12 @@ def license_for_dataset(key,cache):
     if "CC-BY-SA-4.0" in raw or "LICENSES/BY-SA/4.0" in raw:return "CC-BY-SA-4.0"
     if "CC-BY-4.0" in raw or "LICENSES/BY/4.0" in raw:return "CC-BY-4.0"
     return None
-def language_code(value):\n    code=clean(value).lower()\n    return {"eng":"en","swa":"sw","kin":"rw","run":"rn","lug":"lg","som":"so","amh":"am","orm":"om","tir":"ti"}.get(code,code)\ndef add(out,name,lang,source,licence):
-    name=clean(name);lang=clean(lang).lower()
-    if not name or not lang or lang in {"und","unknown"} or licence not in OPEN:return
+def language_code(value):
+    code=clean(value).lower()
+    return {"eng":"en","swa":"sw","kin":"rw","run":"rn","lug":"lg","som":"so","amh":"am","orm":"om","tir":"ti"}.get(code,code)
+def add(out,name,lang,source,licence):
+    name=clean(name);lang=language_code(lang)
+    if not name or not lang or lang in {"und","unknown"} or lang not in ({"en","sw"}|EA_LANG) or licence not in OPEN:return
     key=(name.casefold(),lang)
     if key not in {(x["name"].casefold(),x["language"]) for x in out}:
         out.append({"name":name,"language":lang,"source":source,"licence":licence,"primary":False})
@@ -130,19 +133,25 @@ def main():
         missing=[{"scientific_name":r["scientific_name"],"gbif_key":r.get("gbif_key"),"category":category,"status":"no common name found"} for r in records if not r["names"]]
         coverage[category]={"species":len(records),"any":any_names,"english":english,"swahili":swahili,"missing":len(missing)}
         obj["name_coverage"]=coverage[category]
-        text=json.dumps(obj,ensure_ascii=False,indent=2)+"\n"
+        text=json.dumps(obj,ensure_ascii=False,indent=2)+"
+"
         path.write_text(text,encoding="utf-8")
         public=Path("app/public/data/categories")/(category+".json")
         public.parent.mkdir(parents=True,exist_ok=True)
-        public.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")
+        public.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":"))+"
+",encoding="utf-8")
         miss=Path("data/quality-reports")/(category+"-species-without-common-names.json")
         miss.parent.mkdir(parents=True,exist_ok=True)
-        miss.write_text(json.dumps(missing,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        miss.write_text(json.dumps(missing,ensure_ascii=False,indent=2)+"
+",encoding="utf-8")
     report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_with_any":sum(x["any"] for x in coverage.values()),"total_english":sum(x["english"] for x in coverage.values()),"total_swahili":sum(x["swahili"] for x in coverage.values()),"allowed_name_licences":sorted(OPEN)}
-    Path("data/quality-reports/common-name-coverage.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    Path("data/quality-reports/common-name-coverage.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"
+",encoding="utf-8")
     lines=["# Common-name coverage","", "| Category | Species | Any name | English | Swahili | Missing |","|---|---:|---:|---:|---:|---:|"]
     for cat,v in coverage.items():lines.append(f"| {cat.title()} | {v['species']} | {v['any']} | {v['english']} | {v['swahili']} | {v['missing']} |")
     lines += ["","Only names with an explicitly open licence are retained. GBIF vernacular-name records are admitted only when the contributing dataset exposes CC0, CC-BY-4.0 or CC-BY-SA-4.0. Wikidata is CC0; Wikipedia page titles are CC-BY-SA-4.0. No translation or guessed local name is created.","","Per-category files under data/quality-reports/*-species-without-common-names.json enumerate records with no licensed common name."]
-    Path("docs/COMMON_NAME_COVERAGE.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+    Path("docs/COMMON_NAME_COVERAGE.md").write_text("
+".join(lines)+"
+",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=="__main__":main()
