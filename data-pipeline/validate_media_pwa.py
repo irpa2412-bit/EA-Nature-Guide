@@ -34,7 +34,7 @@ if dist.exists():
             if not any(size in i.get("sizes","") for i in m.get("icons",[])): errors.append(f"manifest icon size {size} missing")
         if not any(i.get("purpose")=="maskable" for i in m.get("icons",[])): errors.append("manifest maskable icon missing")
     if not sw.exists(): errors.append("generated service worker sw.js missing")
-    for p in ("icon-192.svg","icon-512.svg","maskable-512.svg","apple-touch-icon.svg","download.html"):
+    for p in ("icon-192.png","icon-512.png","maskable-512.png","apple-touch-icon.png","download.html"):
         if not (dist/p).exists(): errors.append(f"built public asset missing: {p}")
 if errors:
     print("\n".join("ERROR: "+e for e in errors)); raise SystemExit(1)
