@@ -57,7 +57,7 @@ def wikidata_names(scientific):
     d=get("https://www.wikidata.org/w/api.php",{"action":"wbsearchentities","search":query_name,"language":"en","format":"json","limit":5})
     for hit in d.get("search",[]):
         if clean(hit.get("label")).casefold()!=query_name.casefold():continue
-        entity=get("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":hit["id"],"props":"labels|aliases","languages":"en|sw","format":"json"}).get("entities",{}).get(hit["id"],{})
+        entity=get("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":hit["id"],"props":"labels|aliases|sitelinks","languages":"en|sw","format":"json"}).get("entities",{}).get(hit["id"],{})
         names=[]
         for lang in ("en","sw"):
             label=entity.get("labels",{}).get(lang,{}).get("value")
@@ -110,10 +110,10 @@ def enrich_record(record,category,dataset_licences):
         wnames,wdid=wikidata_names(scientific)
         for name,lang in wnames:add(names,name,lang,"Wikidata labels/aliases (CC0-1.0)","CC0-1.0")
     if not any(x["language"]=="en" for x in names):
-        title=wikipedia_title(scientific,"en")
+        title=wiki_titles.get("en") or wikipedia_title(scientific,"en")
         if title:add(names,title,"en","English Wikipedia page title (CC-BY-SA-4.0)","CC-BY-SA-4.0")
     if not any(x["language"]=="sw" for x in names):
-        title=wikipedia_title(scientific,"sw")
+        title=wiki_titles.get("sw") or wikipedia_title(scientific,"sw")
         if title:add(names,title,"sw","Swahili Wikipedia page title (CC-BY-SA-4.0)","CC-BY-SA-4.0")
     for lang in ("en","sw"):
         primary=next((x for x in names if x["language"]==lang),None)
@@ -133,7 +133,7 @@ def main():
         path=Path("data/categories")/(category+".json")
         obj=json.loads(path.read_text(encoding="utf-8"))
         records=obj["records"]
-        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
             list(pool.map(lambda r:enrich_record(r,category,dataset_licences),records))
         any_names=sum(bool(r["names"]) for r in records)
         english=sum(bool(r["primary_english_name"]) for r in records)
