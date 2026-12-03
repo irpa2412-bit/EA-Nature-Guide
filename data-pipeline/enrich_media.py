@@ -105,10 +105,10 @@ def enrich(species, category):
         # Xeno-canto is intentionally gated on a configured API secret.
         token=os.getenv("XENO_CANTO_API_KEY")
         if token and not sounds:
-            d=get_json("https://xeno-canto.org/api/3/ recordings",{"query":"sp:"+name,"key":token})
+            d=get_json("https://xeno-canto.org/api/3/recordings",{"query":"sp:"+name,"key":token})
             for rec in d.get("recordings",[]):
                 lic=norm_license(rec.get("lic")); author=rec.get("rec") or rec.get("aut")
-                if lic and author:sounds.append({"url":rec.get("file"),"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Xeno-canto","source_url":rec.get(" Sono") or "https://xeno-canto.org"})
+                if lic and author:sounds.append({"url":rec.get("file"),"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Xeno-canto","source_url":rec.get("sono") or "https://xeno-canto.org"})
     species["sounds"]=[dict(x,recording_type="field recording") for x in sounds if x.get("url") and x.get("licence") in ALLOWED and x.get("creator") and x.get("source_url")][:5]
     return species
 def main():
