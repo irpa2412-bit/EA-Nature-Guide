@@ -7,6 +7,8 @@ class CategoryBuilderTests(unittest.TestCase):
  def test_accepts_only_explicit_cc0_and_cc_by(self):
   self.assertEqual(module.license_name("CC0_1_0"),"CC0")
   self.assertEqual(module.license_name("CC_BY_4_0"),"CC-BY-4.0")
+  self.assertEqual(module.license_name("http://creativecommons.org/licenses/by/4.0/legalcode"),"CC-BY-4.0")
+  self.assertEqual(module.license_name("http://creativecommons.org/publicdomain/zero/1.0/legalcode"),"CC0")
   self.assertIsNone(module.license_name("CC_BY_NC_4_0"))
   self.assertIsNone(module.license_name(None))
  def test_category_configuration_is_scoped(self):
