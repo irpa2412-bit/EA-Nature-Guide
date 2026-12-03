@@ -3,51 +3,33 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+
 permissions:
+  contents: read
   pages: write
   id-token: write
-  contents: read
+
 concurrency:
   group: pages
   cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Enable GitHub Pages using the workflow build type
-        env:
-          GH_TOKEN: ${{ github.token }}
-        shell: bash
-        run: |
-          set -Eeuo pipefail
-          set +e
-          response="$(gh api -X POST repos/irpa2412-bit/EA-Nature-Guide/pages -f build_type=workflow 2>&1)"
-          result=$?
-          set -e
-          if [ "$result" -eq 0 ]; then
-            echo "$response"
-          elif echo "$response" | grep -qi "already exists"; then
-            echo "Pages is already configured; continuing."
-          else
-            echo "::error::Unable to enable GitHub Pages: $response"
-            exit "$result"
-          fi
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: npm install --package-lock-only
-        working-directory: app
       - run: npm ci
         working-directory: app
       - run: npm run build
         working-directory: app
+      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
           path: app/dist
+
   deploy:
     environment:
       name: github-pages

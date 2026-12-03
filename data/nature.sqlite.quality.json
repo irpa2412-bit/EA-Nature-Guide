@@ -1,0 +1,2028 @@
+{
+  "taxa_count": 815,
+  "taxa_with_photos": 56,
+  "photo_coverage_percent": 6.87,
+  "taxa_with_3plus_sourced_facts": 0,
+  "three_plus_fact_coverage_percent": 0.0,
+  "manual_review_count": 498,
+  "manual_review_flags": [
+    {
+      "scientific_name": "Acomys_cahirinus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Acomys_dimidiatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Acomys_kempi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Acomys_percivali",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Acomys_selousi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Acomys_spinosissimus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Acomys_subspinosus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Addax_nasomaculatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Aepyceros_melampus",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Aethomys_hindei",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Aethomys_ineptus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Aethomys_nyikae",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Afronycteris_rautenbachi",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Afropipistrellus_crassulus",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Afropipistrellus_grandidieri",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Afropipistrellus_macrocephalus",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Alcelaphus_buselaphus",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Alces_alces",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Ammodorcas_clarkei",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Anomalurus_beecrofti",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Anomalurus_pusillus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Antidorcas_marsupialis",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Antilope_cervicapra",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Apodemus_sylvaticus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Arctocephalus_tropicalis",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Arvicanthis_abyssinicus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Arvicanthis_nairobae",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Arvicanthis_neumanni",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Arvicanthis_rufinus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Arvicanthis_somalicus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Asellia_tridens",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Atelerix_sclateri",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Atherurus_africanus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Austronomus_australis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Balaenoptera_bonaerensis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Balaenoptera_brydei",
+      "reasons": "MDD taxonomic review flag; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Balaenoptera_edeni",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Balaenoptera_musculus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Bdeogale_crassicauda",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Beamys_major",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Beatragus_hunteri",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Canis_aureus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Canis_lupaster",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Canis_lupus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Capra_ibex",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Capra_pyrenaica",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Capreolus_capreolus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Caracal_auratus",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Cephalophorus_kivuensis",
+      "reasons": "MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Cephalophorus_natalensis",
+      "reasons": "MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Cephalophorus_nigrifrons",
+      "reasons": "MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Cephalophorus_rubidus",
+      "reasons": "MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Cephalophorus_rufilatus",
+      "reasons": "MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Cephalophorus_weynsi",
+      "reasons": "MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Ceratotherium_simum",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Cercocebus_agilis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Cercocebus_atys",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Cercocebus_galeritus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Cercocebus_torquatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Cercopithecus_diana",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Cercopithecus_hamlyni",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Cercopithecus_mona",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Cercopithecus_nictitans",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Cercopithecus_petaurista",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Cervus_elaphus",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Cervus_nippon",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Chlorocebus_aethiops",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Chlorocebus_sabaeus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Chlorocebus_tantalus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Chrysochloris_stuhlmanni",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Civettictis_civetta",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Cnephaeus_hottentotus",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Coleura_kibomalandy",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Colobus_guereza",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Colobus_polykomos",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Colobus_vellerosus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Connochaetes_gnou",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Connochaetes_taurinus",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Cricetomys_emini",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Cricetomys_gambianus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_attila",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Crocidura_bloyeti",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Crocidura_bottegi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_cyanea",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Crocidura_dolichura",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_flavescens",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Crocidura_fulvastra",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_fumosa",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_gracilipes",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_hirta",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_lanosa",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_littoralis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_ludia",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Crocidura_mariquensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Crocidura_maurisca",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_monax",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_montis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_mutesae",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_nana",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Crocidura_nanilla",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_nigricans",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Crocidura_niobe",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_roosevelti",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_russula",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Crocidura_silacea",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Crocidura_somalica",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Crocidura_tarella",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_voi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crocidura_yankariensis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Crocidura_zaphiri",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Crossarchus_alexandri",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Crossarchus_obscurus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Cryptomys_hottentotus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Cynopterus_brachyotis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Dama_dama",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Damaliscus_lunatus",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Damaliscus_pygargus",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Dasymys_incomtus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Dasymys_medius",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Dasymys_montanus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Dasyurus_maculatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Dasyurus_viverrinus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Dendrohyrax_dorsalis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Dendrohyrax_validus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Dendromus_insignis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Dendromus_mesomelas",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Dendromus_mystacalis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Dendromus_nyasae",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Dendromus_rogersi",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Deomys_ferrugineus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Desmomys_harringtoni",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Diceros_bicornis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Doryrhina_camerunensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Elaphodus_cephalophus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Elephantulus_fuscipes",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Elephantulus_fuscus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Elephantulus_myurus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Elephantulus_rupestris",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Elephas_maximus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Epomophorus_anselli",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Epomophorus_crypturus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Epomophorus_gambianus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Epomophorus_pusillus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Epomops_franqueti",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Equus_africanus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Equus_grevyi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Equus_quagga",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Equus_zebra",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Erythrocebus_patas",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Eudorcas_rufifrons",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Eudorcas_thomsonii",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Eulemur_fulvus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Eumops_auripendulus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Euxerus_erythropus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Felis_lybica",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Felis_silvestris",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Fukomys_hanangensis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Fukomys_livingstoni",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Fukomys_mechowii",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Fukomys_ochraceocinereus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Fukomys_whytei",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Funisciurus_anerythrus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Funisciurus_carruthersi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Funisciurus_congicus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Galago_moholi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Galagoides_demidoff",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Galegeeska_rufescens",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Gazella_bennettii",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Gazella_dorcas",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Gazella_gazella",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Gazella_spekei",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Genetta_angolensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Genetta_fieldiana",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Genetta_pardina",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Genetta_piscivora",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Genetta_tigrina",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Gerbilliscus_giffardi",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Gerbilliscus_kempii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Gerbilliscus_leucogaster",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Gerbilliscus_nigricaudus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Gerbilliscus_phillipsi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Gerbilliscus_robustus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Gerbillus_gerbillus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Gerbillus_harwoodi",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Gerbillus_nanus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Gerbillus_pyramidum",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Giraffa_camelopardalis",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Giraffa_reticulata",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Giraffa_tippelskirchi",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Glauconycteris_beatrix",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Glauconycteris_poensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Globicephala_macrorhynchus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Gorilla_beringei",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Gorilla_gorilla",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Grammomys_dolichurus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Grammomys_dryas",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Grammomys_macmillani",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Grammomys_polionops",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Grammomys_surdaster",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Grampus_griseus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Graphiurus_christyi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Graphiurus_lorraineus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Gulo_gulo",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Heliophobius_argenteocinereus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Heliophobius_kapiti",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Heliosciurus_mutabilis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Heliosciurus_ruwenzorii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Helogale_hirtula",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Helogale_parvula",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Hemiechinus_collaris",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Herpestes_ochraceus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Herpestes_sanguineus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Heterohyrax_brucei",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Hipposideros_beatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Hipposideros_caffer",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Hippotragus_equinus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Hippotragus_niger",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Homo_sapiens",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Hybomys_lunaris",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Hybomys_univittatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Hyemoschus_aquaticus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Hylochoerus_meinertzhageni",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Hylomyscus_aeta",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Hylomyscus_alleni",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Hylomyscus_anselli",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Hylomyscus_denniae",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Hylomyscus_endorobae",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Hylomyscus_parvus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Hylomyscus_vulcanorum",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Hypsugo_macrotis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Hypsugo_savii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Kerivoula_africana",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Kerivoula_argentata",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Kerivoula_cuprosa",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Kerivoula_phalaena",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Kobus_ellipsiprymnus",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Kobus_kob",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Kobus_leche",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Kobus_vardonii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Kogia_breviceps",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Laephotis_angolensis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Laephotis_malagasyensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Laephotis_stanleyi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lemniscomys_barbarus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lemniscomys_griselda",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lemniscomys_rosalia",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Leopardus_pardalis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lepus_europaeus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lepus_fagani",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lepus_habessinicus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lepus_microtis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lepus_saxatilis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Leucocephalophus_adersi",
+      "reasons": "MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Litocranius_walleri",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Lophiomys_imhausii",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lophocebus_albigena",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lophocebus_johnstoni",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lophocebus_ugandae",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lophuromys_aquilus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Lophuromys_dudui",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lophuromys_flavopunctatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lophuromys_laticeps",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Lophuromys_luteogaster",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lophuromys_margarettae",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lophuromys_rita",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lophuromys_sabunii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Lophuromys_sikapusi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lophuromys_stanleyi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Lophuromys_woosnami",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Lophuromys_zena",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Loxodonta_cyclotis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Lupulella_adusta",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lupulella_mesomelas",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lutra_capensis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lutra_congica",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Lycaon_pictus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Lynx_rufus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Macronycteris_commersonii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Macronycteris_vittata",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Macrophyllum_macrophyllum",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Madoqua_cavendishi",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Madoqua_guentheri",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Madoqua_kirkii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Madoqua_piacentinii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Madoqua_saltiana",
+      "reasons": "MDD taxonomic review flag; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Madoqua_thomasi",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Malacomys_longipes",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Mastomys_coucha",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Mastomys_erythroleucus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Mazama_americana",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Megaloglossus_azagnyi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Megaptera_novaeangliae",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mesocricetus_auratus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Mesoplodon_densirostris",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mesoplodon_ginkgodens",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Micaelamys_namaquensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Miniopterus_arenarius",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Miniopterus_fraterculus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Miniopterus_orianae",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Miniopterus_schreibersii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Molossus_rufus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Monodon_monoceros",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Montemys_delectorum",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_aloysiisabaudiae",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_ansorgei",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_bemmeleni",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_bivittatus",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_brachypterus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Mops_chapini",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_demonstrator",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Mops_leucogaster",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_major",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_nigeriae",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_pumilus",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_russatus",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Mops_sarasinorum",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Mops_thersites",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Moschiola_meminna",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Mus_bufo",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Mus_mahomet",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Mus_minutoides",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Mus_musculoides",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Mus_musculus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Mus_setulosus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Mus_sorella",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Musonycteris_harrisoni",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Myocastor_coypus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Myonycteris_leptodon",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Myosorex_blarina",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Myotis_albescens",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Myotis_ruber",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Mystromys_albicaudatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Nandinia_binotata",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Nanger_dama",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Nanger_granti",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Nanger_notatus",
+      "reasons": "MDD taxonomic review flag; No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Nanger_petersii",
+      "reasons": "MDD taxonomic review flag; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Nanger_soemmerringii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Neoromicia_guineensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Neoromicia_zuluensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Nesotragus_batesi",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Nesotragus_moschatus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Nycteris_grandis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Nycteris_intermedia",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Nycteris_nana",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Nycteris_thebaica",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Nycteris_woodi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Nycticebus_coucang",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Nyctinomops_aurispinosus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Nyctinomus_aegyptiacus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Ochromyscus_niveiventris",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Odocoileus_virginianus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Onychomys_leucogaster",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Orcinus_orca",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Oreotragus_oreotragus",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Oryctolagus_cuniculus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Oryx_beisa",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Oryx_gazella",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Otomys_anchietae",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Otomys_angoniensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Otomys_dartmouthi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Otomys_denti",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Otomys_irroratus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Otomys_orestes",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Otomys_sungae",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Otomys_typus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Otospermophilus_beecheyi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Ourebia_ourebi",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Pan_troglodytes",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Panthera_leo",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Panthera_tigris",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Papio_anubis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Papio_cynocephalus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Papio_hamadryas",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Papio_papio",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Papio_ursinus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Paragalago_zanzibaricus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Paraxerus_cepapi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Paraxerus_flavovittis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Paraxerus_lucifer",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Paraxerus_ochraceus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Pedetes_capensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Pelomys_campanae",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Pelomys_minor",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Perameles_nasuta",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Perodicticus_potto",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Petrodromus_tetradactylus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Phacochoerus_aethiopicus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Phataginus_tetradactylus",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Phataginus_tricuspis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Philantomba_maxwellii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Philantomba_monticola",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Piliocolobus_badius",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Piliocolobus_foai",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Piliocolobus_pennantii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Piliocolobus_rufomitratus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Piliocolobus_semlikiensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Pipistrellus_inexspectatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Pipistrellus_kuhlii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Pipistrellus_nanulus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Pipistrellus_pipistrellus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Poemys_melanotis",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Poemys_nyikae",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Potamochoerus_porcus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Potamogale_velox",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Praomys_daltoni",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Praomys_degraaffi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Praomys_hartwigi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Praomys_misonnei",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Praomys_morio",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Praomys_rostratus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Praomys_tullbergi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Proteles_septentrionalis",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Protoxerus_stangeri",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Pteropus_comorensis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Pteropus_seychellensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Rangifer_tarandus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Raphicerus_sharpei",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Rattus_norvegicus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Redunca_arundinum",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Redunca_fulvorufula",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Redunca_redunca",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Rhabdomys_pumilio",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Rhinolophus_acrotis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Rhinolophus_alcyone",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Rhinolophus_capensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Rhinolophus_clivosus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Rhinolophus_darlingi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Rhinolophus_denti",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Rhinolophus_eloquens",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Rhinolophus_hildebrandtii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Rhinolophus_hillorum",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Rhinolophus_landeri",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Rhinolophus_lobatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Rhinolophus_maclaudi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Rhinolophus_namuli",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Rhinolophus_webalai",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Rhinopoma_cystops",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Rhinopoma_hardwickii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Rhynchocyon_cirnei",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Rhynchocyon_stuhlmanni",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Saccostomus_campestris",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Saccostomus_mearnsi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Saccostomus_umbriventer",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Sauromys_petrophilus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Sciurus_granatensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Sciurus_niger",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Scotoecus_albigula",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Scotonycteris_bergmansi",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Scotophilus_altilis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Scotophilus_colias",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Scotophilus_nigritellus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Serengetimys_pernanus",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Smutsia_gigantea",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Smutsia_temminckii",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Sorex_monticolus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Sousa_chinensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Sousa_plumbea",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Stenella_coeruleoalba",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Steno_bredanensis",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Stenonycteris_lanosa",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Stochomys_longicaudatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Suncus_infinitesimus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Suncus_lixa",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Suncus_megalurus",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Suncus_murinus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Sus_scrofa",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Sylvicapra_grimmia",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Sylvisorex_lunaris",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Syncerus_caffer",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Tachyglossus_aculeatus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Tadarida_brasiliensis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Tadarida_teniotis",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Talpa_europaea",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Taterillus_congicus",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Thallomys_paedulcus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Thamnomys_kempi",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Thamnomys_kuru",
+      "reasons": "No exact GBIF backbone name match; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Thamnomys_venustus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Thryonomys_gregorianus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Thylogale_billardierii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Tonkinomys_daovantieni",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Tragelaphus_buxtoni",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Tragelaphus_derbianus",
+      "reasons": "MDD taxonomic review flag; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Tragelaphus_imberbis",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Tragelaphus_oryx",
+      "reasons": "MDD taxonomic review flag; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Tragelaphus_scriptus",
+      "reasons": "MDD taxonomic review flag; GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Tragelaphus_spekii",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Tragelaphus_strepsiceros",
+      "reasons": "MDD taxonomic review flag"
+    },
+    {
+      "scientific_name": "Tragelaphus_sylvaticus",
+      "reasons": "MDD taxonomic review flag; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Triaenops_persicus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Trichosurus_vulpecula",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Tursiops_truncatus",
+      "reasons": "MDD taxonomic review flag; MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    },
+    {
+      "scientific_name": "Vansonia_rueppellii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution"
+    },
+    {
+      "scientific_name": "Vulpes_rueppellii",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Vulpes_vulpes",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Zalophus_californianus",
+      "reasons": "GBIF occurrence country extends beyond MDD countryDistribution; Included only by GBIF recorded presence; MDD countryDistribution lacks target country"
+    },
+    {
+      "scientific_name": "Ziphius_cavirostris",
+      "reasons": "MDD lists East African range but GBIF has no occurrence facet; not evidence of absence"
+    }
+  ],
+  "source_gaps": [],
+  "valid": true,
+  "ingest": {
+    "mdd_rows_read": 6904,
+    "east_africa_taxa_imported": 815,
+    "mdd_country_distribution_taxa": 612,
+    "gbif_backbone_species": 39716,
+    "gbif_species_presence_by_country": {
+      "Kenya": 795,
+      "Tanzania": 619,
+      "Uganda": 528,
+      "Rwanda": 236,
+      "Burundi": 156
+    },
+    "gbif_media_occurrences_scanned_sample": 3828,
+    "manual_review_taxa": 498,
+    "mdd_version": "2.5",
+    "mdd_record": "https://zenodo.org/records/21654811",
+    "mdd_file": "MDD_v2.5_6904species.csv",
+    "mdd_md5_verified": "533e662fd5b8f66a5f56c191e7efac44"
+  },
+  "pipeline_gaps": [
+    "No taxa have three or more sourced ecological facts; taxonomy and occurrence records are not ecological facts.",
+    "498 taxa require manual review; see flags in JSON."
+  ],
+  "generated_at": "2026-12-03T06:52:41.611492+00:00"
+}

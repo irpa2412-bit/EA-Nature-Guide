@@ -1,10 +1,15 @@
 # Data sources
 
-| Source | URL | Use | Terms / safeguards |
+| Source | URL | Use | Licence and safeguards |
 |---|---|---|---|
-| GBIF | https://www.gbif.org/developer/summary | Mammalia backbone, country-filtered occurrence species facets and occurrence media metadata | Follow GBIF API terms and each record's licence; admit only CC0, CC-BY, CC-BY-SA media with creator attribution. Occurrences prove recorded presence, not absence. |
-| Mammal Diversity Database v2.5 | https://zenodo.org/records/21654811 | Version-pinned global mammal taxonomy and countryDistribution; CSV MDD_v2.5_6904species.csv | CC BY 4.0; attribution required. Zenodo-published file MD5: 533e662fd5b8f66a5f56c191e7efac44. Download: https://zenodo.org/records/21654811/files/MDD_v2.5_6904species.csv?download=1. Pipeline verifies this checksum, caches under .cache/mdd/, and does not commit the raw CSV. Citation: Mammal Diversity Database. (2026). Mammal Diversity Database (Version v2.5) [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.21654811 |
-| IUCN Red List API | https://www.iucnredlist.org/resources/api | Preferred conservation source when access is authorised | No token configured; no restricted scraping. |
-| Wikidata | https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service | Not currently used for East African distribution or ecological facts | CC0; any future use must retain item/source URI and retrieval time. |
+| Mammal Diversity Database v2.5 | https://doi.org/10.5281/zenodo.21654811 | Mammal taxonomy and country distribution | CC-BY-4.0; cite Mammal Diversity Database (2026), version 2.5, Zenodo. File MD5 is verified before use. |
+| GBIF occurrence API | https://api.gbif.org/v1/occurrence/search | Country-filtered bird, fauna and flora species presence; mammal presence cross-checks | Only occurrence records explicitly marked CC0 or CC-BY-4.0 enter the three non-mammal category packs. Each species retains individual occurrence URL, licence and publisher attribution. |
+| GBIF ChecklistBank / registry | https://api.gbif.org/v1/dataset/search and https://api.gbif.org/v1/species | Discover and cite checklist datasets | Checklist dataset metadata is included only when it reports CC0 or CC-BY-4.0. Checklist metadata is provenance context; the current species lists for birds, fauna and flora are built from licensed occurrence records, not checklist taxon rows. |
+| IUCN Red List API | https://www.iucnredlist.org/resources/api | Preferred conservation status source | No token configured; no status is inferred. |
+| Wikidata | https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service | Possible future fallback for explicitly sourced facts | Not used to fabricate distribution or ecological facts. |
 
-Unknown/non-commercial media licences and media without creator metadata are excluded. MDD taxonomy is not a source of ecological traits or stories. GBIF country occurrence evidence cannot establish absence.
+## Geographic and licence rules
+
+The target countries are Kenya, Tanzania, Uganda, Rwanda and Burundi. Occurrence records are evidence of recorded presence only; lack of records does not prove absence. Birds, fauna and flora accept only CC0 and CC-BY occurrence records. MDD taxonomy is used under CC-BY-4.0. Photos are shown only when a media record has an accepted licence and creator attribution; the licence and attribution are displayed with the image. No species records are authored by hand.
+
+The current ingestion samples up to 1,500 occurrence rows per country, category and licence for reproducibility and rate-limit safety. It is not a complete checklist or exhaustive national inventory. Checklist dataset discovery is limited to the first 100 matching checklist metadata records per country.
