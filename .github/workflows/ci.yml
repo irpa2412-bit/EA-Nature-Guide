@@ -66,7 +66,7 @@ jobs:
           [ "$NAMES_OUTCOME" = "failure" ] && failures+=("Common-name provenance and coverage")
           [ "$MEDIA_OUTCOME" = "failure" ] && failures+=("Media attribution and licence integrity")
           if [ "${#failures[@]}" -gt 0 ]; then
-            printf 'Validation failures: %s\\n' "${failures[@]}"
+            printf 'Validation failures: %s\n' "${failures[@]}"
             exit 1
           fi
           echo "Both common-name and media integrity validations passed."
