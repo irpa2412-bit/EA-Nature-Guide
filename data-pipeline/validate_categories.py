@@ -34,6 +34,7 @@ def main():
     if not photo.get("url") or not photo.get("creator") or not photo.get("attribution") or photo.get("licence") not in ALLOWED:errors.append(label+": photo has unclear licence or missing creator")
   if obj.get("record_count")!=len(records):errors.append(cat+": record_count does not match records length")
   if not records:errors.append(cat+": category pack is empty; refuse to publish an unpopulated category")
+  if not records:errors.append(cat+": category pack is empty; refuse to publish an unpopulated category")
   public=Path("app/public/data/categories")/(cat+".json")
   if not public.is_file():errors.append(cat+": missing offline public pack")
   else:
