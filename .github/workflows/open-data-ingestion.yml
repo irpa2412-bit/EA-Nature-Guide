@@ -6,7 +6,7 @@ on:
     paths:
       - 'data-pipeline/mammals.py'
       - 'data-pipeline/build_categories.py'
-      - 'data-pipeline/enrich_media.py'
+      - 'data-pipeline/enrich_media.py'\n      - 'data-pipeline/enrich_names.py'
       - 'data-pipeline/requirements.txt'
       - 'data-pipeline/schema.sql'
       - '.github/workflows/open-data-ingestion.yml'
@@ -112,7 +112,7 @@ jobs:
             sleep "$((attempt * 30))"
             attempt=$((attempt + 1))
           done
-      - name: Enrich photos and bird/mammal sounds with open licences
+      - name: Enrich species with sourced, openly licensed common names\n        run: python data-pipeline/enrich_names.py\n      - name: Enrich photos and bird/mammal sounds with open licences
         env:
           XENO_CANTO_API_KEY: \${{ secrets.XENO_CANTO_API_KEY }}
         run: |
@@ -130,7 +130,7 @@ jobs:
           path: |
             data/categories/*.json
             app/public/data/categories/*.json
-            data/quality-reports/*.json
+            data/quality-reports/*.json\n            docs/COMMON_NAME_COVERAGE.md
             docs/FOUR_CATEGORY_DATA_QUALITY.md
           if-no-files-found: warn
           retention-days: 90
@@ -149,7 +149,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f data/nature.sqlite
-          git add data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md
+          git add data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md docs/COMMON_NAME_COVERAGE.md
           if git diff --cached --quiet; then
             echo "No dataset changes."
             exit 0
