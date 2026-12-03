@@ -31,3 +31,15 @@
 .viewer-next{right:1rem;top:50%}
 .photo-placeholder{min-height:220px;display:flex;align-items:center;justify-content:center}
 @media(max-width:700px){.species-photo-frame{height:210px}.detail-photo{flex-basis:88%;height:260px}.species-detail{padding:1rem}.photo-viewer{padding-left:.4rem;padding-right:.4rem}}
+
+/* Compact lazy thumbnails in the catalogue; species detail is a true responsive sheet. */
+.species-row{flex-direction:row;align-items:center;justify-content:flex-start;gap:.8rem;min-height:88px;padding:.75rem}
+.species-photo-frame{width:68px;height:68px;min-height:68px;flex:0 0 68px;border-radius:.55rem}
+.species-photo-frame img{width:100%;height:100%;object-fit:contain}
+.species-photo-frame small{display:none}
+.species-photo-frame.species-thumb.placeholder{width:68px;height:68px;min-height:68px;flex:0 0 68px;font-size:.65rem;text-align:center}
+.species-copy{width:auto;flex:1;min-width:0}
+.species-detail{position:fixed;z-index:51;left:auto;right:0;top:0;bottom:0;width:min(650px,100%);height:100dvh;max-height:100dvh;overflow:auto;box-shadow:0 0 3rem #0003;border:0;border-radius:1.1rem 0 0 1.1rem;margin:0;padding:1.3rem 1.5rem 2rem;background:#fff}
+.species-detail .sheet-head{position:sticky;top:-1.3rem;background:#fff;padding:.4rem 0;z-index:2}
+.species-detail .sheet-head button{border:0;border-radius:2rem;background:#eef2eb;padding:.6rem .9rem;width:auto;height:auto;font-size:.85rem}
+@media(max-width:700px){.species-detail{left:0;right:0;top:auto;bottom:0;width:100%;height:min(90dvh,900px);max-height:90dvh;border-radius:1.2rem 1.2rem 0 0;padding:1rem 1rem calc(1.5rem + env(safe-area-inset-bottom))}.species-detail .sheet-head{top:-1rem}.species-photo-frame{height:68px}}
