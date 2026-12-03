@@ -4,6 +4,9 @@ import {matchesSearch} from '../src/search';
 const source=()=>readFileSync(new URL('../src/main.ts',import.meta.url),'utf8');
 const styles=()=>readFileSync(new URL('../src/style.css',import.meta.url),'utf8');
 const searchSource=()=>readFileSync(new URL('../src/search.ts',import.meta.url),'utf8');
+const sightingsSource=()=>readFileSync(new URL('../src/sightings.ts',import.meta.url),'utf8');
+const identifySource=()=>readFileSync(new URL('../src/identification.ts',import.meta.url),'utf8');
+const workerSource=()=>readFileSync(new URL('../src/identification-worker.ts',import.meta.url),'utf8');
 describe('East Africa field guide',()=>{
  it('provides four catalogue categories and accessible search',()=>{
   const s=source();expect(s).toContain('FIELD GUIDE');
