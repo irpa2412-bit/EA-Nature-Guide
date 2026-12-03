@@ -1,5 +1,5 @@
 export type Match={score:number;category:string;species_index:number;scientific_name:string};
-const CACHE='ea-nature-identification-v1',ROOT=new URL('https://github.com/irpa2412-bit/EA-Nature-Guide/releases/download/identification-pack-latest/');
+const CACHE='ea-nature-identification-v1',ROOT=new URL('identification-pack/',document.baseURI);
 let worker:Worker|undefined,next=1;
 const url=(name:string)=>new URL(name,ROOT).toString();
 export async function identificationManifest(){const r=await fetch(url('manifest.json'));if(!r.ok)throw new Error('Identification pack manifest is not published yet');return r.json() as Promise<{model_bytes:number;embedding_bytes?:number;pack_bytes?:number;encoder:string;files:Record<string,{index:string;vectors:string}>}>;}
