@@ -1,0 +1,90 @@
+name: MDD v2.5 + GBIF ingestion
+on:
+  workflow_dispatch:
+    inputs:
+      max_species:
+        description: MDD species limit (0 = all)
+        required: true
+        default: '6904'
+  push:
+    branches: ['feat/four-category-catalogue-workflows']
+    paths:
+      - '.github/workflows/mdd-gbif-ingestion.yml'
+      - 'data-pipeline/**'
+permissions:
+  contents: write
+concurrency:
+  group: mdd-gbif-ingestion-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore verified MDD download cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/mdd
+          key: mdd-v2.5-533e662fd5b8f66a5f56c191e7efac44
+      - name: Install pipeline dependencies
+        run: pip install -r data-pipeline/requirements.txt
+      - name: Resume MDD download and verify checksum
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          mkdir -p .cache/mdd
+          url="https://zenodo.org/records/21654811/files/MDD_v2.5_6904species.csv?download=1"
+          part=".cache/mdd/MDD_v2.5_6904species.csv.part"
+          final=".cache/mdd/MDD_v2.5_6904species.csv"
+          if [ ! -f "$final" ] || ! echo "533e662fd5b8f66a5f56c191e7efac44  $final" | md5sum -c --status; then
+            curl --fail --location --retry 5 --retry-all-errors --retry-delay 10 --continue-at - "$url" --output "$part"
+            echo "533e662fd5b8f66a5f56c191e7efac44  $part" | md5sum --check
+            mv "$part" "$final"
+          fi
+      - name: Retry ingestion using checksum-verified cached MDD
+        env:
+          MAX_SPECIES: ${{ inputs.max_species || '6904' }}
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          attempt=1
+          until python data-pipeline/mammals.py --out data/nature.sqlite --max-species "$MAX_SPECIES" --mdd-cache .cache/mdd; do
+            if [ "$attempt" -ge 4 ]; then
+              echo "::error::MDD/GBIF ingestion failed after 4 attempts; cache and SQLite working state are retained for a resumed rerun."
+              exit 1
+            fi
+            delay=$((attempt * 30))
+            echo "Attempt $attempt failed; retrying in $delay seconds."
+            sleep "$delay"
+            attempt=$((attempt + 1))
+          done
+      - name: Upload database and quality report
+        uses: actions/upload-artifact@v4
+        with:
+          name: mdd-v2.5-gbif-mammal-results
+          path: |
+            data/nature.sqlite
+            data/nature.sqlite.quality.json
+            docs/MAMMAL_DATA_QUALITY.md
+          if-no-files-found: error
+          retention-days: 90
+      - name: Commit results to the triggering branch
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/nature.sqlite docs/MAMMAL_DATA_QUALITY.md
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh checksum-verified East African mammal dataset"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          else
+            echo "No database or quality-summary changes to commit."
+          fi
