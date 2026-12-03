@@ -63,8 +63,8 @@ jobs:
           MEDIA_OUTCOME: ${{ steps.media.outcome }}
         run: |
           failures=()
-          [ "$NAMES_OUTCOME" = "failure" ] && failures+=("Common-name provenance and coverage")
-          [ "$MEDIA_OUTCOME" = "failure" ] && failures+=("Media attribution and licence integrity")
+          if [ "$NAMES_OUTCOME" = "failure" ]; then failures+=("Common-name provenance and coverage"); fi
+          if [ "$MEDIA_OUTCOME" = "failure" ]; then failures+=("Media attribution and licence integrity"); fi
           if [ "${#failures[@]}" -gt 0 ]; then
             printf 'Validation failures: %s\n' "${failures[@]}"
             exit 1
