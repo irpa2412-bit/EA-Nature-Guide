@@ -1,43 +1,43 @@
 import {describe,expect,it} from 'vitest';
 import {readFileSync} from 'node:fs';
+const source=()=>readFileSync(new URL('../src/main.ts',import.meta.url),'utf8');
+const styles=()=>readFileSync(new URL('../src/style.css',import.meta.url),'utf8');
 describe('East Africa field guide',()=>{
  it('provides four catalogue categories and accessible search',()=>{
-  const s=readFileSync(new URL('../src/main.ts',import.meta.url),'utf8');
-  expect(s).toContain('FIELD GUIDE');
-  for(const id of ['mammals','birds','fauna','flora']) expect(s).toContain("id:'"+id+"'");
+  const s=source();expect(s).toContain('FIELD GUIDE');
+  for(const id of ['mammals','birds','fauna','flora'])expect(s).toContain("id:'"+id+"'");
   expect(s).toContain('aria-label="Species search"');
  });
- it('renders sourced species media with complete attribution and a no-photo placeholder',()=>{
-  const s=readFileSync(new URL('../src/main.ts',import.meta.url),'utf8');
-  expect(s).toContain('Media licences and sources');
-  expect(s).toContain('source-list');
-  expect(s).toContain('p.attribution');
-  expect(s).toContain('p.source_url');
-  expect(s).toContain('No open-licensed photograph is currently available');
-  expect(s).toContain('data-sound');
+ it('renders English and Kiswahili primary names and indexes all names',()=>{
+  const s=source();expect(s).toContain('primary_english_name');expect(s).toContain('primary_swahili_name');
+  expect(s).toContain("language==='sw'");expect(s).toContain("language==='en'");
+  expect(s).toContain('x.names||[]');expect(s).toContain("normalize('NFD')");
+  expect(s).toContain("replace(/[\\u0300-\\u036f]/g,'')");
  });
- it('supports a mobile sheet, swipe gallery and browser back navigation',()=>{
-  const s=readFileSync(new URL('../src/main.ts',import.meta.url),'utf8');
-  expect(s).toContain('role="dialog"');
-  expect(s).toContain("addEventListener('touchstart'");
-  expect(s).toContain("addEventListener('popstate'");
-  expect(s).toContain('species-prev');
-  expect(s).toContain('sheet-close');
+ it('shows uncropped lead photos on cards with attribution and aligned missing-photo frames',()=>{
+  const s=source(),c=styles();expect(s).toContain('species-photo-frame');expect(s).toContain('p.attribution');
+  expect(s).toContain('p.source_url');expect(s).toContain('No open photo yet');
+  expect(c).toContain('object-fit:contain');expect(c).not.toMatch(/species-thumb[^}]*object-fit:\s*cover/);
+  expect(s).toContain('loading="lazy"');
  });
- it('provides per-category offline packs and caches the four catalogue files',()=>{
-  const s=readFileSync(new URL('../src/main.ts',import.meta.url),'utf8');
-  expect(s).toContain('ea-nature-offline-packs-v1');
-  expect(s).toContain('warmOfflinePacks');
-  expect(s).toContain('progress-');
-  expect(s).toContain('deletePack');
+ it('opens species detail in-page; names are not modal triggers; photo viewer is separate',()=>{
+  const s=source(),c=styles();expect(s).toContain('species-detail');expect(s).toContain('data-view-photo');
+  expect(s).toContain('function openPhotoViewer');expect(s).toContain('photo-viewer');
+  expect(s).not.toContain('role="dialog" aria-modal="true" aria-label="Species details"');
+  expect(c).toContain('position:fixed');expect(c).toContain('pinch-zoom');
  });
- it('configures the install manifest, icons and media runtime cache',()=>{
+ it('supports up to five swipeable detail photos and Android/browser back dismissal',()=>{
+  const s=source();expect(s).toContain('photos.slice(0,5)');expect(s).toContain("addEventListener('touchstart'");
+  expect(s).toContain("addEventListener('popstate'");expect(s).toContain('viewer-close');
+ });
+ it('preserves offline packs, sound playback, and install prompts',()=>{
+  const s=source();expect(s).toContain('ea-nature-offline-packs-v1');expect(s).toContain('warmOfflinePacks');
+  expect(s).toContain('data-sound');expect(s).toContain('beforeinstallprompt');expect(s).toContain('showOffline');
+ });
+ it('configures PWA manifest, icons and on-demand media caching',()=>{
   const s=readFileSync(new URL('../vite.config.ts',import.meta.url),'utf8');
-  expect(s).toContain('manifest:');
-  expect(s).toContain('icon-192.png');
-  expect(s).toContain('icon-512.png');
-  expect(s).toContain('maskable-512.png');
-  expect(s).toContain("navigateFallback:'index.html'");
+  expect(s).toContain('manifest:');expect(s).toContain('icon-192.png');expect(s).toContain('icon-512.png');
+  expect(s).toContain('maskable-512.png');expect(s).toContain("navigateFallback:'index.html'");
   expect(s).toContain('nature-media-on-demand');
  });
 });
