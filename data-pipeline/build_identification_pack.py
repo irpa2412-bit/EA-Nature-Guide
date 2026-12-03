@@ -25,7 +25,7 @@ def photo_tensor(url):
 manifest={'model':'BioCLIP ViT-B/16','model_license':'MIT','model_source':'https://huggingface.co/imageomics/bioclip','encoder':'bioclip-vision-int8.onnx','embedding_dimension':512,'quantisation':'ONNX dynamic INT8 weights','created_at':datetime.now(timezone.utc).isoformat(),'files':{}}
 evaluation={}
 for category in ('mammals','birds','fauna','flora'):
- pack=json.loads((ROOT/'app/public/data/categories'/f'{category}.json').read_text()); records=pack.get('records',[]); vectors=[]; index=[]; heldout=[]
+ pack=json.loads((ROOT/'app/public/data/categories'/f'{category}.json').read_text()); records=pack.get('records',[]); vectors=[]; index=[]; heldout=[]; sample_query=None
  for i,s in enumerate(records):
   sci=s.get('scientific_name') or s.get('scientificName')
   if not sci: continue
@@ -38,6 +38,7 @@ for category in ('mammals','birds','fauna','flora'):
    try:
     with torch.no_grad(): image_emb=torch.nn.functional.normalize(model.encode_image(photo_tensor(photos[0]['url']).unsqueeze(0)),dim=-1)[0].cpu().numpy().astype('<f4')
     vectors.append(image_emb); index.append({'species_index':i,'kind':'catalogue_photo','scientific_name':sci})
+    if sample_query is None: sample_query=image_emb
    except Exception as exc: print(f'lead photo embedding skipped {category}/{i}: {exc}')
   if len(photos)>1:
    try:
@@ -52,7 +53,12 @@ for category in ('mammals','birds','fauna','flora'):
   for row,entry in enumerate(index): per_species[entry['species_index']]=max(per_species.get(entry['species_index'],-2),float(scores[row]))
   ranking=[key for key,_ in sorted(per_species.items(),key=lambda item:item[1],reverse=True)]
   top1+=bool(ranking and ranking[0]==target); top5+=target in ranking[:5]
- evaluation[category]={'held_out_photo_count':len(heldout),'top1_accuracy':round(top1/len(heldout),4) if heldout else None,'top5_accuracy':round(top5/len(heldout),4) if heldout else None,'accuracy_note':'Held-out second catalogue photo per species; null means no eligible two-photo species.'}
+ sample_top5=0
+ if sample_query is not None:
+  sample_scores=matrix@sample_query; sample_rank={}
+  for row,entry in enumerate(index): sample_rank[entry['species_index']]=max(sample_rank.get(entry['species_index'],-2),float(sample_scores[row]))
+  sample_top5=min(5,len(sample_rank))
+ evaluation[category]={'sample_photo_top5_count':sample_top5,'held_out_photo_count':len(heldout),'top1_accuracy':round(top1/len(heldout),4) if heldout else None,'top5_accuracy':round(top5/len(heldout),4) if heldout else None,'accuracy_note':'Held-out second catalogue photo per species; null means no eligible two-photo species.'}
  manifest['files'][category]={'index':f'{category}.index.json','vectors':f'{category}.vectors.bin','species':len(records),'embedding_rows':len(index)}
 manifest['model_bytes']=quant.stat().st_size
 manifest['embedding_bytes']=sum((OUT/f).stat().st_size for c in manifest['files'].values() for f in (c['index'],c['vectors']))
