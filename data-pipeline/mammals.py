@@ -1,3 +1,4 @@
+# Priority-1 common-name refresh trigger: ensure the default-branch ingestion workflow runs on this feature branch.
 #!/usr/bin/env python3
 """MDD v2.5 taxonomy plus East African GBIF occurrence and licensed media evidence."""
 import argparse,csv,hashlib,json,re,sqlite3,time
