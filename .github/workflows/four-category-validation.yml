@@ -37,6 +37,7 @@ jobs:
           }
           cd app
           npm install --package-lock-only
+          npm ci
           run_check "TypeScript lint" npm run lint
           run_check "App unit tests" npm test
           run_check "App production build" npm run build
