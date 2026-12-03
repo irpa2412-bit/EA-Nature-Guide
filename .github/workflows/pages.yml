@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
   workflow_run:
-    workflows: ["Build offline BioCLIP identification pack"]
+    workflows: ["Build offline BioCLIP identification pack", "Android APK release"]
     types: [completed]
     branches: [main]
 
@@ -26,26 +26,24 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Fetch optional BioCLIP release assets for same-origin static hosting
-        if: github.event_name != 'workflow_run'
+      - name: Fetch latest validated model and APK artifacts from main
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          mkdir -p app/public/identification-pack
-          if gh release download identification-pack-latest --repo irpa2412-bit/EA-Nature-Guide --dir app/public/identification-pack --clobber; then
-            echo "Downloaded the latest versioned identification pack."
+          set -Eeuo pipefail
+          mkdir -p app/public/identification-pack app/public/downloads
+          model_run=$(gh run list --workflow "Build offline BioCLIP identification pack" --branch main --status completed --json databaseId,conclusion --jq '[.[] | select(.conclusion == "success")][0].databaseId // empty')
+          if [ -n "$model_run" ]; then
+            gh run download "$model_run" --name ea-nature-guide-identification-pack --dir app/public/identification-pack || echo "No completed model artifact is available yet."
           else
-            echo "Identification release assets are not available; the app will deploy without the optional offline model pack."
+            echo "No validated main-branch identification pack is available yet."
           fi
-      - name: Fetch validated identification pack artifact from the completed main-branch model build
-        if: github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success'
-        uses: actions/download-artifact@v4
-        with:
-          name: ea-nature-guide-identification-pack
-          path: app/public/identification-pack
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          repository: ${{ github.repository }}
-          run-id: ${{ github.event.workflow_run.id }}
+          apk_run=$(gh run list --workflow "Android APK release" --branch main --status completed --json databaseId,conclusion --jq '[.[] | select(.conclusion == "success")][0].databaseId // empty')
+          if [ -n "$apk_run" ]; then
+            gh run download "$apk_run" --name ea-nature-guide-android-debug-apk --dir app/public/downloads || echo "No completed APK artifact is available yet."
+          else
+            echo "No main-branch APK artifact is available yet."
+          fi
       - name: Generate lockfile for clean install
         run: npm install --package-lock-only
         working-directory: app
