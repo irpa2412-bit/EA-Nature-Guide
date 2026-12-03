@@ -14,7 +14,19 @@ LICENCES={"http://creativecommons.org/publicdomain/zero/1.0/":"CC0","https://cre
 HEAD={"User-Agent":"EA-Nature-Guide/0.2"}
 def now(): return datetime.now(timezone.utc).isoformat()
 def get(url,params=None):
- r=requests.get(url,params=params,timeout=90,headers=HEAD);r.raise_for_status();return r.json()
+ last=None
+ for attempt in range(5):
+  try:
+   r=requests.get(url,params=params,timeout=(20,120),headers=HEAD)
+   if r.status_code in (429,500,502,503,504):
+    r.raise_for_status()
+   r.raise_for_status()
+   return r.json()
+  except requests.RequestException as exc:
+   last=exc
+   if attempt==4:break
+   time.sleep(min(60,5*(2**attempt)))
+ raise last
 def source(db,title,url,licence):
  db.execute("INSERT OR IGNORE INTO sources(title,url,licence,retrieved_at) VALUES(?,?,?,?)",(title,url,licence,now()))
  return db.execute("SELECT id FROM sources WHERE url=?",(url,)).fetchone()[0]
