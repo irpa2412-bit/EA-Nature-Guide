@@ -42,6 +42,12 @@ if dist.exists():
     if not sw.exists(): errors.append("generated service worker sw.js missing")
     for p in ("icon-192.png","icon-512.png","maskable-512.png","apple-touch-icon.png","download.html"):
         if not (dist/p).exists(): errors.append(f"built public asset missing: {p}")
+main_ts=(ROOT/"app/src/main.ts").read_text(encoding="utf-8")
+style=(ROOT/"app/src/style.css").read_text(encoding="utf-8")
+if "matchesSearch(query,[x.scientific_name" not in main_ts: errors.append("catalogue search does not index scientific and common names")
+if "showSpecies(row)" not in main_ts: errors.append("species name tap does not navigate to species details")
+if "object-fit:contain" not in style: errors.append("species media must use uncropped contain rendering")
+if ".species-detail{position:static" not in style: errors.append("species detail page is still styled as a popup overlay")
 if errors:
     print("\n".join("ERROR: "+e for e in errors)); raise SystemExit(1)
 print("Data/media and available PWA build integrity checks passed.")
