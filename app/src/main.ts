@@ -10,7 +10,6 @@ const categories=[{id:'mammals',label:'Mammals',sub:'MDD v2.5 taxonomy'},{id:'bi
 const root=document.querySelector<HTMLDivElement>('#app');if(!root)throw new Error('Application root #app is missing');
 let active='mammals',pack:Pack|null=null,query='',selected:Species|null=null,visibleLimit=120,language:'en'|'sw'='en';
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]||c));
-const norm=(v:string)=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase();
 const hasCommonName=(x:Species)=>Boolean(x.primary_english_name||x.primary_swahili_name||x.names?.length);
 const primary=(x:Species)=>language==='sw'?x.primary_swahili_name||x.primary_english_name||x.names?.[0]?.name||x.scientific_name:x.primary_english_name||x.primary_swahili_name||x.names?.[0]?.name||x.scientific_name;
 const scientificSub=(x:Species)=>hasCommonName(x)?'<em>'+esc(x.scientific_name)+'</em>':'';
