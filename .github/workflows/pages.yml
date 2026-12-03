@@ -32,13 +32,13 @@ jobs:
         run: |
           set -Eeuo pipefail
           mkdir -p app/public/identification-pack app/public/downloads
-          model_run=$(gh run list --workflow "Build offline BioCLIP identification pack" --branch main --status completed --json databaseId,conclusion --jq '[.[] | select(.conclusion == "success")][0].databaseId // empty')
+          model_run=$(gh run list --workflow "439385426" --branch main --status completed --json databaseId,conclusion --jq '[.[] | select(.conclusion == "success")][0].databaseId // empty')
           if [ -n "$model_run" ]; then
             gh run download "$model_run" --name ea-nature-guide-identification-pack --dir app/public/identification-pack || echo "No completed model artifact is available yet."
           else
             echo "No validated main-branch identification pack is available yet."
           fi
-          apk_run=$(gh run list --workflow "Android APK release" --branch main --status completed --json databaseId,conclusion --jq '[.[] | select(.conclusion == "success")][0].databaseId // empty')
+          apk_run=$(gh run list --workflow "439351744" --branch main --status completed --json databaseId,conclusion --jq '[.[] | select(.conclusion == "success")][0].databaseId // empty')
           if [ -n "$apk_run" ]; then
             gh run download "$apk_run" --name ea-nature-guide-android-debug-apk --dir app/public/downloads || echo "No completed APK artifact is available yet."
           else
