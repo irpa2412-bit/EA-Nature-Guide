@@ -9,8 +9,8 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: east-africa-open-data-ingestion
-  cancel-in-progress: false
+  group: ingestion-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   build-data:
     runs-on: ubuntu-latest
@@ -73,6 +73,7 @@ jobs:
           path: |
             data/nature.sqlite
             data/categories/*.json
+            app/public/data/categories/*.json
             data/quality-reports/*.json
             docs/MAMMAL_DATA_QUALITY.md
             docs/FOUR_CATEGORY_DATA_QUALITY.md
@@ -84,24 +85,56 @@ jobs:
           set -Eeuo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data/nature.sqlite && git add data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md
-          if ! git diff --cached --quiet; then
-            git commit -m "data: refresh open-licensed East African nature catalogues"
-            # Another workflow may have published a report while this build ran.
-            # Rebase the generated data commit onto the current remote tip before pushing.
-            for attempt in 1 2 3; do
-              git fetch origin "${GITHUB_REF_NAME}"
-              git rebase -X theirs "origin/${GITHUB_REF_NAME}"
-              if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
-              if [ "$attempt" -eq 3 ]; then
-                echo "::error::Dataset push failed after three fetch/rebase attempts"
-                exit 1
-              fi
-              sleep "$((attempt * 5))"
-            done
-          else
+          git add -f data/nature.sqlite
+          git add data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md
+          if git diff --cached --quiet; then
             echo "No dataset changes."
+            exit 0
           fi
+          git commit -m "data: refresh open-licensed East African nature catalogues"
+          branch="${GITHUB_REF_NAME}"
+          for attempt in 1 2 3 4 5; do
+            echo "Synchronizing generated data (attempt $attempt/5)"
+            if git pull --rebase --autostash origin "$branch"; then
+              if git push origin "HEAD:$branch"; then
+                echo "Generated data committed and pushed."
+                exit 0
+              fi
+            else
+              echo "Pull/rebase failed; checking for generated-file conflicts."
+              if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
+                resolved=0
+                while IFS= read -r path; do
+                  case "$path" in
+                    data/*|app/public/data/*|docs/FOUR_CATEGORY_DATA_QUALITY.md)
+                      echo "Keeping freshly generated version of $path"
+                      git checkout --theirs -- "$path"
+                      git add -- "$path"
+                      resolved=1
+                      ;;
+                    *)
+                      echo "::error::Unexpected rebase conflict outside generated data: $path"
+                      git rebase --abort || true
+                      exit 1
+                      ;;
+                  esac
+                done < <(git diff --name-only --diff-filter=U)
+                if [ "$resolved" -eq 1 ]; then
+                  GIT_EDITOR=true git rebase --continue
+                  if git push origin "HEAD:$branch"; then
+                    echo "Generated data committed and pushed after conflict resolution."
+                    exit 0
+                  fi
+                fi
+              else
+                git rebase --abort || true
+              fi
+            fi
+            if [ "$attempt" -lt 5 ]; then sleep "$((attempt * 5))"; fi
+          done
+          echo "::error::Unable to push generated data after five synchronization attempts"
+          exit 1
+
   validate:
     needs: build-data
     uses: ./.github/workflows/four-category-validation.yml
