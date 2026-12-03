@@ -2,6 +2,8 @@
 import * as ort from 'onnxruntime-web';
 type Request={id:number;photo:Blob;category:string;modelUrl:string;packUrl:string};
 const ctx=self as DedicatedWorkerGlobalScope;
+ort.env.wasm.numThreads=1;
+ort.env.wasm.proxy=false;
 let session:ort.InferenceSession|undefined;
 const categories=['birds','mammals','fauna','flora'];
 async function cached(url:string){const cache=await caches.open('ea-nature-identification-v1');let r=await cache.match(url);if(!r){r=await fetch(url);if(!r.ok)throw new Error('Identification pack file unavailable');await cache.put(url,r.clone());}return r;}
