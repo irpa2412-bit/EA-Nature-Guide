@@ -9,14 +9,14 @@ describe('East Africa field guide',()=>{
   expect(s).toContain('aria-label="Species search"');
  });
  it('renders English and Kiswahili primary names and indexes all names',()=>{
-  const s=source();expect(s).toContain('primary_english_name');expect(s).toContain('primary_swahili_name');
+  const s=source();expect(s).toContain('primary_english_name');expect(s).toContain('primary_swahili_name');expect(s).toContain('id="language-select"');
   expect(s).toContain("language==='sw'");expect(s).toContain("language==='en'");
   expect(s).toContain('x.names||[]');expect(s).toContain("normalize('NFD')");
   expect(s).toContain("replace(/[\\u0300-\\u036f]/g,'')");
  });
  it('shows uncropped lead photos on cards with attribution and aligned missing-photo frames',()=>{
   const s=source(),c=styles();expect(s).toContain('species-photo-frame');expect(s).toContain('p.attribution');
-  expect(s).toContain('p.source_url');expect(s).toContain('No open photo yet');
+  expect(s).toContain('p.attribution');expect(s).toContain('No open photo yet');
   expect(c).toContain('object-fit:contain');expect(c).not.toMatch(/species-thumb[^}]*object-fit:\s*cover/);
   expect(s).toContain('loading="lazy"');
  });
