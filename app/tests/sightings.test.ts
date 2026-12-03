@@ -17,7 +17,7 @@ describe('Private sighting capture and identification',()=>{
   const s=read('../src/sightings.ts');
   expect(s).toContain('function hasCommonName');expect(s).toContain('function namePair');
   expect(s).toContain('My Safari List');expect(s).toContain("totals[c]+' seen</span>'");
-  expect(s).toContain('filter(x=>x.species&&hasCommonName(x.species))');expect(s).toContain('sort((a,b)=>b.score-a.score).slice(0,5)');
+  expect(s).toContain('filter(x=>x.species&&hasCommonName(x.species))');expect(s).toContain('sort((a,b)=>b.score-a.score)');expect(s).toContain('filter(x=>x.species&&hasCommonName(x.species)).slice(0,5)');
   expect(s).not.toContain("+'</em><small>'+esc(match.category)");
   expect(s).not.toContain("<em>'+esc(x.species.scientific_name)");
  });
