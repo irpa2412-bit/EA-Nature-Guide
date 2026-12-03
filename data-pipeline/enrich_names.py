@@ -52,7 +52,7 @@ def add(out,name,lang,source,licence):
 def wikidata_names(scientific):
     d=get("https://www.wikidata.org/w/api.php",{"action":"wbsearchentities","search":scientific,"language":"en","format":"json","limit":5})
     for hit in d.get("search",[]):
-        if clean(hit.get("label")).casefold()!=scientific.casefold():continue
+        if clean(hit.get("label")).casefold()!=query_name.casefold():continue
         entity=get("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":hit["id"],"props":"labels|aliases","languages":"en|sw","format":"json"}).get("entities",{}).get(hit["id"],{})
         names=[]
         for lang in ("en","sw"):
@@ -64,11 +64,11 @@ def wikidata_names(scientific):
     return [],None
 
 def wikipedia_title(scientific,lang):
-    d=get("https://"+lang+".wikipedia.org/w/api.php",{"action":"query","format":"json","list":"search","srsearch":'"'+scientific+'"',"srlimit":5})
+    d=get("https://"+lang+".wikipedia.org/w/api.php",{"action":"query","format":"json","list":"search","srsearch":'"'+scientific.replace("_"," ")+'"',"srlimit":5})
     for row in d.get("query",{}).get("search",[]):
         title=clean(row.get("title"))
         if title.casefold()==scientific.casefold():continue
-        if scientific.casefold().replace("_"," ") in clean(row.get("snippet","")).casefold():
+        if scientific.replace("_"," ").casefold() in clean(row.get("snippet","")).casefold():
             return title
     return None
 
