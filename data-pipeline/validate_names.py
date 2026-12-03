@@ -29,6 +29,8 @@ def main():
     if expected and expected!=selected[0].get("name"):errors.append(f"{cat}[{i}]: {field} value mismatch")
    if r.get("primary_english_name"):en+=1
    if r.get("primary_swahili_name"):sw+=1
+   if not names and r.get("name_status")!="no common name found":errors.append(f"{cat}[{i}]: missing-name status is not explicit")
+   if names and r.get("name_status")!="found":errors.append(f"{cat}[{i}]: named species status is not found")
    if not names:missing.append({"scientific_name":r.get("scientific_name"),"gbif_key":r.get("gbif_key"),"category":cat,"status":"no common name found"})
    # Query normalization smoke checks cover every available language and the scientific name.
    indexed=norm(" ".join([r.get("scientific_name","")]+[n.get("name","") for n in names]))
