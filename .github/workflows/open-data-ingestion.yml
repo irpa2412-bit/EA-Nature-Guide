@@ -1,0 +1,78 @@
+name: Open biodiversity data ingestion
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data-pipeline/**'
+      - '.github/workflows/open-data-ingestion.yml'
+permissions:
+  contents: write
+concurrency:
+  group: east-africa-open-data-ingestion
+  cancel-in-progress: false
+jobs:
+  build-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cache MDD source file
+        uses: actions/cache@v4
+        with:
+          path: .cache/mdd
+          key: mdd-v2.5-533e662fd5b8f66a5f56c191e7efac44
+      - name: Install Python dependencies
+        run: pip install -r data-pipeline/requirements.txt
+      - name: Retry and resume mammal ingestion
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          attempt=1
+          until python data-pipeline/mammals.py --out data/nature.sqlite --max-species 0 --mdd-cache .cache/mdd; do
+            if [ "$attempt" -ge 4 ]; then echo "::error::Mammal ingestion failed after four attempts"; exit 1; fi
+            sleep "$((attempt * 30))"
+            attempt=$((attempt + 1))
+          done
+      - name: Build birds, fauna, flora and export all category packs
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          attempt=1
+          until python data-pipeline/build_categories.py; do
+            if [ "$attempt" -ge 4 ]; then echo "::error::Category ingestion failed after four attempts"; exit 1; fi
+            sleep "$((attempt * 30))"
+            attempt=$((attempt + 1))
+          done
+      - name: Validate all generated category packs
+        run: python data-pipeline/validate_categories.py
+      - name: Upload generated databases and quality reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: east-africa-four-category-data
+          path: |
+            data/nature.sqlite
+            data/categories/*.json
+            data/quality-reports/*.json
+            docs/MAMMAL_DATA_QUALITY.md
+            docs/FOUR_CATEGORY_DATA_QUALITY.md
+          if-no-files-found: error
+          retention-days: 90
+      - name: Commit datasets and reports
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/nature.sqlite data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md
+          if ! git diff --cached --quiet; then
+            git commit -m "data: refresh open-licensed East African nature catalogues"
+            git push origin main
+          else
+            echo "No dataset changes."
+          fi
