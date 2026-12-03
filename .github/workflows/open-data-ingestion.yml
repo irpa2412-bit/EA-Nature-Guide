@@ -2,7 +2,7 @@ name: Open biodiversity data ingestion
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, 'feat/east-africa-four-category-guide']
     paths:
       - 'data-pipeline/**'
       - '.github/workflows/open-data-ingestion.yml'
@@ -72,7 +72,7 @@ jobs:
           git add data/nature.sqlite data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md
           if ! git diff --cached --quiet; then
             git commit -m "data: refresh open-licensed East African nature catalogues"
-            git push origin main
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           else
             echo "No dataset changes."
           fi
