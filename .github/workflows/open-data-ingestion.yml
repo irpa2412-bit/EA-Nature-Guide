@@ -115,7 +115,7 @@ jobs:
             sleep "$((attempt * 30))"
             attempt=$((attempt + 1))
           done
-      - name: Enrich species with sourced, openly licensed common names
+      - name: PRIORITY 1 — Enrich species with sourced, openly licensed common names
         run: python data-pipeline/enrich_names.py
       - name: Enrich photos and bird/mammal sounds with open licences
         env:
