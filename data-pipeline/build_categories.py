@@ -81,8 +81,9 @@ def occurrence_records(config):
       counts["rejected_attribution"]+=1;continue
      if not occ_key:continue
      source={"title":"GBIF occurrence "+str(occ_key),"url":"https://www.gbif.org/occurrence/"+str(occ_key),"licence":lic,"attribution":holder,"dataset_key":o.get("datasetKey"),"country":country}
-     item=by_key.setdefault(str(key),{"gbif_key":int(key),"scientific_name":name,"common_names":[],"kingdom":o.get("kingdom"),"phylum":o.get("phylum"),"class":cls,"order":o.get("order"),"family":o.get("family"),"genus":o.get("genus"),"countries":set(),"sources":{},"photos":{}})
+     item=by_key.setdefault(str(key),{"gbif_key":int(key),"scientific_name":name,"occurrence_count":0,"common_names":[],"kingdom":o.get("kingdom"),"phylum":o.get("phylum"),"class":cls,"order":o.get("order"),"family":o.get("family"),"genus":o.get("genus"),"countries":set(),"sources":{},"photos":{}})
      item["countries"].add(country)
+     item["occurrence_count"]+=1
      item["sources"].setdefault(country,source)
      for v in (o.get("vernacularName",[]) if isinstance(o.get("vernacularName"),list) else []):
       if v and v not in item["common_names"]:item["common_names"].append(v)
