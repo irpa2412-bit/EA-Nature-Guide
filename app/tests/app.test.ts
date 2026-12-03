@@ -51,7 +51,7 @@ describe('East Africa field guide',()=>{
  it('configures PWA manifest, icons and on-demand media caching',()=>{
   const s=readFileSync(new URL('../vite.config.ts',import.meta.url),'utf8');
   expect(s).toContain('manifest:');expect(s).toContain('icon-192.png');expect(s).toContain('icon-512.png');
-  expect(s).toContain('maskable-512.png');expect(s).toContain("navigateFallback:'index.html'");
+  expect(s).toContain('maskable-512.png');expect(s).toContain("navigateFallback:'index.html'");expect(s).toContain('EA-Nature-Guide\\/');
   expect(s).toContain('nature-media-on-demand');
  });
 });
