@@ -113,9 +113,11 @@ jobs:
             sleep "$((attempt * 30))"
             attempt=$((attempt + 1))
           done
-      - name: Enrich species with sourced, openly licensed common names\n        run: python data-pipeline/enrich_names.py\n      - name: Enrich photos and bird/mammal sounds with open licences
+      - name: Enrich species with sourced, openly licensed common names
+        run: python data-pipeline/enrich_names.py
+      - name: Enrich photos and bird/mammal sounds with open licences
         env:
-          XENO_CANTO_API_KEY: \${{ secrets.XENO_CANTO_API_KEY }}
+          XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
         run: |
           set -Eeuo pipefail
           for attempt in 1 2 3 4 5; do
@@ -131,7 +133,8 @@ jobs:
           path: |
             data/categories/*.json
             app/public/data/categories/*.json
-            data/quality-reports/*.json\n            docs/COMMON_NAME_COVERAGE.md
+            data/quality-reports/*.json
+            docs/COMMON_NAME_COVERAGE.md
             docs/FOUR_CATEGORY_DATA_QUALITY.md
           if-no-files-found: warn
           retention-days: 90
