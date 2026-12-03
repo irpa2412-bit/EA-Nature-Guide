@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Enrich species with sourced, openly licensed common names and publish coverage gaps."""
 from __future__ import annotations
-import concurrent.futures, json, re, time, unicodedata
+import concurrent.futures, csv, json, re, time, unicodedata
 from pathlib import Path
 import requests
 
@@ -63,9 +63,26 @@ def wikipedia_title(scientific,lang):
         if scientific.casefold().replace("_"," ") in clean(row.get("snippet","")).casefold():
             return title
     return None
+def mdd_common_name(scientific):
+    path=Path(".cache/mdd/MDD_v2.5_6904species.csv")
+    if not path.is_file():return None
+    try:
+        with path.open(encoding="utf-8-sig",newline="") as handle:
+            reader=csv.DictReader(handle);fields=reader.fieldnames or []
+            sci=next((x for x in ("binomial","sciName","scientificName","scientific_name") if x in fields),None)
+            common=next((x for x in ("MDD_commonName","commonName","common_name","EnglishName","english_name","common_name_english") if x in fields),None)
+            if not sci or not common:return None
+            for row in reader:
+                if clean(row.get(sci)).replace("_"," ").casefold()==scientific.replace("_"," ").casefold():
+                    return clean(row.get(common))
+    except Exception:return None
+    return None
 def enrich_record(record,category,dataset_licences):
     names=[]
     scientific=clean(record.get("scientific_name",""))
+    if category=="mammals":
+        mdd=mdd_common_name(scientific)
+        if mdd:add(names,mdd,"en","Mammal Diversity Database v2.5 (CC-BY-4.0)","CC-BY-4.0")
     # MDD is the authoritative mammal taxonomy source. It does not provide a
     # common-name field in the currently ingested v2.5 table, so no name is inferred.
     key=record.get("gbif_key")
