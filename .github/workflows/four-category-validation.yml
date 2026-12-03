@@ -46,13 +46,13 @@ jobs:
           cd ..
           run_check "Python dependency installation" pip install -r data-pipeline/requirements.txt
           run_check "Python unit tests" python -m unittest discover -s data-pipeline/tests -v
-          run_check "Python syntax" python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/build_categories.py data-pipeline/validate_categories.py
+          run_check "Python syntax" python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/build_categories.py data-pipeline/validate_categories.py data-pipeline/enrich_names.py data-pipeline/validate_names.py
           if [ -f data/nature.sqlite ]; then
             run_check "Mammal database integrity" python data-pipeline/validate.py data/nature.sqlite
           else
             failures+=("Mammal database integrity (data/nature.sqlite missing)")
           fi
-          run_check "Four category provenance and integrity" python data-pipeline/validate_categories.py
+          run_check "Four category provenance and integrity" python data-pipeline/validate_categories.py\n          run_check "Common-name provenance, coverage, missing ledgers and search integrity" python data-pipeline/validate_names.py
           if [ "${#failures[@]}" -gt 0 ]; then
             {
               echo "## Consolidated validation failures"
