@@ -7,7 +7,7 @@ import requests, requests_cache
 
 BASE="https://api.gbif.org/v1"
 COUNTRIES={"KE":"Kenya","TZ":"Tanzania","UG":"Uganda","RW":"Rwanda","BI":"Burundi"}
-OPEN={"CC0_1_0":"CC0","CC_BY_4_0":"CC-BY-4.0","http://creativecommons.org/publicdomain/zero/1.0/":"CC0","https://creativecommons.org/publicdomain/zero/1.0/":"CC0","http://creativecommons.org/licenses/by/4.0/":"CC-BY-4.0","https://creativecommons.org/licenses/by/4.0/":"CC-BY-4.0"}
+OPEN={"CC0_1_0":"CC0","CC_BY_4_0":"CC-BY-4.0","http://creativecommons.org/publicdomain/zero/1.0/":"CC0","https://creativecommons.org/publicdomain/zero/1.0/":"CC0","http://creativecommons.org/licenses/by/4.0/":"CC-BY-4.0","https://creativecommons.org/licenses/by/4.0/":"CC-BY-4.0","http://creativecommons.org/licenses/by/4.0/legalcode":"CC-BY-4.0","https://creativecommons.org/licenses/by/4.0/legalcode":"CC-BY-4.0","http://creativecommons.org/publicdomain/zero/1.0/legalcode":"CC0","https://creativecommons.org/publicdomain/zero/1.0/legalcode":"CC0"}
 CONFIG={
  "birds":{"taxon_key":212,"label":"Birds","exclude_classes":set()},
  "fauna":{"taxon_key":1,"label":"Fauna (non-bird, non-mammal animals)","exclude_classes":{"Mammalia","Aves"},"exclude_class_keys":{359,212}},
