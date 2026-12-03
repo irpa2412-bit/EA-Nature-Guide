@@ -1,10 +1,11 @@
 # Known gaps
 
-- No IUCN API token: IUCN status is not inferred from taxonomy or occurrence data.
-- MDD v2.5 (2026-07-28; Zenodo DOI 10.5281/zenodo.21654811) is downloaded from its pinned record file. The workflow verifies the Zenodo-published MD5 before parsing and caches the CSV outside the repository; the raw CSV is never committed. Licence: CC BY 4.0; attribution required.
-- East African inclusion uses MDD v2.5 countryDistribution and GBIF Mammalia country speciesKey facets for Kenya, Tanzania, Uganda, Rwanda and Burundi. MDD/GBIF disagreements, missing exact GBIF backbone matches and MDD review flags are recorded in manual_review.
-- GBIF occurrences demonstrate recorded presence only. Missing occurrence records do not prove absence. Country-level GBIF data are incomplete and sampling-biased.
-- GBIF image coverage is based on up to 900 image-bearing occurrence records per country. It is not an exhaustive photo census. Only media with creator metadata and CC0, CC-BY or CC-BY-SA licences are admitted.
-- The current pipeline does not ingest independently sourced ecological facts. The 3+ sourced-facts metric remains zero until at least three fact rows with source provenance exist for a taxon.
-- The East African catalogue is the subset supported by MDD country distribution or GBIF recorded presence in the five target countries, not a complete authoritative national checklist.
-- Birds, flora and invertebrates remain out of scope until the mammal report is reviewed and approved.
+- The four catalogue categories are populated only from source-derived records; zero results remain zero and are not replaced with invented taxa.
+- GBIF ChecklistBank metadata is discovered and cited where an open licence is reported, but birds, fauna and flora species rows currently derive from open-licensed occurrence records rather than complete checklist taxon exports.
+- Occurrence queries are capped at 1,500 rows per country, category and licence; results are a reproducible sample, not an exhaustive national inventory.
+- GBIF occurrence presence is not proof of absence. Distribution is sampling-biased and requires expert review.
+- MDD v2.5 provides mammal taxonomy and country distribution, not ecological traits or stories. Mammal country inclusion is based on MDD distribution and GBIF recorded presence.
+- No IUCN API token is configured; conservation status is not inferred.
+- Photos are included only when GBIF occurrence media includes an accepted CC0/CC-BY licence, creator and identifier. Unlicensed or unattributed photos are excluded.
+- Fauna is currently defined as Animalia occurrences excluding Aves and Mammalia; this includes invertebrates, reptiles, amphibians and other animal groups when represented in the GBIF results.
+- Camera identification is intentionally deferred.
