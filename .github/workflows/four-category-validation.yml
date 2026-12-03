@@ -11,6 +11,13 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
+      - name: Refresh checkout to latest generated branch data
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          git fetch origin "$GITHUB_REF_NAME"
+          git checkout --detach "origin/$GITHUB_REF_NAME"
+          echo "Validating branch tip $(git rev-parse HEAD)"
       - uses: actions/setup-node@v4
         with:
           node-version: 22
