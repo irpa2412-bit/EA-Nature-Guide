@@ -54,7 +54,7 @@ def wikidata_commons(name):
     if not hits:return []
     ent=get_json("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":hits[0]["id"],"props":"claims|labels","languages":"en","format":"json"}).get("entities",{}).get(hits[0]["id"],{})
     claims=ent.get("claims",{})
-    for prop in ("P18","P51"):
+    for prop in ("P18",):
         vals=claims.get(prop,[])
         for v in vals[:5]:
             filename=v.get("mainsnak",{}).get("datavalue",{}).get("value")
@@ -80,7 +80,7 @@ def inat_media(name):
     return []
 def gbif_media(key, kind):
     if not key:return []
-    data=get_json("https://api.gbif.org/v1/occurrence/search",{"taxon_key":key,"media_type":"StillImage" if kind=="photo" else "Sound","limit":100,"has_coordinate":"false"})
+    data=get_json("https://api.gbif.org/v1/occurrence/search",{"taxonKey":key,"mediaType":"StillImage" if kind=="photo" else "Sound","limit":100,"hasCoordinate":"false"})
     out=[]
     for row in data.get("results",[]):
         for m in row.get("media",[]):
