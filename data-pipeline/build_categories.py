@@ -10,7 +10,7 @@ COUNTRIES={"KE":"Kenya","TZ":"Tanzania","UG":"Uganda","RW":"Rwanda","BI":"Burund
 OPEN={"CC0_1_0":"CC0","CC_BY_4_0":"CC-BY-4.0","http://creativecommons.org/publicdomain/zero/1.0/":"CC0","https://creativecommons.org/publicdomain/zero/1.0/":"CC0","http://creativecommons.org/licenses/by/4.0/":"CC-BY-4.0","https://creativecommons.org/licenses/by/4.0/":"CC-BY-4.0"}
 CONFIG={
  "birds":{"taxon_key":212,"label":"Birds","exclude_classes":set()},
- "fauna":{"taxon_key":1,"label":"Fauna (non-bird, non-mammal animals)","exclude_classes":{"Mammalia","Aves"}},
+ "fauna":{"taxon_key":1,"label":"Fauna (non-bird, non-mammal animals)","exclude_classes":{"Mammalia","Aves"},"exclude_class_keys":{359,212}},
  "flora":{"taxon_key":6,"label":"Flora","exclude_classes":set()},
 }
 S=requests.Session()
@@ -53,7 +53,7 @@ def occurrence_records(config):
      cls=o.get("class") or ""
      if not name or not key:
       counts["rejected_taxon"]+=1;continue
-     if cls in config["exclude_classes"]:
+     if cls in config["exclude_classes"] or o.get("classKey") in config.get("exclude_class_keys",set()):
       counts["rejected_taxon"]+=1;continue
      if not lic:
       counts["rejected_licence"]+=1;continue
