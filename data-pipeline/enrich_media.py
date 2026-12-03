@@ -51,8 +51,9 @@ def commons_media(name, limit=5, audio=False):
 def wikidata_commons(name):
     data=get_json("https://www.wikidata.org/w/api.php",{"action":"wbsearchentities","search":name,"language":"en","format":"json","limit":1})
     hits=data.get("search",[])
-    if not hits:return []
-    ent=get_json("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":hits[0]["id"],"props":"claims|labels","languages":"en","format":"json"}).get("entities",{}).get(hits[0]["id"],{})
+    hit=next((h for h in hits if h.get("label","").casefold()==name.casefold()),None)
+    if not hit:return []
+    ent=get_json("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":hit["id"],"props":"claims|labels","languages":"en","format":"json"}).get("entities",{}).get(hit["id"],{})
     claims=ent.get("claims",{})
     for prop in ("P18",):
         vals=claims.get(prop,[])
