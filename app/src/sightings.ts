@@ -116,12 +116,12 @@ async function renderSightings(host:HTMLElement){
 }
 async function renderTally(target?:HTMLElement){
  const el=target||document.querySelector<HTMLElement>('#live-tally');if(!el)return;
- const rows=await all<Sighting>(STORE),species=new Map<string,Set<string>>(),photosCount=rows.reduce((n,x)=>n+x.photos.length,0);
+ const rows=await all<Sighting>(STORE),species=new Map<string,Set<string>>(),photosCount=rows.reduce((n,x)=>n+x.photos.length,0),namesList=[...new Map(rows.filter(x=>hasCommonName(x.species)).map(x=>[x.category+':'+x.species.scientific_name.toLocaleLowerCase(),namePair(x.species)||primary(x.species)])).values()].sort((a,b)=>a.localeCompare(b));
  for(const c of categories)species.set(c,new Set());
  for(const row of rows.filter(x=>hasCommonName(x.species)))species.get(row.category)?.add(row.species.scientific_name.toLocaleLowerCase());
  const totals:Record<string,number>={};await Promise.all(categories.map(async c=>{try{const response=await fetch(new URL('data/categories/'+c+'.json',document.baseURI));if(!response.ok)throw new Error('catalogue unavailable');const data=await response.json();totals[c]=Array.isArray(data.records)?data.records.filter(hasCommonName).length:0;}catch{totals[c]=0;}}));
  let newSession:string[]=[];try{newSession=JSON.parse(sessionStorage.getItem('ea-new-species-session-v1')||'[]');}catch{}
  const total=[...species.values()].reduce((n,set)=>n+set.size,0),labels:Record<string,string>={birds:'Birds',mammals:'Mammals',fauna:'Insects and other animals',flora:'Plants'},per=categories.map(c=>labels[c]+': '+(species.get(c)?.size||0)+' species');
- el.innerHTML='<strong>My Safari List</strong><span><b>'+total+'</b> named species confirmed<br>'+per.join(' · ')+'</span><span><b>'+photosCount+'</b> photos across '+rows.length+' sightings<br><b>'+newSession.length+'</b> new species this session</span>'+categories.map(c=>'<span class="tally-progress">'+labels[c]+': '+(species.get(c)?.size||0)+' of '+(totals[c]||'—')+' seen</span>').join('');
+ el.innerHTML='<strong>My Safari List</strong><span><b>'+total+'</b> named species confirmed<br>'+per.join(' · ')+'</span><span class="tally-species-names"><b>Species:</b> '+(namesList.length?namesList.map(esc).join(' · '):'No confirmed common names yet')+'</span><span><b>'+photosCount+'</b> photos across '+rows.length+' sightings<br><b>'+newSession.length+'</b> new species this session</span>'+categories.map(c=>'<span class="tally-progress">'+labels[c]+': '+(species.get(c)?.size||0)+' of '+(totals[c]||'—')+' seen</span>').join('');
  for(const c of categories){const tab=document.querySelector<HTMLElement>('[data-category="'+c+'"] strong');if(tab){let badge=tab.querySelector<HTMLElement>('.category-count-badge');if(!badge){badge=document.createElement('span');badge.className='category-count-badge';tab.append(badge);}badge.textContent=String(species.get(c)?.size||0);}}
 }
