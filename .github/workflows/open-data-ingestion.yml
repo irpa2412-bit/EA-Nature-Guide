@@ -9,6 +9,7 @@ on:
       - 'data-pipeline/requirements.txt'
       - 'data-pipeline/schema.sql'
       - '.github/workflows/open-data-ingestion.yml'
+      - '.github/workflows/four-category-validation.yml'
 permissions:
   contents: write
 concurrency:
