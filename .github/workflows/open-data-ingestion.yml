@@ -6,6 +6,7 @@ on:
     paths:
       - 'data-pipeline/mammals.py'
       - 'data-pipeline/build_categories.py'
+      - 'data-pipeline/enrich_media.py'
       - 'data-pipeline/requirements.txt'
       - 'data-pipeline/schema.sql'
       - '.github/workflows/open-data-ingestion.yml'
@@ -110,6 +111,16 @@ jobs:
             if [ "$attempt" -ge 4 ]; then echo "::error::Category ingestion failed after four attempts"; exit 1; fi
             sleep "$((attempt * 30))"
             attempt=$((attempt + 1))
+          done
+      - name: Enrich photos and bird/mammal sounds with open licences
+        env:
+          XENO_CANTO_API_KEY: \${{ secrets.XENO_CANTO_API_KEY }}
+        run: |
+          set -Eeuo pipefail
+          for attempt in 1 2 3 4 5; do
+            if python data-pipeline/enrich_media.py; then break; fi
+            if [ "$attempt" -eq 5 ]; then exit 1; fi
+            sleep "$((attempt * 10))"
           done
       - name: Upload generated category packs and quality reports
         if: always()
