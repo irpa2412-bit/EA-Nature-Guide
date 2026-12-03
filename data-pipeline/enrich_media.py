@@ -34,7 +34,7 @@ def norm_license(value):
     s = str(value or "").lower().replace("_", "-")
     if "publicdomain/zero" in s or s in ("cc0", "cc-zero", "public domain"): return "CC0"
     if "by-sa" in s: return "CC-BY-SA"
-    if re.search(r"creativecommons\.org/licenses/by(?:/|$)", s) or s in ("cc-by", "cc by"): return "CC-BY"
+    if re.search(r"creativecommons\.org/licenses/by(?:/|$)", s) or re.fullmatch(r"cc[- ]by(?:[- ]?[0-9.]+)?", s) or s in ("cc-by", "cc by"): return "CC-BY"
     return ""
 def commons_media(name, limit=5, audio=False):
     data = get_json("https://commons.wikimedia.org/w/api.php", {"action":"query","format":"json","generator":"search","gsrsearch":('filetype:audio "' if audio else 'filetype:bitmap "')+name+'"',"gsrnamespace":6,"gsrlimit":12,"prop":"imageinfo","iiprop":"url|extmetadata","iiurlwidth":1000})
