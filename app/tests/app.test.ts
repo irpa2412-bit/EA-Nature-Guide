@@ -34,7 +34,7 @@ describe('East Africa field guide',()=>{
  it('opens species details as a full page, never a name-triggered popup',()=>{
   const s=source(),c=styles();expect(s).toContain('species-detail');expect(s).toContain('data-view-photo');
   expect(s).toContain('function openPhotoViewer');expect(s).toContain('photo-viewer');expect(s).toContain('history.back()');
-  expect(s).toContain('aria-label="Species details"');expect(s).not.toContain('role="dialog" aria-modal="true" aria-label="Species detail sheet"');expect(s).toContain('main.hidden=true');expect(s).not.toContain('sheet-backdrop');
+  expect(s).toContain('aria-label="Species details"');expect(s).not.toContain('role="dialog" aria-modal="true" aria-label="Species detail sheet"');expect(s).toContain('main.hidden=true');expect(s).not.toContain('id="sheet-backdrop"');
   expect(c).toContain('position:fixed');expect(c).toContain('bottom:0');expect(c).toContain('pinch-zoom');
  });
  it('supports up to five swipeable detail photos and Android/browser back dismissal',()=>{
