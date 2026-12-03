@@ -21,6 +21,20 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+      - name: Lighthouse PWA audit against the built /EA-Nature-Guide/ app
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          npm run preview -- --host 127.0.0.1 > /tmp/ea-nature-preview.log 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          ready=0
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/EA-Nature-Guide/ >/dev/null; then ready=1; break; fi
+            sleep 1
+          done
+          if [ "$ready" -ne 1 ]; then cat /tmp/ea-nature-preview.log; exit 1; fi
+          npx --yes lighthouse@11.7.1 http://127.0.0.1:4173/EA-Nature-Guide/ --only-categories=pwa --chrome-flags="--headless --no-sandbox" --output=json --output-path=/tmp/ea-nature-lighthouse-pwa.json
       - name: Validate built PWA, service worker and public installation assets
         run: python ../data-pipeline/validate_media_pwa.py data-pipeline/build_identification_pack.py data-pipeline/validate_identification_pack.py
         working-directory: app
