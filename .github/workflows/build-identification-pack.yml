@@ -7,6 +7,7 @@ on:
       - 'app/public/data/categories/**'
       - 'data-pipeline/build_identification_pack.py'
       - 'data-pipeline/requirements-identification.txt'
+      - 'data-pipeline/validate_identification_pack.py'
       - '.github/workflows/build-identification-pack.yml'
   workflow_dispatch:
 permissions:
