@@ -12,7 +12,6 @@ const categories=[{id:'mammals',label:'Mammals',sub:'MDD v2.5 taxonomy'},{id:'bi
 const root=document.querySelector<HTMLDivElement>('#app');if(!root)throw new Error('Application root #app is missing');
 let active='mammals',pack:Pack|null=null,query='',selected:Species|null=null,visibleLimit=120,language:'en'|'sw'='en';
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]||c));
-const hasCommonName=(x:Species)=>Boolean(x.primary_english_name||x.primary_swahili_name||x.names?.length);
 const primary=(x:Species)=>language==='sw'?(x.primary_swahili_name||'Jina la kawaida halijarekodiwa'):(x.primary_english_name||'Common name not recorded');
 const scientificSub=(x:Species)=>'<em>'+esc(x.scientific_name)+'</em>';
 const nameLine=(x:Species)=>{const en=x.primary_english_name,sw=x.primary_swahili_name;return (x.my_sighting?'<small class="my-badge">My sighting</small>':'')+(en&&sw&&en!==sw?'<small class="name-pair">English: '+esc(en)+' · Kiswahili: '+esc(sw)+'</small>':'');};
