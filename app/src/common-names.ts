@@ -38,7 +38,7 @@ export function verifiedCommonNames(species: CommonNameSpecies): { en: string; s
       ALLOWED_NAME_LICENCES.has(String(entry.licence ?? '').trim()),
     ),
   );
-  const choose = (language: 'en' | 'sw', legacy: string | null | undefined) => {
+  const choose = (language: 'en' | 'sw') => {
     const rows = verified.filter(entry => normalizedLanguage(entry.language) === language);
     const primary = rows.find(entry => entry.primary === true);
     const selected = primary ?? rows[0];
@@ -46,8 +46,8 @@ export function verifiedCommonNames(species: CommonNameSpecies): { en: string; s
     return selected?.name?.trim() ?? '';
   };
   return {
-    en: choose('en', species.primary_english_name),
-    sw: choose('sw', species.primary_swahili_name),
+    en: choose('en'),
+    sw: choose('sw'),
   };
 }
 
