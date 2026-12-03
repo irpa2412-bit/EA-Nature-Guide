@@ -31,17 +31,19 @@ def get_json(url, params=None):
             time.sleep(2 ** attempt)
     return {}
 def norm_license(value):
-    s = str(value or "").lower().replace("_", "-")
-    if "publicdomain/zero" in s or s in ("cc0", "cc-zero", "public domain"): return "CC0"
-    if "by-sa" in s: return "CC-BY-SA"
-    if re.search(r"creativecommons\.org/licenses/by(?:/|$)", s) or re.fullmatch(r"cc[- ]by(?:[- ]?[0-9.]+)?", s) or s in ("cc-by", "cc by", "by"): return "CC-BY"
+    # GBIF and Commons expose both short labels and canonical deed/legalcode URLs.
+    s = re.sub(r"/+", "/", str(value or "").strip().lower().replace("_", "-"))
+    s = s.split("?", 1)[0].split("#", 1)[0].rstrip("/")
+    if "creativecommons.org/publicdomain/zero" in s or s in ("cc0", "cc-zero", "public domain", "cc0-1.0"): return "CC0"
+    if "creativecommons.org/licenses/by-sa/" in s or re.fullmatch(r"cc[- ]by[- ]sa(?:[- ]?[0-9.]+)?", s) or s.startswith("cc by-sa"): return "CC-BY-SA"
+    if "creativecommons.org/licenses/by/" in s or re.fullmatch(r"cc[- ]by(?:[- ]?[0-9.]+)?", s) or s in ("cc-by", "cc by", "by"): return "CC-BY"
     return ""
 def commons_media(name, limit=5, audio=False):
     data = get_json("https://commons.wikimedia.org/w/api.php", {"action":"query","format":"json","generator":"search","gsrsearch":('filetype:audio "' if audio else 'filetype:bitmap "')+name+'"',"gsrnamespace":6,"gsrlimit":12,"prop":"imageinfo","iiprop":"url|extmetadata","iiurlwidth":1000})
     out=[]
     for page in (data.get("query",{}).get("pages",{}) or {}).values():
         info=(page.get("imageinfo") or [{}])[0]; meta=info.get("extmetadata",{})
-        lic=norm_license((meta.get("LicenseShortName") or {}).get("value"))
+        lic=norm_license((meta.get("LicenseShortName") or {}).get("value")) or norm_license((meta.get("LicenseUrl") or {}).get("value"))
         author=re.sub("<[^>]+>","", (meta.get("Artist") or {}).get("value","")).strip()
         url=info.get("thumburl") or info.get("url"); source=info.get("descriptionurl") or info.get("url")
         if lic and author and url and source:
@@ -63,7 +65,7 @@ def wikidata_commons(name):
             title="File:"+filename
             meta=get_json("https://commons.wikimedia.org/w/api.php",{"action":"query","format":"json","titles":title,"prop":"imageinfo","iiprop":"url|extmetadata","iiurlwidth":1000})
             for p in (meta.get("query",{}).get("pages",{}) or {}).values():
-                ii=(p.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata",{}); lic=norm_license((m.get("LicenseShortName") or {}).get("value")); author=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()
+                ii=(p.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata",{}); lic=norm_license((m.get("LicenseShortName") or {}).get("value")) or norm_license((m.get("LicenseUrl") or {}).get("value")); author=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()
                 if lic and author and ii.get("url"):
                     return [{"url":ii["url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":ii.get("descriptionurl",ii["url"])}]
     return []
@@ -81,7 +83,7 @@ def inat_media(name):
     return []
 def gbif_media(key, kind):
     if not key:return []
-    data=get_json("https://api.gbif.org/v1/occurrence/search",{"taxonKey":key,"mediaType":"StillImage" if kind=="photo" else "Sound","limit":100})
+    data=get_json("https://api.gbif.org/v1/occurrence/search",{"taxonKey":key,"mediaType":"StillImage" if kind=="photo" else "Sound","limit":300})
     out=[]
     for row in data.get("results",[]):
         for m in row.get("media",[]):
