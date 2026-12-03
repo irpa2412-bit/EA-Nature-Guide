@@ -17,6 +17,9 @@ class CommonNameTests(unittest.TestCase):
   module.add(names,"Lion","en","Wikidata","CC0-1.0")
   module.add(names,"lion","en","Wikipedia","CC-BY-SA-4.0")
   self.assertEqual(len(names),1)
+ def test_gbif_language_codes_are_normalized(self):
+  self.assertEqual(module.language_code("eng"),"en")
+  self.assertEqual(module.language_code("swa"),"sw")
  def test_non_language_names_are_not_admitted(self):
   names=[]
   module.add(names,"unknown","und","GBIF","CC0-1.0")
