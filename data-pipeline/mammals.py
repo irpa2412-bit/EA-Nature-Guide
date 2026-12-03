@@ -3,7 +3,7 @@
 import argparse,csv,hashlib,json,re,sqlite3,time
 from datetime import datetime,timezone
 from pathlib import Path
-import requests
+import requests, requests_cache
 COUNTRIES={"KE":"Kenya","TZ":"Tanzania","UG":"Uganda","RW":"Rwanda","BI":"Burundi"}
 GBIF="https://api.gbif.org/v1"
 ZENODO="https://zenodo.org/records/21654811"
@@ -12,20 +12,29 @@ MDD_FILE="MDD_v2.5_6904species.csv"
 MDD_MD5="533e662fd5b8f66a5f56c191e7efac44"
 LICENCES={"http://creativecommons.org/publicdomain/zero/1.0/":"CC0","https://creativecommons.org/publicdomain/zero/1.0/":"CC0","http://creativecommons.org/licenses/by/4.0/":"CC-BY","https://creativecommons.org/licenses/by/4.0/":"CC-BY","http://creativecommons.org/licenses/by-sa/4.0/":"CC-BY-SA","https://creativecommons.org/licenses/by-sa/4.0/":"CC-BY-SA"}
 HEAD={"User-Agent":"EA-Nature-Guide/0.2"}
+GBIF_SESSION=requests_cache.CachedSession(".cache/gbif/mammals",backend="sqlite",expire_after=None,allowable_methods=("GET",))
+_LAST_GBIF_REQUEST=0.0
 def now(): return datetime.now(timezone.utc).isoformat()
 def get(url,params=None):
+ global _LAST_GBIF_REQUEST
  last=None
- for attempt in range(5):
+ for attempt in range(6):
+  wait=0.3-(time.monotonic()-_LAST_GBIF_REQUEST)
+  if wait>0:time.sleep(wait)
   try:
-   r=requests.get(url,params=params,timeout=(20,120),headers=HEAD)
-   if r.status_code in (429,500,502,503,504):
-    r.raise_for_status()
+   r=GBIF_SESSION.get(url,params=params,timeout=(20,120),headers=HEAD)
+   _LAST_GBIF_REQUEST=time.monotonic()
+   if r.status_code==429 or 500<=r.status_code<=599:
+    retry=r.headers.get("Retry-After")
+    delay=min(90,float(retry)) if retry and retry.isdigit() else min(60,3*(2**attempt))
+    if attempt==5:r.raise_for_status()
+    time.sleep(delay);continue
    r.raise_for_status()
    return r.json()
   except requests.RequestException as exc:
    last=exc
-   if attempt==4:break
-   time.sleep(min(60,5*(2**attempt)))
+   if attempt==5:break
+   time.sleep(min(60,3*(2**attempt)))
  raise last
 def source(db,title,url,licence):
  db.execute("INSERT OR IGNORE INTO sources(title,url,licence,retrieved_at) VALUES(?,?,?,?)",(title,url,licence,now()))
