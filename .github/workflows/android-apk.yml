@@ -10,7 +10,7 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: android-apk-\${{ github.ref }}
+  group: android-apk-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   apk:
@@ -41,7 +41,7 @@ jobs:
         run: |
           mkdir -p release
           cp android/app/build/outputs/apk/debug/app-debug.apk release/ea-nature-guide-android-debug.apk
-          echo "version=0.1.0-build.\${GITHUB_RUN_NUMBER}" >> "$GITHUB_OUTPUT"
+          echo "version=0.1.0-build.${GITHUB_RUN_NUMBER}" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
           name: ea-nature-guide-android-debug-apk
@@ -51,9 +51,9 @@ jobs:
       - name: Publish APK GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v0.1.0-build.\${{ github.run_number }}
-          name: EA Nature Guide Android v0.1.0-build.\${{ github.run_number }}
+          tag_name: v0.1.0-build.${{ github.run_number }}
+          name: EA Nature Guide Android v0.1.0-build.${{ github.run_number }}
           generate_release_notes: true
           files: app/release/ea-nature-guide-android-debug.apk
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
