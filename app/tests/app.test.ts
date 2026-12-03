@@ -1,5 +1,6 @@
 import {describe,expect,it} from 'vitest';
 import {readFileSync} from 'node:fs';
+import {matchesSearch} from '../src/search';
 const source=()=>readFileSync(new URL('../src/main.ts',import.meta.url),'utf8');
 const styles=()=>readFileSync(new URL('../src/style.css',import.meta.url),'utf8');
 describe('East Africa field guide',()=>{
@@ -13,6 +14,15 @@ describe('East Africa field guide',()=>{
   expect(s).toContain("language==='sw'");expect(s).toContain("language==='en'");
   expect(s).toContain('x.names||[]');expect(s).toContain("normalize('NFD')");
   expect(s).toContain("replace(/[\\u0300-\\u036f]/g,'')");
+ });
+ it('matches English, Kiswahili, scientific and partial names case- and accent-insensitively',()=>{
+  const fields=['Lion','Simba','Panthera leo','Éléphant'];
+  expect(matchesSearch('lion',fields)).toBe(true);
+  expect(matchesSearch('SIMBA',fields)).toBe(true);
+  expect(matchesSearch('panthera leo',fields)).toBe(true);
+  expect(matchesSearch('panth',fields)).toBe(true);
+  expect(matchesSearch('elephant',fields)).toBe(true);
+  expect(matchesSearch('unknown species',fields)).toBe(false);
  });
  it('shows uncropped lead photos on cards with attribution and aligned missing-photo frames',()=>{
   const s=source(),c=styles();expect(s).toContain('species-photo-frame');expect(s).toContain('p.attribution');
