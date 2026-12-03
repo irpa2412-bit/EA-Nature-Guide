@@ -55,4 +55,18 @@ describe('East Africa field guide',()=>{
   expect(s).toContain('maskable-512.png');expect(s).toContain("navigateFallback:'index.html'");expect(s).toContain('EA-Nature-Guide\\/');
   expect(s).toContain('nature-media-on-demand');
  });
+ it('uses visitor category names and hides scientific names from all catalogue cards',()=>{
+  const s=source();expect(s).toContain("label:'Insects and other animals'");expect(s).toContain("label:'Plants'");
+  expect(s).toContain('function hasCommonName');expect(s).toContain('More species (no common name yet)');
+  expect(s).toContain('<details class="unnamed-species"');expect(s).toContain('function unnamedRecords');
+  expect(s).toContain('nameLine(x)');expect(s).not.toContain('scientificSub(x)');
+  expect(s).toContain('Scientific name</span>');expect(s).toContain('x.scientific_name');
+  expect(s).not.toContain('Classification</dt>');expect(s).not.toContain('family||x.class||x.kingdom');
+ });
+ it('keeps scientific names searchable but never displays them in suggestions or list cards',()=>{
+  const s=source();expect(s).toContain('[x.scientific_name,...(x.names||[]).map(n=>n.name),...x.common_names]');
+  expect(s).toContain('hasCommonName(x)&&searchMatches(x)');
+  expect(s).toContain('More species (no common name yet)');
+ });
+
 });
