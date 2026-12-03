@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Enrich species with sourced, openly licensed common names and publish coverage gaps."""
+"""Enrich visitor catalogues with licensed English, Kiswahili and regional names; retain explicit no-name ledgers."""
 from __future__ import annotations
 import concurrent.futures, csv, json, re, threading, time, unicodedata
 from pathlib import Path
