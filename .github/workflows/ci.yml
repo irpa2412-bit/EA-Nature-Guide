@@ -21,6 +21,9 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+      - name: Validate built PWA, service worker and public installation assets
+        run: python ../data-pipeline/validate_media_pwa.py
+        working-directory: app
   pipeline:
     runs-on: ubuntu-latest
     steps:
@@ -29,4 +32,6 @@ jobs:
         with: {python-version: '3.12'}
       - run: pip install -r data-pipeline/requirements.txt
       - run: python -m unittest discover -s data-pipeline/tests -v
-      - run: python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py
+      - run: python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/enrich_media.py data-pipeline/validate_media_pwa.py
+      - name: Validate all category media attribution and licences
+        run: python data-pipeline/validate_media_pwa.py
