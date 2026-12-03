@@ -8,17 +8,19 @@ const sightingsSource=()=>readFileSync(new URL('../src/sightings.ts',import.meta
 const identifySource=()=>readFileSync(new URL('../src/identification.ts',import.meta.url),'utf8');
 const workerSource=()=>readFileSync(new URL('../src/identification-worker.ts',import.meta.url),'utf8');
 describe('East Africa field guide',()=>{
- it('renders camera matches in the same catalogue list as typed search and routes selection to confirmation',()=>{const main=source(),capture=sightingsSource();expect(main).toContain('cameraSearchResults');expect(main).toContain('if(cameraSearchResults)return cameraSearchResults');expect(main).toContain("window.addEventListener('camera-search-results'");expect(main).toContain("new CustomEvent('camera-search-selected'");expect(capture).toContain("new CustomEvent('camera-search-results'");expect(capture).toContain("window.addEventListener('camera-search-selected'");});
+ it('renders camera matches in the same catalogue list as typed search and routes selection to confirmation',()=>{const main=source(),capture=sightingsSource();expect(main).toContain('cameraSearchResults');expect(main).toContain('if(cameraSearchResults)return cameraSearchResults.filter(hasCommonName)');expect(main).toContain("window.addEventListener('camera-search-results'");expect(main).toContain("new CustomEvent('camera-search-selected'");expect(capture).toContain("new CustomEvent('camera-search-results'");expect(capture).toContain("window.addEventListener('camera-search-selected'");});
  it('puts camera search inside the shared catalogue search bar and renders the live tally on home',()=>{const s=source();expect(s).toContain('id="search-camera-button"');expect(s).toContain('aria-label="Search by camera photo"');expect(s).toContain('id="live-tally"');expect(s).toContain('search-with-camera');});
+ it('shows a prominent direct camera-identification action and a separate add-sighting action',()=>{const s=source(),capture=sightingsSource();expect(s).toContain('id="identify-camera-button"');expect(s).toContain('📷 Identify a species');expect(s).toContain("addEventListener('click',openCameraSearch)");expect(capture).toContain('＋ Add sighting');expect(capture).toContain('if(launchCamera)host.querySelector<HTMLButtonElement>(\'#camera-start\')?.click()');});
+ it('shows a first-open install guide with native prompt and iOS/browser instructions',()=>{const s=source();expect(s).toContain('maybeShowInstallPrompt()');expect(s).toContain('ea-nature-install-prompt-shown');expect(s).toContain('Install EA Nature Guide');expect(s).toContain('Add to Home Screen');expect(s).toContain('beforeinstallprompt');expect(s).toContain('install-dialog');});
  it('provides four catalogue categories and accessible search',()=>{
   const s=source();expect(s).toContain('FIELD GUIDE');
   for(const id of ['mammals','birds','fauna','flora'])expect(s).toContain("id:'"+id+"'");
   expect(s).toContain('aria-label="Species search"');
  });
  it('renders English and Kiswahili primary names and indexes all names',()=>{
-  const s=source();expect(s).toContain('primary_english_name');expect(s).toContain('primary_swahili_name');expect(s).toContain('id="language-select"');
-  expect(s).toContain("language==='sw'");expect(s).toContain("language==='en'");
-  expect(s).toContain('x.names||[]');expect(s).toContain('matchesSearch(query');expect(searchSource()).toContain("normalize('NFD')");
+  const s=source(),names=readFileSync(new URL('../src/common-names.ts',import.meta.url),'utf8');expect(s).toContain('primary_english_name');expect(s).toContain('primary_swahili_name');expect(s).toContain('id="language-select"');
+  expect(s).toContain('primaryCommonName(x,language)');expect(names).toContain("language === 'sw'");expect(names).toContain("language === 'en'");
+  expect(s).toContain('verifiedCommonNameSearchFields(x)');expect(s).toContain('matchesSearch(query');expect(searchSource()).toContain("normalize('NFD')");
   expect(searchSource()).toContain("replace(/[\\u0300-\\u036f]/g,'')");
  });
  it('matches English, Kiswahili, scientific and partial names case- and accent-insensitively',()=>{
@@ -32,7 +34,7 @@ describe('East Africa field guide',()=>{
  });
  it('shows uncropped lead photos on cards with attribution and aligned missing-photo frames',()=>{
   const s=source(),c=styles();expect(s).toContain('species-photo-frame');expect(s).toContain('p.attribution');
-  expect(s).toContain('p.attribution');expect(s).toContain('No open photo yet');
+  expect(s).toContain('p.licence');expect(s).toContain('m.licence');expect(s).toContain('source_url');expect(s).toContain('No open photo yet');
   expect(c).toContain('object-fit:contain');expect(c).not.toMatch(/species-thumb[^}]*object-fit:\s*cover/);
   expect(s).toContain('loading="lazy"');
  });
@@ -58,16 +60,16 @@ describe('East Africa field guide',()=>{
  });
  it('uses visitor category names and hides scientific names from all catalogue cards',()=>{
   const s=source();expect(s).toContain("label:'Insects and other animals'");expect(s).toContain("label:'Plants'");
-  expect(s).toContain('const hasCommonName=');expect(s).toContain('More species (no common name yet)');expect(s).toContain('occurrence_count');
+  expect(s).toContain('const hasCommonName=');expect(s).toContain('Additional species awaiting verified common names');expect(s).toContain('occurrence_count');
   expect(s).toContain('<details class="unnamed-species"');expect(s).toContain('function unnamedRecords');
   expect(s).toContain('nameLine(x)');expect(s).not.toContain('scientificSub(x)');
   expect(s).toContain('Scientific name</span>');expect(s).toContain('x.scientific_name');
   expect(s).not.toContain('Classification</dt>');expect(s).not.toContain('family||x.class||x.kingdom');
  });
  it('keeps scientific names searchable but never displays them in suggestions or list cards',()=>{
-  const s=source();expect(s).toContain('[x.scientific_name,...(x.names||[]).map(n=>n.name),...x.common_names]');
+  const s=source();expect(s).toContain('[x.scientific_name,...verifiedCommonNameSearchFields(x)]');
   expect(s).toContain('hasCommonName(x)&&searchMatches(x)');
-  expect(s).toContain('More species (no common name yet)');
+  expect(s).toContain('Additional species awaiting verified common names');
  });
 
 });

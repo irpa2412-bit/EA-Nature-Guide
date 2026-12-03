@@ -2,7 +2,7 @@ name: Open biodiversity data ingestion
 on:
   workflow_dispatch:
   push:
-    branches: [main, 'feat/east-africa-four-category-guide', 'feat/east-africa-media-experience-20261203']
+    branches: [main, 'feat/east-africa-four-category-guide', 'feat/east-africa-media-experience-20261203', 'feat/verified-common-name-presentation-20261203']
     paths:
       - 'data-pipeline/mammals.py'
       - 'data-pipeline/build_categories.py'

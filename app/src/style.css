@@ -68,3 +68,19 @@
 
 /* Tourist-first names and the collapsed unlabelled-species ledger. */
 .search-with-camera{display:flex;align-items:stretch;gap:.5rem}.search-with-camera input{flex:1;min-width:0}.search-with-camera button{width:3.2rem;flex:0 0 3.2rem;border:1px solid #cbd8c8;border-radius:.6rem;background:#244b37;color:#fff;font-size:1.25rem;cursor:pointer}.unnamed-species{grid-column:1/-1;margin-top:1.4rem;border-top:1px solid #e2e8df;padding-top:1rem;color:#667368}.unnamed-species summary{cursor:pointer;font-weight:700}.unnamed-species ul{columns:2;padding-left:1.2rem}.unnamed-species li{break-inside:avoid;margin:.2rem 0}.unnamed-species button{border:0;background:transparent;color:#536b57;text-decoration:underline;text-align:left;font:inherit;font-size:.8rem;cursor:pointer}.safari-tally{display:flex;gap:.7rem;flex-wrap:wrap;color:#526b55;font-size:.82rem;line-height:1.7}.scientific{font-size:.76rem;color:#879187;margin-top:2rem}.scientific span{font-style:normal;color:#7d897f}.match-compare img{object-fit:contain!important}
+
+
+/* Prominent camera identification and first-open installation guidance. */
+.toolbar #identify-camera-button{background:#244b37;color:#fff;border-color:#244b37;font-weight:800;box-shadow:0 2px 8px #244b3726}
+.toolbar #identify-camera-button:hover{background:#173a28}
+#capture-button{background:#fff;color:#244b37;font-weight:700}
+.install-backdrop{position:fixed;inset:0;z-index:100;background:#101810b8;backdrop-filter:blur(3px)}
+.install-dialog{position:fixed;z-index:101;left:50%;top:50%;transform:translate(-50%,-50%);width:min(490px,calc(100vw - 2rem));max-height:min(85vh,720px);overflow:auto;background:#fff;border-radius:1.1rem;padding:1.6rem;box-shadow:0 1.5rem 5rem #0005}
+.install-dialog h2{font-family:Georgia,serif;font-size:2rem;color:#244b37;margin:.25rem 2rem .6rem 0}
+.install-dialog p{line-height:1.55;color:#526454}
+.install-close{position:absolute;right:1rem;top:1rem;border:0;border-radius:50%;width:2.3rem;height:2.3rem;background:#eef2eb;font-size:1.35rem;cursor:pointer}
+.install-primary{width:100%;padding:.9rem 1rem;border:0;border-radius:.7rem;background:#244b37;color:#fff;font:700 1rem system-ui;cursor:pointer;margin:.7rem 0}
+.install-steps{background:#f2f5ef;border-radius:.7rem;padding:.8rem 1rem;margin:.5rem 0}
+.install-steps strong{color:#244b37}.install-steps ol{padding-left:1.3rem;line-height:1.7;color:#425746}.install-steps p{font-size:.8rem;margin:.4rem 0}
+.install-later{display:block;margin:.6rem auto 0;border:0;background:transparent;color:#536b57;text-decoration:underline;padding:.5rem;cursor:pointer}
+@media(max-width:520px){.install-dialog{padding:1.25rem}.toolbar #identify-camera-button{flex-basis:100%;order:-1}}
