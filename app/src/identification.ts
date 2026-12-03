@@ -1,4 +1,3 @@
-import * as ort from 'onnxruntime-web';
 export type Match={score:number;category:string;species_index:number;scientific_name:string};
 const CACHE='ea-nature-identification-v1',ROOT=new URL('identification-pack/',document.baseURI);
 let worker:Worker|undefined,next=1;
