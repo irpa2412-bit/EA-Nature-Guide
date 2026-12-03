@@ -1,0 +1,36 @@
+import {describe,expect,it} from 'vitest';
+import {commonNamePair,hasVerifiedCommonName,primaryCommonName,verifiedCommonNameSearchFields} from '../src/common-names';
+
+const base={scientific_name:'Panthera leo',primary_english_name:'Lion',primary_swahili_name:'Simba',names:[
+ {name:'Lion',language:'en',source:'Mammal Diversity Database',source_url:'https://example.org/mdd',licence:'CC-BY-4.0',primary:true},
+ {name:'Simba',language:'sw',source:'GBIF vernacular names',source_url:'https://www.gbif.org/dataset/example',licence:'CC0-1.0',primary:true},
+]};
+
+describe('verified bilingual common-name presentation',()=>{
+ it('uses sourced English and Swahili names as display titles and bilingual secondary labels',()=>{
+  expect(hasVerifiedCommonName(base)).toBe(true);
+  expect(primaryCommonName(base,'en')).toBe('Lion');
+  expect(primaryCommonName(base,'sw')).toBe('Simba');
+  expect(commonNamePair(base)).toBe('Lion · Simba');
+  expect(verifiedCommonNameSearchFields(base)).toEqual(['Lion','Simba']);
+ });
+ it('does not trust denormalized display fields without a licensed source record',()=>{
+  const species={primary_english_name:'Invented name',primary_swahili_name:'Jina la kubuni',names:[]};
+  expect(hasVerifiedCommonName(species)).toBe(false);
+  expect(primaryCommonName(species)).toBe('');
+ });
+ it('rejects missing source URLs, unsupported licences and unknown languages',()=>{
+  const species={names:[
+   {name:'Unsupported',language:'en',source:'Source',source_url:'',licence:'CC-BY-4.0',primary:true},
+   {name:'Unlicensed',language:'sw',source:'Source',source_url:'https://example.org/name',licence:'All rights reserved',primary:true},
+   {name:'Unknown language',language:'und',source:'Source',source_url:'https://example.org/name',licence:'CC0-1.0',primary:true},
+  ]};
+  expect(hasVerifiedCommonName(species)).toBe(false);
+  expect(commonNamePair(species)).toBe('');
+ });
+ it('falls back to the other verified language without inventing a translation',()=>{
+  const species={names:[{name:'Tembo',language:'sw',source:'GBIF',source_url:'https://www.gbif.org/dataset/example',licence:'CC-BY-4.0',primary:true}]};
+  expect(primaryCommonName(species,'en')).toBe('Tembo');
+  expect(commonNamePair(species)).toBe('Tembo');
+ });
+});
