@@ -37,3 +37,20 @@ jobs:
         run: python data-pipeline/validate_names.py
       - name: Validate all category media attribution and licences
         run: python data-pipeline/validate_media_pwa.py
+
+  optional-secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Report optional online identification credentials without exposing values
+        run: |
+          missing=""
+          [ -z "$PLANTNET_API_KEY" ] && missing="$missing PLANTNET_API_KEY"
+          [ -z "$INAT_TOKEN" ] && missing="$missing INAT_TOKEN"
+          [ -z "$CLOUDFLARE_API_TOKEN" ] && missing="$missing CLOUDFLARE_API_TOKEN"
+          [ -z "$CLOUDFLARE_ACCOUNT_ID" ] && missing="$missing CLOUDFLARE_ACCOUNT_ID"
+          if [ -n "$missing" ]; then echo "Missing optional secrets:$missing"; else echo "All optional identification secrets are configured."; fi
+        env:
+          PLANTNET_API_KEY: ${{ secrets.PLANTNET_API_KEY }}
+          INAT_TOKEN: ${{ secrets.INAT_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
