@@ -8,20 +8,23 @@ import requests
 CATEGORIES=("mammals","birds","fauna","flora")
 OPEN={"CC0","CC0-1.0","CC-BY-4.0","CC-BY-SA-4.0"}
 EA_LANG={"sw","ki","luo","mas","mer","kln","rw","rn","lg","ny","nyk","kam","guz","luy","teo","ach","cgg","nyn","so","am","om","ti","aa"}
-S=requests.Session()
-S.headers.update({"User-Agent":"EA-Nature-Guide/1.0 (open biodiversity catalogue; https://github.com/irpa2412-bit/EA-Nature-Guide)"})
-
+LOCAL=threading.local()
 def get(url,params=None):
+    if not hasattr(LOCAL,"session"):
+        LOCAL.session=requests.Session()
+        LOCAL.session.headers.update({"User-Agent":"EA-Nature-Guide/1.0 (open biodiversity catalogue; https://github.com/irpa2412-bit/EA-Nature-Guide)"})
     for attempt in range(5):
         try:
-            r=S.get(url,params=params,timeout=30)
-            if r.status_code in (429,500,502,503,504):
-                time.sleep(min(20,2**attempt)); continue
-            r.raise_for_status()
-            return r.json()
-        except Exception:
+            r=LOCAL.session.get(url,params=params,timeout=(10,30))
+        except requests.RequestException:
             if attempt==4:return {}
-            time.sleep(min(20,2**attempt))
+            time.sleep(min(20,2**attempt));continue
+        if r.status_code in (429,500,502,503,504):
+            if attempt==4:return {}
+            time.sleep(min(20,2**attempt));continue
+        if r.status_code>=400:return {}
+        try:return r.json()
+        except ValueError:return {}
     return {}
 
 def clean(v):
