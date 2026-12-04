@@ -100,7 +100,10 @@ SELECT DISTINCT ?scientificName ?taxon ?name ?lang ?enTitle ?swTitle WHERE {{
 }}
 """
         data=get("https://query.wikidata.org/sparql",{"query":query,"format":"json"})
-        for row in data.get("results",{}).get("bindings",[]):
+        bindings=data.get("results",{}).get("bindings") if isinstance(data,dict) else None
+        if not isinstance(bindings,list):
+            raise RuntimeError(f"Wikidata bulk name lookup failed for batch starting at {offset}")
+        for row in bindings:
             sci=clean(row.get("scientificName",{}).get("value"))
             if not sci:continue
             key=scientific_key(sci)
@@ -214,7 +217,10 @@ def enrich_record(record,category,dataset_licences):
     if key:
         sources_checked.append("GBIF vernacular-name records and contributing dataset licences")
         data=get("https://api.gbif.org/v1/species/"+str(key)+"/vernacularNames")
-        for row in data.get("results",[]):
+        vernacular_rows=data.get("results") if isinstance(data,dict) else None
+        if not isinstance(vernacular_rows,list):
+            raise RuntimeError(f"GBIF vernacular-name lookup failed for {scientific} (key {key})")
+        for row in vernacular_rows:
             lang=language_code(row.get("language") or "und")
             lic=license_for_dataset(row.get("datasetKey"),dataset_licences)
             if lic and row.get("datasetKey"):add(names,row.get("vernacularName"),lang,"GBIF vernacular names API",lic,"https://www.gbif.org/dataset/"+str(row["datasetKey"]))
