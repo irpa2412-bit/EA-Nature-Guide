@@ -40,6 +40,11 @@ describe('East Africa field guide',()=>{
   expect(c).toContain('object-fit:contain');expect(c).not.toMatch(/species-thumb[^}]*object-fit:\s*cover/);
   expect(s).toContain('loading="lazy"');
  });
+ it('shows per-photo BioCLIP visual comparison results when the published report is available',()=>{
+  const s=source();expect(s).toContain("data/photo-verification.json");
+  expect(s).toContain('BioCLIP top-1 species match');expect(s).toContain('BioCLIP top-5 species match');
+  expect(s).toContain('BioCLIP did not rank this species in the top five');
+ });
  it('opens species details as a full page, never a name-triggered popup',()=>{
   const s=source(),c=styles();expect(s).toContain('species-detail');expect(s).toContain('data-view-photo');
   expect(s).toContain('function openPhotoViewer');expect(s).toContain('photo-viewer');expect(s).toContain('history.back()');
