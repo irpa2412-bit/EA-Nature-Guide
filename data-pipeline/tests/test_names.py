@@ -39,7 +39,7 @@ class CommonNameTests(unittest.TestCase):
     self.assertTrue(validator(data))
     return data
    module.get=fake_get
-   names,taxon_id=module.col_vernacular_names("Acacia_tortilis")
+   names,taxon_id=module.col_vernacular_names("Acacia_tortilis",force=True)
    self.assertEqual(taxon_id,"Q123")
    self.assertEqual(requested[0][1]["q"],"Acacia tortilis")
    self.assertNotIn("rank",requested[0][1])
