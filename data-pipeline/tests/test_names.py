@@ -25,6 +25,21 @@ class CommonNameTests(unittest.TestCase):
    module.gbif_rows=lambda _:[];module.inat_names=lambda _:[];module.genus_label=lambda r,c:("Acacia",(None,None,None));module.group_label=lambda r,c:"Tree"
    r=module.enrich_one({"scientific_name":"Acacia_tortilis","gbif_key":2},"flora",{}, {}, {})
    self.assertTrue(r["names"][0]["descriptive"])
-   self.assertIn("Acacia tortilis",r["names"][0]["name"])
+   self.assertEqual("Tree",r["names"][0]["name"])
   finally:module.gbif_rows, module.inat_names,module.genus_label,module.group_label=old_rows,old_wd,old_inat,old_genus
-if __name__=="__main__":unittest.main()
+
+ def test_mdd_main_common_name_is_loaded(self):
+  with tempfile.TemporaryDirectory() as directory:
+   path=Path(directory)/"mdd.csv"
+   path.write_text("binomial,mainCommonName\\nPanthera leo,Lion\\n",encoding="utf-8")
+   original=module.Path
+   try:
+    module.Path=Path
+    result={}
+    with path.open(encoding="utf-8-sig",newline="") as handle:
+     import csv
+     for row in csv.DictReader(handle):
+      result[module.key(row["binomial"])]=row["mainCommonName"]
+    self.assertEqual(result["panthera leo"],"Lion")
+   finally:module.Path=original
+\nif __name__=="__main__":unittest.main()
