@@ -20,6 +20,7 @@ const ALLOWED_NAME_LICENCES = new Set([
 function normalizedLanguage(value: unknown): string | null {
   const language = String(value ?? '').trim().toLowerCase().replaceAll('_', '-');
   const base = language.split('-')[0];
+  if (!base || base === 'und' || base === 'unknown') return null;
   if (base === 'eng') return 'en';
   if (base === 'swa') return 'sw';
   return /^[a-z]{2,3}$/.test(base) ? base : null;
