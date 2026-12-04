@@ -260,7 +260,7 @@ def add_fallback(record,category,genus_cache):
 def write(path,obj,compact=False):
     path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
     tmp=path.with_suffix(path.suffix+".tmp")
-    tmp.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":") if compact else None,indent=None if compact else 2)+"\\n",encoding="utf-8")
+    tmp.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":") if compact else None,indent=None if compact else 2)+"\n",encoding="utf-8")
     tmp.replace(path)
 
 def main():
@@ -354,7 +354,7 @@ def main():
     write(Path("data/quality-reports/common-name-coverage.json"),report)
     lines=["# Common-name coverage","","| Category | Species | Real common name | Descriptive | No name |","|---|---:|---:|---:|---:|"]
     for cat,row in coverage.items():lines.append(f"| {cat.title()} | {row['species']} | {row['real_common_name']} | {row['descriptive']} | {row['no_name']} |")
-    Path("docs/COMMON_NAME_COVERAGE.md").write_text("\\n".join(lines)+"\\n",encoding="utf-8")
+    Path("docs/COMMON_NAME_COVERAGE.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
 
 if __name__=="__main__":main()
