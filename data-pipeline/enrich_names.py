@@ -128,6 +128,27 @@ def wikipedia_title(scientific,lang):
             return title
     return None
 
+def load_birdnet_names(path=BIRDNET_CSV):
+    """Load the published BirdNET+ animal taxonomy's exact-name multilingual common-name columns."""
+    names={}
+    if not Path(path).is_file():return names
+    with Path(path).open(encoding="utf-8-sig",newline="") as handle:
+        reader=csv.DictReader(handle)
+        fields=reader.fieldnames or []
+        sci_field=next((x for x in ("scientific_name","scientificName","scientific name") if x in fields),None)
+        if not sci_field:raise ValueError("BirdNET taxonomy CSV has no scientific_name column")
+        locale_fields=[(field,"en" if field=="common_name" else field[len("common_name_"):].replace("_","-").lower()) for field in fields if field=="common_name" or field.startswith("common_name_")]
+        if not locale_fields:raise ValueError("BirdNET taxonomy CSV has no common_name locale columns")
+        for row in reader:
+            key=scientific_key(row.get(sci_field))
+            if not key:continue
+            found=names.setdefault(key,[])
+            for field,lang in locale_fields:
+                value=clean(row.get(field))
+                if value and lang and lang not in {"und","unknown"} and (value,lang) not in found:
+                    found.append((value,lang))
+    return names
+
 def mdd_common_name(scientific):
     path=Path(".cache/mdd/MDD_v2.5_6904species.csv")
     if not path.is_file():return None
@@ -147,6 +168,10 @@ def enrich_record(record,category,dataset_licences):
     names=[]
     sources_checked=["Wikidata exact scientific-name match (P225)"]
     scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
+    if category in {"mammals","birds","fauna"}:
+        sources_checked.append("BirdNET+ Taxonomy v0.6-Dec2026")
+        for birdnet_name,birdnet_lang in BIRDNET_NAMES.get(scientific_key(scientific),[]):
+            add(names,birdnet_name,birdnet_lang,"BirdNET+ Taxonomy v0.6-Dec2026 (AviList, eBird, iNaturalist and Wikidata names)","CC-BY-SA-4.0","https://birdnet.cornell.edu/taxonomy/api/download/csv")
     if category=="mammals":
         sources_checked.append("Mammal Diversity Database v2.5")
         mdd=mdd_common_name(scientific)
@@ -191,7 +216,9 @@ def main():
     for category in CATEGORIES:
         source_obj=json.loads((Path("data/categories")/(category+".json")).read_text(encoding="utf-8"))
         all_scientific.extend(clean(r.get("scientific_name")) for r in source_obj.get("records",[]) if isinstance(r,dict))
-    global WIKIDATA_BULK
+    global WIKIDATA_BULK, BIRDNET_NAMES
+    BIRDNET_NAMES=load_birdnet_names()
+    print(f"BirdNET+ multilingual exact-name matches loaded: {len(BIRDNET_NAMES)}")
     print(f"Bulk-resolving {len(set(all_scientific))} exact scientific names against Wikidata labels, aliases and vernacular-name statements.")
     WIKIDATA_BULK=bulk_wikidata_names(all_scientific)
     print(f"Wikidata exact taxon matches with common names: {len(WIKIDATA_BULK)}")
