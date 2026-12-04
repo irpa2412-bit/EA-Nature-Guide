@@ -252,8 +252,8 @@ def enrich_record(record,category,dataset_licences):
     if not any(x["language"]=="sw" for x in names):
         title=wiki_titles.get("sw")
         if title:add(names,title,"sw","Swahili Wikipedia","CC-BY-SA-4.0","https://sw.wikipedia.org/wiki/"+quote(title.replace(" ","_"),safe="()'!"))
-    scientific_key="".join(c for c in unicodedata.normalize("NFD",scientific).casefold() if unicodedata.category(c)!="Mn")
-    names=[name for name in names if "".join(c for c in unicodedata.normalize("NFD",name["name"]).casefold() if unicodedata.category(c)!="Mn")!=scientific_key]
+    normalized_scientific="".join(c for c in unicodedata.normalize("NFD",scientific).casefold() if unicodedata.category(c)!="Mn")
+    names=[name for name in names if "".join(c for c in unicodedata.normalize("NFD",name["name"]).casefold() if unicodedata.category(c)!="Mn")!=normalized_scientific]
     for lang in ("en","sw"):
         primary=next((x for x in names if x["language"]==lang),None)
         if primary:primary["primary"]=True
