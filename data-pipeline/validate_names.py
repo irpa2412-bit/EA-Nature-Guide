@@ -91,8 +91,10 @@ def main():
                 # failures. Names from successful sources remain valid and visible.
                 # Every retained name is still checked above for source, HTTPS URL,
                 # explicit open licence, uniqueness and primary-name consistency.
-                if record.get("name_source_errors") and record.get("name_verification_status") not in {"lookup_unverified", "incomplete"}:
+                if record.get("name_source_errors") and record.get("name_verification_status") != "lookup_unverified":
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: lookup errors are not marked lookup_unverified")
+                if record.get("name_verification_status") == "lookup_unverified" and not record.get("name_source_errors"):
+                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: lookup_unverified has no recorded source error")
                 if not names and record.get("name_status") not in {"searched_no_common_name", "source_lookup_incomplete", "lookup_unverified"}:
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: no-name record must show completed or unverified source searches")
             elif not names and record.get("name_status") not in {"not verified", "no common name found", "searched_no_common_name", "source_lookup_incomplete", "lookup_unverified"}:
