@@ -13,6 +13,8 @@ WIKIDATA_BULK={}
 WIKIDATA_FAILED_NAMES=set()
 BIRDNET_NAMES={}
 BIRDNET_CSV=Path(".cache/vernacular/birdnet-taxonomy.csv")
+COL_DATASET_KEY="317037"
+COL_SOURCE="Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)"
 LOCAL=threading.local()
 def get(url,params=None):
     if not hasattr(LOCAL,"session"):
@@ -166,7 +168,7 @@ def col_vernacular_names(scientific):
     # Source catalogues encode binomials with underscores in some records;
     # ChecklistBank expects the canonical space-separated scientific name.
     scientific=clean(scientific).replace("_"," ")
-    search=get("https://api.checklistbank.org/dataset/3LXR/nameusage/search",{
+    search=get("https://api.checklistbank.org/dataset/"+COL_DATASET_KEY+"/nameusage/search",{
         "q":scientific,"rank":"species","type":"EXACT","limit":10
     })
     hits=search.get("result")
@@ -180,7 +182,7 @@ def col_vernacular_names(scientific):
             usage_id=usage.get("id") or hit.get("id")
             break
     if not usage_id:return [],None
-    info=get("https://api.checklistbank.org/dataset/3LXR/taxon/"+str(usage_id)+"/info")
+    info=get("https://api.checklistbank.org/dataset/317037/taxon/"+str(usage_id)+"/info")
     rows=info.get("vernacularNames")
     if not isinstance(rows,list):
         raise RuntimeError(f"Catalogue of Life vernacular-name response incomplete for {scientific} ({usage_id})")
@@ -209,7 +211,7 @@ def mdd_common_name(scientific):
 
 def enrich_record(record,category,dataset_licences):
     names=[]
-    sources_checked=["Wikidata exact scientific-name match (P225)","Catalogue of Life Extended Release 3LXR"]
+    sources_checked=["Wikidata exact scientific-name match (P225)",COL_SOURCE]
     source_errors=[]
     scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
     if scientific_key(scientific) in WIKIDATA_FAILED_NAMES:
@@ -220,7 +222,7 @@ def enrich_record(record,category,dataset_licences):
         col_names,col_id=[],None
         source_errors.append({"source":"Catalogue of Life Extended Release 3LXR","error":clean(exc)[:500]})
     for col_name,col_lang in col_names:
-        add(names,col_name,col_lang,"Catalogue of Life Extended Release 3LXR (ChecklistBank vernacular names)","CC-BY-4.0","https://www.catalogueoflife.org/data/taxon/"+str(col_id) if col_id else "https://www.catalogueoflife.org/")
+        add(names,col_name,col_lang,COL_SOURCE+" (vernacular names)","CC-BY-4.0","https://www.catalogueoflife.org/data/taxon/"+str(col_id) if col_id else "https://www.catalogueoflife.org/")
     if category in {"mammals","birds","fauna"}:
         sources_checked.append("BirdNET+ Taxonomy v0.6-Dec2026")
         for birdnet_name,birdnet_lang in BIRDNET_NAMES.get(scientific_key(scientific),[]):
