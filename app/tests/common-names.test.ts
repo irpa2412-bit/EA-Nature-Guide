@@ -28,6 +28,21 @@ describe('verified bilingual common-name presentation',()=>{
   expect(hasVerifiedCommonName(species)).toBe(false);
   expect(commonNamePair(species)).toBe('');
  });
+ it('recognizes regional English codes and displays other sourced languages before scientific names',()=>{
+  const species={names:[
+   {name:'Lion',language:'en-AU',source:'BirdNET+ Taxonomy',source_url:'https://birdnet.cornell.edu/taxonomy/api/download/csv',licence:'CC-BY-SA-4.0'},
+   {name:'Löwe',language:'de',source:'Catalogue of Life',source_url:'https://www.catalogueoflife.org/data/taxon/123',licence:'CC-BY-4.0'},
+  ]};
+  expect(hasVerifiedCommonName(species)).toBe(true);
+  expect(primaryCommonName(species,'en')).toBe('Lion');
+  expect(verifiedCommonNameSearchFields(species)).toEqual(['Lion','Löwe']);
+ });
+ it('uses a sourced non-English/non-Swahili name rather than the scientific binomial when that is all that exists',()=>{
+  const species={names:[{name:'Löwe',language:'de',source:'Catalogue of Life',source_url:'https://www.catalogueoflife.org/data/taxon/123',licence:'CC-BY-4.0'}]};
+  expect(hasVerifiedCommonName(species)).toBe(true);
+  expect(primaryCommonName(species)).toBe('Löwe');
+  expect(commonNamePair(species)).toBe('Löwe');
+ });
  it('falls back to the other verified language without inventing a translation',()=>{
   const species={names:[{name:'Tembo',language:'sw',source:'GBIF',source_url:'https://www.gbif.org/dataset/example',licence:'CC-BY-4.0',primary:true}]};
   expect(primaryCommonName(species,'en')).toBe('Tembo');

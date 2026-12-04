@@ -17,15 +17,17 @@ const ALLOWED_NAME_LICENCES = new Set([
   'CC0', 'CC0-1.0', 'CC-BY-4.0', 'CC-BY-SA-4.0',
 ]);
 
-function normalizedLanguage(value: unknown): 'en' | 'sw' | null {
-  const language = String(value ?? '').trim().toLowerCase();
-  if (language === 'en' || language === 'eng') return 'en';
-  if (language === 'sw' || language === 'swa') return 'sw';
-  return null;
+function normalizedLanguage(value: unknown): string | null {
+  const language = String(value ?? '').trim().toLowerCase().replaceAll('_', '-');
+  const base = language.split('-')[0];
+  if (!base || base === 'und' || base === 'unknown') return null;
+  if (base === 'eng') return 'en';
+  if (base === 'swa') return 'sw';
+  return /^[a-z]{2,3}$/.test(base) ? base : null;
 }
 
-export function verifiedCommonNames(species: CommonNameSpecies): { en: string; sw: string } {
-  const verified = (species.names ?? []).filter((entry): entry is CommonNameRecord =>
+function verifiedNameEntries(species: CommonNameSpecies): CommonNameRecord[] {
+  return (species.names ?? []).filter((entry): entry is CommonNameRecord =>
     Boolean(
       entry &&
       typeof entry.name === 'string' &&
@@ -38,37 +40,37 @@ export function verifiedCommonNames(species: CommonNameSpecies): { en: string; s
       ALLOWED_NAME_LICENCES.has(String(entry.licence ?? '').trim()),
     ),
   );
+}
+
+export function verifiedCommonNames(species: CommonNameSpecies): { en: string; sw: string } {
+  const verified = verifiedNameEntries(species);
   const choose = (language: 'en' | 'sw') => {
     const rows = verified.filter(entry => normalizedLanguage(entry.language) === language);
     const primary = rows.find(entry => entry.primary === true);
     const selected = primary ?? rows[0];
-    // The source record, not a denormalized display field, is authoritative.
     return selected?.name?.trim() ?? '';
   };
-  return {
-    en: choose('en'),
-    sw: choose('sw'),
-  };
+  return { en: choose('en'), sw: choose('sw') };
 }
 
 export function hasVerifiedCommonName(species: CommonNameSpecies): boolean {
-  const names = verifiedCommonNames(species);
-  return Boolean(names.en || names.sw);
+  return verifiedNameEntries(species).length > 0;
 }
 
 export function primaryCommonName(species: CommonNameSpecies, preferred: 'en' | 'sw' = 'en'): string {
   const names = verifiedCommonNames(species);
-  return names[preferred] || names[preferred === 'en' ? 'sw' : 'en'] || '';
+  if (names[preferred] || names[preferred === 'en' ? 'sw' : 'en']) {
+    return names[preferred] || names[preferred === 'en' ? 'sw' : 'en'];
+  }
+  return verifiedNameEntries(species)[0]?.name?.trim() ?? '';
 }
 
 export function commonNamePair(species: CommonNameSpecies): string {
   const names = verifiedCommonNames(species);
-  return names.en && names.sw && names.en !== names.sw
-    ? names.en + ' · ' + names.sw
-    : names.en || names.sw;
+  if (names.en && names.sw && names.en !== names.sw) return names.en + ' · ' + names.sw;
+  return names.en || names.sw || verifiedNameEntries(species)[0]?.name?.trim() || '';
 }
 
 export function verifiedCommonNameSearchFields(species: CommonNameSpecies): string[] {
-  const names = verifiedCommonNames(species);
-  return [names.en, names.sw].filter(Boolean);
+  return [...new Set(verifiedNameEntries(species).map(entry => entry.name?.trim()).filter((name): name is string => Boolean(name)))];
 }

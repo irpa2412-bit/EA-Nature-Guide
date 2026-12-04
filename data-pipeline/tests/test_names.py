@@ -1,5 +1,6 @@
 import importlib.util
 import unittest
+import tempfile
 from pathlib import Path
 ROOT=Path(__file__).parents[1]
 spec=importlib.util.spec_from_file_location("enrich_names",ROOT/"enrich_names.py")
@@ -20,6 +21,38 @@ class CommonNameTests(unittest.TestCase):
  def test_gbif_language_codes_are_normalized(self):
   self.assertEqual(module.language_code("eng"),"en")
   self.assertEqual(module.language_code("swa"),"sw")
+ def test_other_published_language_names_are_retained(self):
+  names=[]
+  module.add(names,"Lion","fr","GBIF vernacular names API","CC0-1.0","https://www.gbif.org/dataset/example")
+  self.assertEqual([(x["name"],x["language"]) for x in names],[("Lion","fr")])
+ def test_catalogue_of_life_exact_match_returns_vernacular_names(self):
+  original=module.get
+  try:
+   def fake_get(url,params=None):
+    if url.endswith("/nameusage/search"):
+     return {"result":[{"id":"Q123","usage":{"id":"Q123","status":"accepted","name":{"scientificName":"Acacia tortilis"}}}]}
+    return {"vernacularNames":[{"name":"Umbrella thorn","language":"en"},{"name":"Mgunga","language":"sw"}]}
+   module.get=fake_get
+   names,taxon_id=module.col_vernacular_names("Acacia tortilis")
+   self.assertEqual(taxon_id,"Q123")
+   self.assertIn(("Umbrella thorn","en"),names)
+   self.assertIn(("Mgunga","sw"),names)
+  finally:module.get=original
+ def test_birdnet_csv_loads_all_localized_common_name_columns(self):
+  with tempfile.TemporaryDirectory() as directory:
+   path=Path(directory)/"birdnet.csv"
+   path.write_text("scientific_name,common_name,common_name_alt,common_name_sw,common_name_fr" + chr(10) + "Panthera leo,Lion,King of Beasts,Simba,Lion" + chr(10),encoding="utf-8")
+   found=module.load_birdnet_names(path)
+   self.assertEqual(found["panthera leo"],[("Lion","en"),("King of Beasts","en"),("Simba","sw"),("Lion","fr")])
+ def test_bulk_wikidata_matches_exact_taxon_name(self):
+  original=module.get
+  try:
+   module.get=lambda url,params=None: {"results":{"bindings":[{"scientificName":{"value":"Panthera leo"},"taxon":{"value":"http://www.wikidata.org/entity/Q140"},"name":{"value":"Lion"},"lang":{"value":"en"},"enTitle":{"value":"Lion"}},{"scientificName":{"value":"Panthera leo"},"taxon":{"value":"http://www.wikidata.org/entity/Q140"},"name":{"value":"Simba"},"lang":{"value":"sw"}}]}}
+   found=module.bulk_wikidata_names(["Panthera leo"])
+   self.assertEqual(found["panthera leo"]["id"],"Q140")
+   self.assertIn(("Lion","en"),found["panthera leo"]["names"])
+   self.assertIn(("Simba","sw"),found["panthera leo"]["names"])
+  finally:module.get=original
  def test_non_language_names_are_not_admitted(self):
   names=[]
   module.add(names,"unknown","und","GBIF","CC0-1.0")
