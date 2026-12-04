@@ -25,6 +25,19 @@ class CommonNameTests(unittest.TestCase):
   names=[]
   module.add(names,"Lion","fr","GBIF vernacular names API","CC0-1.0","https://www.gbif.org/dataset/example")
   self.assertEqual([(x["name"],x["language"]) for x in names],[("Lion","fr")])
+ def test_catalogue_of_life_exact_match_returns_vernacular_names(self):
+  original=module.get
+  try:
+   def fake_get(url,params=None):
+    if url.endswith("/nameusage/search"):
+     return {"result":[{"id":"Q123","usage":{"id":"Q123","status":"accepted","name":{"scientificName":"Acacia tortilis"}}}]}
+    return {"vernacularNames":[{"name":"Umbrella thorn","language":"en"},{"name":"Mgunga","language":"sw"}]}
+   module.get=fake_get
+   names,taxon_id=module.col_vernacular_names("Acacia tortilis")
+   self.assertEqual(taxon_id,"Q123")
+   self.assertIn(("Umbrella thorn","en"),names)
+   self.assertIn(("Mgunga","sw"),names)
+  finally:module.get=original
  def test_birdnet_csv_loads_all_localized_common_name_columns(self):
   with tempfile.TemporaryDirectory() as directory:
    path=Path(directory)/"birdnet.csv"
