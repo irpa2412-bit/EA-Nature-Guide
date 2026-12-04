@@ -28,13 +28,17 @@ class CommonNameTests(unittest.TestCase):
  def test_catalogue_of_life_exact_match_returns_vernacular_names(self):
   original=module.get
   try:
+   requested=[]
    def fake_get(url,params=None):
     if url.endswith("/nameusage/search"):
+     requested.append((url,params))
      return {"result":[{"id":"Q123","usage":{"id":"Q123","status":"accepted","name":{"scientificName":"Acacia tortilis"}}}]}
     return {"vernacularNames":[{"name":"Umbrella thorn","language":"en"},{"name":"Mgunga","language":"sw"}]}
    module.get=fake_get
-   names,taxon_id=module.col_vernacular_names("Acacia tortilis")
+   names,taxon_id=module.col_vernacular_names("Acacia_tortilis")
    self.assertEqual(taxon_id,"Q123")
+   self.assertEqual(requested[0][1]["q"],"Acacia tortilis")
+   self.assertIn("/dataset/317037/nameusage/search",requested[0][0])
    self.assertIn(("Umbrella thorn","en"),names)
    self.assertIn(("Mgunga","sw"),names)
   finally:module.get=original
@@ -53,6 +57,29 @@ class CommonNameTests(unittest.TestCase):
    self.assertIn(("Lion","en"),found["panthera leo"]["names"])
    self.assertIn(("Simba","sw"),found["panthera leo"]["names"])
   finally:module.get=original
+ def test_wikidata_batch_failure_is_recorded_without_aborting_catalogue(self):
+  original=module.get
+  try:
+   module.WIKIDATA_FAILED_NAMES=set()
+   module.get=lambda url,params=None: {}
+   found=module.bulk_wikidata_names(["Acacia tortilis"])
+   self.assertEqual(found,{})
+   self.assertIn("acacia tortilis",module.WIKIDATA_FAILED_NAMES)
+  finally:module.get=original
+ def test_enrich_record_uses_scientific_key_helper_without_shadowing(self):
+  original_col=module.col_vernacular_names
+  original_wikidata=module.wikidata_names
+  try:
+   module.WIKIDATA_FAILED_NAMES=set()
+   module.col_vernacular_names=lambda scientific:([],None)
+   module.wikidata_names=lambda scientific:([],None,{})
+   record={"scientific_name":"Acacia_tortilis"}
+   enriched=module.enrich_record(record,"flora",{})
+   self.assertEqual(enriched["name_status"],"searched_no_common_name")
+   self.assertEqual(enriched["names"],[])
+  finally:
+   module.col_vernacular_names=original_col
+   module.wikidata_names=original_wikidata
  def test_non_language_names_are_not_admitted(self):
   names=[]
   module.add(names,"unknown","und","GBIF","CC0-1.0")

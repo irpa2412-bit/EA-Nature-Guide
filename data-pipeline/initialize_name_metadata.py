@@ -43,13 +43,14 @@ def main():
                     "gbif_key": record.get("gbif_key"),
                     "category": category,
                     "status": record["name_status"],
+                    "source_errors": record.get("name_source_errors", []),
                 })
             any_names += bool(names)
             english += bool(record["primary_english_name"])
             swahili += bool(record["primary_swahili_name"])
         coverage = {
             "species": len(records), "any": any_names, "english": english,
-            "swahili": swahili, "missing": len(missing),
+            "swahili": swahili, "missing": len(missing), "source_incomplete": sum(bool(record.get("name_source_errors")) for record in records),
         }
         obj["name_coverage"] = coverage
         source.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -66,6 +67,7 @@ def main():
         "total_with_any": sum(row["any"] for row in summary.values()),
         "total_english": sum(row["english"] for row in summary.values()),
         "total_swahili": sum(row["swahili"] for row in summary.values()),
+        "source_incomplete": sum(row["source_incomplete"] for row in summary.values()),
         "allowed_name_licences": ["CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0"],
     }
     Path("data/quality-reports/common-name-coverage.json").write_text(

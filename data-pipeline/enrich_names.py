@@ -10,8 +10,11 @@ CATEGORIES=("mammals","birds","fauna","flora")
 OPEN={"CC0","CC0-1.0","CC-BY-4.0","CC-BY-SA-4.0"}
 EA_LANG={"sw","ki","luo","mas","mer","kln","rw","rn","lg","ny","nyk","kam","guz","luy","teo","ach","cgg","nyn","so","am","om","ti","aa"}
 WIKIDATA_BULK={}
+WIKIDATA_FAILED_NAMES=set()
 BIRDNET_NAMES={}
 BIRDNET_CSV=Path(".cache/vernacular/birdnet-taxonomy.csv")
+COL_DATASET_KEY="317037"
+COL_SOURCE="Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)"
 LOCAL=threading.local()
 def get(url,params=None):
     if not hasattr(LOCAL,"session"):
@@ -102,7 +105,12 @@ SELECT DISTINCT ?scientificName ?taxon ?name ?lang ?enTitle ?swTitle WHERE {{
         data=get("https://query.wikidata.org/sparql",{"query":query,"format":"json"})
         bindings=data.get("results",{}).get("bindings") if isinstance(data,dict) else None
         if not isinstance(bindings,list):
-            raise RuntimeError(f"Wikidata bulk name lookup failed for batch starting at {offset}")
+            # Keep the rest of the catalogue moving, but retain an explicit
+            # per-taxon failure marker so strict validation cannot call these
+            # records fully source-verified.
+            WIKIDATA_FAILED_NAMES.update(scientific_key(name) for name in batch)
+            print(f"WARNING: Wikidata lookup failed for batch starting at {offset}; {len(batch)} records marked source-incomplete")
+            continue
         for row in bindings:
             sci=clean(row.get("scientificName",{}).get("value"))
             if not sci:continue
@@ -156,8 +164,11 @@ def load_birdnet_names(path=BIRDNET_CSV):
     return names
 
 def col_vernacular_names(scientific):
-    """Resolve an exact species usage in Catalogue of Life XR and retrieve its published vernacular names."""
-    search=get("https://api.checklistbank.org/dataset/3LXR/nameusage/search",{
+    """Resolve an exact species usage in the current Catalogue of Life XR release and retrieve its published vernacular names."""
+    # Source catalogues encode binomials with underscores in some records;
+    # ChecklistBank expects the canonical space-separated scientific name.
+    scientific=clean(scientific).replace("_"," ")
+    search=get("https://api.checklistbank.org/dataset/"+COL_DATASET_KEY+"/nameusage/search",{
         "q":scientific,"rank":"species","type":"EXACT","limit":10
     })
     hits=search.get("result")
@@ -171,7 +182,7 @@ def col_vernacular_names(scientific):
             usage_id=usage.get("id") or hit.get("id")
             break
     if not usage_id:return [],None
-    info=get("https://api.checklistbank.org/dataset/3LXR/taxon/"+str(usage_id)+"/info")
+    info=get("https://api.checklistbank.org/dataset/317037/taxon/"+str(usage_id)+"/info")
     rows=info.get("vernacularNames")
     if not isinstance(rows,list):
         raise RuntimeError(f"Catalogue of Life vernacular-name response incomplete for {scientific} ({usage_id})")
@@ -200,11 +211,18 @@ def mdd_common_name(scientific):
 
 def enrich_record(record,category,dataset_licences):
     names=[]
-    sources_checked=["Wikidata exact scientific-name match (P225)","Catalogue of Life Extended Release 3LXR"]
-    col_names,col_id=col_vernacular_names(clean(record.get("scientific_name") or record.get("scientificName") or ""))
-    for col_name,col_lang in col_names:
-        add(names,col_name,col_lang,"Catalogue of Life Extended Release 3LXR (ChecklistBank vernacular names)","CC-BY-4.0","https://www.catalogueoflife.org/data/taxon/"+str(col_id) if col_id else "https://www.catalogueoflife.org/")
+    sources_checked=["Wikidata exact scientific-name match (P225)",COL_SOURCE]
+    source_errors=[]
     scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
+    if scientific_key(scientific) in WIKIDATA_FAILED_NAMES:
+        source_errors.append({"source":"Wikidata exact scientific-name bulk lookup","error":"The batch containing this taxon did not return a valid result payload"})
+    try:
+        col_names,col_id=col_vernacular_names(scientific)
+    except Exception as exc:
+        col_names,col_id=[],None
+        source_errors.append({"source":COL_SOURCE,"error":clean(exc)[:500]})
+    for col_name,col_lang in col_names:
+        add(names,col_name,col_lang,COL_SOURCE+" (vernacular names)","CC-BY-4.0","https://www.catalogueoflife.org/data/taxon/"+str(col_id) if col_id else "https://www.catalogueoflife.org/")
     if category in {"mammals","birds","fauna"}:
         sources_checked.append("BirdNET+ Taxonomy v0.6-Dec2026")
         for birdnet_name,birdnet_lang in BIRDNET_NAMES.get(scientific_key(scientific),[]):
@@ -219,7 +237,8 @@ def enrich_record(record,category,dataset_licences):
         data=get("https://api.gbif.org/v1/species/"+str(key)+"/vernacularNames")
         vernacular_rows=data.get("results") if isinstance(data,dict) else None
         if not isinstance(vernacular_rows,list):
-            raise RuntimeError(f"GBIF vernacular-name lookup failed for {scientific} (key {key})")
+            source_errors.append({"source":"GBIF vernacular-name records","error":f"GBIF response incomplete for {scientific} (key {key})"})
+            vernacular_rows=[]
         for row in vernacular_rows:
             lang=language_code(row.get("language") or "und")
             lic=license_for_dataset(row.get("datasetKey"),dataset_licences)
@@ -235,8 +254,8 @@ def enrich_record(record,category,dataset_licences):
     if not any(x["language"]=="sw" for x in names):
         title=wiki_titles.get("sw")
         if title:add(names,title,"sw","Swahili Wikipedia","CC-BY-SA-4.0","https://sw.wikipedia.org/wiki/"+quote(title.replace(" ","_"),safe="()'!"))
-    scientific_key="".join(c for c in unicodedata.normalize("NFD",scientific).casefold() if unicodedata.category(c)!="Mn")
-    names=[name for name in names if "".join(c for c in unicodedata.normalize("NFD",name["name"]).casefold() if unicodedata.category(c)!="Mn")!=scientific_key]
+    normalized_scientific="".join(c for c in unicodedata.normalize("NFD",scientific).casefold() if unicodedata.category(c)!="Mn")
+    names=[name for name in names if "".join(c for c in unicodedata.normalize("NFD",name["name"]).casefold() if unicodedata.category(c)!="Mn")!=normalized_scientific]
     for lang in ("en","sw"):
         primary=next((x for x in names if x["language"]==lang),None)
         if primary:primary["primary"]=True
@@ -245,7 +264,9 @@ def enrich_record(record,category,dataset_licences):
     record["primary_english_name"]=next((x["name"] for x in names if x["language"]=="en"),None)
     record["primary_swahili_name"]=next((x["name"] for x in names if x["language"]=="sw"),None)
     record["name_sources_checked"]=sources_checked
-    record["name_status"]="found" if names else "searched_no_common_name"
+    record["name_source_errors"]=source_errors
+    record["name_verification_status"]="incomplete" if source_errors else "complete"
+    record["name_status"]="found" if names else ("source_lookup_incomplete" if source_errors else "searched_no_common_name")
     if wdid:record["wikidata_id"]=wdid
     if col_id:record["catalogue_of_life_id"]=col_id
     return record
@@ -257,10 +278,11 @@ def main():
     for category in CATEGORIES:
         source_obj=json.loads((Path("data/categories")/(category+".json")).read_text(encoding="utf-8"))
         all_scientific.extend(clean(r.get("scientific_name")) for r in source_obj.get("records",[]) if isinstance(r,dict))
-    global WIKIDATA_BULK, BIRDNET_NAMES
+    global WIKIDATA_BULK, WIKIDATA_FAILED_NAMES, BIRDNET_NAMES
     BIRDNET_NAMES=load_birdnet_names()
     print(f"BirdNET+ multilingual exact-name matches loaded: {len(BIRDNET_NAMES)}")
     print(f"Bulk-resolving {len(set(all_scientific))} exact scientific names against Wikidata labels, aliases and vernacular-name statements.")
+    WIKIDATA_FAILED_NAMES=set()
     WIKIDATA_BULK=bulk_wikidata_names(all_scientific)
     print(f"Wikidata exact taxon matches with common names: {len(WIKIDATA_BULK)}")
     for category in CATEGORIES:
@@ -277,13 +299,16 @@ def main():
             record["primary_english_name"]=None
             record["primary_swahili_name"]=None
             record["name_status"]="no common name found"
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        # ChecklistBank is a shared public API: keep concurrency low to avoid
+        # turning a transient 429/5xx response into a catalogue-wide failure.
+        with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
             list(pool.map(lambda r:enrich_record(r,category,dataset_licences),records))
         any_names=sum(bool(r["names"]) for r in records)
         english=sum(bool(r["primary_english_name"]) for r in records)
         swahili=sum(bool(r["primary_swahili_name"]) for r in records)
-        missing=[{"scientific_name":r["scientific_name"],"gbif_key":r.get("gbif_key"),"category":category,"status":r.get("name_status")} for r in records if not r.get("names")]
-        coverage[category]={"species":len(records),"any":any_names,"english":english,"swahili":swahili,"missing":len(missing)}
+        missing=[{"scientific_name":r["scientific_name"],"gbif_key":r.get("gbif_key"),"category":category,"status":r.get("name_status"),"source_errors":r.get("name_source_errors",[])} for r in records if not r.get("names")]
+        incomplete=sum(bool(r.get("name_source_errors")) for r in records)
+        coverage[category]={"species":len(records),"any":any_names,"english":english,"swahili":swahili,"missing":len(missing),"source_incomplete":incomplete}
         obj["name_coverage"]=coverage[category]
         path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         public=Path("app/public/data/categories")/(category+".json")
@@ -292,10 +317,10 @@ def main():
         miss=Path("data/quality-reports")/(category+"-species-without-common-names.json")
         miss.parent.mkdir(parents=True,exist_ok=True)
         miss.write_text(json.dumps(missing,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_with_any":sum(x["any"] for x in coverage.values()),"total_english":sum(x["english"] for x in coverage.values()),"total_swahili":sum(x["swahili"] for x in coverage.values()),"allowed_name_licences":sorted(OPEN)}
+    report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_with_any":sum(x["any"] for x in coverage.values()),"total_english":sum(x["english"] for x in coverage.values()),"total_swahili":sum(x["swahili"] for x in coverage.values()),"source_incomplete":sum(x["source_incomplete"] for x in coverage.values()),"allowed_name_licences":sorted(OPEN)}
     Path("data/quality-reports/common-name-coverage.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    lines=["# Common-name coverage","", "| Category | Species | Any name | English | Swahili | Missing |","|---|---:|---:|---:|---:|---:|"]
-    for cat,v in coverage.items():lines.append(f"| {cat.title()} | {v['species']} | {v['any']} | {v['english']} | {v['swahili']} | {v['missing']} |")
+    lines=["# Common-name coverage","", "| Category | Species | Any name | English | Swahili | Missing | Source lookups incomplete |","|---|---:|---:|---:|---:|---:|---:|"]
+    for cat,v in coverage.items():lines.append(f"| {cat.title()} | {v['species']} | {v['any']} | {v['english']} | {v['swahili']} | {v['missing']} | {v['source_incomplete']} |")
     lines += ["","Only names with an explicitly open licence are retained. GBIF vernacular-name records are admitted only when the contributing dataset exposes CC0, CC-BY-4.0 or CC-BY-SA-4.0. Wikidata is CC0; Wikipedia page titles are CC-BY-SA-4.0. No translation or guessed local name is created.","","Per-category files under data/quality-reports/*-species-without-common-names.json enumerate records with no licensed common name."]
     Path("docs/COMMON_NAME_COVERAGE.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2))

@@ -76,7 +76,7 @@ def main():
                 swahili += 1
             if require_source_evidence:
                 checked = record.get("name_sources_checked")
-                required_sources = {"Wikidata exact scientific-name match (P225)", "Catalogue of Life Extended Release 3LXR"}
+                required_sources = {"Wikidata exact scientific-name match (P225)", "Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)"}
                 if category in {"mammals", "birds", "fauna"}:
                     required_sources.add("BirdNET+ Taxonomy v0.6-Dec2026")
                 if category == "mammals":
@@ -85,9 +85,11 @@ def main():
                     required_sources.add("GBIF vernacular-name records and contributing dataset licences")
                 if not isinstance(checked, list) or not required_sources.issubset(set(checked)):
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: source-search evidence incomplete; expected {sorted(required_sources)}, got {checked!r}")
-                if not names and record.get("name_status") != "searched_no_common_name":
+                if record.get("name_source_errors"):
+                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: one or more source lookups failed: {record.get('name_source_errors')}")
+                if not names and record.get("name_status") not in {"searched_no_common_name", "source_lookup_incomplete"}:
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: no-name record must show that source searches completed")
-            elif not names and record.get("name_status") not in {"not verified", "no common name found", "searched_no_common_name"}:
+            elif not names and record.get("name_status") not in {"not verified", "no common name found", "searched_no_common_name", "source_lookup_incomplete"}:
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: missing-name status is not explicit")
             if names and record.get("name_status") != "found":
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: named species status is not found")
@@ -97,6 +99,7 @@ def main():
                     "gbif_key": record.get("gbif_key"),
                     "category": category,
                     "status": record.get("name_status"),
+                    "source_errors": record.get("name_source_errors", []),
                 })
             indexed = norm(" ".join(
                 [record.get("scientific_name", "")]
@@ -107,9 +110,11 @@ def main():
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: search misses common name {name['name']!r}")
             if record.get("scientific_name") and norm(record["scientific_name"]) not in indexed:
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: scientific-name search index missing")
+        source_incomplete = sum(bool(record.get("name_source_errors")) for record in records)
         coverage = {
             "species": len(records), "any": any_names, "english": english,
             "swahili": swahili, "missing": len(missing),
+            "source_incomplete": source_incomplete,
         }
         summary[category] = coverage
         if obj.get("name_coverage") != coverage:
@@ -140,6 +145,8 @@ def main():
         report = json.loads(report_path.read_text(encoding="utf-8"))
         if report.get("categories") != summary:
             errors.append("common-name coverage report differs from per-category source coverage")
+        if report.get("source_incomplete", 0) != sum(item["source_incomplete"] for item in summary.values()):
+            errors.append("common-name coverage report has an incorrect source-incomplete total")
     except Exception as exc:
         errors.append(f"common-name coverage report missing or invalid: {exc}")
     print(json.dumps({"coverage": summary, "failures": errors}, ensure_ascii=False, indent=2))
