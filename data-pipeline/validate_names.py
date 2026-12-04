@@ -27,6 +27,6 @@ def main():
                 if k in seen: errors.append(f"{category}[{i}]: duplicate name {value!r} ({language})")
                 seen.add(k)
     if errors:
-        print("\\n".join(errors));raise SystemExit(1)
+        print("\n".join(errors));raise SystemExit(1)
     print("Name integrity passed: no malformed or duplicate names.")
 if __name__=="__main__":main()
