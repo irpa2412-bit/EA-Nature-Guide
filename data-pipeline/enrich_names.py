@@ -205,7 +205,7 @@ def col_vernacular_names(scientific,force=False):
                 return [(x[0],x[1]) for x in cached.get("names",[])],cached.get("id")
         except (OSError,ValueError,TypeError,KeyError): pass
     search=get("https://api.checklistbank.org/dataset/"+COL_DATASET_KEY+"/nameusage/search",
-        {"q":scientific,"rank":"species","type":"EXACT","limit":10},
+        {"q":scientific,"type":"EXACT","limit":10},
         validator=lambda value:isinstance(value,dict) and isinstance(value.get("result"),list))
     hits=search.get("result")
     if not isinstance(hits,list):
@@ -257,9 +257,11 @@ def mdd_common_name(scientific):
 
 def enrich_record(record,category,dataset_licences):
     names=[]
+    scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
+    # Single-token taxa are genera: CoL is deliberately skipped for them.
+    # GBIF and Wikidata exact-name sources remain enabled.
     sources_checked=["Wikidata exact scientific-name match (P225)"] + ([COL_SOURCE] if len(scientific.split()) >= 2 else [])
     source_errors=[]
-    scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
     if scientific_key(scientific) in WIKIDATA_FAILED_NAMES:
         source_errors.append({"source":"Wikidata exact scientific-name bulk lookup","error":"The batch containing this taxon did not return a valid result payload"})
     try:
