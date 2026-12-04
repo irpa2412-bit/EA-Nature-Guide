@@ -86,7 +86,7 @@ def main():
                 if record.get("gbif_key"):
                     required_sources.add("GBIF vernacular-name records and contributing dataset licences")
                 checked_set=set(checked) if isinstance(checked,list) else set()
-                skipped=record.get("name_sources_skipped",[])
+                skipped=record.get("name_sources_skipped") or []
                 # CoL may be deliberately skipped only when another exact-taxon
                 # source already supplied both visitor languages.
                 col_source="Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)"
