@@ -349,11 +349,8 @@ def main():
         for record in records:
             if not isinstance(record,dict) or not clean(record.get("scientific_name")):
                 raise ValueError(f"{category}: every record must be an object with a scientific_name")
-            record["names"]=[]
-            record["common_names"]=[]
-            record["primary_english_name"]=None
-            record["primary_swahili_name"]=None
-            record["name_status"]="no common name found"
+        # Do not clear existing names before processing: an interrupted run must
+        # preserve completed data for every record not yet revisited.
         # ChecklistBank is a shared public API: keep concurrency low to avoid
         # turning a transient 429/5xx response into a catalogue-wide failure.
         # Process only two records concurrently and checkpoint each completed record
