@@ -16,6 +16,9 @@ BIRDNET_CSV=Path(".cache/vernacular/birdnet-taxonomy.csv")
 COL_DATASET_KEY="317037"
 COL_SOURCE="Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)"
 LOCAL=threading.local()
+COL_RATE_LOCK=threading.Lock()
+COL_LAST_REQUEST=0.0
+COL_MIN_INTERVAL=0.35
 def get(url,params=None,validator=None):
     """Fetch JSON with bounded retries; never cache malformed or structurally incomplete responses."""
     if not hasattr(LOCAL,"session"):
@@ -32,21 +35,34 @@ def get(url,params=None,validator=None):
     for attempt in range(6):
         retry_after=0
         try:
+            if "api.checklistbank.org" in url:
+                global COL_LAST_REQUEST
+                with COL_RATE_LOCK:
+                    wait=max(0.0,COL_MIN_INTERVAL-(time.monotonic()-COL_LAST_REQUEST))
+                    COL_LAST_REQUEST=time.monotonic()+wait
+                if wait: time.sleep(wait)
             response=LOCAL.session.get(url,params=params,timeout=(10,60))
-            if response.status_code in (408,425,429,500,502,503,504):
+            status=response.status_code
+            if status in (408,425,429) or 500 <= status <= 599:
                 retry_after=response.headers.get("Retry-After","")
-                raise requests.HTTPError(f"retryable HTTP {response.status_code}",response=response)
+                raise requests.HTTPError(f"retryable HTTP {status}",response=response)
             response.raise_for_status()
             data=response.json()
             if validator is not None and not validator(data):
                 raise ValueError("incomplete or truncated JSON response")
         except (requests.RequestException,ValueError,TypeError) as exc:
+            if isinstance(exc,requests.HTTPError):
+                status=getattr(getattr(exc,"response",None),"status_code",0)
+                if status not in (408,425,429) and not 500 <= status <= 599:
+                    print(f"WARNING: non-retryable HTTP error for {prepared}: {clean(exc)[:240]}")
+                    return {}
             if attempt==5:
-                print(f"WARNING: lookup exhausted retries for {prepared}: {clean(exc)[:240]}")
+                print(f"WARNING: lookup exhausted six attempts for {prepared}: {clean(exc)[:240]}")
                 return {}
             try: delay=min(45.0,float(retry_after))
             except (TypeError,ValueError): delay=0
-            time.sleep(max(delay,min(30.0,2**attempt)+random.uniform(0.15,1.25)))
+            backoff=min(30.0,2**attempt)+random.uniform(0.15,1.25)
+            time.sleep(max(delay,backoff))
             continue
         try:
             cache_dir.mkdir(parents=True,exist_ok=True)
