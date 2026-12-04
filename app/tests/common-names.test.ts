@@ -14,19 +14,20 @@ describe('verified bilingual common-name presentation',()=>{
   expect(commonNamePair(base)).toBe('Lion · Simba');
   expect(verifiedCommonNameSearchFields(base)).toEqual(['Lion','Simba']);
  });
- it('does not trust denormalized display fields without a licensed source record',()=>{
+ it('does not trust denormalized display fields without a sourced name record',()=>{
   const species={primary_english_name:'Invented name',primary_swahili_name:'Jina la kubuni',names:[]};
   expect(hasVerifiedCommonName(species)).toBe(false);
   expect(primaryCommonName(species)).toBe('');
  });
- it('rejects missing source URLs, unsupported licences and unknown languages',()=>{
+ it('requires source attribution and a known language, but not a media licence',()=>{
   const species={names:[
    {name:'Unsupported',language:'en',source:'Source',source_url:'',licence:'CC-BY-4.0',primary:true},
    {name:'Unlicensed',language:'sw',source:'Source',source_url:'https://example.org/name',licence:'All rights reserved',primary:true},
    {name:'Unknown language',language:'und',source:'Source',source_url:'https://example.org/name',licence:'CC0-1.0',primary:true},
   ]};
-  expect(hasVerifiedCommonName(species)).toBe(false);
-  expect(commonNamePair(species)).toBe('');
+  expect(hasVerifiedCommonName(species)).toBe(true);
+  expect(commonNamePair(species)).toBe('Unlicensed');
+  expect(hasVerifiedCommonName({names:[species.names[0],species.names[2]]})).toBe(false);
  });
  it('recognizes regional English codes and displays other sourced languages before scientific names',()=>{
   const species={names:[
