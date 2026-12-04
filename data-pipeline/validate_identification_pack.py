@@ -6,11 +6,16 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'app/public/identification-pack'
 errors=[]
 manifest_path=OUT/'manifest.json'; evaluation_path=OUT/'evaluation.json'
+verification_path=ROOT/'app/public/data/photo-verification.json'
 if not manifest_path.exists(): errors.append('identification pack manifest is missing')
 if not evaluation_path.exists(): errors.append('held-out evaluation report is missing')
+if not verification_path.exists(): errors.append('per-photo BioCLIP verification report is missing')
 if errors:
  print('\n'.join('ERROR: '+x for x in errors)); raise SystemExit(1)
 manifest=json.loads(manifest_path.read_text()); evaluation=json.loads(evaluation_path.read_text())
+verification=json.loads(verification_path.read_text()) if verification_path.exists() else {}
+if verification.get('model')!='BioCLIP ViT-B/16': errors.append('photo verification report model metadata missing')
+if 'not a human determination' not in verification.get('method',''): errors.append('photo verification report must disclose that model ranking is not human determination')
 if manifest.get('model_license')!='MIT': errors.append('BioCLIP licence is not recorded as MIT')
 encoder=OUT/manifest.get('encoder','')
 if not encoder.exists(): errors.append('quantised ONNX image encoder is missing')
@@ -29,6 +34,15 @@ for category in ('mammals','birds','fauna','flora'):
  if text_ids!=expected: errors.append(f'{category}: text embeddings cover {len(text_ids)} of {len(expected)} species')
  for row in rows:
   if row.get('species_index',-1)<0 or row['species_index']>=len(records): errors.append(f'{category}: out-of-range species index')
+ visual=verification.get('categories',{}).get(category,{})
+ photo_rows=visual.get('photos',[])
+ for photo in photo_rows:
+  status=photo.get('status')
+  if status not in {'top1','top5','outside_top5','not_evaluated'}: errors.append(f'{category}: invalid photo visual-match status {status!r}')
+  idx=photo.get('species_index',-1); photo_idx=photo.get('photo_index',-1)
+  if idx<0 or idx>=len(records): errors.append(f'{category}: photo verification species index out of range')
+  elif photo_idx<0 or photo_idx>=len(records[idx].get('photos',[])): errors.append(f'{category}: photo verification photo index out of range')
+  elif photo.get('source_url')!=records[idx]['photos'][photo_idx].get('source_url',''): errors.append(f'{category}: photo verification source does not match catalogue image')
  metric=evaluation.get(category,{})
  sample_count=int(metric.get('sample_photo_top5_count',0))
  if sample_count != 5: errors.append(f'{category}: sample photo returned {sample_count} matches; expected exactly five')
