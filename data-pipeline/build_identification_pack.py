@@ -20,14 +20,14 @@ torch.onnx.export(ImageEncoder(model).eval(),torch.zeros(1,3,224,224),str(fp),in
 quant=OUT/'bioclip-vision-int8.onnx'
 quantize_dynamic(str(fp),str(quant),weight_type=QuantType.QInt8,op_types_to_quantize=['MatMul','Gemm']); fp.unlink(missing_ok=True)
 def load_photo(job):
- idx,photo_index,kind,url=job
+ idx,photo_index,kind,url,source_url=job
  try:
   req=urllib.request.Request(url,headers={'User-Agent':'EA-Nature-Guide/1.0'})
   with urllib.request.urlopen(req,timeout=15) as response: raw=response.read(5*1024*1024)
-  return idx,photo_index,kind,preprocess(Image.open(BytesIO(raw)).convert('RGB'))
+  return idx,photo_index,kind,source_url,preprocess(Image.open(BytesIO(raw)).convert('RGB'))
  except Exception as exc:
   print(f'photo embedding skipped {kind} species {idx} photo {photo_index}: {exc}')
-  return idx,photo_index,kind,None
+  return idx,photo_index,kind,source_url,None
 manifest={'model':'BioCLIP ViT-B/16','model_license':'MIT','model_source':'https://huggingface.co/imageomics/bioclip','encoder':'bioclip-vision-int8.onnx','embedding_dimension':512,'quantisation':'ONNX dynamic INT8 weights','created_at':datetime.now(timezone.utc).isoformat(),'files':{}}
 evaluation={}; visual_report={}
 for category in ('mammals','birds','fauna','flora'):
@@ -48,25 +48,25 @@ for category in ('mammals','birds','fauna','flora'):
  jobs=[]
  for i,s in species:
   for photo_index,photo in enumerate((s.get('photos') or [])[:5]):
-   if photo.get('url'): jobs.append((i,photo_index,'catalogue_photo' if photo_index==0 else 'heldout_photo',photo['url']))
+   if photo.get('url'): jobs.append((i,photo_index,'catalogue_photo' if photo_index==0 else 'heldout_photo',photo['url'],photo.get('source_url','')))
  with ThreadPoolExecutor(max_workers=12) as pool: loaded=list(pool.map(load_photo,jobs))
- photo_rows=[x for x in loaded if x[3] is not None]
+ photo_rows=[x for x in loaded if x[4] is not None]
  heldout=[]; visual_rows=[]
- for i,photo_index,kind,embedding in loaded:
+ for i,photo_index,kind,source_url,embedding in loaded:
   if embedding is None:
-   visual_rows.append({'species_index':i,'photo_index':photo_index,'status':'not_evaluated','reason':'image_fetch_or_decode_failed'})
+   visual_rows.append({'species_index':i,'photo_index':photo_index,'status':'not_evaluated','reason':'image_fetch_or_decode_failed','source_url':source_url})
 
  sample_query=None
  for start in range(0,len(photo_rows),16):
-  chunk=photo_rows[start:start+16]; batch=torch.stack([x[2] for x in chunk])
+  chunk=photo_rows[start:start+16]; batch=torch.stack([x[4] for x in chunk])
   with torch.no_grad(): encoded=torch.nn.functional.normalize(model.encode_image(batch),dim=-1).cpu().numpy().astype('<f4')
-  for (species_idx,photo_index,kind,_),emb in zip(chunk,encoded):
+  for (species_idx,photo_index,kind,source_url,_),emb in zip(chunk,encoded):
    scores=text_matrix@emb
    ranking=np.argsort(scores)[::-1]
    positions=np.where(ranking==species_idx)[0]
    rank=int(positions[0])+1 if len(positions) else len(ranking)+1
    top=[{'scientific_name':records[int(j)].get('scientific_name') or records[int(j)].get('scientificName'),'score':round(float(scores[int(j)]),6)} for j in ranking[:5]]
-   visual_rows.append({'species_index':species_idx,'photo_index':photo_index,'status':'top1' if rank==1 else ('top5' if rank<=5 else 'outside_top5'),'match_rank':rank,'match_score':round(float(scores[species_idx]),6),'top5_candidates':top})
+   visual_rows.append({'species_index':species_idx,'photo_index':photo_index,'source_url':source_url,'status':'top1' if rank==1 else ('top5' if rank<=5 else 'outside_top5'),'match_rank':rank,'match_score':round(float(scores[species_idx]),6),'top5_candidates':top})
    if kind=='catalogue_photo':
     vectors.append(emb); index.append({'species_index':species_idx,'kind':'catalogue_photo','scientific_name':records[species_idx].get('scientific_name') or records[species_idx].get('scientificName')})
     if sample_query is None: sample_query=emb
