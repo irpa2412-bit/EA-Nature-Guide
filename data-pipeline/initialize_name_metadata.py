@@ -32,9 +32,13 @@ def main():
             swahili_row = next((row for row in names if isinstance(row, dict) and row.get("language") == "sw" and row.get("primary") is True), None)
             record["primary_english_name"] = english_row.get("name") if english_row else None
             record["primary_swahili_name"] = swahili_row.get("name") if swahili_row else None
+            if record.get("name_source_errors"):
+                record["name_verification_status"] = "lookup_unverified"
             if names:
                 record["name_status"] = "found"
             else:
+                if record.get("name_source_errors"):
+                    record["name_status"] = "lookup_unverified"
                 record.setdefault("name_status", "not verified")
                 if record["name_status"] not in ("not verified", "no common name found"):
                     record["name_status"] = "not verified"
@@ -50,7 +54,7 @@ def main():
             swahili += bool(record["primary_swahili_name"])
         coverage = {
             "species": len(records), "any": any_names, "english": english,
-            "swahili": swahili, "missing": len(missing), "source_incomplete": sum(bool(record.get("name_source_errors")) for record in records),
+            "swahili": swahili, "missing": len(missing), "source_incomplete": sum(bool(record.get("name_source_errors")) for record in records), "lookup_unverified": sum(record.get("name_verification_status") == "lookup_unverified" or record.get("name_status") == "lookup_unverified" for record in records),
         }
         obj["name_coverage"] = coverage
         source.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -68,6 +72,7 @@ def main():
         "total_english": sum(row["english"] for row in summary.values()),
         "total_swahili": sum(row["swahili"] for row in summary.values()),
         "source_incomplete": sum(row["source_incomplete"] for row in summary.values()),
+        "lookup_unverified": sum(row["lookup_unverified"] for row in summary.values()),
         "allowed_name_licences": ["CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0"],
     }
     Path("data/quality-reports/common-name-coverage.json").write_text(

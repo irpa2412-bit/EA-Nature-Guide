@@ -70,7 +70,8 @@ describe('East Africa field guide',()=>{
  });
  it('keeps scientific names searchable and secondary when common names are not verified',()=>{
   const s=source();expect(s).toContain('[x.scientific_name,...verifiedCommonNameSearchFields(x)]');
-  expect(s).toContain('pack.records.filter(searchMatches)');
+  expect(s).toContain('return matchesSearch(query,[x.scientific_name,...verifiedCommonNameSearchFields(x)])');
+  expect(s).toContain('pack.records.filter(hasCommonName).filter(searchMatches)');
   expect(s).toContain('Common name not verified');
  });
 

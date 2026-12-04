@@ -50,7 +50,7 @@ def main():
                 language = str(name.get("language") or "").strip().lower()
                 source_url = str(name.get("source_url") or "").strip()
                 licence = name.get("licence")
-                if not value or not language or not name.get("source") or not source_url.startswith("https://"):
+                if not value or not language or not name.get("source") or not source_url.startswith("https://") or not __import__("re").fullmatch(r"[a-z]{2,3}(?:-[a-z0-9]{2,8})*", language):
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: name requires name, language, source label and HTTPS source_url")
                 if licence not in ALLOWED:
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: unsupported or missing name licence {licence!r}")
@@ -76,20 +76,28 @@ def main():
                 swahili += 1
             if require_source_evidence:
                 checked = record.get("name_sources_checked")
-                required_sources = {"Wikidata exact scientific-name match (P225)", "Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)"}
-                if category in {"mammals", "birds", "fauna"}:
+                required_sources = {"Wikidata exact scientific-name match (P225)"}
+                if len(str(record.get("scientific_name") or "").replace("_", " ").split()) >= 2:
+                    required_sources.add("Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)")
+                if category in {"mammals", "birds", "fauna"} and len(str(record.get("scientific_name") or "").replace("_", " ").split()) >= 2:
                     required_sources.add("BirdNET+ Taxonomy v0.6-Dec2026")
-                if category == "mammals":
+                if category == "mammals" and len(str(record.get("scientific_name") or "").replace("_", " ").split()) >= 2:
                     required_sources.add("Mammal Diversity Database v2.5")
                 if record.get("gbif_key"):
                     required_sources.add("GBIF vernacular-name records and contributing dataset licences")
                 if not isinstance(checked, list) or not required_sources.issubset(set(checked)):
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: source-search evidence incomplete; expected {sorted(required_sources)}, got {checked!r}")
-                if record.get("name_source_errors"):
-                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: one or more source lookups failed: {record.get('name_source_errors')}")
-                if not names and record.get("name_status") not in {"searched_no_common_name", "source_lookup_incomplete"}:
-                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: no-name record must show that source searches completed")
-            elif not names and record.get("name_status") not in {"not verified", "no common name found", "searched_no_common_name", "source_lookup_incomplete"}:
+                # Source outages are quality-report entries, not catalogue-integrity
+                # failures. Names from successful sources remain valid and visible.
+                # Every retained name is still checked above for source, HTTPS URL,
+                # explicit open licence, uniqueness and primary-name consistency.
+                if record.get("name_source_errors") and record.get("name_verification_status") != "lookup_unverified":
+                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: lookup errors are not marked lookup_unverified")
+                if record.get("name_verification_status") == "lookup_unverified" and not record.get("name_source_errors"):
+                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: lookup_unverified has no recorded source error")
+                if not names and record.get("name_status") not in {"searched_no_common_name", "source_lookup_incomplete", "lookup_unverified"}:
+                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: no-name record must show completed or unverified source searches")
+            elif not names and record.get("name_status") not in {"not verified", "no common name found", "searched_no_common_name", "source_lookup_incomplete", "lookup_unverified"}:
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: missing-name status is not explicit")
             if names and record.get("name_status") != "found":
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: named species status is not found")
@@ -111,10 +119,12 @@ def main():
             if record.get("scientific_name") and norm(record["scientific_name"]) not in indexed:
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: scientific-name search index missing")
         source_incomplete = sum(bool(record.get("name_source_errors")) for record in records)
+        lookup_unverified = sum(record.get("name_verification_status") == "lookup_unverified" or record.get("name_status") == "lookup_unverified" for record in records)
         coverage = {
             "species": len(records), "any": any_names, "english": english,
             "swahili": swahili, "missing": len(missing),
             "source_incomplete": source_incomplete,
+            "lookup_unverified": lookup_unverified,
         }
         summary[category] = coverage
         if obj.get("name_coverage") != coverage:
@@ -147,6 +157,8 @@ def main():
             errors.append("common-name coverage report differs from per-category source coverage")
         if report.get("source_incomplete", 0) != sum(item["source_incomplete"] for item in summary.values()):
             errors.append("common-name coverage report has an incorrect source-incomplete total")
+        if report.get("lookup_unverified", 0) != sum(item["lookup_unverified"] for item in summary.values()):
+            errors.append("common-name coverage report has an incorrect lookup_unverified total")
     except Exception as exc:
         errors.append(f"common-name coverage report missing or invalid: {exc}")
     print(json.dumps({"coverage": summary, "failures": errors}, ensure_ascii=False, indent=2))

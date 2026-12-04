@@ -29,19 +29,81 @@ class CommonNameTests(unittest.TestCase):
   original=module.get
   try:
    requested=[]
-   def fake_get(url,params=None):
+   def fake_get(url,params=None,validator=None):
     if url.endswith("/nameusage/search"):
      requested.append((url,params))
-     return {"result":[{"id":"Q123","usage":{"id":"Q123","status":"accepted","name":{"scientificName":"Acacia tortilis"}}}]}
-    return {"vernacularNames":[{"name":"Umbrella thorn","language":"en"},{"name":"Mgunga","language":"sw"}]}
+     data={"result":[{"id":"Q123","usage":{"id":"Q123","status":"accepted","name":{"scientificName":"Acacia tortilis"}}}]}
+     self.assertTrue(validator(data))
+     return data
+    data={"vernacularNames":[{"name":"Umbrella thorn","language":"en"},{"name":"Mgunga","language":"sw"}]}
+    self.assertTrue(validator(data))
+    return data
    module.get=fake_get
-   names,taxon_id=module.col_vernacular_names("Acacia_tortilis")
+   names,taxon_id=module.col_vernacular_names("Acacia_tortilis",force=True)
    self.assertEqual(taxon_id,"Q123")
    self.assertEqual(requested[0][1]["q"],"Acacia tortilis")
+   self.assertNotIn("rank",requested[0][1])
    self.assertIn("/dataset/317037/nameusage/search",requested[0][0])
    self.assertIn(("Umbrella thorn","en"),names)
    self.assertIn(("Mgunga","sw"),names)
   finally:module.get=original
+ def test_incomplete_responses_are_retried_six_times(self):
+  original_session=module.requests.Session
+  original_sleep=module.time.sleep
+  had_session=hasattr(module.LOCAL,"session")
+  saved_session=getattr(module.LOCAL,"session",None)
+  calls={"count":0}
+  class Response:
+   status_code=200
+   headers={}
+   def __init__(self,data):self.data=data
+   def raise_for_status(self):pass
+   def json(self):return self.data
+  class Session:
+   headers={}
+   def get(self,url,params=None,timeout=None):
+    calls["count"]+=1
+    return Response({"result":[]} if calls["count"]==6 else {})
+  try:
+   module.LOCAL.__dict__.pop("session",None)
+   module.requests.Session=Session
+   module.time.sleep=lambda delay:None
+   data=module.get("https://example.test/ea-nature-retry-unit-test",validator=lambda value:isinstance(value,dict) and isinstance(value.get("result"),list))
+   self.assertEqual(calls["count"],6)
+   self.assertEqual(data,{"result":[]})
+  finally:
+   module.requests.Session=original_session
+   module.time.sleep=original_sleep
+   if had_session:module.LOCAL.session=saved_session
+   else:module.LOCAL.__dict__.pop("session",None)
+ def test_genus_name_skips_species_only_catalogue_of_life_search(self):
+  original=module.get
+  try:
+   calls=[]
+   module.get=lambda url,params=None,validator=None: calls.append((url,params)) or {}
+   names,taxon_id=module.col_vernacular_names("Ficus")
+   self.assertEqual(names,[])
+   self.assertIsNone(taxon_id)
+   self.assertEqual(calls,[])
+  finally:module.get=original
+ def test_genus_records_use_only_gbif_and_wikidata_sources(self):
+  original_birdnet=module.BIRDNET_NAMES
+  original_mdd=module.mdd_common_name
+  original_wikidata=module.wikidata_names
+  original_failed=module.WIKIDATA_FAILED_NAMES
+  try:
+   module.BIRDNET_NAMES={"ficus":[("Fig","en")]}
+   module.mdd_common_name=lambda scientific:"Fig"
+   module.wikidata_names=lambda scientific:([],None,{})
+   module.WIKIDATA_FAILED_NAMES=set()
+   enriched=module.enrich_record({"scientific_name":"Ficus"},"mammals",{})
+   self.assertEqual(enriched["names"],[])
+   self.assertEqual(enriched["name_sources_checked"],["Wikidata exact scientific-name match (P225)"])
+  finally:
+   module.BIRDNET_NAMES=original_birdnet
+   module.mdd_common_name=original_mdd
+   module.wikidata_names=original_wikidata
+   module.WIKIDATA_FAILED_NAMES=original_failed
  def test_birdnet_csv_loads_all_localized_common_name_columns(self):
   with tempfile.TemporaryDirectory() as directory:
    path=Path(directory)/"birdnet.csv"
