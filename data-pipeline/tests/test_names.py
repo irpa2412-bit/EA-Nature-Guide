@@ -28,13 +28,16 @@ class CommonNameTests(unittest.TestCase):
  def test_catalogue_of_life_exact_match_returns_vernacular_names(self):
   original=module.get
   try:
+   requested=[]
    def fake_get(url,params=None):
     if url.endswith("/nameusage/search"):
+     requested.append((url,params))
      return {"result":[{"id":"Q123","usage":{"id":"Q123","status":"accepted","name":{"scientificName":"Acacia tortilis"}}}]}
     return {"vernacularNames":[{"name":"Umbrella thorn","language":"en"},{"name":"Mgunga","language":"sw"}]}
    module.get=fake_get
    names,taxon_id=module.col_vernacular_names("Acacia_tortilis")
    self.assertEqual(taxon_id,"Q123")
+   self.assertEqual(requested[0][1]["q"],"Acacia tortilis")
    self.assertIn(("Umbrella thorn","en"),names)
    self.assertIn(("Mgunga","sw"),names)
   finally:module.get=original
