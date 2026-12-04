@@ -6,7 +6,9 @@
 | GBIF occurrence API | https://api.gbif.org/v1/occurrence/search | Country-filtered bird, fauna and flora species presence; mammal presence cross-checks | Only occurrence records explicitly marked CC0 or CC-BY-4.0 enter the three non-mammal category packs. Each species retains individual occurrence URL, licence and publisher attribution. |
 | GBIF ChecklistBank / registry | https://api.gbif.org/v1/dataset/search and https://api.gbif.org/v1/species | Discover and cite checklist datasets | Checklist dataset metadata is included only when it reports CC0 or CC-BY-4.0. Checklist metadata is provenance context; the current species lists for birds, fauna and flora are built from licensed occurrence records, not checklist taxon rows. |
 | IUCN Red List API | https://www.iucnredlist.org/resources/api | Preferred conservation status source | No token configured; no status is inferred. |
-| Wikidata | https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service | Possible future fallback for explicitly sourced facts | Not used to fabricate distribution or ecological facts. |
+| BirdNET+ Taxonomy v0.6-Dec2026 | https://birdnet.cornell.edu/taxonomy/api/download/csv | Multilingual common names for birds, mammals, insects, amphibians, reptiles, fish, spiders and crustaceans; joined only by exact scientific names | CC-BY-SA-4.0; cite BirdNET+ Taxonomy v0.6-Dec2026 and retain the source dataset URL. |
+| Wikidata | https://query.wikidata.org/sparql | Batch-matched English, Kiswahili and other-language labels, aliases and vernacular-name statements, joined only by exact scientific-name (P225) claims | CC0; each accepted name retains its taxon item URL. |
+| GBIF vernacular names | https://api.gbif.org/v1/species/{key}/vernacularNames | All available language vernacular names for catalogue taxa | Each name is retained only when its contributing dataset explicitly declares CC0, CC-BY-4.0 or CC-BY-SA-4.0; source dataset URL retained. |
 
 ## Geographic and licence rules
 
