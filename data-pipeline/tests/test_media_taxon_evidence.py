@@ -58,16 +58,23 @@ class PhotoTaxonEvidenceTests(unittest.TestCase):
             def fake_get(url, params=None):
                 if params and params.get("action") == "wbsearchentities":
                     return {"search": [{"id": "Q1"}, {"id": "Q2"}]}
-                entity_id = params["ids"]
-                if entity_id == "Q1":
-                    return {"entities": {"Q1": {"claims": {"P225": [
-                        {"mainsnak": {"datavalue": {"value": "Panthera pardus"}}}
-                    ], "P18": []}}}}
-                return {"entities": {"Q2": {"claims": {"P225": [
-                    {"mainsnak": {"datavalue": {"value": "Panthera leo"}}}
-                ], "P18": []}}}}
+                if params and params.get("action") == "wbgetentities":
+                    entity_id = params["ids"]
+                    scientific = "Panthera pardus" if entity_id == "Q1" else "Panthera leo"
+                    return {"entities": {entity_id: {"claims": {
+                        "P225": [{"mainsnak": {"datavalue": {"value": scientific}}}],
+                        "P18": [{"mainsnak": {"datavalue": {"value": "Lion.jpg"}}}] if entity_id == "Q2" else []
+                    }}}}
+                return {"query": {"pages": {"1": {"imageinfo": [{
+                    "url": "https://example.org/lion.jpg",
+                    "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lion.jpg",
+                    "extmetadata": {"LicenseShortName": {"value": "CC BY 4.0"},
+                                    "Artist": {"value": "Creator"}}
+                }]}}}}
             module.get_json = fake_get
-            self.assertEqual(module.wikidata_commons("Panthera_leo"), [])
+            photos = module.wikidata_commons("Panthera_leo")
+            self.assertEqual(len(photos), 1)
+            self.assertEqual(photos[0]["taxon_match_status"], "exact_wikidata_P225")
         finally:
             module.get_json = original
 
