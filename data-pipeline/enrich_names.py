@@ -9,6 +9,9 @@ import requests
 CATEGORIES=("mammals","birds","fauna","flora")
 OPEN={"CC0","CC0-1.0","CC-BY-4.0","CC-BY-SA-4.0"}
 EA_LANG={"sw","ki","luo","mas","mer","kln","rw","rn","lg","ny","nyk","kam","guz","luy","teo","ach","cgg","nyn","so","am","om","ti","aa"}
+WIKIDATA_BULK={}
+BIRDNET_NAMES={}
+BIRDNET_CSV=Path(".cache/vernacular/birdnet-taxonomy.csv")
 LOCAL=threading.local()
 def get(url,params=None):
     if not hasattr(LOCAL,"session"):
