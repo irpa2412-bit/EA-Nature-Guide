@@ -30,16 +30,11 @@ class CommonNameTests(unittest.TestCase):
 
  def test_mdd_main_common_name_is_loaded(self):
   with tempfile.TemporaryDirectory() as directory:
-   path=Path(directory)/"mdd.csv"
-   path.write_text("binomial,mainCommonName\\nPanthera leo,Lion\\n",encoding="utf-8")
+   path=Path(directory)/"MDD_v2.5_6904species.csv"
+   path.write_text("binomial,mainCommonName\nPanthera leo,Lion\n",encoding="utf-8")
    original=module.Path
-   try:
-    module.Path=Path
-    result={}
-    with path.open(encoding="utf-8-sig",newline="") as handle:
-     import csv
-     for row in csv.DictReader(handle):
-      result[module.key(row["binomial"])]=row["mainCommonName"]
-    self.assertEqual(result["panthera leo"],"Lion")
+   module.Path=lambda value: path if str(value)==".cache/mdd/MDD_v2.5_6904species.csv" else original(value)
+   try:self.assertEqual(module.mdd_index()["panthera leo"],"Lion")
    finally:module.Path=original
-\nif __name__=="__main__":unittest.main()
+
+if __name__=="__main__":unittest.main()
