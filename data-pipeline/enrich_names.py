@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Enrich visitor catalogues with licensed English, Kiswahili and regional names; retain explicit no-name ledgers."""
 from __future__ import annotations
-import concurrent.futures, csv, hashlib, json, re, threading, time, unicodedata
+import concurrent.futures, csv, hashlib, json, random, re, threading, time, unicodedata
 from pathlib import Path
 from urllib.parse import quote
 import requests
@@ -16,33 +16,44 @@ BIRDNET_CSV=Path(".cache/vernacular/birdnet-taxonomy.csv")
 COL_DATASET_KEY="317037"
 COL_SOURCE="Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)"
 LOCAL=threading.local()
-def get(url,params=None):
+def get(url,params=None,validator=None):
+    """Fetch JSON with bounded retries; never cache malformed or structurally incomplete responses."""
     if not hasattr(LOCAL,"session"):
         LOCAL.session=requests.Session()
         LOCAL.session.headers.update({"User-Agent":"EA-Nature-Guide/1.0 (open biodiversity catalogue; https://github.com/irpa2412-bit/EA-Nature-Guide)"})
     prepared=requests.Request("GET",url,params=params).prepare().url
-    cache_dir=Path(".cache/gbif/http")
+    cache_dir=Path(".cache/vernacular/http")
     cache_file=cache_dir/(hashlib.sha256(prepared.encode("utf-8")).hexdigest()+".json")
     if cache_file.is_file():
-        try:return json.loads(cache_file.read_text(encoding="utf-8"))
-        except (OSError,ValueError):pass
+        try:
+            cached=json.loads(cache_file.read_text(encoding="utf-8"))
+            if validator is None or validator(cached): return cached
+        except (OSError,ValueError,TypeError): pass
     for attempt in range(6):
-        try:r=LOCAL.session.get(url,params=params,timeout=(10,60))
-        except requests.RequestException:
-            if attempt==5:return {}
-            time.sleep(min(30,2**attempt));continue
-        if r.status_code in (429,500,502,503,504):
-            if attempt==5:return {}
-            time.sleep(min(30,2**attempt));continue
-        if r.status_code>=400:return {}
-        try:data=r.json()
-        except ValueError:return {}
+        retry_after=0
+        try:
+            response=LOCAL.session.get(url,params=params,timeout=(10,60))
+            if response.status_code in (408,425,429,500,502,503,504):
+                retry_after=response.headers.get("Retry-After","")
+                raise requests.HTTPError(f"retryable HTTP {response.status_code}",response=response)
+            response.raise_for_status()
+            data=response.json()
+            if validator is not None and not validator(data):
+                raise ValueError("incomplete or truncated JSON response")
+        except (requests.RequestException,ValueError,TypeError) as exc:
+            if attempt==5:
+                print(f"WARNING: lookup exhausted retries for {prepared}: {clean(exc)[:240]}")
+                return {}
+            try: delay=min(45.0,float(retry_after))
+            except (TypeError,ValueError): delay=0
+            time.sleep(max(delay,min(30.0,2**attempt)+random.uniform(0.15,1.25)))
+            continue
         try:
             cache_dir.mkdir(parents=True,exist_ok=True)
             temp=cache_file.with_suffix(".tmp")
             temp.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
             temp.replace(cache_file)
-        except OSError:pass
+        except OSError: pass
         return data
     return {}
 
@@ -163,17 +174,26 @@ def load_birdnet_names(path=BIRDNET_CSV):
                     found.append((value,lang))
     return names
 
-def col_vernacular_names(scientific):
-    """Resolve an exact species usage in the current Catalogue of Life XR release and retrieve its published vernacular names."""
-    # Source catalogues encode binomials with underscores in some records;
-    # ChecklistBank expects the canonical space-separated scientific name.
+def col_vernacular_names(scientific,force=False):
+    """Resolve a species in CoL; cache verified names and verified empty results, not outages."""
     scientific=clean(scientific).replace("_"," ")
-    search=get("https://api.checklistbank.org/dataset/"+COL_DATASET_KEY+"/nameusage/search",{
-        "q":scientific,"rank":"species","type":"EXACT","limit":10
-    })
+    # A one-token taxon is a genus, not an exact species usage. GBIF and Wikidata
+    # remain available for those records without issuing a misleading CoL species search.
+    if len(scientific.split()) < 2: return [],None
+    cache_dir=Path(".cache/vernacular/col-results")
+    cache_file=cache_dir/(hashlib.sha256(scientific.casefold().encode("utf-8")).hexdigest()+".json")
+    if not force and cache_file.is_file():
+        try:
+            cached=json.loads(cache_file.read_text(encoding="utf-8"))
+            if cached.get("status") in {"found","no_names"}:
+                return [(x[0],x[1]) for x in cached.get("names",[])],cached.get("id")
+        except (OSError,ValueError,TypeError,KeyError): pass
+    search=get("https://api.checklistbank.org/dataset/"+COL_DATASET_KEY+"/nameusage/search",
+        {"q":scientific,"rank":"species","type":"EXACT","limit":10},
+        validator=lambda value:isinstance(value,dict) and isinstance(value.get("result"),list))
     hits=search.get("result")
     if not isinstance(hits,list):
-        raise RuntimeError(f"Catalogue of Life search failed for {scientific}")
+        raise RuntimeError(f"Catalogue of Life search failed after six attempts for {scientific}")
     usage_id=None
     for hit in hits:
         usage=hit.get("usage",{}) if isinstance(hit,dict) else {}
@@ -181,17 +201,27 @@ def col_vernacular_names(scientific):
         if clean(name.get("scientificName")).casefold()==scientific.casefold() and usage.get("status")=="accepted":
             usage_id=usage.get("id") or hit.get("id")
             break
-    if not usage_id:return [],None
-    info=get("https://api.checklistbank.org/dataset/317037/taxon/"+str(usage_id)+"/info")
+    if not usage_id:
+        result={"status":"no_names","names":[],"id":None}
+        cache_dir.mkdir(parents=True,exist_ok=True)
+        cache_file.write_text(json.dumps(result,ensure_ascii=False),encoding="utf-8")
+        return [],None
+    info=get("https://api.checklistbank.org/dataset/"+COL_DATASET_KEY+"/taxon/"+str(usage_id)+"/info",
+        validator=lambda value:isinstance(value,dict) and isinstance(value.get("vernacularNames"),list))
     rows=info.get("vernacularNames")
     if not isinstance(rows,list):
-        raise RuntimeError(f"Catalogue of Life vernacular-name response incomplete for {scientific} ({usage_id})")
+        raise RuntimeError(f"Catalogue of Life vernacular-name response incomplete after six attempts for {scientific} ({usage_id})")
     names=[]
     for row in rows:
-        if not isinstance(row,dict):continue
+        if not isinstance(row,dict): continue
         value=clean(row.get("name") or row.get("vernacularName"))
         lang=language_code(row.get("language") or row.get("languageCode") or row.get("lang"))
-        if value and lang and (value,lang) not in names:names.append((value,lang))
+        if value and lang and (value,lang) not in names: names.append((value,lang))
+    result={"status":"found" if names else "no_names","names":names,"id":str(usage_id)}
+    cache_dir.mkdir(parents=True,exist_ok=True)
+    temp=cache_file.with_suffix(".tmp")
+    temp.write_text(json.dumps(result,ensure_ascii=False),encoding="utf-8")
+    temp.replace(cache_file)
     return names,str(usage_id)
 
 def mdd_common_name(scientific):
