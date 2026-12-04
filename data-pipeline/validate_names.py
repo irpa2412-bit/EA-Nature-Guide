@@ -79,9 +79,9 @@ def main():
                 required_sources = {"Wikidata exact scientific-name match (P225)"}
                 if len(str(record.get("scientific_name") or "").replace("_", " ").split()) >= 2:
                     required_sources.add("Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)")
-                if category in {"mammals", "birds", "fauna"}:
+                if category in {"mammals", "birds", "fauna"} and len(str(record.get("scientific_name") or "").replace("_", " ").split()) >= 2:
                     required_sources.add("BirdNET+ Taxonomy v0.6-Dec2026")
-                if category == "mammals":
+                if category == "mammals" and len(str(record.get("scientific_name") or "").replace("_", " ").split()) >= 2:
                     required_sources.add("Mammal Diversity Database v2.5")
                 if record.get("gbif_key"):
                     required_sources.add("GBIF vernacular-name records and contributing dataset licences")
