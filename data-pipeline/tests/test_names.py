@@ -56,6 +56,15 @@ class CommonNameTests(unittest.TestCase):
    self.assertIn(("Lion","en"),found["panthera leo"]["names"])
    self.assertIn(("Simba","sw"),found["panthera leo"]["names"])
   finally:module.get=original
+ def test_wikidata_batch_failure_is_recorded_without_aborting_catalogue(self):
+  original=module.get
+  try:
+   module.WIKIDATA_FAILED_NAMES=set()
+   module.get=lambda url,params=None: {}
+   found=module.bulk_wikidata_names(["Acacia tortilis"])
+   self.assertEqual(found,{})
+   self.assertIn("acacia tortilis",module.WIKIDATA_FAILED_NAMES)
+  finally:module.get=original
  def test_non_language_names_are_not_admitted(self):
   names=[]
   module.add(names,"unknown","und","GBIF","CC0-1.0")
