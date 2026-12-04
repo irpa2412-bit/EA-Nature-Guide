@@ -90,7 +90,7 @@ def inat_media(name):
             lic=norm_license(p.get("license_code"))
             author=p.get("attribution") or p.get("attribution_name")
             if lic and author and p.get("medium_url"):
-                photos.append({"url":p["medium_url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · iNaturalist","source_url":p.get("original_url") or f"https://www.inaturalist.org/taxa/{taxon['id']}"})
+                photos.append({"url":p["medium_url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · iNaturalist","source_url":p.get("original_url") or f"https://www.inaturalist.org/taxa/{taxon['id']}","taxon_match_status":"exact_inaturalist_scientific_name","taxon_match_value":name,"inaturalist_taxon_id":taxon["id"]})
         return photos
     return []
 def gbif_media(key, kind):
@@ -106,7 +106,7 @@ def gbif_media(key, kind):
         for m in row.get("media",[]):
             lic=norm_license(m.get("license")); author=m.get("creator") or m.get("publisher"); url=m.get("identifier")
             if lic and author and url:
-                out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · GBIF","source_url":m.get("references") or f"https://www.gbif.org/occurrence/{row.get('key')}"})
+                out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · GBIF","source_url":m.get("references") or f"https://www.gbif.org/occurrence/{row.get('key')}","taxon_match_status":"exact_gbif_accepted_taxon_key","taxon_match_value":str(key)})
             if len(out)>=5:return out
     return out
 def enrich(species, category):
@@ -115,7 +115,7 @@ def enrich(species, category):
     for existing in species.get("photos",[]) or []:
         lic=norm_license(existing.get("licence"))
         if existing.get("url") and lic in ALLOWED and existing.get("creator") and existing.get("source_url"):
-            existing["licence"]=lic; photos.append(existing); seen.add(existing["url"])
+            existing["licence"]=lic; photos.append(dict(existing,taxon_match_status=existing.get("taxon_match_status","legacy_unverified"))); seen.add(existing["url"])
             if len(photos)>=5: break
     sources=() if len(photos)>=5 else (gbif_media(species.get("gbif_key"),"photo"), commons_media(name), wikidata_commons(name), inat_media(name))
     for group in sources:
@@ -154,6 +154,9 @@ def main():
         public.parent.mkdir(parents=True,exist_ok=True);public.write_text(text)
         coverage[category]={
             "species":len(records),
+            "species_with_taxon_linked_photos":sum(any(p.get("taxon_match_status","legacy_unverified").startswith("exact_") for p in (x.get("photos",[]) or [])) for x in records),
+            "species_with_candidate_only_photos":sum(any(p.get("taxon_match_status")=="candidate_only" for p in (x.get("photos",[]) or [])) for x in records),
+            "species_with_legacy_unverified_photos":sum(any(p.get("taxon_match_status","legacy_unverified")=="legacy_unverified" for p in (x.get("photos",[]) or [])) for x in records),
             "species_with_photos":sum(bool(x.get("photos")) for x in records),
             "photo_items":sum(len(x.get("photos",[]) or []) for x in records),
             "species_without_photos":sum(not bool(x.get("photos")) for x in records),
