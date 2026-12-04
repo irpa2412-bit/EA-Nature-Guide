@@ -238,9 +238,12 @@ def apply_gbif(names,rows,gbif_key):
         found=next((row for row in rows if lang(row.get("language"))==language and clean(row.get("vernacularName"))),None)
         if found:add(names,found.get("vernacularName"),language,"GBIF vernacular names API","https://www.gbif.org/species/"+str(gbif_key))
 
-def checkpoint(category,obj):
-    write(Path("data/categories")/(category+".json"),obj)
-    write(Path("app/public/data/categories")/(category+".json"),obj,True)
+CHECKPOINT_COUNT={}
+def checkpoint(category,obj,force=False):
+    CHECKPOINT_COUNT[category]=CHECKPOINT_COUNT.get(category,0)+1
+    if force or CHECKPOINT_COUNT[category]%25==0:
+        write(Path("data/categories")/(category+".json"),obj)
+        write(Path("app/public/data/categories")/(category+".json"),obj,True)
 
 def add_fallback(record,category,genus_cache):
     names=record.setdefault("names",[])
@@ -291,7 +294,7 @@ def main():
                 except Exception:rows=[]
                 apply_gbif(record["names"],rows,record.get("gbif_key"))
                 finalize_record(record,category)
-                checkpoint(category,obj)
+                checkpoint(category,obj,True)
 
     # 2. Wikidata: bulk SPARQL only for species still missing English or Swahili.
     unresolved=[record for category in CATEGORIES for record in records_by_category[category] if missing_languages(record.get("names",[]))]
@@ -304,6 +307,7 @@ def main():
                     add(record["names"],name,language,"Wikidata labels and aliases",url)
             finalize_record(record,category)
             checkpoint(category,obj)
+        checkpoint(category,obj,True)
 
     # 3. iNaturalist: call only when GBIF and Wikidata have no name for a language.
     for category in CATEGORIES:
@@ -319,6 +323,7 @@ def main():
                         add(record["names"],name,language,"iNaturalist taxa API",url)
                 finalize_record(record,category)
                 checkpoint(category,obj)
+        checkpoint(category,obj,True)
 
     # 4. Only completely unnamed species receive descriptive genus or group labels.
     genus_cache={}
@@ -329,6 +334,7 @@ def main():
             for future in concurrent.futures.as_completed(futures):
                 future.result()
                 checkpoint(category,obj)
+        checkpoint(category,obj,True)
 
     coverage={}
     for category in CATEGORIES:
