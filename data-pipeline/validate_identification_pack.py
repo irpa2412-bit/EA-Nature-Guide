@@ -36,6 +36,9 @@ for category in ('mammals','birds','fauna','flora'):
   if row.get('species_index',-1)<0 or row['species_index']>=len(records): errors.append(f'{category}: out-of-range species index')
  visual=verification.get('categories',{}).get(category,{})
  photo_rows=visual.get('photos',[])
+ expected_photo_count=sum(min(5,len(record.get('photos') or [])) for record in records)
+ if len(photo_rows)!=expected_photo_count: errors.append(f'{category}: visual report covers {len(photo_rows)} of {expected_photo_count} catalogue photos')
+ if visual.get('photos_evaluated',0)+visual.get('photos_not_evaluated',0)!=len(photo_rows): errors.append(f'{category}: photo verification totals do not reconcile')
  for photo in photo_rows:
   status=photo.get('status')
   if status not in {'top1','top5','outside_top5','not_evaluated'}: errors.append(f'{category}: invalid photo visual-match status {status!r}')
