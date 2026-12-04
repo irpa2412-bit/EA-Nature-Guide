@@ -77,6 +77,8 @@ def main():
             if require_source_evidence:
                 checked = record.get("name_sources_checked")
                 required_sources = {"Wikidata exact scientific-name match (P225)"}
+                if category in {"mammals", "birds", "fauna"}:
+                    required_sources.add("BirdNET+ Taxonomy v0.6-Dec2026")
                 if category == "mammals":
                     required_sources.add("Mammal Diversity Database v2.5")
                 if record.get("gbif_key"):
