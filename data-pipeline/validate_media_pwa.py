@@ -23,7 +23,7 @@ for category in ("mammals","birds","fauna","flora"):
                 if kind=="photos": photos+=len(items)
                 else: sounds+=len(items)
         if rel=="app/public/data/categories":
-            totals[category]={"species":len(records),"species_with_photos":sum(bool(x.get("photos")) for x in records),"photo_items":photos,"species_with_sounds":sum(bool(x.get("sounds")) for x in records),"sound_items":sounds}
+            totals[category]={"species":len(records),"species_with_photos":sum(bool(x.get("photos")) for x in records),"photo_items":photos,"species_with_taxon_linked_photos":sum(any(str(p.get("taxon_match_status","")).startswith("exact_") for p in (x.get("photos",[]) or [])) for x in records),"species_with_candidate_only_photos":sum(any(p.get("taxon_match_status")=="candidate_only" for p in (x.get("photos",[]) or [])) for x in records),"species_with_legacy_unverified_photos":sum(any(p.get("taxon_match_status") in (None,"legacy_unverified") for p in (x.get("photos",[]) or [])) for x in records),"species_with_sounds":sum(bool(x.get("sounds")) for x in records),"sound_items":sounds}
     if len(loaded)==2 and loaded[0][1]!=loaded[1][1]:
         errors.append(f"{category}: source and deployed category records differ")
 print(json.dumps(totals,indent=2))
