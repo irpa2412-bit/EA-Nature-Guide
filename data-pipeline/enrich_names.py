@@ -68,7 +68,7 @@ def add(out,name,lang,source,licence,source_url=""):
         if "Wikidata" in source:source_url="https://www.wikidata.org/"
         elif "GBIF" in source:source_url="https://www.gbif.org/"
         elif "Wikipedia" in source:source_url="https://www.wikipedia.org/"
-    if not name or not lang or lang in {"und","unknown"} or lang not in ({"en","sw"}|EA_LANG) or licence not in OPEN or not source_url.startswith("https://"):return
+    if not name or not lang or lang in {"und","unknown"} or not re.fullmatch(r"[a-z]{2,3}(?:-[a-z0-9]{2,8})*",lang) or licence not in OPEN or not source_url.startswith("https://"):return
     key=("".join(c for c in unicodedata.normalize("NFD",name).casefold() if unicodedata.category(c)!="Mn"),lang)
     existing={("".join(c for c in unicodedata.normalize("NFD",x["name"]).casefold() if unicodedata.category(c)!="Mn"),x["language"]) for x in out if isinstance(x,dict) and x.get("name") and x.get("language")}
     if key not in existing:
@@ -145,12 +145,15 @@ def mdd_common_name(scientific):
 
 def enrich_record(record,category,dataset_licences):
     names=[]
+    sources_checked=["Wikidata exact scientific-name match (P225)"]
     scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
     if category=="mammals":
+        sources_checked.append("Mammal Diversity Database v2.5")
         mdd=mdd_common_name(scientific)
         if mdd:add(names,mdd,"en","Mammal Diversity Database v2.5","CC-BY-4.0","https://zenodo.org/records/21654811")
     key=record.get("gbif_key")
     if key:
+        sources_checked.append("GBIF vernacular-name records and contributing dataset licences")
         data=get("https://api.gbif.org/v1/species/"+str(key)+"/vernacularNames")
         for row in data.get("results",[]):
             lang=language_code(row.get("language") or "und")
@@ -176,7 +179,8 @@ def enrich_record(record,category,dataset_licences):
     record["common_names"]=[x["name"] for x in names]
     record["primary_english_name"]=next((x["name"] for x in names if x["language"]=="en"),None)
     record["primary_swahili_name"]=next((x["name"] for x in names if x["language"]=="sw"),None)
-    record["name_status"]="found" if names else "no common name found"
+    record["name_sources_checked"]=sources_checked
+    record["name_status"]="found" if names else "searched_no_common_name"
     if wdid:record["wikidata_id"]=wdid
     return record
 
