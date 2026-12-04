@@ -33,7 +33,7 @@ class CommonNameTests(unittest.TestCase):
      return {"result":[{"id":"Q123","usage":{"id":"Q123","status":"accepted","name":{"scientificName":"Acacia tortilis"}}}]}
     return {"vernacularNames":[{"name":"Umbrella thorn","language":"en"},{"name":"Mgunga","language":"sw"}]}
    module.get=fake_get
-   names,taxon_id=module.col_vernacular_names("Acacia tortilis")
+   names,taxon_id=module.col_vernacular_names("Acacia_tortilis")
    self.assertEqual(taxon_id,"Q123")
    self.assertIn(("Umbrella thorn","en"),names)
    self.assertIn(("Mgunga","sw"),names)
