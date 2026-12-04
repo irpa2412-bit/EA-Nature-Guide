@@ -29,11 +29,15 @@ class CommonNameTests(unittest.TestCase):
   original=module.get
   try:
    requested=[]
-   def fake_get(url,params=None):
+   def fake_get(url,params=None,validator=None):
     if url.endswith("/nameusage/search"):
      requested.append((url,params))
-     return {"result":[{"id":"Q123","usage":{"id":"Q123","status":"accepted","name":{"scientificName":"Acacia tortilis"}}}]}
-    return {"vernacularNames":[{"name":"Umbrella thorn","language":"en"},{"name":"Mgunga","language":"sw"}]}
+     data={"result":[{"id":"Q123","usage":{"id":"Q123","status":"accepted","name":{"scientificName":"Acacia tortilis"}}}]}
+     self.assertTrue(validator(data))
+     return data
+    data={"vernacularNames":[{"name":"Umbrella thorn","language":"en"},{"name":"Mgunga","language":"sw"}]}
+    self.assertTrue(validator(data))
+    return data
    module.get=fake_get
    names,taxon_id=module.col_vernacular_names("Acacia_tortilis")
    self.assertEqual(taxon_id,"Q123")
@@ -41,6 +45,16 @@ class CommonNameTests(unittest.TestCase):
    self.assertIn("/dataset/317037/nameusage/search",requested[0][0])
    self.assertIn(("Umbrella thorn","en"),names)
    self.assertIn(("Mgunga","sw"),names)
+  finally:module.get=original
+ def test_genus_name_skips_species_only_catalogue_of_life_search(self):
+  original=module.get
+  try:
+   calls=[]
+   module.get=lambda url,params=None,validator=None: calls.append((url,params)) or {}
+   names,taxon_id=module.col_vernacular_names("Ficus")
+   self.assertEqual(names,[])
+   self.assertIsNone(taxon_id)
+   self.assertEqual(calls,[])
   finally:module.get=original
  def test_birdnet_csv_loads_all_localized_common_name_columns(self):
   with tempfile.TemporaryDirectory() as directory:
