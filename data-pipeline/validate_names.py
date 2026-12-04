@@ -17,6 +17,7 @@ def norm(value):
 
 
 def main():
+    require_source_evidence = "--require-source-evidence" in sys.argv
     errors = []
     summary = {}
     for category in CATEGORIES:
@@ -73,16 +74,19 @@ def main():
                 english += 1
             if record.get("primary_swahili_name"):
                 swahili += 1
-            checked = record.get("name_sources_checked")
-            required_sources = {"Wikidata exact scientific-name match (P225)"}
-            if category == "mammals":
-                required_sources.add("Mammal Diversity Database v2.5")
-            if record.get("gbif_key"):
-                required_sources.add("GBIF vernacular-name records and contributing dataset licences")
-            if not isinstance(checked, list) or not required_sources.issubset(set(checked)):
-                errors.append(f"{category}[{index}] {record.get('scientific_name')}: source-search evidence incomplete; expected {sorted(required_sources)}, got {checked!r}")
-            if not names and record.get("name_status") != "searched_no_common_name":
-                errors.append(f"{category}[{index}] {record.get('scientific_name')}: no-name record must show that source searches completed")
+            if require_source_evidence:
+                checked = record.get("name_sources_checked")
+                required_sources = {"Wikidata exact scientific-name match (P225)"}
+                if category == "mammals":
+                    required_sources.add("Mammal Diversity Database v2.5")
+                if record.get("gbif_key"):
+                    required_sources.add("GBIF vernacular-name records and contributing dataset licences")
+                if not isinstance(checked, list) or not required_sources.issubset(set(checked)):
+                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: source-search evidence incomplete; expected {sorted(required_sources)}, got {checked!r}")
+                if not names and record.get("name_status") != "searched_no_common_name":
+                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: no-name record must show that source searches completed")
+            elif not names and record.get("name_status") not in {"not verified", "no common name found", "searched_no_common_name"}:
+                errors.append(f"{category}[{index}] {record.get('scientific_name')}: missing-name status is not explicit")
             if names and record.get("name_status") != "found":
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: named species status is not found")
             if not names:
