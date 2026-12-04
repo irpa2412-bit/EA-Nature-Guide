@@ -127,6 +127,8 @@ jobs:
             fi
             sleep "$((attempt * 20))"
           done
+      - name: Validate complete common-name source search across all catalogues
+        run: python data-pipeline/validate_names.py --require-source-evidence
       - name: Enrich photos and bird/mammal sounds with open licences
         env:
           XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
