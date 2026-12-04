@@ -73,8 +73,18 @@ def main():
                 english += 1
             if record.get("primary_swahili_name"):
                 swahili += 1
-            if not names and record.get("name_status") not in {"not verified", "no common name found"}:
-                errors.append(f"{category}[{index}] {record.get('scientific_name')}: missing-name status is not explicit")
+            checked = record.get("name_sources_checked")
+            required_sources = {"Wikidata exact scientific-name match (P225)"}
+            if category == "mammals":
+                required_sources.add("Mammal Diversity Database v2.5")
+            if record.get("gbif_key"):
+                required_sources.add("GBIF vernacular-name records and contributing dataset licences")
+            if not isinstance(checked, list) or not required_sources.issubset(set(checked)):
+                errors.append(f"{category}[{index}] {record.get('scientific_name')}: source-search evidence incomplete; expected {sorted(required_sources)}, got {checked!r}")
+            if not names and record.get("name_status") != "searched_no_common_name":
+                errors.append(f"{category}[{index}] {record.get('scientific_name')}: no-name record must show that source searches completed")
+            if names and record.get("name_status") != "found":
+                errors.append(f"{category}[{index}] {record.get('scientific_name')}: sourced names are not marked found")
             if names and record.get("name_status") != "found":
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: named species status is not found")
             if not names:
