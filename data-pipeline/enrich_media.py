@@ -82,15 +82,43 @@ def wikidata_commons(name):
                     return [{"url":ii["url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":ii.get("descriptionurl",ii["url"]),"taxon_match_status":"exact_wikidata_P225","taxon_match_value":name.replace("_"," ")}]
     return []
 def inat_media(name):
-    data=get_json("https://api.inaturalist.org/v1/taxa",{"q":name,"per_page":5})
+    data=get_json("https://api.inaturalist.org/v1/taxa",{"q":name.replace("_"," "),"per_page":10})
     for taxon in data.get("results",[]):
         if taxon.get("name","").strip().casefold()!=name.replace("_"," ").strip().casefold(): continue
         photos=[]
-        for p in taxon.get("default_photo") and [taxon["default_photo"]] or []:
-            lic=norm_license(p.get("license_code"))
-            author=p.get("attribution") or p.get("attribution_name")
-            if lic and author and p.get("medium_url"):
-                photos.append({"url":p["medium_url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · iNaturalist","source_url":p.get("original_url") or f"https://www.inaturalist.org/taxa/{taxon['id']}","taxon_match_status":"exact_inaturalist_scientific_name","taxon_match_value":name,"inaturalist_taxon_id":taxon["id"]})
+        # Prefer a photo attached to an exact-taxon Research Grade observation:
+        # the observation has community identification consensus, not just a
+        # taxon-page image selected without an observation context.
+        observations=get_json("https://api.inaturalist.org/v1/observations",{
+            "taxon_id":taxon["id"],"quality_grade":"research","photos":"true",
+            "per_page":5,"order_by":"votes","order":"desc"
+        }).get("results",[])
+        for observation in observations:
+            observed_taxon=observation.get("taxon") or {}
+            if str(observed_taxon.get("id") or "")!=str(taxon["id"]): continue
+            observation_url=f"https://www.inaturalist.org/observations/{observation.get('id')}"
+            for photo in observation.get("photos",[]):
+                lic=norm_license(photo.get("license_code") or observation.get("license_code"))
+                author=photo.get("attribution") or observation.get("user",{}).get("login")
+                url=photo.get("url") or photo.get("original_url")
+                if lic and author and url:
+                    photos.append({"url":url.replace("square.","medium."),"licence":lic,"creator":author,
+                        "attribution":f"{author} · {lic} · iNaturalist Research Grade observation",
+                        "source_url":observation_url,"taxon_match_status":"exact_inaturalist_research_grade_observation",
+                        "taxon_match_value":name.replace("_"," "),"inaturalist_taxon_id":taxon["id"]})
+                if len(photos)>=5: return photos
+        if photos: return photos
+        # Fallback: taxon-page representative image, explicitly distinguished
+        # from an image linked to a Research Grade observation.
+        photo=taxon.get("default_photo") or {}
+        lic=norm_license(photo.get("license_code"))
+        author=photo.get("attribution") or photo.get("attribution_name")
+        if lic and author and photo.get("medium_url"):
+            photos.append({"url":photo["medium_url"],"licence":lic,"creator":author,
+                "attribution":f"{author} · {lic} · iNaturalist taxon page",
+                "source_url":photo.get("original_url") or f"https://www.inaturalist.org/taxa/{taxon['id']}",
+                "taxon_match_status":"exact_inaturalist_taxon_page","taxon_match_value":name.replace("_"," "),
+                "inaturalist_taxon_id":taxon["id"]})
         return photos
     return []
 def gbif_media(key, kind):
