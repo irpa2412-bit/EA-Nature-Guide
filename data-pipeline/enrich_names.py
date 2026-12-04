@@ -157,6 +157,9 @@ def load_birdnet_names(path=BIRDNET_CSV):
 
 def col_vernacular_names(scientific):
     """Resolve an exact species usage in Catalogue of Life XR and retrieve its published vernacular names."""
+    # Source catalogues encode binomials with underscores in some records;
+    # ChecklistBank expects the canonical space-separated scientific name.
+    scientific=clean(scientific).replace("_"," ")
     search=get("https://api.checklistbank.org/dataset/3LXR/nameusage/search",{
         "q":scientific,"rank":"species","type":"EXACT","limit":10
     })
