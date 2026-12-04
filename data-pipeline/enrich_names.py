@@ -241,7 +241,7 @@ def mdd_common_name(scientific):
 
 def enrich_record(record,category,dataset_licences):
     names=[]
-    sources_checked=["Wikidata exact scientific-name match (P225)",COL_SOURCE]
+    sources_checked=["Wikidata exact scientific-name match (P225)"] + ([COL_SOURCE] if len(scientific.split()) >= 2 else [])
     source_errors=[]
     scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
     if scientific_key(scientific) in WIKIDATA_FAILED_NAMES:
@@ -296,7 +296,7 @@ def enrich_record(record,category,dataset_licences):
     record["name_sources_checked"]=sources_checked
     record["name_source_errors"]=source_errors
     record["name_verification_status"]="lookup_unverified" if source_errors else "verified"
-    record["name_status"]="found" if names else ("source_lookup_incomplete" if source_errors else "searched_no_common_name")
+    record["name_status"]="found" if names else ("lookup_unverified" if source_errors else "searched_no_common_name")
     if wdid:record["wikidata_id"]=wdid
     if col_id:record["catalogue_of_life_id"]=col_id
     return record
@@ -304,12 +304,13 @@ def enrich_record(record,category,dataset_licences):
 def write_json_atomic(path,obj,compact=False):
     path=Path(path); path.parent.mkdir(parents=True,exist_ok=True)
     temp=path.with_suffix(path.suffix+".tmp")
-    temp.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":") if compact else None,indent=None if compact else 2)+"\\n",encoding="utf-8")
+    temp.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":") if compact else None,indent=None if compact else 2)+"\n",encoding="utf-8")
     temp.replace(path)
 
 def main():
     dataset_licences={}
     coverage={}
+    all_failed=[]
     all_scientific=[]
     for category in CATEGORIES:
         source_obj=json.loads((Path("data/categories")/(category+".json")).read_text(encoding="utf-8"))
@@ -347,8 +348,9 @@ def main():
                 write_json_atomic(Path("app/public/data/categories")/(category+".json"),obj,compact=True)
         failed=[r for r in records if any(e.get("source")==COL_SOURCE for e in r.get("name_source_errors",[]))]
         if failed:
+            all_failed.extend({"category":category,"scientific_name":r["scientific_name"]} for r in failed)
             failed_path=Path("data/quality-reports/name-lookup-retries.json")
-            write_json_atomic(failed_path,[{"category":category,"scientific_name":r["scientific_name"]} for r in failed])
+            write_json_atomic(failed_path,all_failed)
             print(f"Second pass: retrying {len(failed)} failed Catalogue of Life species in {category}")
             for record in failed:
                 try:
@@ -385,6 +387,7 @@ def main():
         miss=Path("data/quality-reports")/(category+"-species-without-common-names.json")
         miss.parent.mkdir(parents=True,exist_ok=True)
         miss.write_text(json.dumps(missing,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    write_json_atomic(Path("data/quality-reports/name-lookup-retries.json"),all_failed)
     report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_with_any":sum(x["any"] for x in coverage.values()),"total_english":sum(x["english"] for x in coverage.values()),"total_swahili":sum(x["swahili"] for x in coverage.values()),"source_incomplete":sum(x["source_incomplete"] for x in coverage.values()),"lookup_unverified":sum(x["lookup_unverified"] for x in coverage.values()),"allowed_name_licences":sorted(OPEN)}
     Path("data/quality-reports/common-name-coverage.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     lines=["# Common-name coverage","", "| Category | Species | Any name | English | Swahili | Missing | Lookup unverified |","|---|---:|---:|---:|---:|---:|---:|"]
