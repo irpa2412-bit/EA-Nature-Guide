@@ -58,44 +58,60 @@ def add(out,name,language,source,url,descriptive=False):
     out.append({"name":name,"language":language,"source":source,"source_url":url,"licence":None,"primary":False,"descriptive":bool(descriptive)})
 
 def mdd_index():
+    """Read MDD v2.5's curated English common name."""
     path=Path(".cache/mdd/MDD_v2.5_6904species.csv")
     result={}
     if path.exists():
-        with path.open(encoding="utf-8-sig",newline="") as f:
-            for row in csv.DictReader(f):
+        with path.open(encoding="utf-8-sig",newline="") as handle:
+            for row in csv.DictReader(handle):
                 sci=next((row.get(k) for k in ("binomial","sciName","scientificName","scientific_name") if row.get(k)),None)
-                nm=next((row.get(k) for k in ("MDD_commonName","commonName","common_name","EnglishName","english_name") if row.get(k)),None)
-                if sci and clean(nm):result[key(sci)]=clean(nm)
+                name=next((row.get(k) for k in ("mainCommonName","main_common_name","MDD_mainCommonName") if clean(row.get(k))),None)
+                if sci and clean(name):result[key(sci)]=clean(name)
     return result
 
 def ioc_index():
-    """Read IOC World Bird List Darwin Core archive; the official GBIF-hosted IOC package."""
+    """Read IOC World Bird List v15.2 from its GBIF-hosted Darwin Core archive."""
     result={}
     url="https://hosted-datasets.gbif.org/datasets/ioc.zip"
     path=CACHE/"ioc-world-bird-list.zip"
     if not path.exists():
-        if not hasattr(LOCAL,"session"): LOCAL.session=requests.Session()
+        if not hasattr(LOCAL,"session"):LOCAL.session=requests.Session()
         for attempt in range(6):
             try:
-                r=LOCAL.session.get(url,timeout=90)
-                if r.status_code in (408,425,429) or r.status_code>=500: raise requests.HTTPError(response=r)
-                r.raise_for_status();tmp=path.with_suffix(".part");tmp.write_bytes(r.content);tmp.replace(path);break
+                response=LOCAL.session.get(url,timeout=90)
+                if response.status_code in (408,425,429) or response.status_code>=500:raise requests.HTTPError(response=response)
+                response.raise_for_status()
+                temp=path.with_suffix(".part");temp.write_bytes(response.content);temp.replace(path)
+                break
             except requests.RequestException as exc:
-                if attempt==5: print("WARNING IOC archive unavailable:",clean(exc));return result
-                time.sleep(min(30,2**attempt))
+                if attempt==5:print("WARNING IOC archive unavailable:",clean(exc));return result
+                time.sleep(min(30,2**attempt)+random.random())
     try:
-        with zipfile.ZipFile(path) as z:
-            for member in z.namelist():
+        with zipfile.ZipFile(path) as archive:
+            members={}
+            for member in archive.namelist():
                 if not member.lower().endswith((".txt",".csv")):continue
                 try:
-                    raw=z.read(member).decode("utf-8-sig")
-                    rows=csv.DictReader(io.StringIO(raw),delimiter="\\t" if member.endswith(".txt") else ",")
-                    for row in rows:
-                        sci=next((row.get(k) for k in ("scientificName","scientific_name","scientific name") if row.get(k)),None)
-                        nm=next((row.get(k) for k in ("vernacularName","englishName","English name","english_name","name") if row.get(k)),None)
-                        if sci and nm and clean(nm):result[key(sci)]=clean(nm)
+                    raw=archive.read(member).decode("utf-8-sig")
+                    delimiter="\t" if member.lower().endswith(".txt") else ","
+                    members[member]=list(csv.DictReader(io.StringIO(raw),delimiter=delimiter))
                 except Exception:continue
-    except (OSError,zipfile.BadZipFile) as exc: print("WARNING IOC archive unreadable:",clean(exc))
+            taxon_names={}
+            for rows in members.values():
+                for row in rows:
+                    taxon_id=clean(row.get("taxonID") or row.get("taxonId"))
+                    scientific=clean(row.get("scientificName") or row.get("scientific_name"))
+                    if taxon_id and scientific:taxon_names[taxon_id]=scientific
+            for rows in members.values():
+                for row in rows:
+                    name=clean(row.get("vernacularName") or row.get("englishName") or row.get("English name"))
+                    if not name:continue
+                    scientific=clean(row.get("scientificName") or row.get("scientific_name"))
+                    if not scientific:scientific=taxon_names.get(clean(row.get("taxonID") or row.get("taxonId")),"")
+                    language=lang(row.get("language") or row.get("languageCode") or "en")
+                    if scientific and language=="en":result.setdefault(key(scientific),name)
+    except (OSError,zipfile.BadZipFile) as exc:
+        print("WARNING IOC archive unreadable:",clean(exc))
     return result
 
 def gbif_rows(gbif_key):
@@ -152,15 +168,35 @@ def inat_names(scientific):
     return result
 
 def genus_label(record,genus_cache):
+    """Find a genus common name and retain its actual language and source."""
     genus=clean(record.get("genus")) or clean(record.get("scientific_name","").replace("_"," ").split(" ")[0])
     if not genus:return None
     if genus not in genus_cache:
-        d=cached_json("https://api.gbif.org/v1/species/match",{"name":genus,"rank":"GENUS","strict":True})
-        gkey=d.get("usageKey") or d.get("acceptedUsageKey")
-        names=gbif_rows(gkey) if gkey else []
-        en=next((clean(x.get("vernacularName")) for x in names if lang(x.get("language"))=="en" and clean(x.get("vernacularName"))),None)
-        sw=next((clean(x.get("vernacularName")) for x in names if lang(x.get("language"))=="sw" and clean(x.get("vernacularName"))),None)
-        genus_cache[genus]=(en or sw, "GBIF genus vernacular names API", "https://www.gbif.org/species/"+str(gkey)) if (en or sw) else (None,None,None)
+        result=(None,None,None,None)
+        match=cached_json("https://api.gbif.org/v1/species/match",{"name":genus,"rank":"GENUS","strict":True})
+        genus_key=match.get("usageKey") or match.get("acceptedUsageKey")
+        if genus_key:
+            rows=gbif_rows(genus_key)
+            for language in ("en","sw"):
+                row=next((x for x in rows if lang(x.get("language"))==language and clean(x.get("vernacularName"))),None)
+                if row:
+                    result=(clean(row.get("vernacularName")),language,"GBIF genus vernacular names API","https://www.gbif.org/species/"+str(genus_key))
+                    break
+        if not result[0]:
+            query=f'SELECT ?label ?lang ?taxon WHERE {{ ?taxon wdt:P225 {json.dumps(genus)} . ?taxon (rdfs:label|skos:altLabel|wdt:P1843) ?label . BIND(LANG(?label) AS ?lang) FILTER(?lang IN ("en","sw")) }} LIMIT 20'
+            wd=cached_json("https://query.wikidata.org/sparql",{"query":query,"format":"json"})
+            rows=wd.get("results",{}).get("bindings",[]) if isinstance(wd,dict) else []
+            for language in ("en","sw"):
+                row=next((x for x in rows if lang(x.get("lang",{}).get("value"))==language and clean(x.get("label",{}).get("value"))),None)
+                if row:
+                    qid=row.get("taxon",{}).get("value","").rsplit("/",1)[-1]
+                    result=(clean(row["label"]["value"]),language,"Wikidata genus label or alias","https://www.wikidata.org/wiki/"+qid)
+                    break
+        if not result[0]:
+            for name,language,url in inat_names(genus):
+                result=(name,language,"iNaturalist genus taxa API",url)
+                break
+        genus_cache[genus]=result
     return genus,genus_cache[genus]
 
 def group_label(record,category):
@@ -178,43 +214,45 @@ def group_label(record,category):
     if any(x in text for x in ("arachnid","spider")):return "Spider"
     return "Invertebrate" if any(x in text for x in ("arthropod","insect","crustace")) else "Animal"
 
-def enrich_one(record,category,mdd,wikidata,genus_cache):
-    sci=clean(record.get("scientific_name"))
-    names=[]
-    # First source hit per language, in the exact requested order.
-    if category=="mammals" and mdd.get(key(sci)):
-        add(names,mdd[key(sci)],"en","Mammal Diversity Database v2.5","https://zenodo.org/records/21654811")
-    if category=="birds" and IOC.get(key(sci)):
-        add(names,IOC[key(sci)],"en","IOC World Bird List v15.2 (CC BY 4.0)","https://www.worldbirdnames.org/new/")
-    gbif=gbif_rows(record.get("gbif_key"))
-    for row in gbif:
-        lc=lang(row.get("language"))
-        if lc in ("en","sw"):
-            add(names,row.get("vernacularName"),lc,"GBIF vernacular names API","https://www.gbif.org/species/"+str(record.get("gbif_key")))
-    for nm,lc,url in wikidata.get(key(sci),[]):
-        if lc in ("en","sw"):add(names,nm,lc,"Wikidata labels and aliases",url)
-    for nm,lc,url in inat_names(sci):
-        if lc in ("en","sw"):add(names,nm,lc,"iNaturalist taxa API",url)
-    # A genus-level descriptive label is used only when the species has no sourced common name.
-    if not names and len(sci.replace("_"," ").split())>=2:
-        genus,(gname,gsource,gurl)=genus_label(record,genus_cache)
-        if gname:
-            add(names,f"{gname} ({sci.replace('_',' ')})","en",gsource,gurl,True)
-        else:
-            label=group_label(record,category)
-            add(names,f"{label} ({sci.replace('_',' ')})","en","Descriptive group label from taxonomic family/order","https://www.gbif.org/species/"+str(record.get("gbif_key") or ""),True)
-    for lc in ("en","sw"):
-        row=next((x for x in names if x["language"]==lc),None)
+def missing_languages(names):
+    return [language for language in ("en","sw") if not any(row.get("language")==language for row in names)]
+
+def finalize_record(record,category):
+    names=record.setdefault("names",[])
+    for row in names:row["primary"]=False
+    for language in ("en","sw"):
+        row=next((x for x in names if x.get("language")==language),None)
         if row:row["primary"]=True
-    record["names"]=names
-    record["common_names"]=[x["name"] for x in names]
-    record["primary_english_name"]=next((x["name"] for x in names if x["language"]=="en"),None)
-    record["primary_swahili_name"]=next((x["name"] for x in names if x["language"]=="sw"),None)
+    record["common_names"]=[row["name"] for row in names]
+    record["primary_english_name"]=next((row["name"] for row in names if row["language"]=="en"),None)
+    record["primary_swahili_name"]=next((row["name"] for row in names if row["language"]=="sw"),None)
     record["name_status"]="found" if names else "no_name"
     record["name_verification_status"]="not_applicable"
-    record["name_sources_checked"]=["MDD" if category=="mammals" else "IOC" if category=="birds" else "GBIF","Wikidata","iNaturalist"]
+    record["name_sources_checked"]=list(dict.fromkeys(row.get("source") for row in names if row.get("source")))
     record.pop("name_source_errors",None)
     return record
+
+def apply_gbif(names,rows,gbif_key):
+    for language in ("en","sw"):
+        if any(row.get("language")==language for row in names):continue
+        found=next((row for row in rows if lang(row.get("language"))==language and clean(row.get("vernacularName"))),None)
+        if found:add(names,found.get("vernacularName"),language,"GBIF vernacular names API","https://www.gbif.org/species/"+str(gbif_key))
+
+def checkpoint(category,obj):
+    write(Path("data/categories")/(category+".json"),obj)
+    write(Path("app/public/data/categories")/(category+".json"),obj,True)
+
+def add_fallback(record,category,genus_cache):
+    names=record.setdefault("names",[])
+    if names:return
+    scientific=clean(record.get("scientific_name")).replace("_"," ")
+    if len(scientific.split())>=2:
+        genus,result=genus_label(record,genus_cache)
+        genus_name,language,source,url=result
+        if genus_name:add(names,f"{genus_name} ({scientific})",language,source,url,True)
+    if not names:
+        add(names,group_label(record,category),"en","Descriptive group label from taxonomic family/order","https://www.gbif.org/",True)
+    finalize_record(record,category)
 
 def write(path,obj,compact=False):
     path=Path(path);path.parent.mkdir(parents=True,exist_ok=True)
@@ -224,34 +262,87 @@ def write(path,obj,compact=False):
 
 def main():
     global IOC
-    mdd=mdd_index();IOC=ioc_index()
-    all_records={}
+    mdd=mdd_index()
+    IOC=ioc_index()
+    all_data={}
+    records_by_category={}
     for category in CATEGORIES:
-        p=Path("data/categories")/(category+".json")
-        obj=json.loads(p.read_text(encoding="utf-8"))
-        all_records[category]=obj
-    records=[r for o in all_records.values() for r in o.get("records",[]) if isinstance(r,dict)]
-    wd=wikidata_bulk(records)
-    genus_cache={}
-    coverage={}
+        path=Path("data/categories")/(category+".json")
+        obj=json.loads(path.read_text(encoding="utf-8"))
+        all_data[category]=obj
+        records_by_category[category]=[row for row in obj.get("records",[]) if isinstance(row,dict)]
+        for record in records_by_category[category]:
+            record["names"]=[]
+            if category=="mammals" and mdd.get(key(record.get("scientific_name"))):
+                add(record["names"],mdd[key(record.get("scientific_name"))],"en","Mammal Diversity Database v2.5","https://zenodo.org/records/21654811")
+            if category=="birds" and IOC.get(key(record.get("scientific_name"))):
+                add(record["names"],IOC[key(record.get("scientific_name"))],"en","IOC World Bird List v15.2 (CC BY 4.0)","https://www.worldbirdnames.org/new/")
+            finalize_record(record,category)
+        checkpoint(category,obj)
+
+    # 1. GBIF: retrieve names only for languages not already filled by MDD or IOC.
     for category in CATEGORIES:
-        obj=all_records[category];path=Path("data/categories")/(category+".json")
-        records=obj.get("records",[])
-        # Four workers; each completed record is checkpointed to both source and public pack.
+        obj=all_data[category]
         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-            futures={pool.submit(enrich_one,r,category,mdd,wd,genus_cache):r for r in records}
+            futures={pool.submit(gbif_rows,record.get("gbif_key")):record for record in records_by_category[category] if record.get("gbif_key") and missing_languages(record.get("names",[]))}
+            for future in concurrent.futures.as_completed(futures):
+                record=futures[future]
+                try:rows=future.result()
+                except Exception:rows=[]
+                apply_gbif(record["names"],rows,record.get("gbif_key"))
+                finalize_record(record,category)
+                checkpoint(category,obj)
+
+    # 2. Wikidata: bulk SPARQL only for species still missing English or Swahili.
+    unresolved=[record for category in CATEGORIES for record in records_by_category[category] if missing_languages(record.get("names",[]))]
+    wikidata=wikidata_bulk(unresolved)
+    for category in CATEGORIES:
+        obj=all_data[category]
+        for record in records_by_category[category]:
+            for name,language,url in wikidata.get(key(record.get("scientific_name")),[]):
+                if language in missing_languages(record["names"]):
+                    add(record["names"],name,language,"Wikidata labels and aliases",url)
+            finalize_record(record,category)
+            checkpoint(category,obj)
+
+    # 3. iNaturalist: call only when GBIF and Wikidata have no name for a language.
+    for category in CATEGORIES:
+        obj=all_data[category]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            futures={pool.submit(inat_names,clean(record.get("scientific_name"))):record for record in records_by_category[category] if missing_languages(record.get("names",[])) and clean(record.get("scientific_name"))}
+            for future in concurrent.futures.as_completed(futures):
+                record=futures[future]
+                try:rows=future.result()
+                except Exception:rows=[]
+                for name,language,url in rows:
+                    if language in missing_languages(record["names"]):
+                        add(record["names"],name,language,"iNaturalist taxa API",url)
+                finalize_record(record,category)
+                checkpoint(category,obj)
+
+    # 4. Only completely unnamed species receive descriptive genus or group labels.
+    genus_cache={}
+    for category in CATEGORIES:
+        obj=all_data[category]
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            futures={pool.submit(add_fallback,record,category,genus_cache):record for record in records_by_category[category] if not record.get("names")}
             for future in concurrent.futures.as_completed(futures):
                 future.result()
-                write(path,obj);write(Path("app/public/data/categories")/(category+".json"),obj,True)
-        real=sum(any(not n.get("descriptive") for n in r.get("names",[])) for r in records)
-        descriptive=sum(any(n.get("descriptive") for n in r.get("names",[])) for r in records)
-        missing=sum(not r.get("names") for r in records)
-        english=sum(bool(r.get("primary_english_name")) for r in records)
-        swahili=sum(bool(r.get("primary_swahili_name")) for r in records)
+                checkpoint(category,obj)
+
+    coverage={}
+    for category in CATEGORIES:
+        obj=all_data[category];records=records_by_category[category]
+        for record in records:finalize_record(record,category)
+        real=sum(any(not name.get("descriptive") for name in record.get("names",[])) for record in records)
+        descriptive=sum(any(name.get("descriptive") for name in record.get("names",[])) for record in records)
+        missing=sum(not record.get("names") for record in records)
+        english=sum(bool(record.get("primary_english_name")) for record in records)
+        swahili=sum(bool(record.get("primary_swahili_name")) for record in records)
         coverage[category]={"species":len(records),"real_common_name":real,"descriptive":descriptive,"no_name":missing,"english":english,"swahili":swahili}
         obj["name_coverage"]=coverage[category]
-        write(path,obj);write(Path("app/public/data/categories")/(category+".json"),obj,True)
-        ledger=[{"scientific_name":r.get("scientific_name"),"gbif_key":r.get("gbif_key"),"category":category} for r in records if not r.get("names")]
+        checkpoint(category,obj)
+        ledger=[{"scientific_name":record.get("scientific_name"),"gbif_key":record.get("gbif_key"),"category":category} for record in records if not record.get("names")]
         write(Path("data/quality-reports")/(category+"-species-without-common-names.json"),ledger)
     report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_real_common_names":sum(x["real_common_name"] for x in coverage.values()),"total_descriptive":sum(x["descriptive"] for x in coverage.values()),"total_no_name":sum(x["no_name"] for x in coverage.values())}
     write(Path("data/quality-reports/common-name-coverage.json"),report)
