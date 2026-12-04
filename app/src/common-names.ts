@@ -12,17 +12,17 @@ export type CommonNameSpecies = {
   primary_swahili_name?: string | null;
   names?: CommonNameRecord[] | null;
 };
-function entries(species: CommonNameSpecies): CommonNameRecord[] {
+function normalizedLanguage(value: unknown): string | null {\n  const base=String(value ?? '').trim().toLowerCase().replaceAll('_','-').split('-')[0];\n  if (!base || base === 'und' || base === 'unknown') return null;\n  if (base === 'eng') return 'en';\n  if (base === 'swa') return 'sw';\n  return /^[a-z]{2,3}$/.test(base) ? base : null;\n}\nfunction entries(species: CommonNameSpecies): CommonNameRecord[] {
   return (species.names ?? []).filter((entry): entry is CommonNameRecord =>
     Boolean(entry && typeof entry.name === 'string' && entry.name.trim() &&
-      typeof entry.language === 'string' && /^[a-z]{2,3}$/i.test(entry.language) &&
+      normalizedLanguage(entry.language) !== null &&
       typeof entry.source === 'string' && entry.source.trim() &&
       typeof entry.source_url === 'string' && /^https:\/\//i.test(entry.source_url)),
   );
 }
 export function verifiedCommonNames(species: CommonNameSpecies): { en: string; sw: string } {
   const rows=entries(species);
-  const choose=(language:'en'|'sw')=>rows.find(x=>x.language?.toLowerCase()===language&&x.primary)?.name?.trim()
+  const choose=(language:'en'|'sw')=>rows.find(x=>normalizedLanguage(x.language)===language&&x.primary)?.name?.trim()
     ?? rows.find(x=>x.language?.toLowerCase()===language)?.name?.trim() ?? '';
   return {en:choose('en'),sw:choose('sw')};
 }
