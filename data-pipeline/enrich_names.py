@@ -258,27 +258,25 @@ def mdd_common_name(scientific):
 def enrich_record(record,category,dataset_licences):
     names=[]
     scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
-    # Single-token taxa are genera: CoL is deliberately skipped for them.
-    # GBIF and Wikidata exact-name sources remain enabled.
-    sources_checked=["Wikidata exact scientific-name match (P225)"] + ([COL_SOURCE] if len(scientific.split()) >= 2 else [])
+    is_species=len(scientific.split())>=2
+    sources_checked=["Wikidata exact scientific-name match (P225)"]
+    sources_skipped=[]
     source_errors=[]
     if scientific_key(scientific) in WIKIDATA_FAILED_NAMES:
         source_errors.append({"source":"Wikidata exact scientific-name bulk lookup","error":"The batch containing this taxon did not return a valid result payload"})
-    try:
-        col_names,col_id=col_vernacular_names(scientific)
-    except Exception as exc:
-        col_names,col_id=[],None
-        source_errors.append({"source":COL_SOURCE,"error":clean(exc)[:500]})
-    for col_name,col_lang in col_names:
-        add(names,col_name,col_lang,COL_SOURCE+" (vernacular names)","CC-BY-4.0","https://www.catalogueoflife.org/data/taxon/"+str(col_id) if col_id else "https://www.catalogueoflife.org/")
-    if category in {"mammals","birds","fauna"} and len(scientific.split()) >= 2:
+    if category in {"mammals","birds","fauna"} and is_species:
         sources_checked.append("BirdNET+ Taxonomy v0.6-Dec2026")
         for birdnet_name,birdnet_lang in BIRDNET_NAMES.get(scientific_key(scientific),[]):
             add(names,birdnet_name,birdnet_lang,"BirdNET+ Taxonomy v0.6-Dec2026 (AviList, eBird, iNaturalist and Wikidata names)","CC-BY-SA-4.0","https://birdnet.cornell.edu/taxonomy/api/download/csv")
-    if category=="mammals" and len(scientific.split()) >= 2:
+    if category=="mammals" and is_species:
         sources_checked.append("Mammal Diversity Database v2.5")
         mdd=mdd_common_name(scientific)
         if mdd:add(names,mdd,"en","Mammal Diversity Database v2.5","CC-BY-4.0","https://zenodo.org/records/21654811")
+    wdid=None
+    wiki_titles={}
+    if not any(x["language"]=="en" for x in names) or not any(x["language"]=="sw" for x in names):
+        wnames,wdid,wiki_titles=wikidata_names(scientific)
+        for name,lang in wnames:add(names,name,lang,"Wikidata labels and aliases","CC0-1.0","https://www.wikidata.org/wiki/"+str(wdid))
     key=record.get("gbif_key")
     if key:
         sources_checked.append("GBIF vernacular-name records and contributing dataset licences")
@@ -291,11 +289,23 @@ def enrich_record(record,category,dataset_licences):
             lang=language_code(row.get("language") or "und")
             lic=license_for_dataset(row.get("datasetKey"),dataset_licences)
             if lic and row.get("datasetKey"):add(names,row.get("vernacularName"),lang,"GBIF vernacular names API",lic,"https://www.gbif.org/dataset/"+str(row["datasetKey"]))
-    wdid=None
-    wiki_titles={}
-    if not any(x["language"]=="en" for x in names) or not any(x["language"]=="sw" for x in names):
-        wnames,wdid,wiki_titles=wikidata_names(scientific)
-        for name,lang in wnames:add(names,name,lang,"Wikidata labels and aliases","CC0-1.0","https://www.wikidata.org/wiki/"+str(wdid))
+    # Catalogue of Life is the broad fallback. Avoid thousands of redundant
+    # catalogue calls when exact-taxon sources already provide both visitor
+    # languages, while recording the deliberate skip for auditability.
+    if is_species and (not any(x["language"]=="en" for x in names) or not any(x["language"]=="sw" for x in names)):
+        sources_checked.append(COL_SOURCE)
+        try:
+            col_names,col_id=col_vernacular_names(scientific)
+        except Exception as exc:
+            col_names,col_id=[],None
+            source_errors.append({"source":COL_SOURCE,"error":clean(exc)[:500]})
+        for col_name,col_lang in col_names:
+            add(names,col_name,col_lang,COL_SOURCE+" (vernacular names)","CC-BY-4.0","https://www.catalogueoflife.org/data/taxon/"+str(col_id) if col_id else "https://www.catalogueoflife.org/")
+    elif is_species:
+        col_id=None
+        sources_skipped.append(COL_SOURCE)
+    else:
+        col_id=None
     if not any(x["language"]=="en" for x in names):
         title=wiki_titles.get("en")
         if title:add(names,title,"en","English Wikipedia","CC-BY-SA-4.0","https://en.wikipedia.org/wiki/"+quote(title.replace(" ","_"),safe="()'!"))
@@ -312,6 +322,7 @@ def enrich_record(record,category,dataset_licences):
     record["primary_english_name"]=next((x["name"] for x in names if x["language"]=="en"),None)
     record["primary_swahili_name"]=next((x["name"] for x in names if x["language"]=="sw"),None)
     record["name_sources_checked"]=sources_checked
+    record["name_sources_skipped"]=sources_skipped
     record["name_source_errors"]=source_errors
     record["name_verification_status"]="lookup_unverified" if source_errors else "verified"
     record["name_status"]="found" if names else ("lookup_unverified" if source_errors else "searched_no_common_name")
