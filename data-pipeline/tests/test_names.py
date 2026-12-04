@@ -56,6 +56,24 @@ class CommonNameTests(unittest.TestCase):
    self.assertIsNone(taxon_id)
    self.assertEqual(calls,[])
   finally:module.get=original
+ def test_genus_records_use_only_gbif_and_wikidata_sources(self):
+  original_birdnet=module.BIRDNET_NAMES
+  original_mdd=module.mdd_common_name
+  original_wikidata=module.wikidata_names
+  original_failed=module.WIKIDATA_FAILED_NAMES
+  try:
+   module.BIRDNET_NAMES={"ficus":[("Fig","en")]}
+   module.mdd_common_name=lambda scientific:"Fig"
+   module.wikidata_names=lambda scientific:([],None,{})
+   module.WIKIDATA_FAILED_NAMES=set()
+   enriched=module.enrich_record({"scientific_name":"Ficus"},"mammals",{})
+   self.assertEqual(enriched["names"],[])
+   self.assertEqual(enriched["name_sources_checked"],["Wikidata exact scientific-name match (P225)"])
+  finally:
+   module.BIRDNET_NAMES=original_birdnet
+   module.mdd_common_name=original_mdd
+   module.wikidata_names=original_wikidata
+   module.WIKIDATA_FAILED_NAMES=original_failed
  def test_birdnet_csv_loads_all_localized_common_name_columns(self):
   with tempfile.TemporaryDirectory() as directory:
    path=Path(directory)/"birdnet.csv"
