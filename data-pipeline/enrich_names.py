@@ -258,7 +258,7 @@ def mdd_common_name(scientific):
 def enrich_record(record,category,dataset_licences):
     names=[]
     scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
-    is_species=len(scientific.split())>=2
+    is_species=len(scientific.replace('_',' ').split())>=2
     sources_checked=["Wikidata exact scientific-name match (P225)"]
     sources_skipped=[]
     source_errors=[]
