@@ -54,7 +54,7 @@ def add(out,name,language,source,url,descriptive=False):
     name=clean(name);language=lang(language)
     if not name or not re.fullmatch(r"[a-z]{2,3}",language or ""):return
     normalized="".join(c for c in unicodedata.normalize("NFD",name).casefold() if unicodedata.category(c)!="Mn")
-    if any(x.get("language")==language and "".join(c for c in unicodedata.normalize("NFD",clean(x.get("name"))).casefold() if unicodedata.category(c)!="Mn")==normalized for x in out):return
+    if any(x.get("language")==language for x in out):return
     out.append({"name":name,"language":language,"source":source,"source_url":url,"licence":None,"primary":False,"descriptive":bool(descriptive)})
 
 def mdd_index():
