@@ -143,7 +143,7 @@ def load_birdnet_names(path=BIRDNET_CSV):
         fields=reader.fieldnames or []
         sci_field=next((x for x in ("scientific_name","scientificName","scientific name") if x in fields),None)
         if not sci_field:raise ValueError("BirdNET taxonomy CSV has no scientific_name column")
-        locale_fields=[(field,"en" if field=="common_name" else field[len("common_name_"):].replace("_","-").lower()) for field in fields if field=="common_name" or field.startswith("common_name_")]
+        locale_fields=[(field,"en" if field in {"common_name","common_name_alt"} else field[len("common_name_"):].replace("_","-").lower()) for field in fields if field=="common_name" or field=="common_name_alt" or field.startswith("common_name_")]
         if not locale_fields:raise ValueError("BirdNET taxonomy CSV has no common_name locale columns")
         for row in reader:
             key=scientific_key(row.get(sci_field))
