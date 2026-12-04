@@ -21,7 +21,7 @@ describe('East Africa field guide',()=>{
  });
  it('renders English and Kiswahili primary names and indexes all names',()=>{
   const s=source(),names=readFileSync(new URL('../src/common-names.ts',import.meta.url),'utf8');expect(s).toContain('primary_english_name');expect(s).toContain('primary_swahili_name');expect(s).toContain('id="language-select"');
-  expect(s).toContain('primaryCommonName(x,language)');expect(names).toContain("base === 'swa'");expect(names).toContain("base === 'eng'");expect(names).toContain("language.split('-')[0]");
+  expect(s).toContain('primaryCommonName(x,language)');expect(names).not.toContain('ALLOWED_NAME_LICENCES');expect(names).toContain("base === 'swa'");expect(names).toContain("base === 'eng'");expect(names).toContain("language.split('-')[0]");
   expect(s).toContain('verifiedCommonNameSearchFields(x)');expect(s).toContain('matchesSearch(query');expect(searchSource()).toContain("normalize('NFD')");
   expect(searchSource()).toContain("replace(/[\\u0300-\\u036f]/g,'')");
  });

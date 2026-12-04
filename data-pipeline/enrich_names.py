@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Enrich visitor catalogues with licensed English, Kiswahili and regional names; retain explicit no-name ledgers."""
+"""Add sourced English, Kiswahili and regional common names to visitor catalogues."""
 from __future__ import annotations
 import concurrent.futures, csv, hashlib, json, random, re, threading, time, unicodedata
 from pathlib import Path
@@ -101,11 +101,11 @@ def add(out,name,lang,source,licence,source_url=""):
         if "Wikidata" in source:source_url="https://www.wikidata.org/"
         elif "GBIF" in source:source_url="https://www.gbif.org/"
         elif "Wikipedia" in source:source_url="https://www.wikipedia.org/"
-    if not name or not lang or lang in {"und","unknown"} or not re.fullmatch(r"[a-z]{2,3}(?:-[a-z0-9]{2,8})*",lang) or licence not in OPEN or not source_url.startswith("https://"):return
+    if not name or not lang or lang in {"und","unknown"} or not re.fullmatch(r"[a-z]{2,3}(?:-[a-z0-9]{2,8})*",lang) or not source_url.startswith("https://"):return
     key=("".join(c for c in unicodedata.normalize("NFD",name).casefold() if unicodedata.category(c)!="Mn"),lang)
     existing={("".join(c for c in unicodedata.normalize("NFD",x["name"]).casefold() if unicodedata.category(c)!="Mn"),x["language"]) for x in out if isinstance(x,dict) and x.get("name") and x.get("language")}
     if key not in existing:
-        out.append({"name":name,"language":lang,"source":source,"source_url":source_url,"licence":licence,"primary":False})
+        out.append({"name":name,"language":lang,"source":source,"source_url":source_url,"licence":licence if licence in OPEN else None,"primary":False})
 
 def scientific_key(value):
     return clean(value).replace("_"," ").casefold()
@@ -279,7 +279,7 @@ def enrich_record(record,category,dataset_licences):
         for name,lang in wnames:add(names,name,lang,"Wikidata labels and aliases","CC0-1.0","https://www.wikidata.org/wiki/"+str(wdid))
     key=record.get("gbif_key")
     if key:
-        sources_checked.append("GBIF vernacular-name records and contributing dataset licences")
+        sources_checked.append("GBIF vernacular-name records")
         data=get("https://api.gbif.org/v1/species/"+str(key)+"/vernacularNames")
         vernacular_rows=data.get("results") if isinstance(data,dict) else None
         if not isinstance(vernacular_rows,list):
@@ -288,7 +288,8 @@ def enrich_record(record,category,dataset_licences):
         for row in vernacular_rows:
             lang=language_code(row.get("language") or "und")
             lic=license_for_dataset(row.get("datasetKey"),dataset_licences)
-            if lic and row.get("datasetKey"):add(names,row.get("vernacularName"),lang,"GBIF vernacular names API",lic,"https://www.gbif.org/dataset/"+str(row["datasetKey"]))
+            dataset_url="https://www.gbif.org/dataset/"+str(row["datasetKey"]) if row.get("datasetKey") else "https://www.gbif.org/species/"+str(key)
+            add(names,row.get("vernacularName"),lang,"GBIF vernacular names API",lic,dataset_url)
     # Catalogue of Life is the broad fallback. Avoid thousands of redundant
     # catalogue calls when exact-taxon sources already provide both visitor
     # languages, while recording the deliberate skip for auditability.
@@ -418,7 +419,7 @@ def main():
     Path("data/quality-reports/common-name-coverage.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     lines=["# Common-name coverage","", "| Category | Species | Any name | English | Swahili | Missing | Lookup unverified |","|---|---:|---:|---:|---:|---:|---:|"]
     for cat,v in coverage.items():lines.append(f"| {cat.title()} | {v['species']} | {v['any']} | {v['english']} | {v['swahili']} | {v['missing']} | {v['lookup_unverified']} |")
-    lines += ["","Only names with an explicitly open licence are retained. GBIF vernacular-name records are admitted only when the contributing dataset exposes CC0, CC-BY-4.0 or CC-BY-SA-4.0. Wikidata is CC0; Wikipedia page titles are CC-BY-SA-4.0. No translation or guessed local name is created.","","Per-category files under data/quality-reports/*-species-without-common-names.json enumerate records with no licensed common name."]
+    lines += ["","Common names are retained as factual labels with source attribution; a missing checklist licence does not suppress a name. Wikidata, BirdNET+ and Mammal Diversity Database source metadata are retained. No translation or guessed local name is created.","","Per-category files under data/quality-reports/*-species-without-common-names.json enumerate records with no sourced common name."]
     Path("docs/COMMON_NAME_COVERAGE.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
 

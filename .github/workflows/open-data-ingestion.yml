@@ -126,7 +126,7 @@ jobs:
             https://birdnet.cornell.edu/taxonomy/api/download/csv \
             --output .cache/vernacular/birdnet-taxonomy.csv
           test -s .cache/vernacular/birdnet-taxonomy.csv
-      - name: PRIORITY 1 — Enrich species with sourced, openly licensed common names
+      - name: PRIORITY 1 — Add common names from taxonomic sources
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -138,8 +138,8 @@ jobs:
             fi
             sleep "$((attempt * 20))"
           done
-      - name: Validate complete common-name source search across all catalogues
-        run: python data-pipeline/validate_names.py --require-source-evidence
+      - name: Check common-name fields and catalogue coverage
+        run: python data-pipeline/validate_names.py
       - name: Enrich photos and bird/mammal sounds with open licences
         env:
           XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
