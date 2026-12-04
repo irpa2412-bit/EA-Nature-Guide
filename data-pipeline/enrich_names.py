@@ -295,11 +295,17 @@ def enrich_record(record,category,dataset_licences):
     record["primary_swahili_name"]=next((x["name"] for x in names if x["language"]=="sw"),None)
     record["name_sources_checked"]=sources_checked
     record["name_source_errors"]=source_errors
-    record["name_verification_status"]="incomplete" if source_errors else "complete"
+    record["name_verification_status"]="lookup_unverified" if source_errors else "verified"
     record["name_status"]="found" if names else ("source_lookup_incomplete" if source_errors else "searched_no_common_name")
     if wdid:record["wikidata_id"]=wdid
     if col_id:record["catalogue_of_life_id"]=col_id
     return record
+
+def write_json_atomic(path,obj,compact=False):
+    path=Path(path); path.parent.mkdir(parents=True,exist_ok=True)
+    temp=path.with_suffix(path.suffix+".tmp")
+    temp.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":") if compact else None,indent=None if compact else 2)+"\\n",encoding="utf-8")
+    temp.replace(path)
 
 def main():
     dataset_licences={}
@@ -331,14 +337,46 @@ def main():
             record["name_status"]="no common name found"
         # ChecklistBank is a shared public API: keep concurrency low to avoid
         # turning a transient 429/5xx response into a catalogue-wide failure.
+        # Process only two records concurrently and checkpoint each completed record
+        # so an interrupted job never discards the completed enrichment work.
         with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-            list(pool.map(lambda r:enrich_record(r,category,dataset_licences),records))
+            futures={pool.submit(enrich_record,r,category,dataset_licences):r for r in records}
+            for future in concurrent.futures.as_completed(futures):
+                future.result()
+                write_json_atomic(path,obj)
+                write_json_atomic(Path("app/public/data/categories")/(category+".json"),obj,compact=True)
+        failed=[r for r in records if any(e.get("source")==COL_SOURCE for e in r.get("name_source_errors",[]))]
+        if failed:
+            failed_path=Path("data/quality-reports/name-lookup-retries.json")
+            write_json_atomic(failed_path,[{"category":category,"scientific_name":r["scientific_name"]} for r in failed])
+            print(f"Second pass: retrying {len(failed)} failed Catalogue of Life species in {category}")
+            for record in failed:
+                try:
+                    retry_names,retry_id=col_vernacular_names(record.get("scientific_name",""),force=True)
+                    for value,lang in retry_names:
+                        add(record["names"],value,lang,COL_SOURCE+" (vernacular names)","CC-BY-4.0","https://www.catalogueoflife.org/data/taxon/"+str(retry_id))
+                    record["name_source_errors"]=[e for e in record.get("name_source_errors",[]) if e.get("source")!=COL_SOURCE]
+                    if retry_id: record["catalogue_of_life_id"]=retry_id
+                except Exception as exc:
+                    record["name_source_errors"]=[e for e in record.get("name_source_errors",[]) if e.get("source")!=COL_SOURCE]
+                    record["name_source_errors"].append({"source":COL_SOURCE,"error":clean(exc)[:500]})
+                for name in record["names"]: name["primary"]=False
+                for lang in ("en","sw"):
+                    primary=next((x for x in record["names"] if x["language"]==lang),None)
+                    if primary: primary["primary"]=True
+                record["common_names"]=[x["name"] for x in record["names"]]
+                record["primary_english_name"]=next((x["name"] for x in record["names"] if x["language"]=="en"),None)
+                record["primary_swahili_name"]=next((x["name"] for x in record["names"] if x["language"]=="sw"),None)
+                record["name_verification_status"]="lookup_unverified" if record.get("name_source_errors") else "verified"
+                record["name_status"]="found" if record["names"] else ("lookup_unverified" if record.get("name_source_errors") else "searched_no_common_name")
+                write_json_atomic(path,obj)
+                write_json_atomic(Path("app/public/data/categories")/(category+".json"),obj,compact=True)
         any_names=sum(bool(r["names"]) for r in records)
         english=sum(bool(r["primary_english_name"]) for r in records)
         swahili=sum(bool(r["primary_swahili_name"]) for r in records)
         missing=[{"scientific_name":r["scientific_name"],"gbif_key":r.get("gbif_key"),"category":category,"status":r.get("name_status"),"source_errors":r.get("name_source_errors",[])} for r in records if not r.get("names")]
-        incomplete=sum(bool(r.get("name_source_errors")) for r in records)
-        coverage[category]={"species":len(records),"any":any_names,"english":english,"swahili":swahili,"missing":len(missing),"source_incomplete":incomplete}
+        incomplete=sum(r.get("name_verification_status")=="lookup_unverified" or bool(r.get("name_source_errors")) for r in records)
+        coverage[category]={"species":len(records),"any":any_names,"english":english,"swahili":swahili,"missing":len(missing),"source_incomplete":incomplete,"lookup_unverified":incomplete}
         obj["name_coverage"]=coverage[category]
         path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         public=Path("app/public/data/categories")/(category+".json")
@@ -347,10 +385,10 @@ def main():
         miss=Path("data/quality-reports")/(category+"-species-without-common-names.json")
         miss.parent.mkdir(parents=True,exist_ok=True)
         miss.write_text(json.dumps(missing,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_with_any":sum(x["any"] for x in coverage.values()),"total_english":sum(x["english"] for x in coverage.values()),"total_swahili":sum(x["swahili"] for x in coverage.values()),"source_incomplete":sum(x["source_incomplete"] for x in coverage.values()),"allowed_name_licences":sorted(OPEN)}
+    report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_with_any":sum(x["any"] for x in coverage.values()),"total_english":sum(x["english"] for x in coverage.values()),"total_swahili":sum(x["swahili"] for x in coverage.values()),"source_incomplete":sum(x["source_incomplete"] for x in coverage.values()),"lookup_unverified":sum(x["lookup_unverified"] for x in coverage.values()),"allowed_name_licences":sorted(OPEN)}
     Path("data/quality-reports/common-name-coverage.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    lines=["# Common-name coverage","", "| Category | Species | Any name | English | Swahili | Missing | Source lookups incomplete |","|---|---:|---:|---:|---:|---:|---:|"]
-    for cat,v in coverage.items():lines.append(f"| {cat.title()} | {v['species']} | {v['any']} | {v['english']} | {v['swahili']} | {v['missing']} | {v['source_incomplete']} |")
+    lines=["# Common-name coverage","", "| Category | Species | Any name | English | Swahili | Missing | Lookup unverified |","|---|---:|---:|---:|---:|---:|---:|"]
+    for cat,v in coverage.items():lines.append(f"| {cat.title()} | {v['species']} | {v['any']} | {v['english']} | {v['swahili']} | {v['missing']} | {v['lookup_unverified']} |")
     lines += ["","Only names with an explicitly open licence are retained. GBIF vernacular-name records are admitted only when the contributing dataset exposes CC0, CC-BY-4.0 or CC-BY-SA-4.0. Wikidata is CC0; Wikipedia page titles are CC-BY-SA-4.0. No translation or guessed local name is created.","","Per-category files under data/quality-reports/*-species-without-common-names.json enumerate records with no licensed common name."]
     Path("docs/COMMON_NAME_COVERAGE.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
