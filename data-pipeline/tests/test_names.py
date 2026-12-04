@@ -1,5 +1,6 @@
 import importlib.util
 import unittest
+import tempfile
 from pathlib import Path
 ROOT=Path(__file__).parents[1]
 spec=importlib.util.spec_from_file_location("enrich_names",ROOT/"enrich_names.py")
@@ -24,6 +25,12 @@ class CommonNameTests(unittest.TestCase):
   names=[]
   module.add(names,"Lion","fr","GBIF vernacular names API","CC0-1.0","https://www.gbif.org/dataset/example")
   self.assertEqual([(x["name"],x["language"]) for x in names],[("Lion","fr")])
+ def test_birdnet_csv_loads_all_localized_common_name_columns(self):
+  with tempfile.TemporaryDirectory() as directory:
+   path=Path(directory)/"birdnet.csv"
+   path.write_text("scientific_name,common_name,common_name_sw,common_name_fr\\nPanthera leo,Lion,Simba,Lion\\n",encoding="utf-8")
+   found=module.load_birdnet_names(path)
+   self.assertEqual(found["panthera leo"],[("Lion","en"),("Simba","sw"),("Lion","fr")])
  def test_bulk_wikidata_matches_exact_taxon_name(self):
   original=module.get
   try:
