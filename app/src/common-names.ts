@@ -13,10 +13,6 @@ export type CommonNameSpecies = {
   names?: CommonNameRecord[] | null;
 };
 
-const ALLOWED_NAME_LICENCES = new Set([
-  'CC0', 'CC0-1.0', 'CC-BY-4.0', 'CC-BY-SA-4.0',
-]);
-
 function normalizedLanguage(value: unknown): string | null {
   const language = String(value ?? '').trim().toLowerCase().replaceAll('_', '-');
   const base = language.split('-')[0];
@@ -36,8 +32,7 @@ function verifiedNameEntries(species: CommonNameSpecies): CommonNameRecord[] {
       typeof entry.source === 'string' &&
       entry.source.trim() &&
       typeof entry.source_url === 'string' &&
-      /^https:\/\//i.test(entry.source_url) &&
-      ALLOWED_NAME_LICENCES.has(String(entry.licence ?? '').trim()),
+      /^https:\/\//i.test(entry.source_url),
     ),
   );
 }
