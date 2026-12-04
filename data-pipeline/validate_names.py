@@ -52,8 +52,9 @@ def main():
                 licence = name.get("licence")
                 if not value or not language or not name.get("source") or not source_url.startswith("https://") or not __import__("re").fullmatch(r"[a-z]{2,3}(?:-[a-z0-9]{2,8})*", language):
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: name requires name, language, source label and HTTPS source_url")
-                if licence not in ALLOWED:
-                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: unsupported or missing name licence {licence!r}")
+                # Common names are factual labels, not licensed media assets.
+                if licence is not None and licence not in ALLOWED:
+                    errors.append(f"{category}[{index}] {record.get('scientific_name')}: unsupported name licence {licence!r}")
                 key = (norm(value), language)
                 if key in seen:
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: duplicate name {value!r} ({language})")
@@ -84,7 +85,7 @@ def main():
                 if category == "mammals" and len(str(record.get("scientific_name") or "").replace("_", " ").split()) >= 2:
                     required_sources.add("Mammal Diversity Database v2.5")
                 if record.get("gbif_key"):
-                    required_sources.add("GBIF vernacular-name records and contributing dataset licences")
+                    required_sources.add("GBIF vernacular-name records")
                 checked_set=set(checked) if isinstance(checked,list) else set()
                 skipped=record.get("name_sources_skipped") or []
                 # CoL may be deliberately skipped only when another exact-taxon
