@@ -27,10 +27,10 @@ function entries(species: CommonNameSpecies): CommonNameRecord[] {
       typeof entry.source_url === 'string' && /^https:\/\//i.test(entry.source_url)),
   );
 }
-export function verifiedCommonNames(species: CommonNameSpecies): { en: string; sw: string } {
+export function displayCommonName(record: CommonNameRecord): string {\n  const value=record.name?.trim() ?? '';\n  return record.descriptive ? value.replace(/\\s+\\([^()]*\\)$/, '').trim() : value;\n}\nexport function verifiedCommonNames(species: CommonNameSpecies): { en: string; sw: string } {
   const rows=entries(species);
   const choose=(language:'en'|'sw')=>rows.find(x=>normalizedLanguage(x.language)===language&&x.primary)?.name?.trim()
-    ?? rows.find(x=>normalizedLanguage(x.language)===language)?.name?.trim() ?? '';
+    ?? rows.find(x=>normalizedLanguage(x.language)===language) ? displayCommonName(rows.find(x=>normalizedLanguage(x.language)===language&&x.primary)!)\n    : displayCommonName(rows.find(x=>normalizedLanguage(x.language)===language)!);
   return {en:choose('en'),sw:choose('sw')};
 }
 export function hasVerifiedCommonName(species: CommonNameSpecies): boolean { return entries(species).length>0; }
@@ -44,5 +44,5 @@ export function commonNamePair(species: CommonNameSpecies): string {
   return names.en||names.sw||entries(species)[0]?.name?.trim()||'';
 }
 export function verifiedCommonNameSearchFields(species: CommonNameSpecies): string[] {
-  return [...new Set(entries(species).map(x=>x.name?.trim()).filter((x):x is string=>Boolean(x)))];
+  return [...new Set(entries(species).flatMap(x=>[x.name?.trim(),displayCommonName(x)]).filter((x):x is string=>Boolean(x)))];
 }
