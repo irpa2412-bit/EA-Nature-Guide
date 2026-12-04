@@ -23,7 +23,7 @@ for category in ("mammals","birds","fauna","flora"):
                 if kind=="photos": photos+=len(items)
                 else: sounds+=len(items)
         if rel=="app/public/data/categories":
-            totals[category]={"species":len(records),"species_with_photos":sum(bool(x.get("photos")) for x in records),"photo_items":photos,"species_with_sounds":sum(bool(x.get("sounds")) for x in records),"sound_items":sounds}
+            totals[category]={"species":len(records),"species_with_photos":sum(bool(x.get("photos")) for x in records),"photo_items":photos,"species_with_taxon_linked_photos":sum(any(str(p.get("taxon_match_status","")).startswith("exact_") for p in (x.get("photos",[]) or [])) for x in records),"species_with_candidate_only_photos":sum(any(p.get("taxon_match_status")=="candidate_only" for p in (x.get("photos",[]) or [])) for x in records),"species_with_legacy_unverified_photos":sum(any(p.get("taxon_match_status") in (None,"legacy_unverified") for p in (x.get("photos",[]) or [])) for x in records),"species_with_sounds":sum(bool(x.get("sounds")) for x in records),"sound_items":sounds}
     if len(loaded)==2 and loaded[0][1]!=loaded[1][1]:
         errors.append(f"{category}: source and deployed category records differ")
 print(json.dumps(totals,indent=2))
@@ -46,6 +46,9 @@ main_ts=(ROOT/"app/src/main.ts").read_text(encoding="utf-8")
 style=(ROOT/"app/src/style.css").read_text(encoding="utf-8")
 if "matchesSearch(query,[x.scientific_name,...verifiedCommonNameSearchFields(x)])" not in main_ts: errors.append("catalogue search does not index scientific and verified English/Swahili common names")
 if "hasVerifiedCommonName" not in main_ts or "primaryCommonName" not in main_ts: errors.append("catalogue presentation does not enforce verified common-name provenance")
+if "function visibleRecords(){if(cameraSearchResults)return cameraSearchResults.filter(searchMatches)" not in main_ts: errors.append("catalogue must show species records even when common-name enrichment is incomplete")
+if "Common name unavailable" in main_ts or "Common name not verified" in main_ts: errors.append("catalogue must not replace a specimen name with a verification-status label")
+if "photoEvidence(p)" not in main_ts or "photoEvidence(m)" not in main_ts: errors.append("species photo captions must disclose photo-to-taxon evidence status")
 if "esc(p.licence)" not in main_ts or "esc(m.licence)" not in main_ts: errors.append("species photo captions must display licence attribution")
 if "showSpecies(row)" not in main_ts: errors.append("species name tap does not navigate to species details")
 if "object-fit:contain" not in style: errors.append("species media must use uncropped contain rendering")

@@ -13,7 +13,7 @@ describe('East Africa field guide',()=>{
  it('shows a prominent direct camera-identification action and a separate add-sighting action',()=>{const s=source(),capture=sightingsSource();expect(s).toContain('id="identify-camera-button"');expect(s).toContain('📷 Identify a species');expect(s).toContain("addEventListener('click',openCameraSearch)");expect(capture).toContain('＋ Add sighting');expect(capture).toContain('if(launchCamera){const start=host.querySelector<HTMLButtonElement>(\'#camera-start\');if(start)start.focus();void startCamera();}');expect(capture).toContain("const startCamera=async()=>");expect(capture).toContain("host.querySelector('#camera-start')?.addEventListener('click',()=>void startCamera())");expect(capture).not.toContain('if(launchCamera)host.querySelector<HTMLButtonElement>(\'#camera-start\')?.click()');});
  it('shows a first-open install guide with native prompt and iOS/browser instructions',()=>{const s=source();expect(s).toContain('maybeShowInstallPrompt()');expect(s).toContain('ea-nature-install-prompt-shown');expect(s).toContain('Install EA Nature Guide');expect(s).toContain('Add to Home Screen');expect(s).toContain('beforeinstallprompt');expect(s).toContain('install-dialog');});
  it('puts camera and installation actions in the hero and keeps installation help visible when already installed',()=>{const s=source();expect(s).toContain('id="hero-camera-button"');expect(s).toContain('id="hero-install-button"');expect(s).toContain("addEventListener('click',openCameraSearch)");expect(s).toContain("addEventListener('click',installApp)");expect(s).toContain("button.hidden=false;button.textContent=standalone?'Installation help'");expect(s).not.toContain('if(isStandalone())return;const host=document.querySelector<HTMLElement>(\'#install-modal-root\')');});
- it('prioritizes photos above the fold and reports real photo/name coverage for the active category',()=>{const s=source();expect(s).toContain("i<8?'eager':'lazy'");expect(s).toContain('species with photos');expect(s).toContain('with verified common names');expect(s).toContain("referrerpolicy=\"no-referrer\"");});
+ it('prioritizes photos above the fold and reports real photo/name coverage for the active category',()=>{const s=source();expect(s).toContain("i<8?'eager':'lazy'");expect(s).toContain('species with photos');expect(s).toContain('with common names');expect(s).toContain("referrerpolicy=\"no-referrer\"");});
  it('provides four catalogue categories and accessible search',()=>{
   const s=source();expect(s).toContain('FIELD GUIDE');
   for(const id of ['mammals','birds','fauna','flora'])expect(s).toContain("id:'"+id+"'");
@@ -40,6 +40,11 @@ describe('East Africa field guide',()=>{
   expect(c).toContain('object-fit:contain');expect(c).not.toMatch(/species-thumb[^}]*object-fit:\s*cover/);
   expect(s).toContain('loading="lazy"');
  });
+ it('shows per-photo BioCLIP visual comparison results when the published report is available',()=>{
+  const s=source();expect(s).toContain("data/photo-verification.json");
+  expect(s).toContain('BioCLIP top-1 species match');expect(s).toContain('BioCLIP top-5 species match');
+  expect(s).toContain('BioCLIP did not rank this species in the top five');
+ });
  it('opens species details as a full page, never a name-triggered popup',()=>{
   const s=source(),c=styles();expect(s).toContain('species-detail');expect(s).toContain('data-view-photo');
   expect(s).toContain('function openPhotoViewer');expect(s).toContain('photo-viewer');expect(s).toContain('history.back()');
@@ -60,19 +65,20 @@ describe('East Africa field guide',()=>{
   expect(s).toContain('maskable-512.png');expect(s).toContain("navigateFallback:'index.html'");expect(s).toContain('EA-Nature-Guide\\/');
   expect(s).toContain('nature-media-on-demand');
  });
- it('uses common-name placeholders while retaining scientific names as secondary technical information',()=>{
+ it('shows all species records and displays sourced common names with scientific-name fallback',()=>{
   const s=source();expect(s).toContain("label:'Insects and other animals'");expect(s).toContain("label:'Plants'");
-  expect(s).toContain('const hasCommonName=');expect(s).toContain('Common name not verified');expect(s).toContain('occurrence_count');
-  expect(s).toContain('Scientific name: ');
+  expect(s).toContain('const hasCommonName=');expect(s).toContain('occurrence_count');
+  expect(s).toContain("primary(x)||x.scientific_name.replaceAll('_',' ')");
   expect(s).toContain('nameLine(x)');expect(s).not.toContain('scientificSub(x)');
   expect(s).toContain('Scientific name</span>');expect(s).toContain('x.scientific_name');
   expect(s).not.toContain('Classification</dt>');expect(s).not.toContain('family||x.class||x.kingdom');
+  expect(s).not.toContain('Common name not verified');expect(s).not.toContain('Common name unavailable');
  });
- it('keeps scientific names searchable and secondary when common names are not verified',()=>{
+ it('keeps every catalogue record visible and searches scientific and common names',()=>{
   const s=source();expect(s).toContain('[x.scientific_name,...verifiedCommonNameSearchFields(x)]');
   expect(s).toContain('return matchesSearch(query,[x.scientific_name,...verifiedCommonNameSearchFields(x)])');
-  expect(s).toContain('pack.records.filter(hasCommonName).filter(searchMatches)');
-  expect(s).toContain('Common name not verified');
+  expect(s).toContain('pack.records.filter(searchMatches)');
+  expect(s).not.toContain('pack.records.filter(hasCommonName).filter(searchMatches)');
  });
 
 });

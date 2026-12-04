@@ -46,7 +46,7 @@ jobs:
         with: {python-version: '3.12'}
       - run: pip install -r data-pipeline/requirements.txt
       - run: python -m unittest discover -s data-pipeline/tests -v
-      - run: python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/enrich_media.py data-pipeline/enrich_names.py data-pipeline/initialize_name_metadata.py data-pipeline/validate_names.py data-pipeline/validate_media_pwa.py
+      - run: python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/enrich_media.py data-pipeline/enrich_names.py data-pipeline/initialize_name_metadata.py data-pipeline/validate_names.py data-pipeline/validate_media_pwa.py data-pipeline/build_identification_pack.py data-pipeline/validate_identification_pack.py
       - name: Initialize truthful metadata for names awaiting enrichment
         run: python data-pipeline/initialize_name_metadata.py
       - name: Validate common-name provenance, coverage, missing-name ledgers and search integrity

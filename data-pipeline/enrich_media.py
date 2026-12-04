@@ -47,16 +47,28 @@ def commons_media(name, limit=5, audio=False):
         author=re.sub("<[^>]+>","", (meta.get("Artist") or {}).get("value","")).strip()
         url=info.get("thumburl") or info.get("url"); source=info.get("descriptionurl") or info.get("url")
         if lic and author and url and source:
-            out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":source})
+            out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":source,"taxon_match_status":"candidate_only","taxon_match_value":name})
         if len(out)>=limit: break
     return out
 def wikidata_commons(name):
-    data=get_json("https://www.wikidata.org/w/api.php",{"action":"wbsearchentities","search":name,"language":"en","format":"json","limit":1})
+    # Search labels are discovery only: accept an image only when the entity's
+    # taxon-name claim (P225) exactly matches this catalogue's scientific name.
+    scientific=name.replace("_"," ").strip().casefold()
+    data=get_json("https://www.wikidata.org/w/api.php",{"action":"wbsearchentities","search":name.replace("_"," "),"language":"en","format":"json","limit":10})
     hits=data.get("search",[])
-    hit=next((h for h in hits if h.get("label","").casefold()==name.casefold()),None)
-    if not hit:return []
-    ent=get_json("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":hit["id"],"props":"claims|labels","languages":"en","format":"json"}).get("entities",{}).get(hit["id"],{})
-    claims=ent.get("claims",{})
+    for hit in hits:
+        entity_id=hit.get("id")
+        if not entity_id: continue
+        ent=get_json("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":entity_id,"props":"claims|labels","languages":"en","format":"json"}).get("entities",{}).get(entity_id,{})
+        claims=ent.get("claims",{})
+        accepted=[]
+        for claim in claims.get("P225",[]):
+            value=claim.get("mainsnak",{}).get("datavalue",{}).get("value")
+            if isinstance(value,str): accepted.append(value.strip().casefold())
+        if scientific not in accepted: continue
+        break
+    else:
+        return []
     for prop in ("P18",):
         vals=claims.get(prop,[])
         for v in vals[:5]:
@@ -67,18 +79,46 @@ def wikidata_commons(name):
             for p in (meta.get("query",{}).get("pages",{}) or {}).values():
                 ii=(p.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata",{}); lic=norm_license((m.get("LicenseShortName") or {}).get("value")) or norm_license((m.get("LicenseUrl") or {}).get("value")); author=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()
                 if lic and author and ii.get("url"):
-                    return [{"url":ii["url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":ii.get("descriptionurl",ii["url"])}]
+                    return [{"url":ii["url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":ii.get("descriptionurl",ii["url"]),"taxon_match_status":"exact_wikidata_P225","taxon_match_value":name.replace("_"," ")}]
     return []
 def inat_media(name):
-    data=get_json("https://api.inaturalist.org/v1/taxa",{"q":name,"per_page":5})
+    data=get_json("https://api.inaturalist.org/v1/taxa",{"q":name.replace("_"," "),"per_page":10})
     for taxon in data.get("results",[]):
-        if taxon.get("name","").lower()!=name.lower(): continue
+        if taxon.get("name","").strip().casefold()!=name.replace("_"," ").strip().casefold(): continue
         photos=[]
-        for p in taxon.get("default_photo") and [taxon["default_photo"]] or []:
-            lic=norm_license(p.get("license_code"))
-            author=p.get("attribution") or p.get("attribution_name")
-            if lic and author and p.get("medium_url"):
-                photos.append({"url":p["medium_url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · iNaturalist","source_url":p.get("original_url") or f"https://www.inaturalist.org/taxa/{taxon['id']}"})
+        # Prefer a photo attached to an exact-taxon Research Grade observation:
+        # the observation has community identification consensus, not just a
+        # taxon-page image selected without an observation context.
+        observations=get_json("https://api.inaturalist.org/v1/observations",{
+            "taxon_id":taxon["id"],"quality_grade":"research","photos":"true",
+            "per_page":5,"order_by":"votes","order":"desc"
+        }).get("results",[])
+        for observation in observations:
+            observed_taxon=observation.get("taxon") or {}
+            if str(observed_taxon.get("id") or "")!=str(taxon["id"]): continue
+            observation_url=f"https://www.inaturalist.org/observations/{observation.get('id')}"
+            for photo in observation.get("photos",[]):
+                lic=norm_license(photo.get("license_code") or observation.get("license_code"))
+                author=photo.get("attribution") or observation.get("user",{}).get("login")
+                url=photo.get("url") or photo.get("original_url")
+                if lic and author and url:
+                    photos.append({"url":url.replace("square.","medium."),"licence":lic,"creator":author,
+                        "attribution":f"{author} · {lic} · iNaturalist Research Grade observation",
+                        "source_url":observation_url,"taxon_match_status":"exact_inaturalist_research_grade_observation",
+                        "taxon_match_value":name.replace("_"," "),"inaturalist_taxon_id":taxon["id"]})
+                if len(photos)>=5: return photos
+        if photos: return photos
+        # Fallback: taxon-page representative image, explicitly distinguished
+        # from an image linked to a Research Grade observation.
+        photo=taxon.get("default_photo") or {}
+        lic=norm_license(photo.get("license_code"))
+        author=photo.get("attribution") or photo.get("attribution_name")
+        if lic and author and photo.get("medium_url"):
+            photos.append({"url":photo["medium_url"],"licence":lic,"creator":author,
+                "attribution":f"{author} · {lic} · iNaturalist taxon page",
+                "source_url":photo.get("original_url") or f"https://www.inaturalist.org/taxa/{taxon['id']}",
+                "taxon_match_status":"exact_inaturalist_taxon_page","taxon_match_value":name.replace("_"," "),
+                "inaturalist_taxon_id":taxon["id"]})
         return photos
     return []
 def gbif_media(key, kind):
@@ -86,10 +126,15 @@ def gbif_media(key, kind):
     data=get_json("https://api.gbif.org/v1/occurrence/search",{"taxonKey":key,"mediaType":"StillImage" if kind=="photo" else "Sound","limit":300})
     out=[]
     for row in data.get("results",[]):
+        # GBIF taxonKey searches may include related/descendant records. Only
+        # retain occurrence media whose accepted taxon key is this exact taxon.
+        accepted_key=row.get("acceptedTaxonKey")
+        if str(accepted_key or "") != str(key):
+            continue
         for m in row.get("media",[]):
             lic=norm_license(m.get("license")); author=m.get("creator") or m.get("publisher"); url=m.get("identifier")
             if lic and author and url:
-                out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · GBIF","source_url":m.get("references") or f"https://www.gbif.org/occurrence/{row.get('key')}"})
+                out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · GBIF","source_url":m.get("references") or f"https://www.gbif.org/occurrence/{row.get('key')}","taxon_match_status":"exact_gbif_accepted_taxon_key","taxon_match_value":str(key)})
             if len(out)>=5:return out
     return out
 def enrich(species, category):
@@ -98,7 +143,7 @@ def enrich(species, category):
     for existing in species.get("photos",[]) or []:
         lic=norm_license(existing.get("licence"))
         if existing.get("url") and lic in ALLOWED and existing.get("creator") and existing.get("source_url"):
-            existing["licence"]=lic; photos.append(existing); seen.add(existing["url"])
+            existing["licence"]=lic; photos.append(dict(existing,taxon_match_status=existing.get("taxon_match_status","legacy_unverified"))); seen.add(existing["url"])
             if len(photos)>=5: break
     sources=() if len(photos)>=5 else (gbif_media(species.get("gbif_key"),"photo"), commons_media(name), wikidata_commons(name), inat_media(name))
     for group in sources:
@@ -137,6 +182,9 @@ def main():
         public.parent.mkdir(parents=True,exist_ok=True);public.write_text(text)
         coverage[category]={
             "species":len(records),
+            "species_with_taxon_linked_photos":sum(any(p.get("taxon_match_status","legacy_unverified").startswith("exact_") for p in (x.get("photos",[]) or [])) for x in records),
+            "species_with_candidate_only_photos":sum(any(p.get("taxon_match_status")=="candidate_only" for p in (x.get("photos",[]) or [])) for x in records),
+            "species_with_legacy_unverified_photos":sum(any(p.get("taxon_match_status","legacy_unverified")=="legacy_unverified" for p in (x.get("photos",[]) or [])) for x in records),
             "species_with_photos":sum(bool(x.get("photos")) for x in records),
             "photo_items":sum(len(x.get("photos",[]) or []) for x in records),
             "species_without_photos":sum(not bool(x.get("photos")) for x in records),
