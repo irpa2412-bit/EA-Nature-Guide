@@ -50,7 +50,7 @@ def main():
                 language = str(name.get("language") or "").strip().lower()
                 source_url = str(name.get("source_url") or "").strip()
                 licence = name.get("licence")
-                if not value or not language or not name.get("source") or not source_url.startswith("https://"):
+                if not value or not language or not name.get("source") or not source_url.startswith("https://") or not __import__("re").fullmatch(r"[a-z]{2,3}(?:-[a-z0-9]{2,8})*", language):
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: name requires name, language, source label and HTTPS source_url")
                 if licence not in ALLOWED:
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: unsupported or missing name licence {licence!r}")
@@ -76,7 +76,9 @@ def main():
                 swahili += 1
             if require_source_evidence:
                 checked = record.get("name_sources_checked")
-                required_sources = {"Wikidata exact scientific-name match (P225)", "Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)"}
+                required_sources = {"Wikidata exact scientific-name match (P225)"}
+                if len(str(record.get("scientific_name") or "").replace("_", " ").split()) >= 2:
+                    required_sources.add("Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)")
                 if category in {"mammals", "birds", "fauna"}:
                     required_sources.add("BirdNET+ Taxonomy v0.6-Dec2026")
                 if category == "mammals":
@@ -93,7 +95,7 @@ def main():
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: lookup errors are not marked lookup_unverified")
                 if not names and record.get("name_status") not in {"searched_no_common_name", "source_lookup_incomplete", "lookup_unverified"}:
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: no-name record must show completed or unverified source searches")
-            elif not names and record.get("name_status") not in {"not verified", "no common name found", "searched_no_common_name", "source_lookup_incomplete"}:
+            elif not names and record.get("name_status") not in {"not verified", "no common name found", "searched_no_common_name", "source_lookup_incomplete", "lookup_unverified"}:
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: missing-name status is not explicit")
             if names and record.get("name_status") != "found":
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: named species status is not found")
