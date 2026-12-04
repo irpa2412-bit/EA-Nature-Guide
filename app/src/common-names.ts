@@ -48,7 +48,7 @@ export function primaryCommonName(species: CommonNameSpecies, preferred:'en'|'sw
 export function commonNamePair(species: CommonNameSpecies): string {
   const names=verifiedCommonNames(species);
   if(names.en&&names.sw&&names.en!==names.sw)return names.en+' · '+names.sw;
-  return names.en||names.sw||'';
+  return names.en||names.sw||(entries(species)[0] ? displayCommonName(entries(species)[0]) : '');
 }
 export function verifiedCommonNameSearchFields(species: CommonNameSpecies): string[] {
   return [...new Set(entries(species).flatMap(x=>[x.name?.trim(),displayCommonName(x)]).filter((x):x is string=>Boolean(x)))];
