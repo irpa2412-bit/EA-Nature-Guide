@@ -23,7 +23,7 @@ function normalizedLanguage(value: unknown): string | null {\n  const base=Strin
 export function verifiedCommonNames(species: CommonNameSpecies): { en: string; sw: string } {
   const rows=entries(species);
   const choose=(language:'en'|'sw')=>rows.find(x=>normalizedLanguage(x.language)===language&&x.primary)?.name?.trim()
-    ?? rows.find(x=>x.language?.toLowerCase()===language)?.name?.trim() ?? '';
+    ?? rows.find(x=>normalizedLanguage(x.language)===language)?.name?.trim() ?? '';
   return {en:choose('en'),sw:choose('sw')};
 }
 export function hasVerifiedCommonName(species: CommonNameSpecies): boolean { return entries(species).length>0; }
