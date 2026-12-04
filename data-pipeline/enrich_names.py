@@ -271,11 +271,11 @@ def enrich_record(record,category,dataset_licences):
         source_errors.append({"source":COL_SOURCE,"error":clean(exc)[:500]})
     for col_name,col_lang in col_names:
         add(names,col_name,col_lang,COL_SOURCE+" (vernacular names)","CC-BY-4.0","https://www.catalogueoflife.org/data/taxon/"+str(col_id) if col_id else "https://www.catalogueoflife.org/")
-    if category in {"mammals","birds","fauna"}:
+    if category in {"mammals","birds","fauna"} and len(scientific.split()) >= 2:
         sources_checked.append("BirdNET+ Taxonomy v0.6-Dec2026")
         for birdnet_name,birdnet_lang in BIRDNET_NAMES.get(scientific_key(scientific),[]):
             add(names,birdnet_name,birdnet_lang,"BirdNET+ Taxonomy v0.6-Dec2026 (AviList, eBird, iNaturalist and Wikidata names)","CC-BY-SA-4.0","https://birdnet.cornell.edu/taxonomy/api/download/csv")
-    if category=="mammals":
+    if category=="mammals" and len(scientific.split()) >= 2:
         sources_checked.append("Mammal Diversity Database v2.5")
         mdd=mdd_common_name(scientific)
         if mdd:add(names,mdd,"en","Mammal Diversity Database v2.5","CC-BY-4.0","https://zenodo.org/records/21654811")
