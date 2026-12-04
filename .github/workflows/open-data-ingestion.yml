@@ -117,15 +117,6 @@ jobs:
             sleep "$((attempt * 30))"
             attempt=$((attempt + 1))
           done
-      - name: Download BirdNET+ multilingual animal taxonomy
-        shell: bash
-        run: |
-          set -Eeuo pipefail
-          mkdir -p .cache/vernacular
-          curl --fail --location --retry 5 --retry-all-errors --retry-delay 8 \
-            https://birdnet.cornell.edu/taxonomy/api/download/csv \
-            --output .cache/vernacular/birdnet-taxonomy.csv
-          test -s .cache/vernacular/birdnet-taxonomy.csv
       - name: PRIORITY 1 — Add common names from taxonomic sources
         shell: bash
         run: |
