@@ -214,7 +214,7 @@ def main():
         any_names=sum(bool(r["names"]) for r in records)
         english=sum(bool(r["primary_english_name"]) for r in records)
         swahili=sum(bool(r["primary_swahili_name"]) for r in records)
-        missing=[{"scientific_name":r["scientific_name"],"gbif_key":r.get("gbif_key"),"category":category,"status":"no common name found"} for r in records if not r.get("names")]
+        missing=[{"scientific_name":r["scientific_name"],"gbif_key":r.get("gbif_key"),"category":category,"status":r.get("name_status")} for r in records if not r.get("names")]
         coverage[category]={"species":len(records),"any":any_names,"english":english,"swahili":swahili,"missing":len(missing)}
         obj["name_coverage"]=coverage[category]
         path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
