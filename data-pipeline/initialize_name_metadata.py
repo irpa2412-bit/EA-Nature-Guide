@@ -26,6 +26,9 @@ def main():
             names = record.get("names")
             if not isinstance(names, list):
                 names = []
+            for name_row in names:
+                if isinstance(name_row, dict):
+                    name_row.setdefault("descriptive", False)
             record["names"] = names
             record["common_names"] = [row.get("name") for row in names if isinstance(row, dict) and row.get("name")]
             english_row = next((row for row in names if isinstance(row, dict) and row.get("language") == "en" and row.get("primary") is True), None)
