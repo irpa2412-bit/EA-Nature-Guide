@@ -76,7 +76,7 @@ def main():
                 swahili += 1
             if require_source_evidence:
                 checked = record.get("name_sources_checked")
-                required_sources = {"Wikidata exact scientific-name match (P225)", "Catalogue of Life Extended Release 3LXR"}
+                required_sources = {"Wikidata exact scientific-name match (P225)", "Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)"}
                 if category in {"mammals", "birds", "fauna"}:
                     required_sources.add("BirdNET+ Taxonomy v0.6-Dec2026")
                 if category == "mammals":
