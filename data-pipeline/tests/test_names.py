@@ -38,6 +38,7 @@ class CommonNameTests(unittest.TestCase):
    names,taxon_id=module.col_vernacular_names("Acacia_tortilis")
    self.assertEqual(taxon_id,"Q123")
    self.assertEqual(requested[0][1]["q"],"Acacia tortilis")
+   self.assertIn("/dataset/317037/nameusage/search",requested[0][0])
    self.assertIn(("Umbrella thorn","en"),names)
    self.assertIn(("Mgunga","sw"),names)
   finally:module.get=original
