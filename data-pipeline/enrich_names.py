@@ -152,6 +152,34 @@ def load_birdnet_names(path=BIRDNET_CSV):
                     found.append((value,lang))
     return names
 
+def col_vernacular_names(scientific):
+    """Resolve an exact species usage in Catalogue of Life XR and retrieve its published vernacular names."""
+    search=get("https://api.checklistbank.org/dataset/3LXR/nameusage/search",{
+        "q":scientific,"rank":"species","type":"EXACT","limit":10
+    })
+    hits=search.get("result")
+    if not isinstance(hits,list):
+        raise RuntimeError(f"Catalogue of Life search failed for {scientific}")
+    usage_id=None
+    for hit in hits:
+        usage=hit.get("usage",{}) if isinstance(hit,dict) else {}
+        name=usage.get("name",{}) if isinstance(usage,dict) else {}
+        if clean(name.get("scientificName")).casefold()==scientific.casefold() and usage.get("status")=="accepted":
+            usage_id=usage.get("id") or hit.get("id")
+            break
+    if not usage_id:return [],None
+    info=get("https://api.checklistbank.org/dataset/3LXR/taxon/"+str(usage_id)+"/info")
+    rows=info.get("vernacularNames")
+    if not isinstance(rows,list):
+        raise RuntimeError(f"Catalogue of Life vernacular-name response incomplete for {scientific} ({usage_id})")
+    names=[]
+    for row in rows:
+        if not isinstance(row,dict):continue
+        value=clean(row.get("name") or row.get("vernacularName"))
+        lang=language_code(row.get("language") or row.get("languageCode") or row.get("lang"))
+        if value and lang and (value,lang) not in names:names.append((value,lang))
+    return names,str(usage_id)
+
 def mdd_common_name(scientific):
     path=Path(".cache/mdd/MDD_v2.5_6904species.csv")
     if not path.is_file():return None
@@ -169,7 +197,10 @@ def mdd_common_name(scientific):
 
 def enrich_record(record,category,dataset_licences):
     names=[]
-    sources_checked=["Wikidata exact scientific-name match (P225)"]
+    sources_checked=["Wikidata exact scientific-name match (P225)","Catalogue of Life Extended Release 3LXR"]
+    col_names,col_id=col_vernacular_names(clean(record.get("scientific_name") or record.get("scientificName") or ""))
+    for col_name,col_lang in col_names:
+        add(names,col_name,col_lang,"Catalogue of Life Extended Release 3LXR (ChecklistBank vernacular names)","CC-BY-4.0","https://www.catalogueoflife.org/data/taxon/"+str(col_id) if col_id else "https://www.catalogueoflife.org/")
     scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
     if category in {"mammals","birds","fauna"}:
         sources_checked.append("BirdNET+ Taxonomy v0.6-Dec2026")
@@ -210,6 +241,7 @@ def enrich_record(record,category,dataset_licences):
     record["name_sources_checked"]=sources_checked
     record["name_status"]="found" if names else "searched_no_common_name"
     if wdid:record["wikidata_id"]=wdid
+    if col_id:record["catalogue_of_life_id"]=col_id
     return record
 
 def main():
