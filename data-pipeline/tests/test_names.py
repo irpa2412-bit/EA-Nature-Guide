@@ -42,10 +42,40 @@ class CommonNameTests(unittest.TestCase):
    names,taxon_id=module.col_vernacular_names("Acacia_tortilis")
    self.assertEqual(taxon_id,"Q123")
    self.assertEqual(requested[0][1]["q"],"Acacia tortilis")
+   self.assertNotIn("rank",requested[0][1])
    self.assertIn("/dataset/317037/nameusage/search",requested[0][0])
    self.assertIn(("Umbrella thorn","en"),names)
    self.assertIn(("Mgunga","sw"),names)
   finally:module.get=original
+ def test_incomplete_responses_are_retried_six_times(self):
+  original_session=module.requests.Session
+  original_sleep=module.time.sleep
+  had_session=hasattr(module.LOCAL,"session")
+  saved_session=getattr(module.LOCAL,"session",None)
+  calls={"count":0}
+  class Response:
+   status_code=200
+   headers={}
+   def __init__(self,data):self.data=data
+   def raise_for_status(self):pass
+   def json(self):return self.data
+  class Session:
+   headers={}
+   def get(self,url,params=None,timeout=None):
+    calls["count"]+=1
+    return Response({"result":[]} if calls["count"]==6 else {})
+  try:
+   module.LOCAL.__dict__.pop("session",None)
+   module.requests.Session=Session
+   module.time.sleep=lambda delay:None
+   data=module.get("https://example.test/ea-nature-retry-unit-test",validator=lambda value:isinstance(value,dict) and isinstance(value.get("result"),list))
+   self.assertEqual(calls["count"],6)
+   self.assertEqual(data,{"result":[]})
+  finally:
+   module.requests.Session=original_session
+   module.time.sleep=original_sleep
+   if had_session:module.LOCAL.session=saved_session
+   else:module.LOCAL.__dict__.pop("session",None)
  def test_genus_name_skips_species_only_catalogue_of_life_search(self):
   original=module.get
   try:
