@@ -154,18 +154,22 @@ SELECT DISTINCT ?taxon ?scientificName ?gbifId ?label ?lang WHERE {{
                 found.setdefault(key(sci),[]).append((nm,lc,"https://www.wikidata.org/wiki/"+qid))
     return found
 
-def inat_names(scientific):
-    d=cached_json("https://api.inaturalist.org/v1/taxa/autocomplete",{"q":scientific,"locale":"en","per_page":10})
-    taxa=d.get("results",[]) if isinstance(d,dict) else []
-    taxon=next((x for x in taxa if key(x.get("name"))==key(scientific)),None)
+def inat_names(scientific,languages=("en","sw")):
+    requested=[language for language in ("en","sw") if language in languages]
+    if not requested:return []
+    locale=requested[0]
+    data=cached_json("https://api.inaturalist.org/v1/taxa/autocomplete",{"q":scientific,"locale":locale,"per_page":10})
+    taxa=data.get("results",[]) if isinstance(data,dict) else []
+    taxon=next((row for row in taxa if key(row.get("name"))==key(scientific)),None)
     if not taxon:return []
     result=[]
-    for locale,lc in (("en","en"),("sw","sw")):
-        detail=cached_json("https://api.inaturalist.org/v1/taxa/"+str(taxon["id"]),{"locale":locale})
+    for language in requested:
+        detail=cached_json("https://api.inaturalist.org/v1/taxa/"+str(taxon["id"]),{"locale":language})
         row=detail.get("results",[{}])[0] if isinstance(detail,dict) and detail.get("results") else detail
-        nm=clean(row.get("preferred_common_name")) if isinstance(row,dict) else ""
-        if nm:result.append((nm,lc,"https://www.inaturalist.org/taxa/"+str(taxon["id"])))
+        name=clean(row.get("preferred_common_name")) if isinstance(row,dict) else ""
+        if name:result.append((name,language,"https://www.inaturalist.org/taxa/"+str(taxon["id"])))
     return result
+
 
 def genus_label(record,genus_cache):
     """Find a genus common name and retain its actual language and source."""
@@ -313,7 +317,7 @@ def main():
     for category in CATEGORIES:
         obj=all_data[category]
         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-            futures={pool.submit(inat_names,clean(record.get("scientific_name"))):record for record in records_by_category[category] if missing_languages(record.get("names",[])) and clean(record.get("scientific_name"))}
+            futures={pool.submit(inat_names,clean(record.get("scientific_name")),tuple(missing_languages(record.get("names",[])))):record for record in records_by_category[category] if missing_languages(record.get("names",[])) and clean(record.get("scientific_name"))}
             for future in concurrent.futures.as_completed(futures):
                 record=futures[future]
                 try:rows=future.result()
