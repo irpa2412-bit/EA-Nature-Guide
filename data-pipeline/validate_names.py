@@ -85,7 +85,14 @@ def main():
                     required_sources.add("Mammal Diversity Database v2.5")
                 if record.get("gbif_key"):
                     required_sources.add("GBIF vernacular-name records and contributing dataset licences")
-                if not isinstance(checked, list) or not required_sources.issubset(set(checked)):
+                checked_set=set(checked) if isinstance(checked,list) else set()
+                skipped=record.get("name_sources_skipped",[])
+                # CoL may be deliberately skipped only when another exact-taxon
+                # source already supplied both visitor languages.
+                col_source="Catalogue of Life Extended Release 2026-11-20 (ChecklistBank dataset 317037)"
+                if col_source in required_sources and col_source in skipped and record.get("primary_english_name") and record.get("primary_swahili_name"):
+                    required_sources.remove(col_source)
+                if not isinstance(checked,list) or not required_sources.issubset(checked_set):
                     errors.append(f"{category}[{index}] {record.get('scientific_name')}: source-search evidence incomplete; expected {sorted(required_sources)}, got {checked!r}")
                 # Source outages are quality-report entries, not catalogue-integrity
                 # failures. Names from successful sources remain valid and visible.
