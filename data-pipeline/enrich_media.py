@@ -47,16 +47,28 @@ def commons_media(name, limit=5, audio=False):
         author=re.sub("<[^>]+>","", (meta.get("Artist") or {}).get("value","")).strip()
         url=info.get("thumburl") or info.get("url"); source=info.get("descriptionurl") or info.get("url")
         if lic and author and url and source:
-            out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":source})
+            out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":source,"taxon_match_status":"candidate_only","taxon_match_value":name})
         if len(out)>=limit: break
     return out
 def wikidata_commons(name):
-    data=get_json("https://www.wikidata.org/w/api.php",{"action":"wbsearchentities","search":name,"language":"en","format":"json","limit":1})
+    # Search labels are discovery only: accept an image only when the entity's
+    # taxon-name claim (P225) exactly matches this catalogue's scientific name.
+    scientific=name.replace("_"," ").strip().casefold()
+    data=get_json("https://www.wikidata.org/w/api.php",{"action":"wbsearchentities","search":name.replace("_"," "),"language":"en","format":"json","limit":10})
     hits=data.get("search",[])
-    hit=next((h for h in hits if h.get("label","").casefold()==name.casefold()),None)
-    if not hit:return []
-    ent=get_json("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":hit["id"],"props":"claims|labels","languages":"en","format":"json"}).get("entities",{}).get(hit["id"],{})
-    claims=ent.get("claims",{})
+    for hit in hits:
+        entity_id=hit.get("id")
+        if not entity_id: continue
+        ent=get_json("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":entity_id,"props":"claims|labels","languages":"en","format":"json"}).get("entities",{}).get(entity_id,{})
+        claims=ent.get("claims",{})
+        accepted=[]
+        for claim in claims.get("P225",[]):
+            value=claim.get("mainsnak",{}).get("datavalue",{}).get("value")
+            if isinstance(value,str): accepted.append(value.strip().casefold())
+        if scientific not in accepted: continue
+        break
+    else:
+        return []
     for prop in ("P18",):
         vals=claims.get(prop,[])
         for v in vals[:5]:
@@ -67,7 +79,7 @@ def wikidata_commons(name):
             for p in (meta.get("query",{}).get("pages",{}) or {}).values():
                 ii=(p.get("imageinfo") or [{}])[0]; m=ii.get("extmetadata",{}); lic=norm_license((m.get("LicenseShortName") or {}).get("value")) or norm_license((m.get("LicenseUrl") or {}).get("value")); author=re.sub("<[^>]+>","",(m.get("Artist") or {}).get("value","")).strip()
                 if lic and author and ii.get("url"):
-                    return [{"url":ii["url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":ii.get("descriptionurl",ii["url"])}]
+                    return [{"url":ii["url"],"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Wikimedia Commons","source_url":ii.get("descriptionurl",ii["url"]),"taxon_match_status":"exact_wikidata_P225","taxon_match_value":name.replace("_"," ")}]
     return []
 def inat_media(name):
     data=get_json("https://api.inaturalist.org/v1/taxa",{"q":name,"per_page":5})
@@ -86,6 +98,11 @@ def gbif_media(key, kind):
     data=get_json("https://api.gbif.org/v1/occurrence/search",{"taxonKey":key,"mediaType":"StillImage" if kind=="photo" else "Sound","limit":300})
     out=[]
     for row in data.get("results",[]):
+        # GBIF taxonKey searches may include related/descendant records. Only
+        # retain occurrence media whose accepted taxon key is this exact taxon.
+        accepted_key=row.get("acceptedTaxonKey")
+        if str(accepted_key or "") != str(key):
+            continue
         for m in row.get("media",[]):
             lic=norm_license(m.get("license")); author=m.get("creator") or m.get("publisher"); url=m.get("identifier")
             if lic and author and url:
