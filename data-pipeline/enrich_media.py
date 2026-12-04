@@ -84,7 +84,7 @@ def wikidata_commons(name):
 def inat_media(name):
     data=get_json("https://api.inaturalist.org/v1/taxa",{"q":name,"per_page":5})
     for taxon in data.get("results",[]):
-        if taxon.get("name","").lower()!=name.lower(): continue
+        if taxon.get("name","").strip().casefold()!=name.replace("_"," ").strip().casefold(): continue
         photos=[]
         for p in taxon.get("default_photo") and [taxon["default_photo"]] or []:
             lic=norm_license(p.get("license_code"))
