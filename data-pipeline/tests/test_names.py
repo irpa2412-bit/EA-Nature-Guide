@@ -20,6 +20,19 @@ class CommonNameTests(unittest.TestCase):
  def test_gbif_language_codes_are_normalized(self):
   self.assertEqual(module.language_code("eng"),"en")
   self.assertEqual(module.language_code("swa"),"sw")
+ def test_other_published_language_names_are_retained(self):
+  names=[]
+  module.add(names,"Lion","fr","GBIF vernacular names API","CC0-1.0","https://www.gbif.org/dataset/example")
+  self.assertEqual([(x["name"],x["language"]) for x in names],[("Lion","fr")])
+ def test_bulk_wikidata_matches_exact_taxon_name(self):
+  original=module.get
+  try:
+   module.get=lambda url,params=None: {"results":{"bindings":[{"scientificName":{"value":"Panthera leo"},"taxon":{"value":"http://www.wikidata.org/entity/Q140"},"name":{"value":"Lion"},"lang":{"value":"en"},"enTitle":{"value":"Lion"}},{"scientificName":{"value":"Panthera leo"},"taxon":{"value":"http://www.wikidata.org/entity/Q140"},"name":{"value":"Simba"},"lang":{"value":"sw"}}]}}
+   found=module.bulk_wikidata_names(["Panthera leo"])
+   self.assertEqual(found["panthera leo"]["id"],"Q140")
+   self.assertIn(("Lion","en"),found["panthera leo"]["names"])
+   self.assertIn(("Simba","sw"),found["panthera leo"]["names"])
+  finally:module.get=original
  def test_non_language_names_are_not_admitted(self):
   names=[]
   module.add(names,"unknown","und","GBIF","CC0-1.0")
