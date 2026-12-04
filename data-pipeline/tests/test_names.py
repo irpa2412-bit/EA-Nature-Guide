@@ -41,9 +41,9 @@ class CommonNameTests(unittest.TestCase):
  def test_birdnet_csv_loads_all_localized_common_name_columns(self):
   with tempfile.TemporaryDirectory() as directory:
    path=Path(directory)/"birdnet.csv"
-   path.write_text("scientific_name,common_name,common_name_sw,common_name_fr" + chr(10) + "Panthera leo,Lion,Simba,Lion" + chr(10),encoding="utf-8")
+   path.write_text("scientific_name,common_name,common_name_alt,common_name_sw,common_name_fr" + chr(10) + "Panthera leo,Lion,King of Beasts,Simba,Lion" + chr(10),encoding="utf-8")
    found=module.load_birdnet_names(path)
-   self.assertEqual(found["panthera leo"],[("Lion","en"),("Simba","sw"),("Lion","fr")])
+   self.assertEqual(found["panthera leo"],[("Lion","en"),("King of Beasts","en"),("Simba","sw"),("Lion","fr")])
  def test_bulk_wikidata_matches_exact_taxon_name(self):
   original=module.get
   try:
