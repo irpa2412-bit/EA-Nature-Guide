@@ -27,22 +27,29 @@ function entries(species: CommonNameSpecies): CommonNameRecord[] {
       typeof entry.source_url === 'string' && /^https:\/\//i.test(entry.source_url)),
   );
 }
+export function displayCommonName(record: CommonNameRecord): string {
+  const value=record.name?.trim() ?? '';
+  return record.descriptive ? value.replace(/\s+\([^()]*\)$/, '').trim() : value;
+}
 export function verifiedCommonNames(species: CommonNameSpecies): { en: string; sw: string } {
   const rows=entries(species);
-  const choose=(language:'en'|'sw')=>rows.find(x=>normalizedLanguage(x.language)===language&&x.primary)?.name?.trim()
-    ?? rows.find(x=>normalizedLanguage(x.language)===language)?.name?.trim() ?? '';
+  const choose=(language:'en'|'sw')=>{
+    const row=rows.find(x=>normalizedLanguage(x.language)===language&&x.primary)
+      ?? rows.find(x=>normalizedLanguage(x.language)===language);
+    return row ? displayCommonName(row) : '';
+  };
   return {en:choose('en'),sw:choose('sw')};
 }
 export function hasVerifiedCommonName(species: CommonNameSpecies): boolean { return entries(species).length>0; }
 export function primaryCommonName(species: CommonNameSpecies, preferred:'en'|'sw'='en'): string {
   const names=verifiedCommonNames(species);
-  return names[preferred] || names[preferred==='en'?'sw':'en'] || entries(species)[0]?.name?.trim() || '';
+  return names[preferred] || names[preferred==='en'?'sw':'en'] || (entries(species)[0] ? displayCommonName(entries(species)[0]) : '');
 }
 export function commonNamePair(species: CommonNameSpecies): string {
   const names=verifiedCommonNames(species);
   if(names.en&&names.sw&&names.en!==names.sw)return names.en+' · '+names.sw;
-  return names.en||names.sw||entries(species)[0]?.name?.trim()||'';
+  return names.en||names.sw||(entries(species)[0] ? displayCommonName(entries(species)[0]) : '');
 }
 export function verifiedCommonNameSearchFields(species: CommonNameSpecies): string[] {
-  return [...new Set(entries(species).map(x=>x.name?.trim()).filter((x):x is string=>Boolean(x)))];
+  return [...new Set(entries(species).flatMap(x=>[x.name?.trim(),displayCommonName(x)]).filter((x):x is string=>Boolean(x)))];
 }

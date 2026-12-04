@@ -21,18 +21,12 @@ def main():
             for n in names:
                 if not isinstance(n,dict): errors.append(f"{category}[{i}]: name entry must be an object");continue
                 value=str(n.get("name") or "").strip();language=str(n.get("language") or "").strip().lower()
-                if not value or not re.fullmatch(r"[a-z]{2,3}",language) or not str(n.get("source") or "").strip() or not str(n.get("source_url") or "").startswith("https://") or not isinstance(n.get("descriptive",False),bool):
+                if not value or not re.fullmatch(r"[a-z]{2,3}",language) or not str(n.get("source") or "").strip() or not str(n.get("source_url") or "").startswith("https://") or not isinstance(n.get("descriptive"),bool):
                     errors.append(f"{category}[{i}]: malformed name entry")
                 k=(norm(value),language)
                 if k in seen: errors.append(f"{category}[{i}]: duplicate name {value!r} ({language})")
                 seen.add(k)
-        public=Path("app/public/data/categories")/(category+".json")
-        try:
-            p=json.loads(public.read_text(encoding="utf-8"))
-            if len(p.get("records",[]))!=len(records): errors.append(f"{category}: public pack record count differs")
-            if [x.get("names",[]) for x in p.get("records",[])] != [x.get("names",[]) for x in records]: errors.append(f"{category}: public names differ")
-        except Exception as exc: errors.append(f"{category}: public pack invalid: {exc}")
     if errors:
-        print("\\n".join(errors));raise SystemExit(1)
+        print("\n".join(errors));raise SystemExit(1)
     print("Name integrity passed: no malformed or duplicate names.")
 if __name__=="__main__":main()

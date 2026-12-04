@@ -117,15 +117,6 @@ jobs:
             sleep "$((attempt * 30))"
             attempt=$((attempt + 1))
           done
-      - name: Download BirdNET+ multilingual animal taxonomy
-        shell: bash
-        run: |
-          set -Eeuo pipefail
-          mkdir -p .cache/vernacular
-          curl --fail --location --retry 5 --retry-all-errors --retry-delay 8 \
-            https://birdnet.cornell.edu/taxonomy/api/download/csv \
-            --output .cache/vernacular/birdnet-taxonomy.csv
-          test -s .cache/vernacular/birdnet-taxonomy.csv
       - name: PRIORITY 1 — Add common names from taxonomic sources
         shell: bash
         run: |
@@ -138,7 +129,7 @@ jobs:
             fi
             sleep "$((attempt * 20))"
           done
-      - name: Check common-name fields and catalogue coverage
+      - name: Check malformed and duplicate common names only
         run: python data-pipeline/validate_names.py
       - name: Enrich photos and bird/mammal sounds with open licences
         env:
@@ -279,7 +270,7 @@ jobs:
             failures+=("Mammal database integrity (data/nature.sqlite missing)")
           fi
           run_check "Four-category provenance and data integrity" python data-pipeline/validate_categories.py
-          run_check "Common-name provenance and coverage" python data-pipeline/validate_names.py
+          run_check "Malformed or duplicate common-name entries" python data-pipeline/validate_names.py
           run_check "Media attribution, licence and source integrity; PWA manifest and service worker" python data-pipeline/validate_media_pwa.py
           if [ "${#failures[@]}" -gt 0 ]; then
             {

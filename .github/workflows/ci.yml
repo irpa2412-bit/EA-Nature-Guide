@@ -47,9 +47,9 @@ jobs:
       - run: pip install -r data-pipeline/requirements.txt
       - run: python -m unittest discover -s data-pipeline/tests -v
       - run: python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/enrich_media.py data-pipeline/enrich_names.py data-pipeline/initialize_name_metadata.py data-pipeline/validate_names.py data-pipeline/validate_media_pwa.py data-pipeline/build_identification_pack.py data-pipeline/validate_identification_pack.py
-      - name: Initialize truthful metadata for names awaiting enrichment
+      - name: Normalize existing name metadata without creating names
         run: python data-pipeline/initialize_name_metadata.py
-      - name: Validate common-name provenance, coverage, missing-name ledgers and search integrity
+      - name: Validate malformed and duplicate common names only
         id: names
         continue-on-error: true
         run: python data-pipeline/validate_names.py
@@ -65,13 +65,13 @@ jobs:
           MEDIA_OUTCOME: ${{ steps.media.outcome }}
         run: |
           failures=()
-          if [ "$NAMES_OUTCOME" = "failure" ]; then failures+=("Common-name provenance and coverage"); fi
+          if [ "$NAMES_OUTCOME" = "failure" ]; then failures+=("Malformed or duplicate common-name entries"); fi
           if [ "$MEDIA_OUTCOME" = "failure" ]; then failures+=("Media attribution and licence integrity"); fi
           if [ "${#failures[@]}" -gt 0 ]; then
             printf 'Validation failures: %s\n' "${failures[@]}"
             exit 1
           fi
-          echo "Both common-name and media integrity validations passed."
+          echo "Name integrity and media attribution checks passed."
 
   optional-secrets:
     runs-on: ubuntu-latest

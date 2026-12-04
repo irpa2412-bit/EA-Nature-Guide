@@ -1,5 +1,5 @@
 import {describe,expect,it} from 'vitest';
-import {commonNamePair,hasVerifiedCommonName,primaryCommonName,verifiedCommonNameSearchFields} from '../src/common-names';
+import {commonNamePair,displayCommonName,hasVerifiedCommonName,primaryCommonName,verifiedCommonNameSearchFields} from '../src/common-names';
 
 const base={scientific_name:'Panthera leo',primary_english_name:'Lion',primary_swahili_name:'Simba',names:[
  {name:'Lion',language:'en',source:'Mammal Diversity Database',source_url:'https://example.org/mdd',licence:'CC-BY-4.0',primary:true},
@@ -31,18 +31,24 @@ describe('verified bilingual common-name presentation',()=>{
  });
  it('recognizes regional English codes and displays other sourced languages before scientific names',()=>{
   const species={names:[
-   {name:'Lion',language:'en-AU',source:'BirdNET+ Taxonomy',source_url:'https://birdnet.cornell.edu/taxonomy/api/download/csv',licence:'CC-BY-SA-4.0'},
-   {name:'Löwe',language:'de',source:'Catalogue of Life',source_url:'https://www.catalogueoflife.org/data/taxon/123',licence:'CC-BY-4.0'},
+   {name:'Lion',language:'en-AU',source:'GBIF vernacular names',source_url:'https://www.gbif.org/species/123',licence:'CC-BY-SA-4.0'},
+   {name:'Löwe',language:'de',source:'GBIF',source_url:'https://www.gbif.org/species/123',licence:'CC-BY-4.0'},
   ]};
   expect(hasVerifiedCommonName(species)).toBe(true);
   expect(primaryCommonName(species,'en')).toBe('Lion');
   expect(verifiedCommonNameSearchFields(species)).toEqual(['Lion','Löwe']);
  });
  it('uses a sourced non-English/non-Swahili name rather than the scientific binomial when that is all that exists',()=>{
-  const species={names:[{name:'Löwe',language:'de',source:'Catalogue of Life',source_url:'https://www.catalogueoflife.org/data/taxon/123',licence:'CC-BY-4.0'}]};
+  const species={names:[{name:'Löwe',language:'de',source:'GBIF',source_url:'https://www.gbif.org/species/123',licence:'CC-BY-4.0'}]};
   expect(hasVerifiedCommonName(species)).toBe(true);
   expect(primaryCommonName(species)).toBe('Löwe');
   expect(commonNamePair(species)).toBe('Löwe');
+ });
+ it('stores the full descriptive fallback but displays only its common-name portion',()=>{
+  const species={names:[{name:'Whistling thorn (Acacia tortilis)',language:'en',source:'GBIF genus vernacular names API',source_url:'https://www.gbif.org/species/123',descriptive:true,primary:true}]};
+  expect(displayCommonName(species.names[0])).toBe('Whistling thorn');
+  expect(primaryCommonName(species)).toBe('Whistling thorn');
+  expect(verifiedCommonNameSearchFields(species)).toEqual(['Whistling thorn (Acacia tortilis)','Whistling thorn']);
  });
  it('falls back to the other verified language without inventing a translation',()=>{
   const species={names:[{name:'Tembo',language:'sw',source:'GBIF',source_url:'https://www.gbif.org/dataset/example',licence:'CC-BY-4.0',primary:true}]};
