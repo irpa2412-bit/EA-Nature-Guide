@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Enrich visitor catalogues with licensed English, Kiswahili and regional names; retain explicit no-name ledgers."""
 from __future__ import annotations
-import concurrent.futures, csv, json, re, threading, time, unicodedata
+import concurrent.futures, csv, hashlib, json, re, threading, time, unicodedata
 from pathlib import Path
 from urllib.parse import quote
 import requests
@@ -14,18 +14,30 @@ def get(url,params=None):
     if not hasattr(LOCAL,"session"):
         LOCAL.session=requests.Session()
         LOCAL.session.headers.update({"User-Agent":"EA-Nature-Guide/1.0 (open biodiversity catalogue; https://github.com/irpa2412-bit/EA-Nature-Guide)"})
-    for attempt in range(5):
-        try:
-            r=LOCAL.session.get(url,params=params,timeout=(10,30))
+    prepared=requests.Request("GET",url,params=params).prepare().url
+    cache_dir=Path(".cache/gbif/http")
+    cache_file=cache_dir/(hashlib.sha256(prepared.encode("utf-8")).hexdigest()+".json")
+    if cache_file.is_file():
+        try:return json.loads(cache_file.read_text(encoding="utf-8"))
+        except (OSError,ValueError):pass
+    for attempt in range(6):
+        try:r=LOCAL.session.get(url,params=params,timeout=(10,60))
         except requests.RequestException:
-            if attempt==4:return {}
-            time.sleep(min(20,2**attempt));continue
+            if attempt==5:return {}
+            time.sleep(min(30,2**attempt));continue
         if r.status_code in (429,500,502,503,504):
-            if attempt==4:return {}
-            time.sleep(min(20,2**attempt));continue
+            if attempt==5:return {}
+            time.sleep(min(30,2**attempt));continue
         if r.status_code>=400:return {}
-        try:return r.json()
+        try:data=r.json()
         except ValueError:return {}
+        try:
+            cache_dir.mkdir(parents=True,exist_ok=True)
+            temp=cache_file.with_suffix(".tmp")
+            temp.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8")
+            temp.replace(cache_file)
+        except OSError:pass
+        return data
     return {}
 
 def clean(v):
@@ -62,21 +74,49 @@ def add(out,name,lang,source,licence,source_url=""):
     if key not in existing:
         out.append({"name":name,"language":lang,"source":source,"source_url":source_url,"licence":licence,"primary":False})
 
+def scientific_key(value):
+    return clean(value).replace("_"," ").casefold()
+
+def bulk_wikidata_names(scientific_names):
+    """Fetch labels, aliases and vernacular names in batches using exact Wikidata taxon-name claims."""
+    unique=sorted({clean(x).replace("_"," ") for x in scientific_names if clean(x)})
+    results={}
+    for offset in range(0,len(unique),35):
+        batch=unique[offset:offset+35]
+        values=" ".join(json.dumps(name,ensure_ascii=False) for name in batch)
+        query=f"""
+SELECT DISTINCT ?scientificName ?taxon ?name ?lang ?enTitle ?swTitle WHERE {{
+  VALUES ?scientificName {{ {values} }}
+  ?taxon wdt:P225 ?scientificName .
+  ?taxon ?nameProperty ?name .
+  VALUES ?nameProperty {{ rdfs:label skos:altLabel wdt:P1843 }}
+  BIND(LANG(?name) AS ?lang)
+  FILTER(?lang IN ("en","sw"))
+  OPTIONAL {{ ?enArticle schema:about ?taxon ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?enTitle . }}
+  OPTIONAL {{ ?swArticle schema:about ?taxon ; schema:isPartOf <https://sw.wikipedia.org/> ; schema:name ?swTitle . }}
+}}
+"""
+        data=get("https://query.wikidata.org/sparql",{"query":query,"format":"json"})
+        for row in data.get("results",{}).get("bindings",[]):
+            sci=clean(row.get("scientificName",{}).get("value"))
+            if not sci:continue
+            key=scientific_key(sci)
+            entity=row.get("taxon",{}).get("value","").rsplit("/",1)[-1]
+            lang=language_code(row.get("lang",{}).get("value"))
+            name=clean(row.get("name",{}).get("value"))
+            if not entity or not name or lang not in ("en","sw"):continue
+            entry=results.setdefault(key,{"names":[],"id":entity,"wiki_titles":{}})
+            if (name,lang) not in entry["names"]:entry["names"].append((name,lang))
+            for lang_key,field in (("en","enTitle"),("sw","swTitle")):
+                title=clean(row.get(field,{}).get("value"))
+                if title:entry["wiki_titles"][lang_key]=title
+        if offset+35<len(unique):time.sleep(0.25)
+    return results
+
 def wikidata_names(scientific):
-    query_name=scientific.replace("_"," ")
-    d=get("https://www.wikidata.org/w/api.php",{"action":"wbsearchentities","search":query_name,"language":"en","format":"json","limit":5})
-    for hit in d.get("search",[]):
-        if clean(hit.get("label")).casefold()!=query_name.casefold():continue
-        entity=get("https://www.wikidata.org/w/api.php",{"action":"wbgetentities","ids":hit["id"],"props":"labels|aliases|sitelinks","languages":"en|sw","format":"json"}).get("entities",{}).get(hit["id"],{})
-        names=[]
-        for lang in ("en","sw"):
-            label=entity.get("labels",{}).get(lang,{}).get("value")
-            if label:names.append((label,lang))
-            for alias in entity.get("aliases",{}).get(lang,[]):
-                names.append((alias.get("value"),lang))
-        wiki_titles={lang:entity.get("sitelinks",{}).get(key,{}).get("title") for lang,key in (("en","enwiki"),("sw","swwiki"))}
-        return names,hit["id"],wiki_titles
-    return [],None,{}
+    entry=WIKIDATA_BULK.get(scientific_key(scientific))
+    if not entry:return [],None,{}
+    return entry["names"],entry["id"],entry["wiki_titles"]
 
 def wikipedia_title(scientific,lang):
     query_name=scientific.replace("_"," ")
@@ -122,10 +162,10 @@ def enrich_record(record,category,dataset_licences):
         wnames,wdid,wiki_titles=wikidata_names(scientific)
         for name,lang in wnames:add(names,name,lang,"Wikidata labels and aliases","CC0-1.0","https://www.wikidata.org/wiki/"+str(wdid))
     if not any(x["language"]=="en" for x in names):
-        title=wiki_titles.get("en") or wikipedia_title(scientific,"en")
+        title=wiki_titles.get("en")
         if title:add(names,title,"en","English Wikipedia","CC-BY-SA-4.0","https://en.wikipedia.org/wiki/"+quote(title.replace(" ","_"),safe="()'!"))
     if not any(x["language"]=="sw" for x in names):
-        title=wiki_titles.get("sw") or wikipedia_title(scientific,"sw")
+        title=wiki_titles.get("sw")
         if title:add(names,title,"sw","Swahili Wikipedia","CC-BY-SA-4.0","https://sw.wikipedia.org/wiki/"+quote(title.replace(" ","_"),safe="()'!"))
     scientific_key="".join(c for c in unicodedata.normalize("NFD",scientific).casefold() if unicodedata.category(c)!="Mn")
     names=[name for name in names if "".join(c for c in unicodedata.normalize("NFD",name["name"]).casefold() if unicodedata.category(c)!="Mn")!=scientific_key]
@@ -143,6 +183,14 @@ def enrich_record(record,category,dataset_licences):
 def main():
     dataset_licences={}
     coverage={}
+    all_scientific=[]
+    for category in CATEGORIES:
+        source_obj=json.loads((Path("data/categories")/(category+".json")).read_text(encoding="utf-8"))
+        all_scientific.extend(clean(r.get("scientific_name")) for r in source_obj.get("records",[]) if isinstance(r,dict))
+    global WIKIDATA_BULK
+    print(f"Bulk-resolving {len(set(all_scientific))} exact scientific names against Wikidata labels, aliases and vernacular-name statements.")
+    WIKIDATA_BULK=bulk_wikidata_names(all_scientific)
+    print(f"Wikidata exact taxon matches with common names: {len(WIKIDATA_BULK)}")
     for category in CATEGORIES:
         path=Path("data/categories")/(category+".json")
         obj=json.loads(path.read_text(encoding="utf-8"))
