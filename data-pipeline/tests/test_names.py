@@ -65,6 +65,20 @@ class CommonNameTests(unittest.TestCase):
    self.assertEqual(found,{})
    self.assertIn("acacia tortilis",module.WIKIDATA_FAILED_NAMES)
   finally:module.get=original
+ def test_enrich_record_uses_scientific_key_helper_without_shadowing(self):
+  original_col=module.col_vernacular_names
+  original_wikidata=module.wikidata_names
+  try:
+   module.WIKIDATA_FAILED_NAMES=set()
+   module.col_vernacular_names=lambda scientific:([],None)
+   module.wikidata_names=lambda scientific:([],None,{})
+   record={"scientific_name":"Acacia_tortilis"}
+   enriched=module.enrich_record(record,"flora",{})
+   self.assertEqual(enriched["name_status"],"searched_no_common_name")
+   self.assertEqual(enriched["names"],[])
+  finally:
+   module.col_vernacular_names=original_col
+   module.wikidata_names=original_wikidata
  def test_non_language_names_are_not_admitted(self):
   names=[]
   module.add(names,"unknown","und","GBIF","CC0-1.0")
