@@ -39,7 +39,7 @@ jobs:
             .cache/vernacular
           key: biodiversity-cache-${{ hashFiles('data-pipeline/enrich_names.py') }}-${{ hashFiles('data-pipeline/mammals.py', 'data-pipeline/build_categories.py', 'data-pipeline/enrich_media.py', 'data-pipeline/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
-            biodiversity-cache-
+            biodiversity-cache-${{ hashFiles('data-pipeline/enrich_names.py') }}-
       - name: Install Python dependencies
         run: pip install -r data-pipeline/requirements.txt
       - name: Download MDD with retry and byte-range resume
