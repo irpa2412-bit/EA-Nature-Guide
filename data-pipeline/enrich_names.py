@@ -10,6 +10,7 @@ CATEGORIES=("mammals","birds","fauna","flora")
 OPEN={"CC0","CC0-1.0","CC-BY-4.0","CC-BY-SA-4.0"}
 EA_LANG={"sw","ki","luo","mas","mer","kln","rw","rn","lg","ny","nyk","kam","guz","luy","teo","ach","cgg","nyn","so","am","om","ti","aa"}
 WIKIDATA_BULK={}
+WIKIDATA_FAILED_NAMES=set()
 BIRDNET_NAMES={}
 BIRDNET_CSV=Path(".cache/vernacular/birdnet-taxonomy.csv")
 LOCAL=threading.local()
@@ -102,7 +103,12 @@ SELECT DISTINCT ?scientificName ?taxon ?name ?lang ?enTitle ?swTitle WHERE {{
         data=get("https://query.wikidata.org/sparql",{"query":query,"format":"json"})
         bindings=data.get("results",{}).get("bindings") if isinstance(data,dict) else None
         if not isinstance(bindings,list):
-            raise RuntimeError(f"Wikidata bulk name lookup failed for batch starting at {offset}")
+            # Keep the rest of the catalogue moving, but retain an explicit
+            # per-taxon failure marker so strict validation cannot call these
+            # records fully source-verified.
+            WIKIDATA_FAILED_NAMES.update(scientific_key(name) for name in batch)
+            print(f"WARNING: Wikidata lookup failed for batch starting at {offset}; {len(batch)} records marked source-incomplete")
+            continue
         for row in bindings:
             sci=clean(row.get("scientificName",{}).get("value"))
             if not sci:continue
@@ -206,6 +212,8 @@ def enrich_record(record,category,dataset_licences):
     sources_checked=["Wikidata exact scientific-name match (P225)","Catalogue of Life Extended Release 3LXR"]
     source_errors=[]
     scientific=clean(record.get("scientific_name") or record.get("scientificName") or "")
+    if scientific_key(scientific) in WIKIDATA_FAILED_NAMES:
+        source_errors.append({"source":"Wikidata exact scientific-name bulk lookup","error":"The batch containing this taxon did not return a valid result payload"})
     try:
         col_names,col_id=col_vernacular_names(scientific)
     except Exception as exc:
@@ -268,10 +276,11 @@ def main():
     for category in CATEGORIES:
         source_obj=json.loads((Path("data/categories")/(category+".json")).read_text(encoding="utf-8"))
         all_scientific.extend(clean(r.get("scientific_name")) for r in source_obj.get("records",[]) if isinstance(r,dict))
-    global WIKIDATA_BULK, BIRDNET_NAMES
+    global WIKIDATA_BULK, WIKIDATA_FAILED_NAMES, BIRDNET_NAMES
     BIRDNET_NAMES=load_birdnet_names()
     print(f"BirdNET+ multilingual exact-name matches loaded: {len(BIRDNET_NAMES)}")
     print(f"Bulk-resolving {len(set(all_scientific))} exact scientific names against Wikidata labels, aliases and vernacular-name statements.")
+    WIKIDATA_FAILED_NAMES=set()
     WIKIDATA_BULK=bulk_wikidata_names(all_scientific)
     print(f"Wikidata exact taxon matches with common names: {len(WIKIDATA_BULK)}")
     for category in CATEGORIES:
