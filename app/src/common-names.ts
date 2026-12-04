@@ -12,7 +12,14 @@ export type CommonNameSpecies = {
   primary_swahili_name?: string | null;
   names?: CommonNameRecord[] | null;
 };
-function normalizedLanguage(value: unknown): string | null {\n  const base=String(value ?? '').trim().toLowerCase().replaceAll('_','-').split('-')[0];\n  if (!base || base === 'und' || base === 'unknown') return null;\n  if (base === 'eng') return 'en';\n  if (base === 'swa') return 'sw';\n  return /^[a-z]{2,3}$/.test(base) ? base : null;\n}\nfunction entries(species: CommonNameSpecies): CommonNameRecord[] {
+function normalizedLanguage(value: unknown): string | null {
+  const base=String(value ?? '').trim().toLowerCase().replaceAll('_','-').split('-')[0];
+  if (!base || base === 'und' || base === 'unknown') return null;
+  if (base === 'eng') return 'en';
+  if (base === 'swa') return 'sw';
+  return /^[a-z]{2,3}$/.test(base) ? base : null;
+}
+function entries(species: CommonNameSpecies): CommonNameRecord[] {
   return (species.names ?? []).filter((entry): entry is CommonNameRecord =>
     Boolean(entry && typeof entry.name === 'string' && entry.name.trim() &&
       normalizedLanguage(entry.language) !== null &&
