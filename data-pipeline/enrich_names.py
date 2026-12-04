@@ -164,7 +164,7 @@ def load_birdnet_names(path=BIRDNET_CSV):
     return names
 
 def col_vernacular_names(scientific):
-    """Resolve an exact species usage in Catalogue of Life XR and retrieve its published vernacular names."""
+    """Resolve an exact species usage in the current Catalogue of Life XR release and retrieve its published vernacular names."""
     # Source catalogues encode binomials with underscores in some records;
     # ChecklistBank expects the canonical space-separated scientific name.
     scientific=clean(scientific).replace("_"," ")
@@ -220,7 +220,7 @@ def enrich_record(record,category,dataset_licences):
         col_names,col_id=col_vernacular_names(scientific)
     except Exception as exc:
         col_names,col_id=[],None
-        source_errors.append({"source":"Catalogue of Life Extended Release 3LXR","error":clean(exc)[:500]})
+        source_errors.append({"source":COL_SOURCE,"error":clean(exc)[:500]})
     for col_name,col_lang in col_names:
         add(names,col_name,col_lang,COL_SOURCE+" (vernacular names)","CC-BY-4.0","https://www.catalogueoflife.org/data/taxon/"+str(col_id) if col_id else "https://www.catalogueoflife.org/")
     if category in {"mammals","birds","fauna"}:
