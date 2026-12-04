@@ -20,7 +20,7 @@ describe('East Africa field guide',()=>{
   expect(s).toContain('aria-label="Species search"');
  });
  it('renders English and Kiswahili primary names and indexes all names',()=>{
-  const s=source(),names=readFileSync(new URL('../src/common-names.ts',import.meta.url),'utf8');expect(s).toContain('primary_english_name');expect(s).toContain('primary_swahili_name');expect(s).toContain('id="language-select"');
+  const s=source(),names=readFileSync(new URL('../src/common-names.ts',import.meta.url),'utf8');expect(s).toContain('primary_english_name');expect(s).toContain('primary_swahili_name');expect(s).not.toContain('language-select');
   expect(s).toContain("primaryCommonName(x,'en')");expect(names).not.toContain('ALLOWED_NAME_LICENCES');expect(names).toContain("base === 'swa'");expect(names).toContain("base === 'eng'");expect(names).toContain(".split('-')[0]");
   expect(s).toContain('verifiedCommonNameSearchFields(x)');expect(s).toContain('matchesSearch(query');expect(searchSource()).toContain("normalize('NFD')");
   expect(searchSource()).toContain("replace(/[\\u0300-\\u036f]/g,'')");
@@ -65,10 +65,10 @@ describe('East Africa field guide',()=>{
   expect(s).toContain('maskable-512.png');expect(s).toContain("navigateFallback:'index.html'");expect(s).toContain('EA-Nature-Guide\\/');
   expect(s).toContain('nature-media-on-demand');
  });
- it('shows all species records and displays sourced common names with scientific-name fallback',()=>{
+ it('shows all species records and uses a plain label instead of a scientific-name fallback',()=>{
   const s=source();expect(s).toContain("label:'Insects and other animals'");expect(s).toContain("label:'Plants'");
   expect(s).toContain('const hasCommonName=');expect(s).toContain('occurrence_count');
-  expect(s).toContain("primary(x)||x.scientific_name.replaceAll('_',' ')");
+  expect(s).toContain("primary(x)||'Species'");
   expect(s).toContain('nameLine(x)');expect(s).not.toContain('scientificSub(x)');
   expect(s).toContain('Scientific name</span>');expect(s).toContain('x.scientific_name');
   expect(s).not.toContain('Classification</dt>');expect(s).not.toContain('family||x.class||x.kingdom');
