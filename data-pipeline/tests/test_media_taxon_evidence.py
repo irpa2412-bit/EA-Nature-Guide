@@ -9,19 +9,26 @@ spec.loader.exec_module(module)
 
 
 class PhotoTaxonEvidenceTests(unittest.TestCase):
-    def test_inaturalist_matches_scientific_name_with_underscores(self):
+    def test_inaturalist_prefers_exact_taxon_research_grade_observation(self):
         original = module.get_json
         try:
-            module.get_json = lambda url, params=None: {"results": [{
-                "id": 123, "name": "Panthera leo",
-                "default_photo": {"license_code": "cc-by", "attribution": "Photographer",
-                                  "medium_url": "https://example.org/lion.jpg",
-                                  "original_url": "https://example.org/source"}
-            }]}
+            def fake_get(url, params=None):
+                if url.endswith("/taxa"):
+                    return {"results": [{"id": 123, "name": "Panthera leo"}]}
+                return {"results": [{
+                    "id": 900, "quality_grade": "research",
+                    "taxon": {"id": 123},
+                    "user": {"login": "observer"},
+                    "photos": [{"license_code": "cc-by", "attribution": "Photographer",
+                                "url": "https://example.org/square.jpg",
+                                "original_url": "https://example.org/original.jpg"}]
+                }]}
+            module.get_json = fake_get
             photos = module.inat_media("Panthera_leo")
             self.assertEqual(len(photos), 1)
-            self.assertEqual(photos[0]["taxon_match_status"], "exact_inaturalist_scientific_name")
+            self.assertEqual(photos[0]["taxon_match_status"], "exact_inaturalist_research_grade_observation")
             self.assertEqual(photos[0]["inaturalist_taxon_id"], 123)
+            self.assertIn("/observations/900", photos[0]["source_url"])
         finally:
             module.get_json = original
 
