@@ -104,6 +104,26 @@ class CommonNameTests(unittest.TestCase):
    module.mdd_common_name=original_mdd
    module.wikidata_names=original_wikidata
    module.WIKIDATA_FAILED_NAMES=original_failed
+ def test_skips_catalogue_of_life_when_both_visitor_languages_are_sourced(self):
+  original_birdnet=module.BIRDNET_NAMES
+  original_col=module.col_vernacular_names
+  original_wikidata=module.wikidata_names
+  original_failed=module.WIKIDATA_FAILED_NAMES
+  try:
+   module.BIRDNET_NAMES={"panthera leo":[("Lion","en"),("Simba","sw")]}
+   module.col_vernacular_names=lambda scientific: (_ for _ in ()).throw(AssertionError("CoL should be skipped"))
+   module.wikidata_names=lambda scientific:([],None,{})
+   module.WIKIDATA_FAILED_NAMES=set()
+   enriched=module.enrich_record({"scientific_name":"Panthera_leo"},"birds",{})
+   self.assertEqual(enriched["primary_english_name"],"Lion")
+   self.assertEqual(enriched["primary_swahili_name"],"Simba")
+   self.assertNotIn(module.COL_SOURCE,enriched["name_sources_checked"])
+   self.assertIn(module.COL_SOURCE,enriched["name_sources_skipped"])
+  finally:
+   module.BIRDNET_NAMES=original_birdnet
+   module.col_vernacular_names=original_col
+   module.wikidata_names=original_wikidata
+   module.WIKIDATA_FAILED_NAMES=original_failed
  def test_birdnet_csv_loads_all_localized_common_name_columns(self):
   with tempfile.TemporaryDirectory() as directory:
    path=Path(directory)/"birdnet.csv"
