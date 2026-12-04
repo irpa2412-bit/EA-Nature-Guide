@@ -84,8 +84,6 @@ def main():
             if not names and record.get("name_status") != "searched_no_common_name":
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: no-name record must show that source searches completed")
             if names and record.get("name_status") != "found":
-                errors.append(f"{category}[{index}] {record.get('scientific_name')}: sourced names are not marked found")
-            if names and record.get("name_status") != "found":
                 errors.append(f"{category}[{index}] {record.get('scientific_name')}: named species status is not found")
             if not names:
                 missing.append({
