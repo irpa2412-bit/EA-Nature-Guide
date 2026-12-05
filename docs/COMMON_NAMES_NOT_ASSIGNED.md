@@ -2310,21 +2310,17 @@ These species remain blank because no established English common name could be a
 - `Zizina antanossa` — not confident of an established English name
 - `Zygonyx torridus` — not confident of an established English name
 
-## flora (2867 unresolved of 2896)
+## flora (2855 unresolved of 2896)
 
 - `Abacopteris afra` — not confident of an established English name
 - `Abildgaardia ovata` — not confident of an established English name
 - `Abrus canescens` — not confident of an established English name
-- `Abrus precatorius` — not confident of an established English name
 - `Abutilon angulatum` — not confident of an established English name
 - `Abutilon bidentatum` — not confident of an established English name
 - `Abutilon grandiflorum` — not confident of an established English name
 - `Abutilon guineense` — not confident of an established English name
 - `Abutilon mauritianum` — not confident of an established English name
 - `Abutilon pannosum` — not confident of an established English name
-- `Acacia auriculiformis` — not confident of an established English name
-- `Acacia mearnsii` — not confident of an established English name
-- `Acacia melanoxylon` — not confident of an established English name
 - `Acacia podalyriifolia` — not confident of an established English name
 - `Acalypha echinus` — not confident of an established English name
 - `Acalypha lanceolata` — not confident of an established English name
@@ -2332,14 +2328,11 @@ These species remain blank because no established English common name could be a
 - `Acalypha ornata` — not confident of an established English name
 - `Acalypha psilostachya` — not confident of an established English name
 - `Acalypha welwitschiana` — not confident of an established English name
-- `Acalypha wilkesiana` — not confident of an established English name
 - `Acanthopale confertiflora` — not confident of an established English name
 - `Acanthophora spicifera` — not confident of an established English name
-- `Acanthospermum hispidum` — not confident of an established English name
 - `Acanthus eminens` — not confident of an established English name
 - `Acanthus polystachyus` — not confident of an established English name
 - `Acanthus ueleensis` — not confident of an established English name
-- `Achyranthes aspera` — not confident of an established English name
 - `Achyranthes fasciculata` — not confident of an established English name
 - `Achyranthes sicula` — not confident of an established English name
 - `Achyrospermum micranthum` — not confident of an established English name
@@ -2353,12 +2346,10 @@ These species remain blank because no established English common name could be a
 - `Actiniopteris australis` — not confident of an established English name
 - `Adenia bequaertii` — not confident of an established English name
 - `Adenia cissampeloides` — not confident of an established English name
-- `Adenium obesum` — not confident of an established English name
 - `Adenochloa adenophora` — not confident of an established English name
 - `Adenochloa flacciflora` — not confident of an established English name
 - `Adenochloa hymeniochila` — not confident of an established English name
 - `Adenostemma mauritianum` — not confident of an established English name
-- `Adiantum capillus-veneris` — not confident of an established English name
 - `Adiantum patens` — not confident of an established English name
 - `Adiantum philippense` — not confident of an established English name
 - `Aeollanthus densiflorus` — not confident of an established English name
@@ -2397,7 +2388,6 @@ These species remain blank because no established English common name could be a
 - `Agelaea pentagyna` — not confident of an established English name
 - `Agelanthus sansibarensis` — not confident of an established English name
 - `Agelanthus zizyphifolius` — not confident of an established English name
-- `Ageratum conyzoides` — not confident of an established English name
 - `Ageratum houstonianum` — not confident of an established English name
 - `Aidia micrantha` — not confident of an established English name
 - `Ajuga integrifolia` — not confident of an established English name
@@ -2405,7 +2395,6 @@ These species remain blank because no established English common name could be a
 - `Alangium chinense` — not confident of an established English name
 - `Alangium salviifolium` — not confident of an established English name
 - `Albizia adianthifolia` — not confident of an established English name
-- `Albizia amara` — not confident of an established English name
 - `Albizia antunesiana` — not confident of an established English name
 - `Albizia glaberrima` — not confident of an established English name
 - `Albizia grandibracteata` — not confident of an established English name
@@ -2421,7 +2410,6 @@ These species remain blank because no established English common name could be a
 - `Alchemilla stuhlmannii` — not confident of an established English name
 - `Alchornea cordifolia` — not confident of an established English name
 - `Alchornea laxiflora` — not confident of an established English name
-- `Aldrovanda vesiculosa` — not confident of an established English name
 - `Alectra orobanchoides` — not confident of an established English name
 - `Alectra sessiliflora` — not confident of an established English name
 - `Aleuritopteris farinosa` — not confident of an established English name
