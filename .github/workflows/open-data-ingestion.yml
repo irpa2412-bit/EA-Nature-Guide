@@ -18,7 +18,7 @@ permissions:
   contents: write
 jobs:
   build-data:
-    if: github.ref == 'refs/heads/main' || contains(github.event.head_commit.message, 'run 3')
+    if: github.ref == 'refs/heads/main' || github.event.head_commit.message == 'run 3'
     runs-on: ubuntu-latest
     timeout-minutes: 210
     outputs:
