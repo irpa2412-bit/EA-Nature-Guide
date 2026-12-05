@@ -76,7 +76,7 @@ def ioc_index():
     path=CACHE/"ioc-world-bird-list.zip"
     if not path.exists():
         if not hasattr(LOCAL,"session"):LOCAL.session=requests.Session()
-        for attempt in range(6):
+        for attempt in range(4):
             try:
                 response=LOCAL.session.get(url,timeout=(8,30))
                 if response.status_code in (408,425,429) or response.status_code>=500:raise requests.HTTPError(response=response)
@@ -84,8 +84,8 @@ def ioc_index():
                 temp=path.with_suffix(".part");temp.write_bytes(response.content);temp.replace(path)
                 break
             except requests.RequestException as exc:
-                if attempt==5:print("WARNING IOC archive unavailable:",clean(exc));return result
-                time.sleep(min(30,2**attempt)+random.random())
+                if attempt==3:print("WARNING IOC archive unavailable:",clean(exc));return result
+                time.sleep(min(12,2**attempt)+random.random())
     try:
         with zipfile.ZipFile(path) as archive:
             members={}
