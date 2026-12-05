@@ -1,5269 +1,5239 @@
 # Species without a confidently assigned English common name
 
-These species remain blank because no standard English common name could be assigned confidently from existing knowledge. The scientific names are listed exactly as recorded; no taxonomic or scientific-name fields were changed.
+These species remain blank because no established English common name could be assigned confidently from existing knowledge. The scientific names are listed exactly as recorded; no taxonomic or scientific-name fields were changed. Each listed species remains blank because an established English name is not confidently known.
 
-## mammals (746 unresolved of 815)
+## mammals (715 unresolved of 815)
 
-- `Acomys_cahirinus`
-- `Acomys_cineraceus`
-- `Acomys_dimidiatus`
-- `Acomys_ignitus`
-- `Acomys_kempi`
-- `Acomys_louisae`
-- `Acomys_muzei`
-- `Acomys_ngurui`
-- `Acomys_percivali`
-- `Acomys_selousi`
-- `Acomys_spinosissimus`
-- `Acomys_subspinosus`
-- `Acomys_wilsoni`
-- `Aethomys_chrysophilus`
-- `Aethomys_hindei`
-- `Aethomys_ineptus`
-- `Aethomys_kaiseri`
-- `Aethomys_nyikae`
-- `Afronycteris_helios`
-- `Afronycteris_nanus`
-- `Afronycteris_rautenbachi`
-- `Afropipistrellus_crassulus`
-- `Afropipistrellus_grandidieri`
-- `Afropipistrellus_macrocephalus`
-- `Alces_alces`
-- `Allochrocebus_lhoesti`
-- `Ammodorcas_clarkei`
-- `Anomalurus_beecrofti`
-- `Anomalurus_derbianus`
-- `Anomalurus_pusillus`
-- `Antilope_cervicapra`
-- `Apodemus_sylvaticus`
-- `Arctocephalus_tropicalis`
-- `Arvicanthis_abyssinicus`
-- `Arvicanthis_nairobae`
-- `Arvicanthis_neumanni`
-- `Arvicanthis_niloticus`
-- `Arvicanthis_rufinus`
-- `Arvicanthis_somalicus`
-- `Asellia_tridens`
-- `Atelerix_sclateri`
-- `Atherurus_africanus`
-- `Atilax_paludinosus`
-- `Austronomus_australis`
-- `Balaenoptera_bonaerensis`
-- `Balaenoptera_brydei`
-- `Balaenoptera_edeni`
-- `Balaenoptera_musculus`
-- `Bdeogale_crassicauda`
-- `Bdeogale_jacksoni`
-- `Bdeogale_omnivora`
-- `Beamys_hindei`
-- `Beamys_major`
-- `Canis_aureus`
-- `Canis_lupaster`
-- `Canis_lupus`
-- `Capra_ibex`
-- `Capra_pyrenaica`
-- `Capreolus_capreolus`
-- `Caracal_auratus`
-- `Cardioderma_cor`
-- `Casinycteris_argynnis`
-- `Cephalophorus_kivuensis`
-- `Cephalophorus_natalensis`
-- `Cephalophorus_nigrifrons`
-- `Cephalophorus_rubidus`
-- `Cephalophorus_rufilatus`
-- `Cephalophorus_weynsi`
-- `Cephalophus_silvicultor`
-- `Cephalophus_spadix`
-- `Cercocebus_agilis`
-- `Cercocebus_atys`
-- `Cercocebus_galeritus`
-- `Cercocebus_sanjei`
-- `Cercocebus_torquatus`
-- `Cercopithecus_denti`
-- `Cercopithecus_diana`
-- `Cercopithecus_hamlyni`
-- `Cercopithecus_mona`
-- `Cercopithecus_nictitans`
-- `Cercopithecus_petaurista`
-- `Cervus_elaphus`
-- `Cervus_nippon`
-- `Chlorocebus_aethiops`
-- `Chlorocebus_sabaeus`
-- `Chlorocebus_tantalus`
-- `Chrysochloris_stuhlmanni`
-- `Cloeotis_percivali`
-- `Cnephaeus_hottentotus`
-- `Coleura_afra`
-- `Coleura_kibomalandy`
-- `Colobus_angolensis`
-- `Colobus_polykomos`
-- `Colobus_vellerosus`
-- `Colomys_goslingi`
-- `Congosorex_phillipsorum`
-- `Connochaetes_gnou`
-- `Cricetomys_ansorgei`
-- `Cricetomys_emini`
-- `Cricetomys_gambianus`
-- `Cricetomys_kivuensis`
-- `Crocidura_allex`
-- `Crocidura_attila`
-- `Crocidura_bloyeti`
-- `Crocidura_bottegi`
-- `Crocidura_cyanea`
-- `Crocidura_denti`
-- `Crocidura_desperata`
-- `Crocidura_dolichura`
-- `Crocidura_elgonius`
-- `Crocidura_fischeri`
-- `Crocidura_flavescens`
-- `Crocidura_fulvastra`
-- `Crocidura_fumosa`
-- `Crocidura_fuscomurina`
-- `Crocidura_gracilipes`
-- `Crocidura_hildegardeae`
-- `Crocidura_hirta`
-- `Crocidura_jacksoni`
-- `Crocidura_lanosa`
-- `Crocidura_littoralis`
-- `Crocidura_ludia`
-- `Crocidura_luna`
-- `Crocidura_macarthuri`
-- `Crocidura_macowi`
-- `Crocidura_mariquensis`
-- `Crocidura_maurisca`
-- `Crocidura_mdumai`
-- `Crocidura_monax`
-- `Crocidura_montis`
-- `Crocidura_munissii`
-- `Crocidura_mutesae`
-- `Crocidura_nana`
-- `Crocidura_nanilla`
-- `Crocidura_newmarki`
-- `Crocidura_nigricans`
-- `Crocidura_nigrofusca`
-- `Crocidura_niobe`
-- `Crocidura_olivieri`
-- `Crocidura_parvipes`
-- `Crocidura_planiceps`
-- `Crocidura_raineyi`
-- `Crocidura_roosevelti`
-- `Crocidura_russula`
-- `Crocidura_selina`
-- `Crocidura_silacea`
-- `Crocidura_somalica`
-- `Crocidura_stenocephala`
-- `Crocidura_tansaniana`
-- `Crocidura_tarella`
-- `Crocidura_telfordi`
-- `Crocidura_turba`
-- `Crocidura_ultima`
-- `Crocidura_usambarae`
-- `Crocidura_viaria`
-- `Crocidura_voi`
-- `Crocidura_xantippe`
-- `Crocidura_yankariensis`
-- `Crocidura_zaphiri`
-- `Crossarchus_alexandri`
-- `Crossarchus_obscurus`
-- `Cryptomys_hottentotus`
-- `Cynopterus_brachyotis`
-- `Dama_dama`
-- `Damaliscus_lunatus`
-- `Damaliscus_pygargus`
-- `Dasymys_alleni`
-- `Dasymys_incomtus`
-- `Dasymys_medius`
-- `Dasymys_montanus`
-- `Dasymys_rwandae`
-- `Dasymys_sua`
-- `Dasyurus_maculatus`
-- `Dasyurus_viverrinus`
-- `Delanymys_brooksi`
-- `Delphinus_delphis`
-- `Dendrohyrax_arboreus`
-- `Dendrohyrax_dorsalis`
-- `Dendrohyrax_validus`
-- `Dendromus_insignis`
-- `Dendromus_mesomelas`
-- `Dendromus_messorius`
-- `Dendromus_mystacalis`
-- `Dendromus_nyasae`
-- `Dendromus_rogersi`
-- `Deomys_ferrugineus`
-- `Desmomys_harringtoni`
-- `Dologale_dybowskii`
-- `Doryrhina_camerunensis`
-- `Doryrhina_cyclops`
-- `Elaphodus_cephalophus`
-- `Elephantulus_brachyrhynchus`
-- `Elephantulus_fuscipes`
-- `Elephantulus_fuscus`
-- `Elephantulus_myurus`
-- `Elephantulus_rupestris`
-- `Elephas_maximus`
-- `Epomophorus_anselli`
-- `Epomophorus_crypturus`
-- `Epomophorus_dobsonii`
-- `Epomophorus_gambianus`
-- `Epomophorus_labiatus`
-- `Epomophorus_minor`
-- `Epomophorus_pusillus`
-- `Epomophorus_wahlbergi`
-- `Epomops_franqueti`
-- `Equus_africanus`
-- `Equus_zebra`
-- `Erythrocebus_baumstarki`
-- `Eudorcas_rufifrons`
-- `Eulemur_fulvus`
-- `Eumops_auripendulus`
-- `Euxerus_erythropus`
-- `Felis_silvestris`
-- `Feresa_attenuata`
-- `Fukomys_hanangensis`
-- `Fukomys_livingstoni`
-- `Fukomys_mechowii`
-- `Fukomys_ochraceocinereus`
-- `Fukomys_whytei`
-- `Funisciurus_anerythrus`
-- `Funisciurus_carruthersi`
-- `Funisciurus_congicus`
-- `Funisciurus_pyrropus`
-- `Galago_gallarum`
-- `Galago_matschiei`
-- `Galago_moholi`
-- `Galago_senegalensis`
-- `Galagoides_demidoff`
-- `Galagoides_thomasi`
-- `Galegeeska_rufescens`
-- `Gazella_bennettii`
-- `Gazella_dorcas`
-- `Gazella_gazella`
-- `Gazella_spekei`
-- `Genetta_angolensis`
-- `Genetta_fieldiana`
-- `Genetta_genetta`
-- `Genetta_pardina`
-- `Genetta_piscivora`
-- `Genetta_servalina`
-- `Genetta_tigrina`
-- `Genetta_victoriae`
-- `Gerbilliscus_boehmi`
-- `Gerbilliscus_giffardi`
-- `Gerbilliscus_inclusus`
-- `Gerbilliscus_kempii`
-- `Gerbilliscus_leucogaster`
-- `Gerbilliscus_nigricaudus`
-- `Gerbilliscus_phillipsi`
-- `Gerbilliscus_robustus`
-- `Gerbilliscus_validus`
-- `Gerbilliscus_vicinus`
-- `Gerbillus_agag`
-- `Gerbillus_gerbillus`
-- `Gerbillus_harwoodi`
-- `Gerbillus_nanus`
-- `Gerbillus_pulvinatus`
-- `Gerbillus_pusillus`
-- `Gerbillus_pyramidum`
-- `Giraffa_camelopardalis`
-- `Glauconycteris_argentata`
-- `Glauconycteris_beatrix`
-- `Glauconycteris_egeria`
-- `Glauconycteris_gleni`
-- `Glauconycteris_humeralis`
-- `Glauconycteris_kenyacola`
-- `Glauconycteris_poensis`
-- `Glauconycteris_variegata`
-- `Globicephala_macrorhynchus`
-- `Gorilla_gorilla`
-- `Grammomys_cometes`
-- `Grammomys_dolichurus`
-- `Grammomys_dryas`
-- `Grammomys_ibeanus`
-- `Grammomys_macmillani`
-- `Grammomys_polionops`
-- `Grammomys_surdaster`
-- `Grampus_griseus`
-- `Graphiurus_christyi`
-- `Graphiurus_kelleni`
-- `Graphiurus_lorraineus`
-- `Graphiurus_microtis`
-- `Graphiurus_murinus`
-- `Gulo_gulo`
-- `Heliophobius_argenteocinereus`
-- `Heliophobius_kapiti`
-- `Heliosciurus_gambianus`
-- `Heliosciurus_mutabilis`
-- `Heliosciurus_rufobrachium`
-- `Heliosciurus_ruwenzorii`
-- `Heliosciurus_undulatus`
-- `Helogale_hirtula`
-- `Helogale_parvula`
-- `Hemiechinus_collaris`
-- `Herpestes_ichneumon`
-- `Herpestes_ochraceus`
-- `Herpestes_sanguineus`
-- `Heterohyrax_brucei`
-- `Hipposideros_abae`
-- `Hipposideros_beatus`
-- `Hipposideros_caffer`
-- `Hipposideros_fuliginosus`
-- `Hipposideros_megalotis`
-- `Hipposideros_ruber`
-- `Hipposideros_tephrus`
-- `Hippotragus_equinus`
-- `Homo_sapiens`
-- `Hybomys_lunaris`
-- `Hybomys_univittatus`
-- `Hydrictis_maculicollis`
-- `Hyemoschus_aquaticus`
-- `Hylochoerus_meinertzhageni`
-- `Hylomyscus_aeta`
-- `Hylomyscus_alleni`
-- `Hylomyscus_anselli`
-- `Hylomyscus_arcimontensis`
-- `Hylomyscus_denniae`
-- `Hylomyscus_endorobae`
-- `Hylomyscus_kerbispeterhansi`
-- `Hylomyscus_mpungamachagorum`
-- `Hylomyscus_parvus`
-- `Hylomyscus_stanleyi`
-- `Hylomyscus_stella`
-- `Hylomyscus_vulcanorum`
-- `Hypsignathus_monstrosus`
-- `Hypsugo_ariel`
-- `Hypsugo_macrotis`
-- `Hypsugo_savii`
-- `Hystrix_africaeaustralis`
-- `Hystrix_cristata`
-- `Ichneumia_albicauda`
-- `Ictonyx_striatus`
-- `Idiurus_zenkeri`
-- `Indopacetus_pacificus`
-- `Kerivoula_africana`
-- `Kerivoula_argentata`
-- `Kerivoula_cuprosa`
-- `Kerivoula_lanosa`
-- `Kerivoula_phalaena`
-- `Kerivoula_smithii`
-- `Kobus_vardonii`
-- `Kogia_breviceps`
-- `Kogia_sima`
-- `Laephotis_angolensis`
-- `Laephotis_capensis`
-- `Laephotis_kirinyaga`
-- `Laephotis_malagasyensis`
-- `Laephotis_stanleyi`
-- `Laephotis_wintoni`
-- `Lagenodelphis_hosei`
-- `Lavia_frons`
-- `Lemniscomys_barbarus`
-- `Lemniscomys_griselda`
-- `Lemniscomys_macculus`
-- `Lemniscomys_rosalia`
-- `Lemniscomys_striatus`
-- `Lemniscomys_zebra`
-- `Leopardus_pardalis`
-- `Lepus_capensis`
-- `Lepus_europaeus`
-- `Lepus_fagani`
-- `Lepus_habessinicus`
-- `Lepus_microtis`
-- `Lepus_saxatilis`
-- `Leucocephalophus_adersi`
-- `Lophiomys_imhausii`
-- `Lophocebus_albigena`
-- `Lophocebus_johnstoni`
-- `Lophocebus_ugandae`
-- `Lophuromys_ansorgei`
-- `Lophuromys_aquilus`
-- `Lophuromys_dudui`
-- `Lophuromys_flavopunctatus`
-- `Lophuromys_kilonzoi`
-- `Lophuromys_laticeps`
-- `Lophuromys_luteogaster`
-- `Lophuromys_machangui`
-- `Lophuromys_makundii`
-- `Lophuromys_margarettae`
-- `Lophuromys_medicaudatus`
-- `Lophuromys_rahmi`
-- `Lophuromys_rita`
-- `Lophuromys_sabunii`
-- `Lophuromys_sikapusi`
-- `Lophuromys_stanleyi`
-- `Lophuromys_verhageni`
-- `Lophuromys_woosnami`
-- `Lophuromys_zena`
-- `Lupulella_adusta`
-- `Lutra_capensis`
-- `Lutra_congica`
-- `Lynx_rufus`
-- `Macronycteris_commersonii`
-- `Macronycteris_gigas`
-- `Macronycteris_vittata`
-- `Macrophyllum_macrophyllum`
-- `Madoqua_cavendishi`
-- `Madoqua_guentheri`
-- `Madoqua_piacentinii`
-- `Madoqua_saltiana`
-- `Madoqua_thomasi`
-- `Malacomys_longipes`
-- `Mastomys_coucha`
-- `Mastomys_erythroleucus`
-- `Mastomys_natalensis`
-- `Mazama_americana`
-- `Megaloglossus_azagnyi`
-- `Megaloglossus_woermanni`
-- `Megaptera_novaeangliae`
-- `Mesocricetus_auratus`
-- `Mesoplodon_densirostris`
-- `Mesoplodon_ginkgodens`
-- `Micaelamys_namaquensis`
-- `Micropotamogale_ruwenzorii`
-- `Mimetillus_moloneyi`
-- `Miniopterus_africanus`
-- `Miniopterus_arenarius`
-- `Miniopterus_fraterculus`
-- `Miniopterus_inflatus`
-- `Miniopterus_minor`
-- `Miniopterus_mossambicus`
-- `Miniopterus_natalensis`
-- `Miniopterus_orianae`
-- `Miniopterus_schreibersii`
-- `Molossus_rufus`
-- `Monodon_monoceros`
-- `Montemys_delectorum`
-- `Mops_aloysiisabaudiae`
-- `Mops_ansorgei`
-- `Mops_bakarii`
-- `Mops_bemmeleni`
-- `Mops_bivittatus`
-- `Mops_brachypterus`
-- `Mops_chapini`
-- `Mops_condylurus`
-- `Mops_congicus`
-- `Mops_demonstrator`
-- `Mops_leucogaster`
-- `Mops_major`
-- `Mops_midas`
-- `Mops_nanulus`
-- `Mops_nigeriae`
-- `Mops_niveiventer`
-- `Mops_pumilus`
-- `Mops_russatus`
-- `Mops_sarasinorum`
-- `Mops_thersites`
-- `Mops_trevori`
-- `Moschiola_meminna`
-- `Mungos_mungo`
-- `Mus_bufo`
-- `Mus_callewaerti`
-- `Mus_mahomet`
-- `Mus_minutoides`
-- `Mus_musculoides`
-- `Mus_musculus`
-- `Mus_neavei`
-- `Mus_setulosus`
-- `Mus_sorella`
-- `Mus_tenellus`
-- `Mus_triton`
-- `Musonycteris_harrisoni`
-- `Mylomys_dybowskii`
-- `Myocastor_coypus`
-- `Myonycteris_angolensis`
-- `Myonycteris_leptodon`
-- `Myonycteris_relicta`
-- `Myonycteris_torquata`
-- `Myopterus_whitleyi`
-- `Myosorex_babaulti`
-- `Myosorex_blarina`
-- `Myosorex_bururiensis`
-- `Myosorex_geata`
-- `Myosorex_kihaulei`
-- `Myosorex_zinki`
-- `Myotis_albescens`
-- `Myotis_bocagii`
-- `Myotis_ruber`
-- `Myotis_tricolor`
-- `Myotis_welwitschii`
-- `Mystromys_albicaudatus`
-- `Nanger_dama`
-- `Nanger_granti`
-- `Nanger_notatus`
-- `Nanger_petersii`
-- `Nanger_soemmerringii`
-- `Neoromicia_guineensis`
-- `Neoromicia_somalica`
-- `Neoromicia_zuluensis`
-- `Nesotragus_batesi`
-- `Nesotragus_moschatus`
-- `Nycteris_arge`
-- `Nycteris_aurita`
-- `Nycteris_grandis`
-- `Nycteris_hispida`
-- `Nycteris_intermedia`
-- `Nycteris_macrotis`
-- `Nycteris_nana`
-- `Nycteris_thebaica`
-- `Nycteris_woodi`
-- `Nycticebus_coucang`
-- `Nycticeinops_schlieffenii`
-- `Nyctinomops_aurispinosus`
-- `Nyctinomus_aegyptiacus`
-- `Ochromyscus_niveiventris`
-- `Odocoileus_virginianus`
-- `Oenomys_hypoxanthus`
-- `Onychomys_leucogaster`
-- `Orcinus_orca`
-- `Oreotragus_oreotragus`
-- `Oryctolagus_cuniculus`
-- `Oryx_gazella`
-- `Otolemur_garnettii`
-- `Otomops_harrisoni`
-- `Otomops_martiensseni`
-- `Otomys_anchietae`
-- `Otomys_angoniensis`
-- `Otomys_barbouri`
-- `Otomys_dartmouthi`
-- `Otomys_denti`
-- `Otomys_dollmani`
-- `Otomys_irroratus`
-- `Otomys_jacksoni`
-- `Otomys_lacustris`
-- `Otomys_orestes`
-- `Otomys_sungae`
-- `Otomys_thomasi`
-- `Otomys_tropicalis`
-- `Otomys_typus`
-- `Otomys_uzungwensis`
-- `Otomys_zinki`
-- `Otospermophilus_beecheyi`
-- `Ourebia_ourebi`
-- `Panthera_tigris`
-- `Papio_hamadryas`
-- `Papio_kindae`
-- `Papio_papio`
-- `Papio_ursinus`
-- `Paracrocidura_maxima`
-- `Paragalago_cocos`
-- `Paragalago_granti`
-- `Paragalago_orinus`
-- `Paragalago_rondoensis`
-- `Paragalago_zanzibaricus`
-- `Paraxerus_alexandri`
-- `Paraxerus_boehmi`
-- `Paraxerus_cepapi`
-- `Paraxerus_flavovittis`
-- `Paraxerus_lucifer`
-- `Paraxerus_ochraceus`
-- `Paraxerus_palliatus`
-- `Paraxerus_vexillarius`
-- `Pedetes_capensis`
-- `Pedetes_surdaster`
-- `Pelomys_campanae`
-- `Pelomys_fallax`
-- `Pelomys_hopkinsi`
-- `Pelomys_isseli`
-- `Pelomys_minor`
-- `Peponocephala_electra`
-- `Perameles_nasuta`
-- `Perodicticus_ibeanus`
-- `Perodicticus_potto`
-- `Petrodromus_tetradactylus`
-- `Phacochoerus_aethiopicus`
-- `Phataginus_tetradactylus`
-- `Philantomba_maxwellii`
-- `Philantomba_monticola`
-- `Physeter_macrocephalus`
-- `Piliocolobus_badius`
-- `Piliocolobus_foai`
-- `Piliocolobus_gordonorum`
-- `Piliocolobus_kirkii`
-- `Piliocolobus_pennantii`
-- `Piliocolobus_rufomitratus`
-- `Piliocolobus_semlikiensis`
-- `Piliocolobus_tephrosceles`
-- `Pipistrellus_aero`
-- `Pipistrellus_hesperidus`
-- `Pipistrellus_inexspectatus`
-- `Pipistrellus_kuhlii`
-- `Pipistrellus_nanulus`
-- `Pipistrellus_permixtus`
-- `Pipistrellus_pipistrellus`
-- `Pipistrellus_rusticus`
-- `Platymops_setiger`
-- `Poecilogale_albinucha`
-- `Poelagus_marjorita`
-- `Poemys_melanotis`
-- `Poemys_nyikae`
-- `Potamochoerus_larvatus`
-- `Potamochoerus_porcus`
-- `Potamogale_velox`
-- `Praomys_daltoni`
-- `Praomys_degraaffi`
-- `Praomys_hartwigi`
-- `Praomys_jacksoni`
-- `Praomys_misonnei`
-- `Praomys_morio`
-- `Praomys_rostratus`
-- `Praomys_tullbergi`
-- `Pronolagus_rupestris`
-- `Proteles_septentrionalis`
-- `Protoxerus_stangeri`
-- `Pseudorca_crassidens`
-- `Pseudoromicia_kityoi`
-- `Pseudoromicia_nyanza`
-- `Pseudoromicia_rendalli`
-- `Pseudoromicia_tenuipinnis`
-- `Pteropus_comorensis`
-- `Pteropus_seychellensis`
-- `Pteropus_voeltzkowi`
-- `Rangifer_tarandus`
-- `Raphicerus_sharpei`
-- `Rattus_norvegicus`
-- `Rattus_rattus`
-- `Redunca_arundinum`
-- `Redunca_fulvorufula`
-- `Rhabdomys_dilectus`
-- `Rhabdomys_pumilio`
-- `Rhinolophus_acrotis`
-- `Rhinolophus_alcyone`
-- `Rhinolophus_blasii`
-- `Rhinolophus_capensis`
-- `Rhinolophus_clivosus`
-- `Rhinolophus_darlingi`
-- `Rhinolophus_deckenii`
-- `Rhinolophus_denti`
-- `Rhinolophus_eloquens`
-- `Rhinolophus_fumigatus`
-- `Rhinolophus_hildebrandtii`
-- `Rhinolophus_hilli`
-- `Rhinolophus_hillorum`
-- `Rhinolophus_landeri`
-- `Rhinolophus_lobatus`
-- `Rhinolophus_maclaudi`
-- `Rhinolophus_maendeleo`
-- `Rhinolophus_namuli`
-- `Rhinolophus_ruwenzorii`
-- `Rhinolophus_simulator`
-- `Rhinolophus_swinnyi`
-- `Rhinolophus_webalai`
-- `Rhinopoma_cystops`
-- `Rhinopoma_hardwickii`
-- `Rhynchocyon_chrysopygus`
-- `Rhynchocyon_cirnei`
-- `Rhynchocyon_petersi`
-- `Rhynchocyon_stuhlmanni`
-- `Rhynchocyon_udzungwensis`
-- `Rhynchogale_melleri`
-- `Rousettus_aegyptiacus`
-- `Rungwecebus_kipunji`
-- `Ruwenzorisorex_suncoides`
-- `Saccolaimus_peli`
-- `Saccostomus_campestris`
-- `Saccostomus_mearnsi`
-- `Saccostomus_umbriventer`
-- `Sauromys_petrophilus`
-- `Sciurus_granatensis`
-- `Sciurus_niger`
-- `Scotoecus_albigula`
-- `Scotoecus_albofuscus`
-- `Scotoecus_hindei`
-- `Scotoecus_hirundo`
-- `Scotonycteris_bergmansi`
-- `Scotophilus_altilis`
-- `Scotophilus_andrewreborii`
-- `Scotophilus_colias`
-- `Scotophilus_dinganii`
-- `Scotophilus_leucogaster`
-- `Scotophilus_livingstonii`
-- `Scotophilus_nigrita`
-- `Scotophilus_nigritellus`
-- `Scotophilus_nucella`
-- `Scotophilus_nux`
-- `Scotophilus_trujilloi`
-- `Scotophilus_viridis`
-- `Scutisorex_somereni`
-- `Serengetimys_pernanus`
-- `Smutsia_gigantea`
-- `Smutsia_temminckii`
-- `Sorex_monticolus`
-- `Sousa_chinensis`
-- `Sousa_plumbea`
-- `Steatomys_parvus`
-- `Steatomys_pratensis`
-- `Stenella_attenuata`
-- `Stenella_coeruleoalba`
-- `Stenella_longirostris`
-- `Steno_bredanensis`
-- `Stenonycteris_lanosa`
-- `Stochomys_longicaudatus`
-- `Suncus_aequatorius`
-- `Suncus_hututsi`
-- `Suncus_infinitesimus`
-- `Suncus_lixa`
-- `Suncus_megalurus`
-- `Suncus_murinus`
-- `Suncus_varilla`
-- `Surdisorex_norae`
-- `Surdisorex_polulus`
-- `Surdisorex_schlitteri`
-- `Sus_scrofa`
-- `Sylvisorex_granti`
-- `Sylvisorex_howelli`
-- `Sylvisorex_johnstoni`
-- `Sylvisorex_lunaris`
-- `Sylvisorex_vulcanorum`
-- `Tachyglossus_aculeatus`
-- `Tachyoryctes_splendens`
-- `Tadarida_brasiliensis`
-- `Tadarida_fulminans`
-- `Tadarida_lobata`
-- `Tadarida_teniotis`
-- `Tadarida_ventralis`
-- `Talpa_europaea`
-- `Taphozous_hamiltoni`
-- `Taphozous_hildegardeae`
-- `Taphozous_mauritianus`
-- `Taphozous_nudiventris`
-- `Taphozous_perforatus`
-- `Taterillus_congicus`
-- `Taterillus_emini`
-- `Thallomys_loringi`
-- `Thallomys_paedulcus`
-- `Thamnomys_kempi`
-- `Thamnomys_kuru`
-- `Thamnomys_venustus`
-- `Thryonomys_gregorianus`
-- `Thylogale_billardierii`
-- `Tonkinomys_daovantieni`
-- `Tragelaphus_buxtoni`
-- `Tragelaphus_derbianus`
-- `Tragelaphus_sylvaticus`
-- `Triaenops_afer`
-- `Triaenops_persicus`
-- `Trichosurus_vulpecula`
-- `Tursiops_aduncus`
-- `Uranomys_ruddi`
-- `Vansonia_rueppellii`
-- `Vulpes_rueppellii`
-- `Vulpes_vulpes`
-- `Zalophus_californianus`
-- `Zelotomys_hildegardeae`
-- `Ziphius_cavirostris`
+- `Acomys_cahirinus` — not confident of an established English name
+- `Acomys_cineraceus` — not confident of an established English name
+- `Acomys_dimidiatus` — not confident of an established English name
+- `Acomys_ignitus` — not confident of an established English name
+- `Acomys_kempi` — not confident of an established English name
+- `Acomys_louisae` — not confident of an established English name
+- `Acomys_muzei` — not confident of an established English name
+- `Acomys_ngurui` — not confident of an established English name
+- `Acomys_percivali` — not confident of an established English name
+- `Acomys_selousi` — not confident of an established English name
+- `Acomys_spinosissimus` — not confident of an established English name
+- `Acomys_subspinosus` — not confident of an established English name
+- `Acomys_wilsoni` — not confident of an established English name
+- `Aethomys_chrysophilus` — not confident of an established English name
+- `Aethomys_hindei` — not confident of an established English name
+- `Aethomys_ineptus` — not confident of an established English name
+- `Aethomys_kaiseri` — not confident of an established English name
+- `Aethomys_nyikae` — not confident of an established English name
+- `Afronycteris_helios` — not confident of an established English name
+- `Afronycteris_nanus` — not confident of an established English name
+- `Afronycteris_rautenbachi` — not confident of an established English name
+- `Afropipistrellus_crassulus` — not confident of an established English name
+- `Afropipistrellus_grandidieri` — not confident of an established English name
+- `Afropipistrellus_macrocephalus` — not confident of an established English name
+- `Anomalurus_pusillus` — not confident of an established English name
+- `Arvicanthis_abyssinicus` — not confident of an established English name
+- `Arvicanthis_nairobae` — not confident of an established English name
+- `Arvicanthis_neumanni` — not confident of an established English name
+- `Arvicanthis_rufinus` — not confident of an established English name
+- `Arvicanthis_somalicus` — not confident of an established English name
+- `Asellia_tridens` — not confident of an established English name
+- `Atelerix_sclateri` — not confident of an established English name
+- `Austronomus_australis` — not confident of an established English name
+- `Balaenoptera_bonaerensis` — not confident of an established English name
+- `Balaenoptera_brydei` — not confident of an established English name
+- `Balaenoptera_edeni` — not confident of an established English name
+- `Bdeogale_jacksoni` — not confident of an established English name
+- `Bdeogale_omnivora` — not confident of an established English name
+- `Beamys_hindei` — not confident of an established English name
+- `Beamys_major` — not confident of an established English name
+- `Canis_lupaster` — not confident of an established English name
+- `Caracal_auratus` — not confident of an established English name
+- `Cardioderma_cor` — not confident of an established English name
+- `Casinycteris_argynnis` — not confident of an established English name
+- `Cephalophorus_kivuensis` — not confident of an established English name
+- `Cephalophorus_natalensis` — not confident of an established English name
+- `Cephalophorus_nigrifrons` — not confident of an established English name
+- `Cephalophorus_rubidus` — not confident of an established English name
+- `Cephalophorus_rufilatus` — not confident of an established English name
+- `Cephalophorus_weynsi` — not confident of an established English name
+- `Cephalophus_silvicultor` — not confident of an established English name
+- `Cephalophus_spadix` — not confident of an established English name
+- `Cercocebus_agilis` — not confident of an established English name
+- `Cercocebus_atys` — not confident of an established English name
+- `Cercocebus_galeritus` — not confident of an established English name
+- `Cercocebus_sanjei` — not confident of an established English name
+- `Cercocebus_torquatus` — not confident of an established English name
+- `Cercopithecus_denti` — not confident of an established English name
+- `Cercopithecus_nictitans` — not confident of an established English name
+- `Cercopithecus_petaurista` — not confident of an established English name
+- `Chlorocebus_aethiops` — not confident of an established English name
+- `Chrysochloris_stuhlmanni` — not confident of an established English name
+- `Cloeotis_percivali` — not confident of an established English name
+- `Cnephaeus_hottentotus` — not confident of an established English name
+- `Coleura_kibomalandy` — not confident of an established English name
+- `Colomys_goslingi` — not confident of an established English name
+- `Congosorex_phillipsorum` — not confident of an established English name
+- `Cricetomys_ansorgei` — not confident of an established English name
+- `Cricetomys_emini` — not confident of an established English name
+- `Cricetomys_kivuensis` — not confident of an established English name
+- `Crocidura_allex` — not confident of an established English name
+- `Crocidura_attila` — not confident of an established English name
+- `Crocidura_bloyeti` — not confident of an established English name
+- `Crocidura_bottegi` — not confident of an established English name
+- `Crocidura_cyanea` — not confident of an established English name
+- `Crocidura_denti` — not confident of an established English name
+- `Crocidura_desperata` — not confident of an established English name
+- `Crocidura_dolichura` — not confident of an established English name
+- `Crocidura_elgonius` — not confident of an established English name
+- `Crocidura_fischeri` — not confident of an established English name
+- `Crocidura_flavescens` — not confident of an established English name
+- `Crocidura_fulvastra` — not confident of an established English name
+- `Crocidura_fumosa` — not confident of an established English name
+- `Crocidura_fuscomurina` — not confident of an established English name
+- `Crocidura_gracilipes` — not confident of an established English name
+- `Crocidura_hildegardeae` — not confident of an established English name
+- `Crocidura_hirta` — not confident of an established English name
+- `Crocidura_jacksoni` — not confident of an established English name
+- `Crocidura_lanosa` — not confident of an established English name
+- `Crocidura_littoralis` — not confident of an established English name
+- `Crocidura_ludia` — not confident of an established English name
+- `Crocidura_luna` — not confident of an established English name
+- `Crocidura_macarthuri` — not confident of an established English name
+- `Crocidura_macowi` — not confident of an established English name
+- `Crocidura_mariquensis` — not confident of an established English name
+- `Crocidura_maurisca` — not confident of an established English name
+- `Crocidura_mdumai` — not confident of an established English name
+- `Crocidura_monax` — not confident of an established English name
+- `Crocidura_montis` — not confident of an established English name
+- `Crocidura_munissii` — not confident of an established English name
+- `Crocidura_mutesae` — not confident of an established English name
+- `Crocidura_nana` — not confident of an established English name
+- `Crocidura_nanilla` — not confident of an established English name
+- `Crocidura_newmarki` — not confident of an established English name
+- `Crocidura_nigricans` — not confident of an established English name
+- `Crocidura_nigrofusca` — not confident of an established English name
+- `Crocidura_niobe` — not confident of an established English name
+- `Crocidura_olivieri` — not confident of an established English name
+- `Crocidura_parvipes` — not confident of an established English name
+- `Crocidura_planiceps` — not confident of an established English name
+- `Crocidura_raineyi` — not confident of an established English name
+- `Crocidura_roosevelti` — not confident of an established English name
+- `Crocidura_russula` — not confident of an established English name
+- `Crocidura_selina` — not confident of an established English name
+- `Crocidura_silacea` — not confident of an established English name
+- `Crocidura_somalica` — not confident of an established English name
+- `Crocidura_stenocephala` — not confident of an established English name
+- `Crocidura_tansaniana` — not confident of an established English name
+- `Crocidura_tarella` — not confident of an established English name
+- `Crocidura_telfordi` — not confident of an established English name
+- `Crocidura_turba` — not confident of an established English name
+- `Crocidura_ultima` — not confident of an established English name
+- `Crocidura_usambarae` — not confident of an established English name
+- `Crocidura_viaria` — not confident of an established English name
+- `Crocidura_voi` — not confident of an established English name
+- `Crocidura_xantippe` — not confident of an established English name
+- `Crocidura_yankariensis` — not confident of an established English name
+- `Crocidura_zaphiri` — not confident of an established English name
+- `Crossarchus_alexandri` — not confident of an established English name
+- `Crossarchus_obscurus` — not confident of an established English name
+- `Cryptomys_hottentotus` — not confident of an established English name
+- `Cynopterus_brachyotis` — not confident of an established English name
+- `Dama_dama` — not confident of an established English name
+- `Damaliscus_lunatus` — not confident of an established English name
+- `Damaliscus_pygargus` — not confident of an established English name
+- `Dasymys_alleni` — not confident of an established English name
+- `Dasymys_incomtus` — not confident of an established English name
+- `Dasymys_medius` — not confident of an established English name
+- `Dasymys_montanus` — not confident of an established English name
+- `Dasymys_rwandae` — not confident of an established English name
+- `Dasymys_sua` — not confident of an established English name
+- `Dasyurus_maculatus` — not confident of an established English name
+- `Dasyurus_viverrinus` — not confident of an established English name
+- `Delanymys_brooksi` — not confident of an established English name
+- `Delphinus_delphis` — not confident of an established English name
+- `Dendrohyrax_arboreus` — not confident of an established English name
+- `Dendrohyrax_dorsalis` — not confident of an established English name
+- `Dendrohyrax_validus` — not confident of an established English name
+- `Dendromus_insignis` — not confident of an established English name
+- `Dendromus_mesomelas` — not confident of an established English name
+- `Dendromus_messorius` — not confident of an established English name
+- `Dendromus_mystacalis` — not confident of an established English name
+- `Dendromus_nyasae` — not confident of an established English name
+- `Dendromus_rogersi` — not confident of an established English name
+- `Deomys_ferrugineus` — not confident of an established English name
+- `Desmomys_harringtoni` — not confident of an established English name
+- `Dologale_dybowskii` — not confident of an established English name
+- `Doryrhina_camerunensis` — not confident of an established English name
+- `Doryrhina_cyclops` — not confident of an established English name
+- `Elaphodus_cephalophus` — not confident of an established English name
+- `Elephantulus_brachyrhynchus` — not confident of an established English name
+- `Elephantulus_fuscipes` — not confident of an established English name
+- `Elephantulus_fuscus` — not confident of an established English name
+- `Elephantulus_myurus` — not confident of an established English name
+- `Elephantulus_rupestris` — not confident of an established English name
+- `Elephas_maximus` — not confident of an established English name
+- `Epomophorus_anselli` — not confident of an established English name
+- `Epomophorus_crypturus` — not confident of an established English name
+- `Epomophorus_dobsonii` — not confident of an established English name
+- `Epomophorus_gambianus` — not confident of an established English name
+- `Epomophorus_labiatus` — not confident of an established English name
+- `Epomophorus_minor` — not confident of an established English name
+- `Epomophorus_pusillus` — not confident of an established English name
+- `Epomophorus_wahlbergi` — not confident of an established English name
+- `Epomops_franqueti` — not confident of an established English name
+- `Equus_africanus` — not confident of an established English name
+- `Equus_zebra` — not confident of an established English name
+- `Erythrocebus_baumstarki` — not confident of an established English name
+- `Eudorcas_rufifrons` — not confident of an established English name
+- `Eulemur_fulvus` — not confident of an established English name
+- `Eumops_auripendulus` — not confident of an established English name
+- `Euxerus_erythropus` — not confident of an established English name
+- `Felis_silvestris` — not confident of an established English name
+- `Feresa_attenuata` — not confident of an established English name
+- `Fukomys_hanangensis` — not confident of an established English name
+- `Fukomys_livingstoni` — not confident of an established English name
+- `Fukomys_mechowii` — not confident of an established English name
+- `Fukomys_ochraceocinereus` — not confident of an established English name
+- `Fukomys_whytei` — not confident of an established English name
+- `Funisciurus_anerythrus` — not confident of an established English name
+- `Funisciurus_carruthersi` — not confident of an established English name
+- `Funisciurus_congicus` — not confident of an established English name
+- `Funisciurus_pyrropus` — not confident of an established English name
+- `Galago_gallarum` — not confident of an established English name
+- `Galago_matschiei` — not confident of an established English name
+- `Galago_moholi` — not confident of an established English name
+- `Galago_senegalensis` — not confident of an established English name
+- `Galagoides_demidoff` — not confident of an established English name
+- `Galagoides_thomasi` — not confident of an established English name
+- `Galegeeska_rufescens` — not confident of an established English name
+- `Gazella_bennettii` — not confident of an established English name
+- `Gazella_dorcas` — not confident of an established English name
+- `Gazella_gazella` — not confident of an established English name
+- `Gazella_spekei` — not confident of an established English name
+- `Genetta_angolensis` — not confident of an established English name
+- `Genetta_fieldiana` — not confident of an established English name
+- `Genetta_genetta` — not confident of an established English name
+- `Genetta_pardina` — not confident of an established English name
+- `Genetta_piscivora` — not confident of an established English name
+- `Genetta_servalina` — not confident of an established English name
+- `Genetta_tigrina` — not confident of an established English name
+- `Genetta_victoriae` — not confident of an established English name
+- `Gerbilliscus_boehmi` — not confident of an established English name
+- `Gerbilliscus_giffardi` — not confident of an established English name
+- `Gerbilliscus_inclusus` — not confident of an established English name
+- `Gerbilliscus_kempii` — not confident of an established English name
+- `Gerbilliscus_leucogaster` — not confident of an established English name
+- `Gerbilliscus_nigricaudus` — not confident of an established English name
+- `Gerbilliscus_phillipsi` — not confident of an established English name
+- `Gerbilliscus_robustus` — not confident of an established English name
+- `Gerbilliscus_validus` — not confident of an established English name
+- `Gerbilliscus_vicinus` — not confident of an established English name
+- `Gerbillus_agag` — not confident of an established English name
+- `Gerbillus_gerbillus` — not confident of an established English name
+- `Gerbillus_harwoodi` — not confident of an established English name
+- `Gerbillus_nanus` — not confident of an established English name
+- `Gerbillus_pulvinatus` — not confident of an established English name
+- `Gerbillus_pusillus` — not confident of an established English name
+- `Gerbillus_pyramidum` — not confident of an established English name
+- `Giraffa_camelopardalis` — not confident of an established English name
+- `Glauconycteris_argentata` — not confident of an established English name
+- `Glauconycteris_beatrix` — not confident of an established English name
+- `Glauconycteris_egeria` — not confident of an established English name
+- `Glauconycteris_gleni` — not confident of an established English name
+- `Glauconycteris_humeralis` — not confident of an established English name
+- `Glauconycteris_kenyacola` — not confident of an established English name
+- `Glauconycteris_poensis` — not confident of an established English name
+- `Glauconycteris_variegata` — not confident of an established English name
+- `Globicephala_macrorhynchus` — not confident of an established English name
+- `Gorilla_gorilla` — not confident of an established English name
+- `Grammomys_cometes` — not confident of an established English name
+- `Grammomys_dolichurus` — not confident of an established English name
+- `Grammomys_dryas` — not confident of an established English name
+- `Grammomys_ibeanus` — not confident of an established English name
+- `Grammomys_macmillani` — not confident of an established English name
+- `Grammomys_polionops` — not confident of an established English name
+- `Grammomys_surdaster` — not confident of an established English name
+- `Grampus_griseus` — not confident of an established English name
+- `Graphiurus_christyi` — not confident of an established English name
+- `Graphiurus_kelleni` — not confident of an established English name
+- `Graphiurus_lorraineus` — not confident of an established English name
+- `Graphiurus_microtis` — not confident of an established English name
+- `Graphiurus_murinus` — not confident of an established English name
+- `Gulo_gulo` — not confident of an established English name
+- `Heliophobius_argenteocinereus` — not confident of an established English name
+- `Heliophobius_kapiti` — not confident of an established English name
+- `Heliosciurus_gambianus` — not confident of an established English name
+- `Heliosciurus_mutabilis` — not confident of an established English name
+- `Heliosciurus_rufobrachium` — not confident of an established English name
+- `Heliosciurus_ruwenzorii` — not confident of an established English name
+- `Heliosciurus_undulatus` — not confident of an established English name
+- `Helogale_hirtula` — not confident of an established English name
+- `Helogale_parvula` — not confident of an established English name
+- `Hemiechinus_collaris` — not confident of an established English name
+- `Herpestes_ichneumon` — not confident of an established English name
+- `Herpestes_ochraceus` — not confident of an established English name
+- `Herpestes_sanguineus` — not confident of an established English name
+- `Heterohyrax_brucei` — not confident of an established English name
+- `Hipposideros_abae` — not confident of an established English name
+- `Hipposideros_beatus` — not confident of an established English name
+- `Hipposideros_caffer` — not confident of an established English name
+- `Hipposideros_fuliginosus` — not confident of an established English name
+- `Hipposideros_megalotis` — not confident of an established English name
+- `Hipposideros_ruber` — not confident of an established English name
+- `Hipposideros_tephrus` — not confident of an established English name
+- `Hippotragus_equinus` — not confident of an established English name
+- `Homo_sapiens` — not confident of an established English name
+- `Hybomys_lunaris` — not confident of an established English name
+- `Hybomys_univittatus` — not confident of an established English name
+- `Hydrictis_maculicollis` — not confident of an established English name
+- `Hyemoschus_aquaticus` — not confident of an established English name
+- `Hylochoerus_meinertzhageni` — not confident of an established English name
+- `Hylomyscus_aeta` — not confident of an established English name
+- `Hylomyscus_alleni` — not confident of an established English name
+- `Hylomyscus_anselli` — not confident of an established English name
+- `Hylomyscus_arcimontensis` — not confident of an established English name
+- `Hylomyscus_denniae` — not confident of an established English name
+- `Hylomyscus_endorobae` — not confident of an established English name
+- `Hylomyscus_kerbispeterhansi` — not confident of an established English name
+- `Hylomyscus_mpungamachagorum` — not confident of an established English name
+- `Hylomyscus_parvus` — not confident of an established English name
+- `Hylomyscus_stanleyi` — not confident of an established English name
+- `Hylomyscus_stella` — not confident of an established English name
+- `Hylomyscus_vulcanorum` — not confident of an established English name
+- `Hypsignathus_monstrosus` — not confident of an established English name
+- `Hypsugo_ariel` — not confident of an established English name
+- `Hypsugo_macrotis` — not confident of an established English name
+- `Hypsugo_savii` — not confident of an established English name
+- `Hystrix_africaeaustralis` — not confident of an established English name
+- `Hystrix_cristata` — not confident of an established English name
+- `Ichneumia_albicauda` — not confident of an established English name
+- `Ictonyx_striatus` — not confident of an established English name
+- `Idiurus_zenkeri` — not confident of an established English name
+- `Indopacetus_pacificus` — not confident of an established English name
+- `Kerivoula_africana` — not confident of an established English name
+- `Kerivoula_argentata` — not confident of an established English name
+- `Kerivoula_cuprosa` — not confident of an established English name
+- `Kerivoula_lanosa` — not confident of an established English name
+- `Kerivoula_phalaena` — not confident of an established English name
+- `Kerivoula_smithii` — not confident of an established English name
+- `Kobus_vardonii` — not confident of an established English name
+- `Kogia_breviceps` — not confident of an established English name
+- `Kogia_sima` — not confident of an established English name
+- `Laephotis_angolensis` — not confident of an established English name
+- `Laephotis_capensis` — not confident of an established English name
+- `Laephotis_kirinyaga` — not confident of an established English name
+- `Laephotis_malagasyensis` — not confident of an established English name
+- `Laephotis_stanleyi` — not confident of an established English name
+- `Laephotis_wintoni` — not confident of an established English name
+- `Lagenodelphis_hosei` — not confident of an established English name
+- `Lavia_frons` — not confident of an established English name
+- `Lemniscomys_barbarus` — not confident of an established English name
+- `Lemniscomys_griselda` — not confident of an established English name
+- `Lemniscomys_macculus` — not confident of an established English name
+- `Lemniscomys_rosalia` — not confident of an established English name
+- `Lemniscomys_striatus` — not confident of an established English name
+- `Lemniscomys_zebra` — not confident of an established English name
+- `Leopardus_pardalis` — not confident of an established English name
+- `Lepus_capensis` — not confident of an established English name
+- `Lepus_europaeus` — not confident of an established English name
+- `Lepus_fagani` — not confident of an established English name
+- `Lepus_habessinicus` — not confident of an established English name
+- `Lepus_microtis` — not confident of an established English name
+- `Lepus_saxatilis` — not confident of an established English name
+- `Leucocephalophus_adersi` — not confident of an established English name
+- `Lophiomys_imhausii` — not confident of an established English name
+- `Lophocebus_albigena` — not confident of an established English name
+- `Lophocebus_johnstoni` — not confident of an established English name
+- `Lophocebus_ugandae` — not confident of an established English name
+- `Lophuromys_ansorgei` — not confident of an established English name
+- `Lophuromys_aquilus` — not confident of an established English name
+- `Lophuromys_dudui` — not confident of an established English name
+- `Lophuromys_flavopunctatus` — not confident of an established English name
+- `Lophuromys_kilonzoi` — not confident of an established English name
+- `Lophuromys_laticeps` — not confident of an established English name
+- `Lophuromys_luteogaster` — not confident of an established English name
+- `Lophuromys_machangui` — not confident of an established English name
+- `Lophuromys_makundii` — not confident of an established English name
+- `Lophuromys_margarettae` — not confident of an established English name
+- `Lophuromys_medicaudatus` — not confident of an established English name
+- `Lophuromys_rahmi` — not confident of an established English name
+- `Lophuromys_rita` — not confident of an established English name
+- `Lophuromys_sabunii` — not confident of an established English name
+- `Lophuromys_sikapusi` — not confident of an established English name
+- `Lophuromys_stanleyi` — not confident of an established English name
+- `Lophuromys_verhageni` — not confident of an established English name
+- `Lophuromys_woosnami` — not confident of an established English name
+- `Lophuromys_zena` — not confident of an established English name
+- `Lupulella_adusta` — not confident of an established English name
+- `Lutra_capensis` — not confident of an established English name
+- `Lutra_congica` — not confident of an established English name
+- `Lynx_rufus` — not confident of an established English name
+- `Macronycteris_commersonii` — not confident of an established English name
+- `Macronycteris_gigas` — not confident of an established English name
+- `Macronycteris_vittata` — not confident of an established English name
+- `Macrophyllum_macrophyllum` — not confident of an established English name
+- `Madoqua_cavendishi` — not confident of an established English name
+- `Madoqua_guentheri` — not confident of an established English name
+- `Madoqua_piacentinii` — not confident of an established English name
+- `Madoqua_saltiana` — not confident of an established English name
+- `Madoqua_thomasi` — not confident of an established English name
+- `Malacomys_longipes` — not confident of an established English name
+- `Mastomys_coucha` — not confident of an established English name
+- `Mastomys_erythroleucus` — not confident of an established English name
+- `Mastomys_natalensis` — not confident of an established English name
+- `Mazama_americana` — not confident of an established English name
+- `Megaloglossus_azagnyi` — not confident of an established English name
+- `Megaloglossus_woermanni` — not confident of an established English name
+- `Megaptera_novaeangliae` — not confident of an established English name
+- `Mesocricetus_auratus` — not confident of an established English name
+- `Mesoplodon_densirostris` — not confident of an established English name
+- `Mesoplodon_ginkgodens` — not confident of an established English name
+- `Micaelamys_namaquensis` — not confident of an established English name
+- `Micropotamogale_ruwenzorii` — not confident of an established English name
+- `Mimetillus_moloneyi` — not confident of an established English name
+- `Miniopterus_africanus` — not confident of an established English name
+- `Miniopterus_arenarius` — not confident of an established English name
+- `Miniopterus_fraterculus` — not confident of an established English name
+- `Miniopterus_inflatus` — not confident of an established English name
+- `Miniopterus_minor` — not confident of an established English name
+- `Miniopterus_mossambicus` — not confident of an established English name
+- `Miniopterus_natalensis` — not confident of an established English name
+- `Miniopterus_orianae` — not confident of an established English name
+- `Miniopterus_schreibersii` — not confident of an established English name
+- `Molossus_rufus` — not confident of an established English name
+- `Monodon_monoceros` — not confident of an established English name
+- `Montemys_delectorum` — not confident of an established English name
+- `Mops_aloysiisabaudiae` — not confident of an established English name
+- `Mops_ansorgei` — not confident of an established English name
+- `Mops_bakarii` — not confident of an established English name
+- `Mops_bemmeleni` — not confident of an established English name
+- `Mops_bivittatus` — not confident of an established English name
+- `Mops_brachypterus` — not confident of an established English name
+- `Mops_chapini` — not confident of an established English name
+- `Mops_condylurus` — not confident of an established English name
+- `Mops_congicus` — not confident of an established English name
+- `Mops_demonstrator` — not confident of an established English name
+- `Mops_leucogaster` — not confident of an established English name
+- `Mops_major` — not confident of an established English name
+- `Mops_midas` — not confident of an established English name
+- `Mops_nanulus` — not confident of an established English name
+- `Mops_nigeriae` — not confident of an established English name
+- `Mops_niveiventer` — not confident of an established English name
+- `Mops_pumilus` — not confident of an established English name
+- `Mops_russatus` — not confident of an established English name
+- `Mops_sarasinorum` — not confident of an established English name
+- `Mops_thersites` — not confident of an established English name
+- `Mops_trevori` — not confident of an established English name
+- `Moschiola_meminna` — not confident of an established English name
+- `Mungos_mungo` — not confident of an established English name
+- `Mus_bufo` — not confident of an established English name
+- `Mus_callewaerti` — not confident of an established English name
+- `Mus_mahomet` — not confident of an established English name
+- `Mus_minutoides` — not confident of an established English name
+- `Mus_musculoides` — not confident of an established English name
+- `Mus_musculus` — not confident of an established English name
+- `Mus_neavei` — not confident of an established English name
+- `Mus_setulosus` — not confident of an established English name
+- `Mus_sorella` — not confident of an established English name
+- `Mus_tenellus` — not confident of an established English name
+- `Mus_triton` — not confident of an established English name
+- `Musonycteris_harrisoni` — not confident of an established English name
+- `Mylomys_dybowskii` — not confident of an established English name
+- `Myocastor_coypus` — not confident of an established English name
+- `Myonycteris_angolensis` — not confident of an established English name
+- `Myonycteris_leptodon` — not confident of an established English name
+- `Myonycteris_relicta` — not confident of an established English name
+- `Myonycteris_torquata` — not confident of an established English name
+- `Myopterus_whitleyi` — not confident of an established English name
+- `Myosorex_babaulti` — not confident of an established English name
+- `Myosorex_blarina` — not confident of an established English name
+- `Myosorex_bururiensis` — not confident of an established English name
+- `Myosorex_geata` — not confident of an established English name
+- `Myosorex_kihaulei` — not confident of an established English name
+- `Myosorex_zinki` — not confident of an established English name
+- `Myotis_albescens` — not confident of an established English name
+- `Myotis_bocagii` — not confident of an established English name
+- `Myotis_ruber` — not confident of an established English name
+- `Myotis_tricolor` — not confident of an established English name
+- `Myotis_welwitschii` — not confident of an established English name
+- `Mystromys_albicaudatus` — not confident of an established English name
+- `Nanger_dama` — not confident of an established English name
+- `Nanger_granti` — not confident of an established English name
+- `Nanger_notatus` — not confident of an established English name
+- `Nanger_petersii` — not confident of an established English name
+- `Nanger_soemmerringii` — not confident of an established English name
+- `Neoromicia_guineensis` — not confident of an established English name
+- `Neoromicia_somalica` — not confident of an established English name
+- `Neoromicia_zuluensis` — not confident of an established English name
+- `Nesotragus_batesi` — not confident of an established English name
+- `Nesotragus_moschatus` — not confident of an established English name
+- `Nycteris_arge` — not confident of an established English name
+- `Nycteris_aurita` — not confident of an established English name
+- `Nycteris_grandis` — not confident of an established English name
+- `Nycteris_hispida` — not confident of an established English name
+- `Nycteris_intermedia` — not confident of an established English name
+- `Nycteris_macrotis` — not confident of an established English name
+- `Nycteris_nana` — not confident of an established English name
+- `Nycteris_thebaica` — not confident of an established English name
+- `Nycteris_woodi` — not confident of an established English name
+- `Nycticebus_coucang` — not confident of an established English name
+- `Nycticeinops_schlieffenii` — not confident of an established English name
+- `Nyctinomops_aurispinosus` — not confident of an established English name
+- `Nyctinomus_aegyptiacus` — not confident of an established English name
+- `Ochromyscus_niveiventris` — not confident of an established English name
+- `Odocoileus_virginianus` — not confident of an established English name
+- `Oenomys_hypoxanthus` — not confident of an established English name
+- `Onychomys_leucogaster` — not confident of an established English name
+- `Orcinus_orca` — not confident of an established English name
+- `Oreotragus_oreotragus` — not confident of an established English name
+- `Oryctolagus_cuniculus` — not confident of an established English name
+- `Oryx_gazella` — not confident of an established English name
+- `Otolemur_garnettii` — not confident of an established English name
+- `Otomops_harrisoni` — not confident of an established English name
+- `Otomops_martiensseni` — not confident of an established English name
+- `Otomys_anchietae` — not confident of an established English name
+- `Otomys_angoniensis` — not confident of an established English name
+- `Otomys_barbouri` — not confident of an established English name
+- `Otomys_dartmouthi` — not confident of an established English name
+- `Otomys_denti` — not confident of an established English name
+- `Otomys_dollmani` — not confident of an established English name
+- `Otomys_irroratus` — not confident of an established English name
+- `Otomys_jacksoni` — not confident of an established English name
+- `Otomys_lacustris` — not confident of an established English name
+- `Otomys_orestes` — not confident of an established English name
+- `Otomys_sungae` — not confident of an established English name
+- `Otomys_thomasi` — not confident of an established English name
+- `Otomys_tropicalis` — not confident of an established English name
+- `Otomys_typus` — not confident of an established English name
+- `Otomys_uzungwensis` — not confident of an established English name
+- `Otomys_zinki` — not confident of an established English name
+- `Otospermophilus_beecheyi` — not confident of an established English name
+- `Ourebia_ourebi` — not confident of an established English name
+- `Panthera_tigris` — not confident of an established English name
+- `Papio_hamadryas` — not confident of an established English name
+- `Papio_kindae` — not confident of an established English name
+- `Papio_papio` — not confident of an established English name
+- `Papio_ursinus` — not confident of an established English name
+- `Paracrocidura_maxima` — not confident of an established English name
+- `Paragalago_cocos` — not confident of an established English name
+- `Paragalago_granti` — not confident of an established English name
+- `Paragalago_orinus` — not confident of an established English name
+- `Paragalago_rondoensis` — not confident of an established English name
+- `Paragalago_zanzibaricus` — not confident of an established English name
+- `Paraxerus_alexandri` — not confident of an established English name
+- `Paraxerus_boehmi` — not confident of an established English name
+- `Paraxerus_cepapi` — not confident of an established English name
+- `Paraxerus_flavovittis` — not confident of an established English name
+- `Paraxerus_lucifer` — not confident of an established English name
+- `Paraxerus_ochraceus` — not confident of an established English name
+- `Paraxerus_palliatus` — not confident of an established English name
+- `Paraxerus_vexillarius` — not confident of an established English name
+- `Pedetes_capensis` — not confident of an established English name
+- `Pedetes_surdaster` — not confident of an established English name
+- `Pelomys_campanae` — not confident of an established English name
+- `Pelomys_fallax` — not confident of an established English name
+- `Pelomys_hopkinsi` — not confident of an established English name
+- `Pelomys_isseli` — not confident of an established English name
+- `Pelomys_minor` — not confident of an established English name
+- `Peponocephala_electra` — not confident of an established English name
+- `Perameles_nasuta` — not confident of an established English name
+- `Perodicticus_ibeanus` — not confident of an established English name
+- `Perodicticus_potto` — not confident of an established English name
+- `Petrodromus_tetradactylus` — not confident of an established English name
+- `Phacochoerus_aethiopicus` — not confident of an established English name
+- `Phataginus_tetradactylus` — not confident of an established English name
+- `Philantomba_maxwellii` — not confident of an established English name
+- `Philantomba_monticola` — not confident of an established English name
+- `Physeter_macrocephalus` — not confident of an established English name
+- `Piliocolobus_badius` — not confident of an established English name
+- `Piliocolobus_foai` — not confident of an established English name
+- `Piliocolobus_gordonorum` — not confident of an established English name
+- `Piliocolobus_kirkii` — not confident of an established English name
+- `Piliocolobus_pennantii` — not confident of an established English name
+- `Piliocolobus_rufomitratus` — not confident of an established English name
+- `Piliocolobus_semlikiensis` — not confident of an established English name
+- `Piliocolobus_tephrosceles` — not confident of an established English name
+- `Pipistrellus_aero` — not confident of an established English name
+- `Pipistrellus_hesperidus` — not confident of an established English name
+- `Pipistrellus_inexspectatus` — not confident of an established English name
+- `Pipistrellus_kuhlii` — not confident of an established English name
+- `Pipistrellus_nanulus` — not confident of an established English name
+- `Pipistrellus_permixtus` — not confident of an established English name
+- `Pipistrellus_pipistrellus` — not confident of an established English name
+- `Pipistrellus_rusticus` — not confident of an established English name
+- `Platymops_setiger` — not confident of an established English name
+- `Poecilogale_albinucha` — not confident of an established English name
+- `Poelagus_marjorita` — not confident of an established English name
+- `Poemys_melanotis` — not confident of an established English name
+- `Poemys_nyikae` — not confident of an established English name
+- `Potamochoerus_larvatus` — not confident of an established English name
+- `Potamochoerus_porcus` — not confident of an established English name
+- `Potamogale_velox` — not confident of an established English name
+- `Praomys_daltoni` — not confident of an established English name
+- `Praomys_degraaffi` — not confident of an established English name
+- `Praomys_hartwigi` — not confident of an established English name
+- `Praomys_jacksoni` — not confident of an established English name
+- `Praomys_misonnei` — not confident of an established English name
+- `Praomys_morio` — not confident of an established English name
+- `Praomys_rostratus` — not confident of an established English name
+- `Praomys_tullbergi` — not confident of an established English name
+- `Pronolagus_rupestris` — not confident of an established English name
+- `Proteles_septentrionalis` — not confident of an established English name
+- `Protoxerus_stangeri` — not confident of an established English name
+- `Pseudorca_crassidens` — not confident of an established English name
+- `Pseudoromicia_kityoi` — not confident of an established English name
+- `Pseudoromicia_nyanza` — not confident of an established English name
+- `Pseudoromicia_rendalli` — not confident of an established English name
+- `Pseudoromicia_tenuipinnis` — not confident of an established English name
+- `Pteropus_comorensis` — not confident of an established English name
+- `Pteropus_seychellensis` — not confident of an established English name
+- `Pteropus_voeltzkowi` — not confident of an established English name
+- `Rangifer_tarandus` — not confident of an established English name
+- `Raphicerus_sharpei` — not confident of an established English name
+- `Rattus_norvegicus` — not confident of an established English name
+- `Rattus_rattus` — not confident of an established English name
+- `Redunca_arundinum` — not confident of an established English name
+- `Redunca_fulvorufula` — not confident of an established English name
+- `Rhabdomys_dilectus` — not confident of an established English name
+- `Rhabdomys_pumilio` — not confident of an established English name
+- `Rhinolophus_acrotis` — not confident of an established English name
+- `Rhinolophus_alcyone` — not confident of an established English name
+- `Rhinolophus_blasii` — not confident of an established English name
+- `Rhinolophus_capensis` — not confident of an established English name
+- `Rhinolophus_clivosus` — not confident of an established English name
+- `Rhinolophus_darlingi` — not confident of an established English name
+- `Rhinolophus_deckenii` — not confident of an established English name
+- `Rhinolophus_denti` — not confident of an established English name
+- `Rhinolophus_eloquens` — not confident of an established English name
+- `Rhinolophus_fumigatus` — not confident of an established English name
+- `Rhinolophus_hildebrandtii` — not confident of an established English name
+- `Rhinolophus_hilli` — not confident of an established English name
+- `Rhinolophus_hillorum` — not confident of an established English name
+- `Rhinolophus_landeri` — not confident of an established English name
+- `Rhinolophus_lobatus` — not confident of an established English name
+- `Rhinolophus_maclaudi` — not confident of an established English name
+- `Rhinolophus_maendeleo` — not confident of an established English name
+- `Rhinolophus_namuli` — not confident of an established English name
+- `Rhinolophus_ruwenzorii` — not confident of an established English name
+- `Rhinolophus_simulator` — not confident of an established English name
+- `Rhinolophus_swinnyi` — not confident of an established English name
+- `Rhinolophus_webalai` — not confident of an established English name
+- `Rhinopoma_cystops` — not confident of an established English name
+- `Rhinopoma_hardwickii` — not confident of an established English name
+- `Rhynchocyon_chrysopygus` — not confident of an established English name
+- `Rhynchocyon_cirnei` — not confident of an established English name
+- `Rhynchocyon_petersi` — not confident of an established English name
+- `Rhynchocyon_stuhlmanni` — not confident of an established English name
+- `Rhynchocyon_udzungwensis` — not confident of an established English name
+- `Rhynchogale_melleri` — not confident of an established English name
+- `Rousettus_aegyptiacus` — not confident of an established English name
+- `Rungwecebus_kipunji` — not confident of an established English name
+- `Ruwenzorisorex_suncoides` — not confident of an established English name
+- `Saccolaimus_peli` — not confident of an established English name
+- `Saccostomus_campestris` — not confident of an established English name
+- `Saccostomus_mearnsi` — not confident of an established English name
+- `Saccostomus_umbriventer` — not confident of an established English name
+- `Sauromys_petrophilus` — not confident of an established English name
+- `Sciurus_granatensis` — not confident of an established English name
+- `Sciurus_niger` — not confident of an established English name
+- `Scotoecus_albigula` — not confident of an established English name
+- `Scotoecus_albofuscus` — not confident of an established English name
+- `Scotoecus_hindei` — not confident of an established English name
+- `Scotoecus_hirundo` — not confident of an established English name
+- `Scotonycteris_bergmansi` — not confident of an established English name
+- `Scotophilus_altilis` — not confident of an established English name
+- `Scotophilus_andrewreborii` — not confident of an established English name
+- `Scotophilus_colias` — not confident of an established English name
+- `Scotophilus_dinganii` — not confident of an established English name
+- `Scotophilus_leucogaster` — not confident of an established English name
+- `Scotophilus_livingstonii` — not confident of an established English name
+- `Scotophilus_nigrita` — not confident of an established English name
+- `Scotophilus_nigritellus` — not confident of an established English name
+- `Scotophilus_nucella` — not confident of an established English name
+- `Scotophilus_nux` — not confident of an established English name
+- `Scotophilus_trujilloi` — not confident of an established English name
+- `Scotophilus_viridis` — not confident of an established English name
+- `Scutisorex_somereni` — not confident of an established English name
+- `Serengetimys_pernanus` — not confident of an established English name
+- `Smutsia_gigantea` — not confident of an established English name
+- `Smutsia_temminckii` — not confident of an established English name
+- `Sorex_monticolus` — not confident of an established English name
+- `Sousa_chinensis` — not confident of an established English name
+- `Sousa_plumbea` — not confident of an established English name
+- `Steatomys_parvus` — not confident of an established English name
+- `Steatomys_pratensis` — not confident of an established English name
+- `Stenella_attenuata` — not confident of an established English name
+- `Stenella_coeruleoalba` — not confident of an established English name
+- `Stenella_longirostris` — not confident of an established English name
+- `Steno_bredanensis` — not confident of an established English name
+- `Stenonycteris_lanosa` — not confident of an established English name
+- `Stochomys_longicaudatus` — not confident of an established English name
+- `Suncus_aequatorius` — not confident of an established English name
+- `Suncus_hututsi` — not confident of an established English name
+- `Suncus_infinitesimus` — not confident of an established English name
+- `Suncus_lixa` — not confident of an established English name
+- `Suncus_megalurus` — not confident of an established English name
+- `Suncus_murinus` — not confident of an established English name
+- `Suncus_varilla` — not confident of an established English name
+- `Surdisorex_norae` — not confident of an established English name
+- `Surdisorex_polulus` — not confident of an established English name
+- `Surdisorex_schlitteri` — not confident of an established English name
+- `Sus_scrofa` — not confident of an established English name
+- `Sylvisorex_granti` — not confident of an established English name
+- `Sylvisorex_howelli` — not confident of an established English name
+- `Sylvisorex_johnstoni` — not confident of an established English name
+- `Sylvisorex_lunaris` — not confident of an established English name
+- `Sylvisorex_vulcanorum` — not confident of an established English name
+- `Tachyglossus_aculeatus` — not confident of an established English name
+- `Tachyoryctes_splendens` — not confident of an established English name
+- `Tadarida_brasiliensis` — not confident of an established English name
+- `Tadarida_fulminans` — not confident of an established English name
+- `Tadarida_lobata` — not confident of an established English name
+- `Tadarida_teniotis` — not confident of an established English name
+- `Tadarida_ventralis` — not confident of an established English name
+- `Talpa_europaea` — not confident of an established English name
+- `Taphozous_hamiltoni` — not confident of an established English name
+- `Taphozous_hildegardeae` — not confident of an established English name
+- `Taphozous_mauritianus` — not confident of an established English name
+- `Taphozous_nudiventris` — not confident of an established English name
+- `Taphozous_perforatus` — not confident of an established English name
+- `Taterillus_congicus` — not confident of an established English name
+- `Taterillus_emini` — not confident of an established English name
+- `Thallomys_loringi` — not confident of an established English name
+- `Thallomys_paedulcus` — not confident of an established English name
+- `Thamnomys_kempi` — not confident of an established English name
+- `Thamnomys_kuru` — not confident of an established English name
+- `Thamnomys_venustus` — not confident of an established English name
+- `Thryonomys_gregorianus` — not confident of an established English name
+- `Thylogale_billardierii` — not confident of an established English name
+- `Tonkinomys_daovantieni` — not confident of an established English name
+- `Tragelaphus_buxtoni` — not confident of an established English name
+- `Tragelaphus_derbianus` — not confident of an established English name
+- `Tragelaphus_sylvaticus` — not confident of an established English name
+- `Triaenops_afer` — not confident of an established English name
+- `Triaenops_persicus` — not confident of an established English name
+- `Trichosurus_vulpecula` — not confident of an established English name
+- `Tursiops_aduncus` — not confident of an established English name
+- `Uranomys_ruddi` — not confident of an established English name
+- `Vansonia_rueppellii` — not confident of an established English name
+- `Vulpes_rueppellii` — not confident of an established English name
+- `Vulpes_vulpes` — not confident of an established English name
+- `Zalophus_californianus` — not confident of an established English name
+- `Zelotomys_hildegardeae` — not confident of an established English name
+- `Ziphius_cavirostris` — not confident of an established English name
 
 ## birds (769 unresolved of 830)
 
-- `Accipiter rufiventris`
-- `Accipiter tachiro`
-- `Acrocephalus arundinaceus`
-- `Acrocephalus gracilirostris`
-- `Acrocephalus rufescens`
-- `Acrocephalus schoenobaenus`
-- `Acrocephalus scirpaceus`
-- `Agapornis pullarius`
-- `Alcedo quadribrachys`
-- `Alcedo semitorquata`
-- `Amadina fasciata`
-- `Amaurornis flavirostra`
-- `Amblyospiza albifrons`
-- `Anaplectes rubriceps`
-- `Anas capensis`
-- `Anas sparsa`
-- `Andropadus importunus`
-- `Anomalospiza imberbis`
-- `Anser anser`
-- `Anthoscopus caroli`
-- `Anthreptes orientalis`
-- `Anthreptes rectirostris`
-- `Anthus cinnamomeus`
-- `Anthus leucophrys`
-- `Apalis argentea`
-- `Apalis binotata`
-- `Apalis cinerea`
-- `Apalis flavida`
-- `Apalis jacksoni`
-- `Apalis personata`
-- `Apalis porphyrolaema`
-- `Apalis rufogularis`
-- `Apaloderma narina`
-- `Apaloderma vittatum`
-- `Apus affinis`
-- `Apus apus`
-- `Apus barbatus`
-- `Apus caffer`
-- `Aquila africana`
-- `Aquila heliaca`
-- `Aquila nipalensis`
-- `Aquila pomarina`
-- `Aquila spilogaster`
-- `Ardea melanocephala`
-- `Ardea purpurea`
-- `Ardeola ralloides`
-- `Ardeola rufiventris`
-- `Arenaria interpres`
-- `Arizelocichla kikuyuensis`
-- `Arizelocichla masukuensis`
-- `Arizelocichla milanjensis`
-- `Arizelocichla nigriceps`
-- `Arizelocichla striifacies`
-- `Asio capensis`
-- `Atimastillas flavicollis`
-- `Baeopogon indicator`
-- `Balearica pavonina`
-- `Bathmocercus rufus`
-- `Batis diops`
-- `Batis molitor`
-- `Batis perkeo`
-- `Bias musicus`
-- `Bleda syndactylus`
-- `Bocagia minuta`
-- `Bradornis microrhynchus`
-- `Bradornis pallidus`
-- `Bradypterus baboecala`
-- `Bradypterus carpalis`
-- `Bradypterus centralis`
-- `Bradypterus cinnamomeus`
-- `Bradypterus grandis`
-- `Bradypterus graueri`
-- `Bradypterus lopezi`
-- `Bubalornis niger`
-- `Bubo africanus`
-- `Bubo cinerascens`
-- `Buccanodon duchaillui`
-- `Buphagus africanus`
-- `Burhinus vermiculatus`
-- `Butastur rufipennis`
-- `Buteo auguralis`
-- `Buteo buteo`
-- `Buteo oreophilus`
-- `Bycanistes bucinator`
-- `Bycanistes subcylindricus`
-- `Cairina moschata`
-- `Calamonastes simplex`
-- `Calamonastes undosus`
-- `Calamonastides gracilirostris`
-- `Calandrella cinerea`
-- `Calendulauda africanoides`
-- `Calendulauda poecilosterna`
-- `Calidris ferruginea`
-- `Calidris minuta`
-- `Calidris temminckii`
-- `Camaroptera brachyura`
-- `Camaroptera brevicaudata`
-- `Camaroptera chloronota`
-- `Campephaga flava`
-- `Campephaga petiti`
-- `Campethera maculosa`
-- `Campethera nubica`
-- `Campethera taeniolaema`
-- `Campocolinus coqui`
-- `Caprimulgus europaeus`
-- `Caprimulgus fossii`
-- `Caprimulgus inornatus`
-- `Caprimulgus pectoralis`
-- `Caprimulgus poliocephalus`
-- `Caprimulgus vexillarius`
-- `Cecropis abyssinica`
-- `Cecropis daurica`
-- `Cecropis semirufa`
-- `Cecropis senegalensis`
-- `Centropus grillii`
-- `Centropus monachus`
-- `Centropus senegalensis`
-- `Centropus superciliosus`
-- `Cercococcyx montanus`
-- `Ceuthmochares aereus`
-- `Ceuthmochares australis`
-- `Chalcomitra amethystina`
-- `Chalcomitra hunteri`
-- `Chalcomitra rubescens`
-- `Chalcomitra senegalensis`
-- `Chamaetylas poliophrys`
-- `Charadrius asiaticus`
-- `Charadrius hiaticula`
-- `Charadrius leschenaultii`
-- `Charadrius pecuarius`
-- `Charadrius tricollaris`
-- `Chlidonias hybrida`
-- `Chlidonias leucopterus`
-- `Chlorocichla flaviventris`
-- `Chlorophoneus bocagei`
-- `Chlorophoneus multicolor`
-- `Chlorophoneus sulfureopectus`
-- `Chloropicus namaquus`
-- `Chroicocephalus genei`
-- `Chroicocephalus ridibundus`
-- `Chrysococcyx caprius`
-- `Chrysococcyx cupreus`
-- `Chrysococcyx flavigularis`
-- `Chrysococcyx klaas`
-- `Cichladusa arquata`
-- `Cichladusa guttata`
-- `Ciconia microscelis`
-- `Cinnyricinclus leucogaster`
-- `Cinnyris afer`
-- `Cinnyris bifasciatus`
-- `Cinnyris chloropygius`
-- `Cinnyris cupreus`
-- `Cinnyris erythrocercus`
-- `Cinnyris mariquensis`
-- `Cinnyris mediocris`
-- `Cinnyris nectarinioides`
-- `Cinnyris pembae`
-- `Cinnyris pulchellus`
-- `Cinnyris regius`
-- `Cinnyris reichenowi`
-- `Cinnyris stuhlmanni`
-- `Cinnyris superbus`
-- `Cinnyris tsavoensis`
-- `Cinnyris venustus`
-- `Circaetus beaudouini`
-- `Circaetus cinerascens`
-- `Circaetus cinereus`
-- `Circaetus pectoralis`
-- `Circus aeruginosus`
-- `Circus macrourus`
-- `Circus pygargus`
-- `Circus ranivorus`
-- `Cisticola aridulus`
-- `Cisticola ayresii`
-- `Cisticola brachypterus`
-- `Cisticola brunnescens`
-- `Cisticola cantans`
-- `Cisticola carruthersi`
-- `Cisticola chiniana`
-- `Cisticola chubbi`
-- `Cisticola cinereolus`
-- `Cisticola erythrops`
-- `Cisticola galactotes`
-- `Cisticola hunteri`
-- `Cisticola juncidis`
-- `Cisticola marginatus`
-- `Cisticola natalensis`
-- `Cisticola pipiens`
-- `Cisticola robustus`
-- `Cisticola troglodytes`
-- `Cisticola woosnami`
-- `Clamator glandarius`
-- `Clamator jacobinus`
-- `Clamator levaillantii`
-- `Coccopygia melanotis`
-- `Coccopygia quartinia`
-- `Colius leucocephalus`
-- `Colius striatus`
-- `Columba arquatrix`
-- `Columba iriditorques`
-- `Columba larvata`
-- `Columba livia`
-- `Coracias abyssinicus`
-- `Coracias garrulus`
-- `Coracias naevius`
-- `Coracina caesia`
-- `Coracina pectoralis`
-- `Corvinella corvina`
-- `Corvus albicollis`
-- `Corvus capensis`
-- `Corvus rhipidurus`
-- `Corvus splendens`
-- `Corythaixoides leucogaster`
-- `Corythaixoides personatus`
-- `Corythornis cristatus`
-- `Cossypha albicapillus`
-- `Cossypha archeri`
-- `Cossypha cyanocampter`
-- `Cossypha heuglini`
-- `Cossypha natalensis`
-- `Cossypha niveicapilla`
-- `Cossypha polioptera`
-- `Cossypha semirufa`
-- `Cossyphicula roberti`
-- `Coturnix coturnix`
-- `Creatophora cinerea`
-- `Crex egregia`
-- `Crinifer zonurus`
-- `Criniger calurus`
-- `Crithagra atrogularis`
-- `Crithagra buchanani`
-- `Crithagra burtoni`
-- `Crithagra capistrata`
-- `Crithagra citrinelloides`
-- `Crithagra dorsostriata`
-- `Crithagra frontalis`
-- `Crithagra hyposticta`
-- `Crithagra mozambica`
-- `Crithagra reichenowi`
-- `Crithagra striolata`
-- `Crithagra sulphurata`
-- `Cryptospiza jacksoni`
-- `Cryptospiza reichenovii`
-- `Cryptospiza shelleyi`
-- `Cuculus canorus`
-- `Cuculus clamosus`
-- `Cuculus gularis`
-- `Cuculus solitarius`
-- `Cursorius somalensis`
-- `Cursorius temminckii`
-- `Cyanomitra alinae`
-- `Cyanomitra olivacea`
-- `Cyanomitra veroxii`
-- `Cyanomitra verticalis`
-- `Cypsiurus parvus`
-- `Deleornis axillaris`
-- `Dendrocygna bicolor`
-- `Dendrocygna viduata`
-- `Dendropicos elliotii`
-- `Dendropicos fuscescens`
-- `Dendropicos goertae`
-- `Dendropicos griseocephalus`
-- `Dendropicos spodocephalus`
-- `Dessonornis caffer`
-- `Dicrurus adsimilis`
-- `Dinemellia dinemelli`
-- `Dioptrornis fischeri`
-- `Drepanorhynchus reichenowi`
-- `Dromas ardeola`
-- `Drymocichla incana`
-- `Dryoscopus angolensis`
-- `Dryoscopus cubla`
-- `Dryoscopus gambensis`
-- `Dyaphorophyia castanea`
-- `Egretta ardesiaca`
-- `Egretta dimorpha`
-- `Egretta gularis`
-- `Egretta intermedia`
-- `Elanus caeruleus`
-- `Elminia albicauda`
-- `Elminia albiventris`
-- `Elminia albonotata`
-- `Elminia longicauda`
-- `Emberiza flaviventris`
-- `Emberiza tahapisi`
-- `Eminia lepida`
-- `Empidornis semipartitus`
-- `Eremomela icteropygialis`
-- `Eremopterix leucopareia`
-- `Erythropygia hartlaubi`
-- `Erythropygia leucophrys`
-- `Erythropygia quadrivirgata`
-- `Estrilda astrild`
-- `Estrilda atricapilla`
-- `Estrilda erythronotos`
-- `Estrilda kandti`
-- `Estrilda nonnula`
-- `Estrilda paludicola`
-- `Estrilda rhodopyga`
-- `Estrilda troglodytes`
-- `Euodice cantans`
-- `Euplectes afer`
-- `Euplectes albonotatus`
-- `Euplectes ardens`
-- `Euplectes axillaris`
-- `Euplectes capensis`
-- `Euplectes franciscanus`
-- `Euplectes gierowii`
-- `Euplectes hartlaubi`
-- `Euplectes hordeaceus`
-- `Euplectes jacksoni`
-- `Euplectes nigroventris`
-- `Euplectes orix`
-- `Euplectes progne`
-- `Eupodotis senegalensis`
-- `Eurillas curvirostris`
-- `Eurillas gracilis`
-- `Eurillas latirostris`
-- `Eurillas virens`
-- `Eurocephalus ruppelli`
-- `Eurystomus glaucurus`
-- `Euschistospiza cinereovinacea`
-- `Falco ardosiaceus`
-- `Falco chicquera`
-- `Falco cuvierii`
-- `Falco naumanni`
-- `Falco rupicoloides`
-- `Falco subbuteo`
-- `Falco tinnunculus`
-- `Fulica cristata`
-- `Gallinago gallinago`
-- `Gallinago nigripennis`
-- `Gallinula chloropus`
-- `Gallus gallus`
-- `Gelochelidon nilotica`
-- `Geokichla piaggiae`
-- `Glareola nordmanni`
-- `Glareola nuchalis`
-- `Glareola pratincola`
-- `Glaucidium perlatum`
-- `Glaucidium tephronotum`
-- `Graueria vittata`
-- `Guttera pucherani`
-- `Gymnobucco bonapartei`
-- `Gymnoris pyrgita`
-- `Gypohierax angolensis`
-- `Gyps rueppellii`
-- `Halcyon albiventris`
-- `Halcyon badia`
-- `Halcyon chelicuti`
-- `Halcyon leucocephala`
-- `Halcyon malimbica`
-- `Halcyon senegalensis`
-- `Halcyon senegaloides`
-- `Hedydipna collaris`
-- `Hieraaetus ayresii`
-- `Hieraaetus pennatus`
-- `Hieraaetus wahlbergi`
-- `Himantopus himantopus`
-- `Hippolais icterina`
-- `Hirundo aethiopica`
-- `Hirundo angolensis`
-- `Hirundo rustica`
-- `Hirundo smithii`
-- `Histurgops ruficauda`
-- `Hylopsar purpureiceps`
-- `Hypargos niveoguttatus`
-- `Ichthyaetus hemprichii`
-- `Ichthyaetus ichthyaetus`
-- `Iduna natalensis`
-- `Iduna pallida`
-- `Iduna similis`
-- `Illadopsis albipectus`
-- `Illadopsis pyrrhoptera`
-- `Indicator indicator`
-- `Indicator meliphilus`
-- `Indicator minor`
-- `Irania gutturalis`
-- `Ispidina picta`
-- `Kakamega poliothorax`
-- `Kaupifalco monogrammicus`
-- `Kupeornis rufocinctus`
-- `Lagonosticta rubricata`
-- `Lagonosticta senegala`
-- `Lamprotornis chalybaeus`
-- `Lamprotornis chloropterus`
-- `Lamprotornis fischeri`
-- `Lamprotornis hildebrandti`
-- `Lamprotornis purpuroptera`
-- `Lamprotornis regius`
-- `Lamprotornis splendidus`
-- `Lamprotornis superbus`
-- `Lamprotornis unicolor`
-- `Laniarius aethiopicus`
-- `Laniarius erythrogaster`
-- `Laniarius ferrugineus`
-- `Laniarius fuelleborni`
-- `Laniarius funebris`
-- `Laniarius luehderi`
-- `Laniarius major`
-- `Laniarius mufumbiri`
-- `Laniarius poensis`
-- `Laniarius willardi`
-- `Lanius cabanisi`
-- `Lanius collaris`
-- `Lanius collurio`
-- `Lanius dorsalis`
-- `Lanius excubitoroides`
-- `Lanius humeralis`
-- `Lanius isabellinus`
-- `Lanius mackinnoni`
-- `Lanius phoenicuroides`
-- `Limosa limosa`
-- `Lissotis hartlaubii`
-- `Lissotis melanogaster`
-- `Lonchura bicolor`
-- `Lonchura cucullata`
-- `Lophoceros alboterminatus`
-- `Lophoceros camurus`
-- `Lophoceros fasciatus`
-- `Lophoceros nasutus`
-- `Lophotis gindiana`
-- `Lybius bidentatus`
-- `Lybius guifsobalito`
-- `Lybius leucocephalus`
-- `Lybius melanopterus`
-- `Macheiramphus alcinus`
-- `Macronyx ameliae`
-- `Macronyx aurantiigula`
-- `Macronyx croceus`
-- `Malaconotus blanchoti`
-- `Malaconotus lagdeni`
-- `Malimbus rubricollis`
-- `Mandingoa nitidula`
-- `Megabyas flammulatus`
-- `Megaceryle maxima`
-- `Melaenornis ardesiacus`
-- `Melaenornis edolioides`
-- `Melaenornis pammelaina`
-- `Melierax metabates`
-- `Melierax poliopterus`
-- `Melocichla mentalis`
-- `Merops albicollis`
-- `Merops apiaster`
-- `Merops bullockoides`
-- `Merops bulocki`
-- `Merops gularis`
-- `Merops hirundineus`
-- `Merops oreobates`
-- `Merops persicus`
-- `Merops pusillus`
-- `Merops superciliosus`
-- `Merops variegatus`
-- `Microcarbo africanus`
-- `Micronisus gabar`
-- `Microparra capensis`
-- `Milvus aegyptius`
-- `Mirafra hypermetra`
-- `Mirafra javanica`
-- `Monticola rufocinereus`
-- `Monticola saxatilis`
-- `Motacilla aguimp`
-- `Motacilla capensis`
-- `Motacilla clara`
-- `Motacilla flava`
-- `Muscicapa adusta`
-- `Muscicapa aquatica`
-- `Muscicapa caerulescens`
-- `Muscicapa cassini`
-- `Muscicapa comitata`
-- `Muscicapa lendu`
-- `Muscicapa striata`
-- `Musophaga rossae`
-- `Mycteria ibis`
-- `Myioparus plumbeus`
-- `Myrmecocichla aethiops`
-- `Myrmecocichla nigra`
-- `Nectarinia famosa`
-- `Nectarinia johnstoni`
-- `Nectarinia kilimensis`
-- `Nectarinia purpureiventris`
-- `Nectarinia tacazze`
-- `Neocossyphus poensis`
-- `Neocossyphus rufus`
-- `Neotis denhami`
-- `Nesocharis ansorgei`
-- `Nesocharis capistrata`
-- `Netta erythrophthalma`
-- `Nicator chloris`
-- `Nigrita canicapillus`
-- `Nigrita fusconotus`
-- `Nilaus afer`
-- `Numenius phaeopus`
-- `Nycticorax nycticorax`
-- `Odontospiza caniceps`
-- `Oena capensis`
-- `Oenanthe familiaris`
-- `Oenanthe isabellina`
-- `Oenanthe lugubris`
-- `Oenanthe oenanthe`
-- `Oenanthe pileata`
-- `Oenanthe pleschanka`
-- `Onychognathus morio`
-- `Onychognathus salvadorii`
-- `Onychognathus tenuirostris`
-- `Onychognathus walleri`
-- `Oreolais ruwenzorii`
-- `Oriolus auratus`
-- `Oriolus brachyrynchus`
-- `Oriolus larvatus`
-- `Oriolus oriolus`
-- `Oriolus percivali`
-- `Ortygornis sephaena`
-- `Otus senegalensis`
-- `Pandion haliaetus`
-- `Pardipicus caroli`
-- `Parmoptila jamesoni`
-- `Parus albiventris`
-- `Parus fasciiventer`
-- `Parus funereus`
-- `Parus leucomelas`
-- `Parus thruppi`
-- `Passer domesticus`
-- `Passer eminibey`
-- `Passer gongonensis`
-- `Passer griseus`
-- `Passer rufocinctus`
-- `Passer shelleyi`
-- `Passer suahelicus`
-- `Pavo cristatus`
-- `Pelecanus rufescens`
-- `Pentholaea arnotti`
-- `Pernis apivorus`
-- `Phalacrocorax carbo`
-- `Phoeniconaias minor`
-- `Phoenicopterus roseus`
-- `Phoeniculus bollei`
-- `Phoeniculus purpureus`
-- `Phyllastrephus cabanisi`
-- `Phyllastrephus fischeri`
-- `Phyllastrephus flavostriatus`
-- `Phyllolais pulchella`
-- `Phylloscopus laetus`
-- `Phylloscopus trochilus`
-- `Phylloscopus umbrovirens`
-- `Pinarochroa sordida`
-- `Pitta angolensis`
-- `Platalea alba`
-- `Platysteira concreta`
-- `Platysteira cyanea`
-- `Platysteira peltata`
-- `Plegadis falcinellus`
-- `Plocepasser donaldsoni`
-- `Plocepasser mahali`
-- `Plocepasser superciliosus`
-- `Ploceus alienus`
-- `Ploceus aurantius`
-- `Ploceus baglafecht`
-- `Ploceus bicolor`
-- `Ploceus bojeri`
-- `Ploceus castaneiceps`
-- `Ploceus castanops`
-- `Ploceus graueri`
-- `Ploceus insignis`
-- `Ploceus intermedius`
-- `Ploceus jacksoni`
-- `Ploceus luteolus`
-- `Ploceus melanocephalus`
-- `Ploceus melanogaster`
-- `Ploceus nigerrimus`
-- `Ploceus nigricollis`
-- `Ploceus ocularis`
-- `Ploceus pelzelni`
-- `Ploceus rubiginosus`
-- `Ploceus spekei`
-- `Ploceus subaureus`
-- `Ploceus superciliosus`
-- `Ploceus velatus`
-- `Ploceus vitellinus`
-- `Ploceus weynsi`
-- `Ploceus xanthops`
-- `Pluvialis squatarola`
-- `Poeoptera lugubris`
-- `Poeoptera sharpii`
-- `Poeoptera stuhlmanni`
-- `Pogoniulus bilineatus`
-- `Pogoniulus chrysoconus`
-- `Pogoniulus coryphaea`
-- `Pogoniulus scolopaceus`
-- `Pogoniulus subsulphureus`
-- `Pogonocichla stellata`
-- `Poicephalus meyeri`
-- `Poicephalus rufiventris`
-- `Polihierax semitorquatus`
-- `Polyboroides typus`
-- `Porphyrio alleni`
-- `Porphyrio porphyrio`
-- `Prinia bairdii`
-- `Prinia subflava`
-- `Prionops plumatus`
-- `Prionops poliolophus`
-- `Prionops retzii`
-- `Prodotiscus regulus`
-- `Psalidoprocne albiceps`
-- `Psalidoprocne pristoptera`
-- `Pseudalethe poliocephala`
-- `Pseudalethe poliophrys`
-- `Pseudhirundo griseopyga`
-- `Pseudoalcippe abyssinica`
-- `Pseudoalcippe atriceps`
-- `Pseudocalyptomena graueri`
-- `Pseudonigrita arnaudi`
-- `Pseudonigrita cabanisi`
-- `Pternistis afer`
-- `Pternistis hildebrandti`
-- `Pternistis icterorhynchus`
-- `Pternistis jacksoni`
-- `Pternistis leucoscepus`
-- `Pternistis nobilis`
-- `Pternistis rufopictus`
-- `Pternistis squamatus`
-- `Pterocles decoratus`
-- `Pterocles exustus`
-- `Pterocles gutturalis`
-- `Pterocles lichtensteinii`
-- `Ptilopsis granti`
-- `Ptilostomus afer`
-- `Ptyonoprogne fuligula`
-- `Ptyonoprogne rupestris`
-- `Pycnonotus barbatus`
-- `Pytilia melba`
-- `Quelea cardinalis`
-- `Quelea erythrops`
-- `Quelea quelea`
-- `Rallus caerulescens`
-- `Recurvirostra avosetta`
-- `Rhinopomastus cyanomelas`
-- `Rhinopomastus minor`
-- `Rhinoptilus africanus`
-- `Rhinoptilus chalcopterus`
-- `Rhinoptilus cinctus`
-- `Riparia cincta`
-- `Riparia paludicola`
-- `Riparia riparia`
-- `Rostratula benghalensis`
-- `Ruwenzorornis johnstoni`
-- `Rynchops flavirostris`
-- `Sarkidiornis melanotos`
-- `Sarothrura elegans`
-- `Sarothrura pulchra`
-- `Saxicola rubetra`
-- `Saxicola torquatus`
-- `Schistolais leucopogon`
-- `Scleroptila shelleyi`
-- `Scopus umbretta`
-- `Serinus flavivertex`
-- `Sheppardia aequatorialis`
-- `Spatula clypeata`
-- `Spatula hottentota`
-- `Spatula querquedula`
-- `Spermophaga poliogenys`
-- `Spermophaga ruficapilla`
-- `Spilopelia senegalensis`
-- `Sporopipes frontalis`
-- `Stactolaema leucotis`
-- `Stelgidillas gracilirostris`
-- `Stephanoaetus coronatus`
-- `Sternula albifrons`
-- `Stizorhina fraseri`
-- `Streptopelia capicola`
-- `Streptopelia decipiens`
-- `Streptopelia lugens`
-- `Streptopelia semitorquata`
-- `Streptopelia vinacea`
-- `Strix woodfordii`
-- `Struthio molybdophanes`
-- `Sylvia boehmi`
-- `Sylvia borin`
-- `Sylvia lugens`
-- `Sylvietta brachyura`
-- `Sylvietta leucophrys`
-- `Sylvietta virens`
-- `Sylvietta whytii`
-- `Tachybaptus ruficollis`
-- `Tachymarptis aequatorialis`
-- `Tauraco corythaix`
-- `Tauraco hartlaubi`
-- `Tauraco leucolophus`
-- `Tauraco livingstonii`
-- `Tauraco porphyreolophus`
-- `Tauraco schalowi`
-- `Tauraco schuettii`
-- `Tchagra australis`
-- `Tchagra jamesi`
-- `Tchagra senegalus`
-- `Telacanthura ussheri`
-- `Telophorus cruentus`
-- `Telophorus dohertyi`
-- `Terathopius ecaudatus`
-- `Terpsiphone rufiventer`
-- `Terpsiphone viridis`
-- `Thalasseus bengalensis`
-- `Thalasseus bergii`
-- `Thalassornis leuconotus`
-- `Thamnolaea cinnamomeiventris`
-- `Tmetothylacus tenellus`
-- `Tockus deckeni`
-- `Tockus erythrorhynchus`
-- `Tockus ruahae`
-- `Torgos tracheliotos`
-- `Trachyphonus darnaudii`
-- `Trachyphonus erythrocephalus`
-- `Trachyphonus purpuratus`
-- `Trachyphonus vaillantii`
-- `Treron calvus`
-- `Tricholaema diademata`
-- `Tricholaema lacrymosa`
-- `Tricholaema melanocephala`
-- `Trigonoceps occipitalis`
-- `Tringa erythropus`
-- `Tringa glareola`
-- `Tringa nebularia`
-- `Tringa ochropus`
-- `Tringa stagnatilis`
-- `Trochocercus cyanomelas`
-- `Turdoides hartlaubii`
-- `Turdoides hypoleuca`
-- `Turdoides jardineii`
-- `Turdoides melanops`
-- `Turdoides plebejus`
-- `Turdoides rubiginosa`
-- `Turdoides sharpei`
-- `Turdus abyssinicus`
-- `Turdus helleri`
-- `Turdus olivaceus`
-- `Turdus pelios`
-- `Turdus tephronotus`
-- `Turtur abyssinicus`
-- `Turtur afer`
-- `Turtur chalcospilos`
-- `Turtur tympanistria`
-- `Tyto alba`
-- `Upupa africana`
-- `Uraeginthus angolensis`
-- `Uraeginthus bengalus`
-- `Uraeginthus cyanocephalus`
-- `Uraeginthus ianthinogaster`
-- `Urocolius macrourus`
-- `Urolestes melanoleucus`
-- `Urorhipis rufifrons`
-- `Urosphena neumanni`
-- `Vanellus armatus`
-- `Vanellus crassirostris`
-- `Vanellus lugubris`
-- `Vanellus melanopterus`
-- `Vanellus senegallus`
-- `Vanellus spinosus`
-- `Vanellus tectus`
-- `Vidua chalybeata`
-- `Vidua fischeri`
-- `Vidua hypocherina`
-- `Vidua macroura`
-- `Vidua paradisaea`
-- `Zosterops anderssoni`
-- `Zosterops flavilateralis`
-- `Zosterops kikuyuensis`
-- `Zosterops senegalensis`
-- `Zosterops silvanus`
-- `Zosterops stuhlmanni`
+- `Accipiter rufiventris` — not confident of an established English name
+- `Accipiter tachiro` — not confident of an established English name
+- `Acrocephalus arundinaceus` — not confident of an established English name
+- `Acrocephalus gracilirostris` — not confident of an established English name
+- `Acrocephalus rufescens` — not confident of an established English name
+- `Acrocephalus schoenobaenus` — not confident of an established English name
+- `Acrocephalus scirpaceus` — not confident of an established English name
+- `Agapornis pullarius` — not confident of an established English name
+- `Alcedo quadribrachys` — not confident of an established English name
+- `Alcedo semitorquata` — not confident of an established English name
+- `Amadina fasciata` — not confident of an established English name
+- `Amaurornis flavirostra` — not confident of an established English name
+- `Amblyospiza albifrons` — not confident of an established English name
+- `Anaplectes rubriceps` — not confident of an established English name
+- `Anas capensis` — not confident of an established English name
+- `Anas sparsa` — not confident of an established English name
+- `Andropadus importunus` — not confident of an established English name
+- `Anomalospiza imberbis` — not confident of an established English name
+- `Anser anser` — not confident of an established English name
+- `Anthoscopus caroli` — not confident of an established English name
+- `Anthreptes orientalis` — not confident of an established English name
+- `Anthreptes rectirostris` — not confident of an established English name
+- `Anthus cinnamomeus` — not confident of an established English name
+- `Anthus leucophrys` — not confident of an established English name
+- `Apalis argentea` — not confident of an established English name
+- `Apalis binotata` — not confident of an established English name
+- `Apalis cinerea` — not confident of an established English name
+- `Apalis flavida` — not confident of an established English name
+- `Apalis jacksoni` — not confident of an established English name
+- `Apalis personata` — not confident of an established English name
+- `Apalis porphyrolaema` — not confident of an established English name
+- `Apalis rufogularis` — not confident of an established English name
+- `Apaloderma narina` — not confident of an established English name
+- `Apaloderma vittatum` — not confident of an established English name
+- `Apus affinis` — not confident of an established English name
+- `Apus apus` — not confident of an established English name
+- `Apus barbatus` — not confident of an established English name
+- `Apus caffer` — not confident of an established English name
+- `Aquila africana` — not confident of an established English name
+- `Aquila heliaca` — not confident of an established English name
+- `Aquila nipalensis` — not confident of an established English name
+- `Aquila pomarina` — not confident of an established English name
+- `Aquila spilogaster` — not confident of an established English name
+- `Ardea melanocephala` — not confident of an established English name
+- `Ardea purpurea` — not confident of an established English name
+- `Ardeola ralloides` — not confident of an established English name
+- `Ardeola rufiventris` — not confident of an established English name
+- `Arenaria interpres` — not confident of an established English name
+- `Arizelocichla kikuyuensis` — not confident of an established English name
+- `Arizelocichla masukuensis` — not confident of an established English name
+- `Arizelocichla milanjensis` — not confident of an established English name
+- `Arizelocichla nigriceps` — not confident of an established English name
+- `Arizelocichla striifacies` — not confident of an established English name
+- `Asio capensis` — not confident of an established English name
+- `Atimastillas flavicollis` — not confident of an established English name
+- `Baeopogon indicator` — not confident of an established English name
+- `Balearica pavonina` — not confident of an established English name
+- `Bathmocercus rufus` — not confident of an established English name
+- `Batis diops` — not confident of an established English name
+- `Batis molitor` — not confident of an established English name
+- `Batis perkeo` — not confident of an established English name
+- `Bias musicus` — not confident of an established English name
+- `Bleda syndactylus` — not confident of an established English name
+- `Bocagia minuta` — not confident of an established English name
+- `Bradornis microrhynchus` — not confident of an established English name
+- `Bradornis pallidus` — not confident of an established English name
+- `Bradypterus baboecala` — not confident of an established English name
+- `Bradypterus carpalis` — not confident of an established English name
+- `Bradypterus centralis` — not confident of an established English name
+- `Bradypterus cinnamomeus` — not confident of an established English name
+- `Bradypterus grandis` — not confident of an established English name
+- `Bradypterus graueri` — not confident of an established English name
+- `Bradypterus lopezi` — not confident of an established English name
+- `Bubalornis niger` — not confident of an established English name
+- `Bubo africanus` — not confident of an established English name
+- `Bubo cinerascens` — not confident of an established English name
+- `Buccanodon duchaillui` — not confident of an established English name
+- `Buphagus africanus` — not confident of an established English name
+- `Burhinus vermiculatus` — not confident of an established English name
+- `Butastur rufipennis` — not confident of an established English name
+- `Buteo auguralis` — not confident of an established English name
+- `Buteo buteo` — not confident of an established English name
+- `Buteo oreophilus` — not confident of an established English name
+- `Bycanistes bucinator` — not confident of an established English name
+- `Bycanistes subcylindricus` — not confident of an established English name
+- `Cairina moschata` — not confident of an established English name
+- `Calamonastes simplex` — not confident of an established English name
+- `Calamonastes undosus` — not confident of an established English name
+- `Calamonastides gracilirostris` — not confident of an established English name
+- `Calandrella cinerea` — not confident of an established English name
+- `Calendulauda africanoides` — not confident of an established English name
+- `Calendulauda poecilosterna` — not confident of an established English name
+- `Calidris ferruginea` — not confident of an established English name
+- `Calidris minuta` — not confident of an established English name
+- `Calidris temminckii` — not confident of an established English name
+- `Camaroptera brachyura` — not confident of an established English name
+- `Camaroptera brevicaudata` — not confident of an established English name
+- `Camaroptera chloronota` — not confident of an established English name
+- `Campephaga flava` — not confident of an established English name
+- `Campephaga petiti` — not confident of an established English name
+- `Campethera maculosa` — not confident of an established English name
+- `Campethera nubica` — not confident of an established English name
+- `Campethera taeniolaema` — not confident of an established English name
+- `Campocolinus coqui` — not confident of an established English name
+- `Caprimulgus europaeus` — not confident of an established English name
+- `Caprimulgus fossii` — not confident of an established English name
+- `Caprimulgus inornatus` — not confident of an established English name
+- `Caprimulgus pectoralis` — not confident of an established English name
+- `Caprimulgus poliocephalus` — not confident of an established English name
+- `Caprimulgus vexillarius` — not confident of an established English name
+- `Cecropis abyssinica` — not confident of an established English name
+- `Cecropis daurica` — not confident of an established English name
+- `Cecropis semirufa` — not confident of an established English name
+- `Cecropis senegalensis` — not confident of an established English name
+- `Centropus grillii` — not confident of an established English name
+- `Centropus monachus` — not confident of an established English name
+- `Centropus senegalensis` — not confident of an established English name
+- `Centropus superciliosus` — not confident of an established English name
+- `Cercococcyx montanus` — not confident of an established English name
+- `Ceuthmochares aereus` — not confident of an established English name
+- `Ceuthmochares australis` — not confident of an established English name
+- `Chalcomitra amethystina` — not confident of an established English name
+- `Chalcomitra hunteri` — not confident of an established English name
+- `Chalcomitra rubescens` — not confident of an established English name
+- `Chalcomitra senegalensis` — not confident of an established English name
+- `Chamaetylas poliophrys` — not confident of an established English name
+- `Charadrius asiaticus` — not confident of an established English name
+- `Charadrius hiaticula` — not confident of an established English name
+- `Charadrius leschenaultii` — not confident of an established English name
+- `Charadrius pecuarius` — not confident of an established English name
+- `Charadrius tricollaris` — not confident of an established English name
+- `Chlidonias hybrida` — not confident of an established English name
+- `Chlidonias leucopterus` — not confident of an established English name
+- `Chlorocichla flaviventris` — not confident of an established English name
+- `Chlorophoneus bocagei` — not confident of an established English name
+- `Chlorophoneus multicolor` — not confident of an established English name
+- `Chlorophoneus sulfureopectus` — not confident of an established English name
+- `Chloropicus namaquus` — not confident of an established English name
+- `Chroicocephalus genei` — not confident of an established English name
+- `Chroicocephalus ridibundus` — not confident of an established English name
+- `Chrysococcyx caprius` — not confident of an established English name
+- `Chrysococcyx cupreus` — not confident of an established English name
+- `Chrysococcyx flavigularis` — not confident of an established English name
+- `Chrysococcyx klaas` — not confident of an established English name
+- `Cichladusa arquata` — not confident of an established English name
+- `Cichladusa guttata` — not confident of an established English name
+- `Ciconia microscelis` — not confident of an established English name
+- `Cinnyricinclus leucogaster` — not confident of an established English name
+- `Cinnyris afer` — not confident of an established English name
+- `Cinnyris bifasciatus` — not confident of an established English name
+- `Cinnyris chloropygius` — not confident of an established English name
+- `Cinnyris cupreus` — not confident of an established English name
+- `Cinnyris erythrocercus` — not confident of an established English name
+- `Cinnyris mariquensis` — not confident of an established English name
+- `Cinnyris mediocris` — not confident of an established English name
+- `Cinnyris nectarinioides` — not confident of an established English name
+- `Cinnyris pembae` — not confident of an established English name
+- `Cinnyris pulchellus` — not confident of an established English name
+- `Cinnyris regius` — not confident of an established English name
+- `Cinnyris reichenowi` — not confident of an established English name
+- `Cinnyris stuhlmanni` — not confident of an established English name
+- `Cinnyris superbus` — not confident of an established English name
+- `Cinnyris tsavoensis` — not confident of an established English name
+- `Cinnyris venustus` — not confident of an established English name
+- `Circaetus beaudouini` — not confident of an established English name
+- `Circaetus cinerascens` — not confident of an established English name
+- `Circaetus cinereus` — not confident of an established English name
+- `Circaetus pectoralis` — not confident of an established English name
+- `Circus aeruginosus` — not confident of an established English name
+- `Circus macrourus` — not confident of an established English name
+- `Circus pygargus` — not confident of an established English name
+- `Circus ranivorus` — not confident of an established English name
+- `Cisticola aridulus` — not confident of an established English name
+- `Cisticola ayresii` — not confident of an established English name
+- `Cisticola brachypterus` — not confident of an established English name
+- `Cisticola brunnescens` — not confident of an established English name
+- `Cisticola cantans` — not confident of an established English name
+- `Cisticola carruthersi` — not confident of an established English name
+- `Cisticola chiniana` — not confident of an established English name
+- `Cisticola chubbi` — not confident of an established English name
+- `Cisticola cinereolus` — not confident of an established English name
+- `Cisticola erythrops` — not confident of an established English name
+- `Cisticola galactotes` — not confident of an established English name
+- `Cisticola hunteri` — not confident of an established English name
+- `Cisticola juncidis` — not confident of an established English name
+- `Cisticola marginatus` — not confident of an established English name
+- `Cisticola natalensis` — not confident of an established English name
+- `Cisticola pipiens` — not confident of an established English name
+- `Cisticola robustus` — not confident of an established English name
+- `Cisticola troglodytes` — not confident of an established English name
+- `Cisticola woosnami` — not confident of an established English name
+- `Clamator glandarius` — not confident of an established English name
+- `Clamator jacobinus` — not confident of an established English name
+- `Clamator levaillantii` — not confident of an established English name
+- `Coccopygia melanotis` — not confident of an established English name
+- `Coccopygia quartinia` — not confident of an established English name
+- `Colius leucocephalus` — not confident of an established English name
+- `Colius striatus` — not confident of an established English name
+- `Columba arquatrix` — not confident of an established English name
+- `Columba iriditorques` — not confident of an established English name
+- `Columba larvata` — not confident of an established English name
+- `Columba livia` — not confident of an established English name
+- `Coracias abyssinicus` — not confident of an established English name
+- `Coracias garrulus` — not confident of an established English name
+- `Coracias naevius` — not confident of an established English name
+- `Coracina caesia` — not confident of an established English name
+- `Coracina pectoralis` — not confident of an established English name
+- `Corvinella corvina` — not confident of an established English name
+- `Corvus albicollis` — not confident of an established English name
+- `Corvus capensis` — not confident of an established English name
+- `Corvus rhipidurus` — not confident of an established English name
+- `Corvus splendens` — not confident of an established English name
+- `Corythaixoides leucogaster` — not confident of an established English name
+- `Corythaixoides personatus` — not confident of an established English name
+- `Corythornis cristatus` — not confident of an established English name
+- `Cossypha albicapillus` — not confident of an established English name
+- `Cossypha archeri` — not confident of an established English name
+- `Cossypha cyanocampter` — not confident of an established English name
+- `Cossypha heuglini` — not confident of an established English name
+- `Cossypha natalensis` — not confident of an established English name
+- `Cossypha niveicapilla` — not confident of an established English name
+- `Cossypha polioptera` — not confident of an established English name
+- `Cossypha semirufa` — not confident of an established English name
+- `Cossyphicula roberti` — not confident of an established English name
+- `Coturnix coturnix` — not confident of an established English name
+- `Creatophora cinerea` — not confident of an established English name
+- `Crex egregia` — not confident of an established English name
+- `Crinifer zonurus` — not confident of an established English name
+- `Criniger calurus` — not confident of an established English name
+- `Crithagra atrogularis` — not confident of an established English name
+- `Crithagra buchanani` — not confident of an established English name
+- `Crithagra burtoni` — not confident of an established English name
+- `Crithagra capistrata` — not confident of an established English name
+- `Crithagra citrinelloides` — not confident of an established English name
+- `Crithagra dorsostriata` — not confident of an established English name
+- `Crithagra frontalis` — not confident of an established English name
+- `Crithagra hyposticta` — not confident of an established English name
+- `Crithagra mozambica` — not confident of an established English name
+- `Crithagra reichenowi` — not confident of an established English name
+- `Crithagra striolata` — not confident of an established English name
+- `Crithagra sulphurata` — not confident of an established English name
+- `Cryptospiza jacksoni` — not confident of an established English name
+- `Cryptospiza reichenovii` — not confident of an established English name
+- `Cryptospiza shelleyi` — not confident of an established English name
+- `Cuculus canorus` — not confident of an established English name
+- `Cuculus clamosus` — not confident of an established English name
+- `Cuculus gularis` — not confident of an established English name
+- `Cuculus solitarius` — not confident of an established English name
+- `Cursorius somalensis` — not confident of an established English name
+- `Cursorius temminckii` — not confident of an established English name
+- `Cyanomitra alinae` — not confident of an established English name
+- `Cyanomitra olivacea` — not confident of an established English name
+- `Cyanomitra veroxii` — not confident of an established English name
+- `Cyanomitra verticalis` — not confident of an established English name
+- `Cypsiurus parvus` — not confident of an established English name
+- `Deleornis axillaris` — not confident of an established English name
+- `Dendrocygna bicolor` — not confident of an established English name
+- `Dendrocygna viduata` — not confident of an established English name
+- `Dendropicos elliotii` — not confident of an established English name
+- `Dendropicos fuscescens` — not confident of an established English name
+- `Dendropicos goertae` — not confident of an established English name
+- `Dendropicos griseocephalus` — not confident of an established English name
+- `Dendropicos spodocephalus` — not confident of an established English name
+- `Dessonornis caffer` — not confident of an established English name
+- `Dicrurus adsimilis` — not confident of an established English name
+- `Dinemellia dinemelli` — not confident of an established English name
+- `Dioptrornis fischeri` — not confident of an established English name
+- `Drepanorhynchus reichenowi` — not confident of an established English name
+- `Dromas ardeola` — not confident of an established English name
+- `Drymocichla incana` — not confident of an established English name
+- `Dryoscopus angolensis` — not confident of an established English name
+- `Dryoscopus cubla` — not confident of an established English name
+- `Dryoscopus gambensis` — not confident of an established English name
+- `Dyaphorophyia castanea` — not confident of an established English name
+- `Egretta ardesiaca` — not confident of an established English name
+- `Egretta dimorpha` — not confident of an established English name
+- `Egretta gularis` — not confident of an established English name
+- `Egretta intermedia` — not confident of an established English name
+- `Elanus caeruleus` — not confident of an established English name
+- `Elminia albicauda` — not confident of an established English name
+- `Elminia albiventris` — not confident of an established English name
+- `Elminia albonotata` — not confident of an established English name
+- `Elminia longicauda` — not confident of an established English name
+- `Emberiza flaviventris` — not confident of an established English name
+- `Emberiza tahapisi` — not confident of an established English name
+- `Eminia lepida` — not confident of an established English name
+- `Empidornis semipartitus` — not confident of an established English name
+- `Eremomela icteropygialis` — not confident of an established English name
+- `Eremopterix leucopareia` — not confident of an established English name
+- `Erythropygia hartlaubi` — not confident of an established English name
+- `Erythropygia leucophrys` — not confident of an established English name
+- `Erythropygia quadrivirgata` — not confident of an established English name
+- `Estrilda astrild` — not confident of an established English name
+- `Estrilda atricapilla` — not confident of an established English name
+- `Estrilda erythronotos` — not confident of an established English name
+- `Estrilda kandti` — not confident of an established English name
+- `Estrilda nonnula` — not confident of an established English name
+- `Estrilda paludicola` — not confident of an established English name
+- `Estrilda rhodopyga` — not confident of an established English name
+- `Estrilda troglodytes` — not confident of an established English name
+- `Euodice cantans` — not confident of an established English name
+- `Euplectes afer` — not confident of an established English name
+- `Euplectes albonotatus` — not confident of an established English name
+- `Euplectes ardens` — not confident of an established English name
+- `Euplectes axillaris` — not confident of an established English name
+- `Euplectes capensis` — not confident of an established English name
+- `Euplectes franciscanus` — not confident of an established English name
+- `Euplectes gierowii` — not confident of an established English name
+- `Euplectes hartlaubi` — not confident of an established English name
+- `Euplectes hordeaceus` — not confident of an established English name
+- `Euplectes jacksoni` — not confident of an established English name
+- `Euplectes nigroventris` — not confident of an established English name
+- `Euplectes orix` — not confident of an established English name
+- `Euplectes progne` — not confident of an established English name
+- `Eupodotis senegalensis` — not confident of an established English name
+- `Eurillas curvirostris` — not confident of an established English name
+- `Eurillas gracilis` — not confident of an established English name
+- `Eurillas latirostris` — not confident of an established English name
+- `Eurillas virens` — not confident of an established English name
+- `Eurocephalus ruppelli` — not confident of an established English name
+- `Eurystomus glaucurus` — not confident of an established English name
+- `Euschistospiza cinereovinacea` — not confident of an established English name
+- `Falco ardosiaceus` — not confident of an established English name
+- `Falco chicquera` — not confident of an established English name
+- `Falco cuvierii` — not confident of an established English name
+- `Falco naumanni` — not confident of an established English name
+- `Falco rupicoloides` — not confident of an established English name
+- `Falco subbuteo` — not confident of an established English name
+- `Falco tinnunculus` — not confident of an established English name
+- `Fulica cristata` — not confident of an established English name
+- `Gallinago gallinago` — not confident of an established English name
+- `Gallinago nigripennis` — not confident of an established English name
+- `Gallinula chloropus` — not confident of an established English name
+- `Gallus gallus` — not confident of an established English name
+- `Gelochelidon nilotica` — not confident of an established English name
+- `Geokichla piaggiae` — not confident of an established English name
+- `Glareola nordmanni` — not confident of an established English name
+- `Glareola nuchalis` — not confident of an established English name
+- `Glareola pratincola` — not confident of an established English name
+- `Glaucidium perlatum` — not confident of an established English name
+- `Glaucidium tephronotum` — not confident of an established English name
+- `Graueria vittata` — not confident of an established English name
+- `Guttera pucherani` — not confident of an established English name
+- `Gymnobucco bonapartei` — not confident of an established English name
+- `Gymnoris pyrgita` — not confident of an established English name
+- `Gypohierax angolensis` — not confident of an established English name
+- `Gyps rueppellii` — not confident of an established English name
+- `Halcyon albiventris` — not confident of an established English name
+- `Halcyon badia` — not confident of an established English name
+- `Halcyon chelicuti` — not confident of an established English name
+- `Halcyon leucocephala` — not confident of an established English name
+- `Halcyon malimbica` — not confident of an established English name
+- `Halcyon senegalensis` — not confident of an established English name
+- `Halcyon senegaloides` — not confident of an established English name
+- `Hedydipna collaris` — not confident of an established English name
+- `Hieraaetus ayresii` — not confident of an established English name
+- `Hieraaetus pennatus` — not confident of an established English name
+- `Hieraaetus wahlbergi` — not confident of an established English name
+- `Himantopus himantopus` — not confident of an established English name
+- `Hippolais icterina` — not confident of an established English name
+- `Hirundo aethiopica` — not confident of an established English name
+- `Hirundo angolensis` — not confident of an established English name
+- `Hirundo rustica` — not confident of an established English name
+- `Hirundo smithii` — not confident of an established English name
+- `Histurgops ruficauda` — not confident of an established English name
+- `Hylopsar purpureiceps` — not confident of an established English name
+- `Hypargos niveoguttatus` — not confident of an established English name
+- `Ichthyaetus hemprichii` — not confident of an established English name
+- `Ichthyaetus ichthyaetus` — not confident of an established English name
+- `Iduna natalensis` — not confident of an established English name
+- `Iduna pallida` — not confident of an established English name
+- `Iduna similis` — not confident of an established English name
+- `Illadopsis albipectus` — not confident of an established English name
+- `Illadopsis pyrrhoptera` — not confident of an established English name
+- `Indicator indicator` — not confident of an established English name
+- `Indicator meliphilus` — not confident of an established English name
+- `Indicator minor` — not confident of an established English name
+- `Irania gutturalis` — not confident of an established English name
+- `Ispidina picta` — not confident of an established English name
+- `Kakamega poliothorax` — not confident of an established English name
+- `Kaupifalco monogrammicus` — not confident of an established English name
+- `Kupeornis rufocinctus` — not confident of an established English name
+- `Lagonosticta rubricata` — not confident of an established English name
+- `Lagonosticta senegala` — not confident of an established English name
+- `Lamprotornis chalybaeus` — not confident of an established English name
+- `Lamprotornis chloropterus` — not confident of an established English name
+- `Lamprotornis fischeri` — not confident of an established English name
+- `Lamprotornis hildebrandti` — not confident of an established English name
+- `Lamprotornis purpuroptera` — not confident of an established English name
+- `Lamprotornis regius` — not confident of an established English name
+- `Lamprotornis splendidus` — not confident of an established English name
+- `Lamprotornis superbus` — not confident of an established English name
+- `Lamprotornis unicolor` — not confident of an established English name
+- `Laniarius aethiopicus` — not confident of an established English name
+- `Laniarius erythrogaster` — not confident of an established English name
+- `Laniarius ferrugineus` — not confident of an established English name
+- `Laniarius fuelleborni` — not confident of an established English name
+- `Laniarius funebris` — not confident of an established English name
+- `Laniarius luehderi` — not confident of an established English name
+- `Laniarius major` — not confident of an established English name
+- `Laniarius mufumbiri` — not confident of an established English name
+- `Laniarius poensis` — not confident of an established English name
+- `Laniarius willardi` — not confident of an established English name
+- `Lanius cabanisi` — not confident of an established English name
+- `Lanius collaris` — not confident of an established English name
+- `Lanius collurio` — not confident of an established English name
+- `Lanius dorsalis` — not confident of an established English name
+- `Lanius excubitoroides` — not confident of an established English name
+- `Lanius humeralis` — not confident of an established English name
+- `Lanius isabellinus` — not confident of an established English name
+- `Lanius mackinnoni` — not confident of an established English name
+- `Lanius phoenicuroides` — not confident of an established English name
+- `Limosa limosa` — not confident of an established English name
+- `Lissotis hartlaubii` — not confident of an established English name
+- `Lissotis melanogaster` — not confident of an established English name
+- `Lonchura bicolor` — not confident of an established English name
+- `Lonchura cucullata` — not confident of an established English name
+- `Lophoceros alboterminatus` — not confident of an established English name
+- `Lophoceros camurus` — not confident of an established English name
+- `Lophoceros fasciatus` — not confident of an established English name
+- `Lophoceros nasutus` — not confident of an established English name
+- `Lophotis gindiana` — not confident of an established English name
+- `Lybius bidentatus` — not confident of an established English name
+- `Lybius guifsobalito` — not confident of an established English name
+- `Lybius leucocephalus` — not confident of an established English name
+- `Lybius melanopterus` — not confident of an established English name
+- `Macheiramphus alcinus` — not confident of an established English name
+- `Macronyx ameliae` — not confident of an established English name
+- `Macronyx aurantiigula` — not confident of an established English name
+- `Macronyx croceus` — not confident of an established English name
+- `Malaconotus blanchoti` — not confident of an established English name
+- `Malaconotus lagdeni` — not confident of an established English name
+- `Malimbus rubricollis` — not confident of an established English name
+- `Mandingoa nitidula` — not confident of an established English name
+- `Megabyas flammulatus` — not confident of an established English name
+- `Megaceryle maxima` — not confident of an established English name
+- `Melaenornis ardesiacus` — not confident of an established English name
+- `Melaenornis edolioides` — not confident of an established English name
+- `Melaenornis pammelaina` — not confident of an established English name
+- `Melierax metabates` — not confident of an established English name
+- `Melierax poliopterus` — not confident of an established English name
+- `Melocichla mentalis` — not confident of an established English name
+- `Merops albicollis` — not confident of an established English name
+- `Merops apiaster` — not confident of an established English name
+- `Merops bullockoides` — not confident of an established English name
+- `Merops bulocki` — not confident of an established English name
+- `Merops gularis` — not confident of an established English name
+- `Merops hirundineus` — not confident of an established English name
+- `Merops oreobates` — not confident of an established English name
+- `Merops persicus` — not confident of an established English name
+- `Merops pusillus` — not confident of an established English name
+- `Merops superciliosus` — not confident of an established English name
+- `Merops variegatus` — not confident of an established English name
+- `Microcarbo africanus` — not confident of an established English name
+- `Micronisus gabar` — not confident of an established English name
+- `Microparra capensis` — not confident of an established English name
+- `Milvus aegyptius` — not confident of an established English name
+- `Mirafra hypermetra` — not confident of an established English name
+- `Mirafra javanica` — not confident of an established English name
+- `Monticola rufocinereus` — not confident of an established English name
+- `Monticola saxatilis` — not confident of an established English name
+- `Motacilla aguimp` — not confident of an established English name
+- `Motacilla capensis` — not confident of an established English name
+- `Motacilla clara` — not confident of an established English name
+- `Motacilla flava` — not confident of an established English name
+- `Muscicapa adusta` — not confident of an established English name
+- `Muscicapa aquatica` — not confident of an established English name
+- `Muscicapa caerulescens` — not confident of an established English name
+- `Muscicapa cassini` — not confident of an established English name
+- `Muscicapa comitata` — not confident of an established English name
+- `Muscicapa lendu` — not confident of an established English name
+- `Muscicapa striata` — not confident of an established English name
+- `Musophaga rossae` — not confident of an established English name
+- `Mycteria ibis` — not confident of an established English name
+- `Myioparus plumbeus` — not confident of an established English name
+- `Myrmecocichla aethiops` — not confident of an established English name
+- `Myrmecocichla nigra` — not confident of an established English name
+- `Nectarinia famosa` — not confident of an established English name
+- `Nectarinia johnstoni` — not confident of an established English name
+- `Nectarinia kilimensis` — not confident of an established English name
+- `Nectarinia purpureiventris` — not confident of an established English name
+- `Nectarinia tacazze` — not confident of an established English name
+- `Neocossyphus poensis` — not confident of an established English name
+- `Neocossyphus rufus` — not confident of an established English name
+- `Neotis denhami` — not confident of an established English name
+- `Nesocharis ansorgei` — not confident of an established English name
+- `Nesocharis capistrata` — not confident of an established English name
+- `Netta erythrophthalma` — not confident of an established English name
+- `Nicator chloris` — not confident of an established English name
+- `Nigrita canicapillus` — not confident of an established English name
+- `Nigrita fusconotus` — not confident of an established English name
+- `Nilaus afer` — not confident of an established English name
+- `Numenius phaeopus` — not confident of an established English name
+- `Nycticorax nycticorax` — not confident of an established English name
+- `Odontospiza caniceps` — not confident of an established English name
+- `Oena capensis` — not confident of an established English name
+- `Oenanthe familiaris` — not confident of an established English name
+- `Oenanthe isabellina` — not confident of an established English name
+- `Oenanthe lugubris` — not confident of an established English name
+- `Oenanthe oenanthe` — not confident of an established English name
+- `Oenanthe pileata` — not confident of an established English name
+- `Oenanthe pleschanka` — not confident of an established English name
+- `Onychognathus morio` — not confident of an established English name
+- `Onychognathus salvadorii` — not confident of an established English name
+- `Onychognathus tenuirostris` — not confident of an established English name
+- `Onychognathus walleri` — not confident of an established English name
+- `Oreolais ruwenzorii` — not confident of an established English name
+- `Oriolus auratus` — not confident of an established English name
+- `Oriolus brachyrynchus` — not confident of an established English name
+- `Oriolus larvatus` — not confident of an established English name
+- `Oriolus oriolus` — not confident of an established English name
+- `Oriolus percivali` — not confident of an established English name
+- `Ortygornis sephaena` — not confident of an established English name
+- `Otus senegalensis` — not confident of an established English name
+- `Pandion haliaetus` — not confident of an established English name
+- `Pardipicus caroli` — not confident of an established English name
+- `Parmoptila jamesoni` — not confident of an established English name
+- `Parus albiventris` — not confident of an established English name
+- `Parus fasciiventer` — not confident of an established English name
+- `Parus funereus` — not confident of an established English name
+- `Parus leucomelas` — not confident of an established English name
+- `Parus thruppi` — not confident of an established English name
+- `Passer domesticus` — not confident of an established English name
+- `Passer eminibey` — not confident of an established English name
+- `Passer gongonensis` — not confident of an established English name
+- `Passer griseus` — not confident of an established English name
+- `Passer rufocinctus` — not confident of an established English name
+- `Passer shelleyi` — not confident of an established English name
+- `Passer suahelicus` — not confident of an established English name
+- `Pavo cristatus` — not confident of an established English name
+- `Pelecanus rufescens` — not confident of an established English name
+- `Pentholaea arnotti` — not confident of an established English name
+- `Pernis apivorus` — not confident of an established English name
+- `Phalacrocorax carbo` — not confident of an established English name
+- `Phoeniconaias minor` — not confident of an established English name
+- `Phoenicopterus roseus` — not confident of an established English name
+- `Phoeniculus bollei` — not confident of an established English name
+- `Phoeniculus purpureus` — not confident of an established English name
+- `Phyllastrephus cabanisi` — not confident of an established English name
+- `Phyllastrephus fischeri` — not confident of an established English name
+- `Phyllastrephus flavostriatus` — not confident of an established English name
+- `Phyllolais pulchella` — not confident of an established English name
+- `Phylloscopus laetus` — not confident of an established English name
+- `Phylloscopus trochilus` — not confident of an established English name
+- `Phylloscopus umbrovirens` — not confident of an established English name
+- `Pinarochroa sordida` — not confident of an established English name
+- `Pitta angolensis` — not confident of an established English name
+- `Platalea alba` — not confident of an established English name
+- `Platysteira concreta` — not confident of an established English name
+- `Platysteira cyanea` — not confident of an established English name
+- `Platysteira peltata` — not confident of an established English name
+- `Plegadis falcinellus` — not confident of an established English name
+- `Plocepasser donaldsoni` — not confident of an established English name
+- `Plocepasser mahali` — not confident of an established English name
+- `Plocepasser superciliosus` — not confident of an established English name
+- `Ploceus alienus` — not confident of an established English name
+- `Ploceus aurantius` — not confident of an established English name
+- `Ploceus baglafecht` — not confident of an established English name
+- `Ploceus bicolor` — not confident of an established English name
+- `Ploceus bojeri` — not confident of an established English name
+- `Ploceus castaneiceps` — not confident of an established English name
+- `Ploceus castanops` — not confident of an established English name
+- `Ploceus graueri` — not confident of an established English name
+- `Ploceus insignis` — not confident of an established English name
+- `Ploceus intermedius` — not confident of an established English name
+- `Ploceus jacksoni` — not confident of an established English name
+- `Ploceus luteolus` — not confident of an established English name
+- `Ploceus melanocephalus` — not confident of an established English name
+- `Ploceus melanogaster` — not confident of an established English name
+- `Ploceus nigerrimus` — not confident of an established English name
+- `Ploceus nigricollis` — not confident of an established English name
+- `Ploceus ocularis` — not confident of an established English name
+- `Ploceus pelzelni` — not confident of an established English name
+- `Ploceus rubiginosus` — not confident of an established English name
+- `Ploceus spekei` — not confident of an established English name
+- `Ploceus subaureus` — not confident of an established English name
+- `Ploceus superciliosus` — not confident of an established English name
+- `Ploceus velatus` — not confident of an established English name
+- `Ploceus vitellinus` — not confident of an established English name
+- `Ploceus weynsi` — not confident of an established English name
+- `Ploceus xanthops` — not confident of an established English name
+- `Pluvialis squatarola` — not confident of an established English name
+- `Poeoptera lugubris` — not confident of an established English name
+- `Poeoptera sharpii` — not confident of an established English name
+- `Poeoptera stuhlmanni` — not confident of an established English name
+- `Pogoniulus bilineatus` — not confident of an established English name
+- `Pogoniulus chrysoconus` — not confident of an established English name
+- `Pogoniulus coryphaea` — not confident of an established English name
+- `Pogoniulus scolopaceus` — not confident of an established English name
+- `Pogoniulus subsulphureus` — not confident of an established English name
+- `Pogonocichla stellata` — not confident of an established English name
+- `Poicephalus meyeri` — not confident of an established English name
+- `Poicephalus rufiventris` — not confident of an established English name
+- `Polihierax semitorquatus` — not confident of an established English name
+- `Polyboroides typus` — not confident of an established English name
+- `Porphyrio alleni` — not confident of an established English name
+- `Porphyrio porphyrio` — not confident of an established English name
+- `Prinia bairdii` — not confident of an established English name
+- `Prinia subflava` — not confident of an established English name
+- `Prionops plumatus` — not confident of an established English name
+- `Prionops poliolophus` — not confident of an established English name
+- `Prionops retzii` — not confident of an established English name
+- `Prodotiscus regulus` — not confident of an established English name
+- `Psalidoprocne albiceps` — not confident of an established English name
+- `Psalidoprocne pristoptera` — not confident of an established English name
+- `Pseudalethe poliocephala` — not confident of an established English name
+- `Pseudalethe poliophrys` — not confident of an established English name
+- `Pseudhirundo griseopyga` — not confident of an established English name
+- `Pseudoalcippe abyssinica` — not confident of an established English name
+- `Pseudoalcippe atriceps` — not confident of an established English name
+- `Pseudocalyptomena graueri` — not confident of an established English name
+- `Pseudonigrita arnaudi` — not confident of an established English name
+- `Pseudonigrita cabanisi` — not confident of an established English name
+- `Pternistis afer` — not confident of an established English name
+- `Pternistis hildebrandti` — not confident of an established English name
+- `Pternistis icterorhynchus` — not confident of an established English name
+- `Pternistis jacksoni` — not confident of an established English name
+- `Pternistis leucoscepus` — not confident of an established English name
+- `Pternistis nobilis` — not confident of an established English name
+- `Pternistis rufopictus` — not confident of an established English name
+- `Pternistis squamatus` — not confident of an established English name
+- `Pterocles decoratus` — not confident of an established English name
+- `Pterocles exustus` — not confident of an established English name
+- `Pterocles gutturalis` — not confident of an established English name
+- `Pterocles lichtensteinii` — not confident of an established English name
+- `Ptilopsis granti` — not confident of an established English name
+- `Ptilostomus afer` — not confident of an established English name
+- `Ptyonoprogne fuligula` — not confident of an established English name
+- `Ptyonoprogne rupestris` — not confident of an established English name
+- `Pycnonotus barbatus` — not confident of an established English name
+- `Pytilia melba` — not confident of an established English name
+- `Quelea cardinalis` — not confident of an established English name
+- `Quelea erythrops` — not confident of an established English name
+- `Quelea quelea` — not confident of an established English name
+- `Rallus caerulescens` — not confident of an established English name
+- `Recurvirostra avosetta` — not confident of an established English name
+- `Rhinopomastus cyanomelas` — not confident of an established English name
+- `Rhinopomastus minor` — not confident of an established English name
+- `Rhinoptilus africanus` — not confident of an established English name
+- `Rhinoptilus chalcopterus` — not confident of an established English name
+- `Rhinoptilus cinctus` — not confident of an established English name
+- `Riparia cincta` — not confident of an established English name
+- `Riparia paludicola` — not confident of an established English name
+- `Riparia riparia` — not confident of an established English name
+- `Rostratula benghalensis` — not confident of an established English name
+- `Ruwenzorornis johnstoni` — not confident of an established English name
+- `Rynchops flavirostris` — not confident of an established English name
+- `Sarkidiornis melanotos` — not confident of an established English name
+- `Sarothrura elegans` — not confident of an established English name
+- `Sarothrura pulchra` — not confident of an established English name
+- `Saxicola rubetra` — not confident of an established English name
+- `Saxicola torquatus` — not confident of an established English name
+- `Schistolais leucopogon` — not confident of an established English name
+- `Scleroptila shelleyi` — not confident of an established English name
+- `Scopus umbretta` — not confident of an established English name
+- `Serinus flavivertex` — not confident of an established English name
+- `Sheppardia aequatorialis` — not confident of an established English name
+- `Spatula clypeata` — not confident of an established English name
+- `Spatula hottentota` — not confident of an established English name
+- `Spatula querquedula` — not confident of an established English name
+- `Spermophaga poliogenys` — not confident of an established English name
+- `Spermophaga ruficapilla` — not confident of an established English name
+- `Spilopelia senegalensis` — not confident of an established English name
+- `Sporopipes frontalis` — not confident of an established English name
+- `Stactolaema leucotis` — not confident of an established English name
+- `Stelgidillas gracilirostris` — not confident of an established English name
+- `Stephanoaetus coronatus` — not confident of an established English name
+- `Sternula albifrons` — not confident of an established English name
+- `Stizorhina fraseri` — not confident of an established English name
+- `Streptopelia capicola` — not confident of an established English name
+- `Streptopelia decipiens` — not confident of an established English name
+- `Streptopelia lugens` — not confident of an established English name
+- `Streptopelia semitorquata` — not confident of an established English name
+- `Streptopelia vinacea` — not confident of an established English name
+- `Strix woodfordii` — not confident of an established English name
+- `Struthio molybdophanes` — not confident of an established English name
+- `Sylvia boehmi` — not confident of an established English name
+- `Sylvia borin` — not confident of an established English name
+- `Sylvia lugens` — not confident of an established English name
+- `Sylvietta brachyura` — not confident of an established English name
+- `Sylvietta leucophrys` — not confident of an established English name
+- `Sylvietta virens` — not confident of an established English name
+- `Sylvietta whytii` — not confident of an established English name
+- `Tachybaptus ruficollis` — not confident of an established English name
+- `Tachymarptis aequatorialis` — not confident of an established English name
+- `Tauraco corythaix` — not confident of an established English name
+- `Tauraco hartlaubi` — not confident of an established English name
+- `Tauraco leucolophus` — not confident of an established English name
+- `Tauraco livingstonii` — not confident of an established English name
+- `Tauraco porphyreolophus` — not confident of an established English name
+- `Tauraco schalowi` — not confident of an established English name
+- `Tauraco schuettii` — not confident of an established English name
+- `Tchagra australis` — not confident of an established English name
+- `Tchagra jamesi` — not confident of an established English name
+- `Tchagra senegalus` — not confident of an established English name
+- `Telacanthura ussheri` — not confident of an established English name
+- `Telophorus cruentus` — not confident of an established English name
+- `Telophorus dohertyi` — not confident of an established English name
+- `Terathopius ecaudatus` — not confident of an established English name
+- `Terpsiphone rufiventer` — not confident of an established English name
+- `Terpsiphone viridis` — not confident of an established English name
+- `Thalasseus bengalensis` — not confident of an established English name
+- `Thalasseus bergii` — not confident of an established English name
+- `Thalassornis leuconotus` — not confident of an established English name
+- `Thamnolaea cinnamomeiventris` — not confident of an established English name
+- `Tmetothylacus tenellus` — not confident of an established English name
+- `Tockus deckeni` — not confident of an established English name
+- `Tockus erythrorhynchus` — not confident of an established English name
+- `Tockus ruahae` — not confident of an established English name
+- `Torgos tracheliotos` — not confident of an established English name
+- `Trachyphonus darnaudii` — not confident of an established English name
+- `Trachyphonus erythrocephalus` — not confident of an established English name
+- `Trachyphonus purpuratus` — not confident of an established English name
+- `Trachyphonus vaillantii` — not confident of an established English name
+- `Treron calvus` — not confident of an established English name
+- `Tricholaema diademata` — not confident of an established English name
+- `Tricholaema lacrymosa` — not confident of an established English name
+- `Tricholaema melanocephala` — not confident of an established English name
+- `Trigonoceps occipitalis` — not confident of an established English name
+- `Tringa erythropus` — not confident of an established English name
+- `Tringa glareola` — not confident of an established English name
+- `Tringa nebularia` — not confident of an established English name
+- `Tringa ochropus` — not confident of an established English name
+- `Tringa stagnatilis` — not confident of an established English name
+- `Trochocercus cyanomelas` — not confident of an established English name
+- `Turdoides hartlaubii` — not confident of an established English name
+- `Turdoides hypoleuca` — not confident of an established English name
+- `Turdoides jardineii` — not confident of an established English name
+- `Turdoides melanops` — not confident of an established English name
+- `Turdoides plebejus` — not confident of an established English name
+- `Turdoides rubiginosa` — not confident of an established English name
+- `Turdoides sharpei` — not confident of an established English name
+- `Turdus abyssinicus` — not confident of an established English name
+- `Turdus helleri` — not confident of an established English name
+- `Turdus olivaceus` — not confident of an established English name
+- `Turdus pelios` — not confident of an established English name
+- `Turdus tephronotus` — not confident of an established English name
+- `Turtur abyssinicus` — not confident of an established English name
+- `Turtur afer` — not confident of an established English name
+- `Turtur chalcospilos` — not confident of an established English name
+- `Turtur tympanistria` — not confident of an established English name
+- `Tyto alba` — not confident of an established English name
+- `Upupa africana` — not confident of an established English name
+- `Uraeginthus angolensis` — not confident of an established English name
+- `Uraeginthus bengalus` — not confident of an established English name
+- `Uraeginthus cyanocephalus` — not confident of an established English name
+- `Uraeginthus ianthinogaster` — not confident of an established English name
+- `Urocolius macrourus` — not confident of an established English name
+- `Urolestes melanoleucus` — not confident of an established English name
+- `Urorhipis rufifrons` — not confident of an established English name
+- `Urosphena neumanni` — not confident of an established English name
+- `Vanellus armatus` — not confident of an established English name
+- `Vanellus crassirostris` — not confident of an established English name
+- `Vanellus lugubris` — not confident of an established English name
+- `Vanellus melanopterus` — not confident of an established English name
+- `Vanellus senegallus` — not confident of an established English name
+- `Vanellus spinosus` — not confident of an established English name
+- `Vanellus tectus` — not confident of an established English name
+- `Vidua chalybeata` — not confident of an established English name
+- `Vidua fischeri` — not confident of an established English name
+- `Vidua hypocherina` — not confident of an established English name
+- `Vidua macroura` — not confident of an established English name
+- `Vidua paradisaea` — not confident of an established English name
+- `Zosterops anderssoni` — not confident of an established English name
+- `Zosterops flavilateralis` — not confident of an established English name
+- `Zosterops kikuyuensis` — not confident of an established English name
+- `Zosterops senegalensis` — not confident of an established English name
+- `Zosterops silvanus` — not confident of an established English name
+- `Zosterops stuhlmanni` — not confident of an established English name
 
 ## fauna (872 unresolved of 875)
 
-- `Abisara neavei`
-- `Abisares depressus`
-- `Abisares viridipenne`
-- `Abudefduf sexfasciatus`
-- `Abudefduf sparoides`
-- `Acanthocephala terminalis`
-- `Acanthocercus ugandaensis`
-- `Acanthothelphusa niloticus`
-- `Acanthurus nigricauda`
-- `Acanthurus nigrofuscus`
-- `Acanthurus triostegus`
-- `Acanthurus xanthopterus`
-- `Achaea lienardi`
-- `Acherontia atropos`
-- `Acisoma trifidum`
-- `Acontia discoidea`
-- `Acraea bonasia`
-- `Acraea cabira`
-- `Acraea encedana`
-- `Acraea encedon`
-- `Acraea endoscota`
-- `Acraea insignis`
-- `Acraea jodutta`
-- `Acraea pharsalus`
-- `Acropsilus perminutus`
-- `Adolfus africanus`
-- `Adolfus jacksoni`
-- `Adolfus kibonotensis`
-- `Aenictus eugenii`
-- `Aethriamanta rezia`
-- `Afroanomalia pseudoclistopyga`
-- `Afroanthracites viridis`
-- `Afrolychas burdoi`
-- `Agama dodomae`
-- `Agama finchi`
-- `Agama lionotus`
-- `Agama mwanzae`
-- `Agoma trimenii`
-- `Agriocnemis maclachlani`
-- `Agriocnemis victoria`
-- `Agrius convolvuli`
-- `Agrotera citrina`
-- `Allocnemis nigripes`
-- `Allograpta amphotera`
-- `Altica lythri`
-- `Amauris niavius`
-- `Amauris ochlea`
-- `Amblypsilopus pallidicornis`
-- `Amegilla`
-- `Amerila vitrea`
-- `Amietia nutti`
-- `Amnirana galamensis`
-- `Amphicallia bellatrix`
-- `Amphiprion akallopisos`
-- `Amphiprion allardi`
-- `Anacridium wernerellum`
-- `Anadara antiquata`
-- `Anax speratus`
-- `Andromma deogratias`
-- `Andromma divinagraciae`
-- `Anisolabis vosseleri`
-- `Anochetus katonae`
-- `Anomis flava`
-- `Antanartia schaeneia`
-- `Anterhynchium natalense`
-- `Anthene definita`
-- `Anthene larydas`
-- `Anthene ligures`
-- `Anthia cavernosa`
-- `Apelastoneurus biadimbi`
-- `Apotmetus dilatatus`
-- `Appias sylvia`
-- `Archanara dissoluta`
-- `Aresceutica subnuda`
-- `Argiope australis`
-- `Argiope flavipalpis`
-- `Ariadne albifascia`
-- `Ariadne enotrea`
-- `Aroa discalis`
-- `Arothron meleagris`
-- `Arthroleptis stenodactylus`
-- `Asota speciosa`
-- `Aspidimorpha angolensis`
-- `Asyndetus virgatus`
-- `Atelocera serrata`
-- `Aterica galene`
-- `Atheris nitschei`
-- `Atheris squamigera`
-- `Atractaspis bibronii`
-- `Atractaspis irregularis`
-- `Auplopus mellipes`
-- `Austruca occidentalis`
-- `Azanus jesous`
-- `Azanus moriqua`
-- `Azanus natalensis`
-- `Balistapus undulatus`
-- `Baoris fatuellus`
-- `Baris stacesmithi`
-- `Batocnema africanus`
-- `Bebearia carshena`
-- `Bebearia cocalia`
-- `Belenois aurota`
-- `Belenois creona`
-- `Belenois theora`
-- `Belenois thysa`
-- `Belonogaster brevitarsa`
-- `Belonogaster juncea`
-- `Belonogaster neavei`
-- `Bematistes macaria`
-- `Bicyclus ignobilis`
-- `Bicyclus istaris`
-- `Bicyclus jefferyi`
-- `Bicyclus mollitia`
-- `Biomphalaria pfeifferi`
-- `Bipalium kewense`
-- `Bitis arietans`
-- `Blattella germanica`
-- `Boaedon capensis`
-- `Bocchoris inspersalis`
-- `Boisea fulcrata`
-- `Bothroponera talpa`
-- `Brachionus angularis`
-- `Brachionus budapestinensis`
-- `Brachionus falcatus`
-- `Brachionus plicatilis`
-- `Brachionus urceolaris`
-- `Brachypeplus planus`
-- `Brachythemis impartita`
-- `Brachythemis lacustris`
-- `Brachythemis leucosticta`
-- `Bradinopyga strachani`
-- `Broadleysaurus major`
-- `Buhoma depressiceps`
-- `Bulinus forskalii`
-- `Byblia anvatara`
-- `Byblia ilithyia`
-- `Cacyreus lingeus`
-- `Cadarena pudoraria`
-- `Calappa hepatica`
-- `Calcinus laevimanus`
-- `Calycomyza lantanae`
-- `Calyptomyrmex duhun`
-- `Camponotus acvapimensis`
-- `Camponotus caesar`
-- `Camponotus chrysurus`
-- `Camponotus etiolipes`
-- `Camponotus flavomarginatus`
-- `Camponotus maculatus`
-- `Camponotus rufoglaucus`
-- `Camponotus vividus`
-- `Cardioglossa cyaneospila`
-- `Cardisoma carnifex`
-- `Carpophilus hemipterus`
-- `Cassiopea andromeda`
-- `Catantops momboensis`
-- `Catopsilia`
-- `Catopsilia florella`
-- `Catuna crithea`
-- `Caura rufiventris`
-- `Cephalopholis argus`
-- `Cephonodes hylas`
-- `Ceratophaga vastellus`
-- `Ceratrichia flava`
-- `Ceratrichia hollandi`
-- `Ceriagrion glabrum`
-- `Ceriagrion platystigma`
-- `Ceriagrion whellani`
-- `Ceriodaphnia cornuta`
-- `Ceroplesis semitrabeata`
-- `Ceryx burtti`
-- `Chaetodera regalis`
-- `Chaetodon auriga`
-- `Chaetodon lunula`
-- `Chaetodon trifasciatus`
-- `Chaetodon xanthocephalus`
-- `Chalcostephia flavifrons`
-- `Chamaeleo dilepis`
-- `Chamaeleo gracilis`
-- `Charaxes cynthia`
-- `Charaxes varanes`
-- `Charaxes virilis`
-- `Charaxes wakefieldi`
-- `Cheilinus trilobatus`
-- `Cheilomenes lunata`
-- `Cheilomenes propinqua`
-- `Cheilomenes sulphurea`
-- `Chiasmia subcurvaria`
-- `Chiloglanis kazumbei`
-- `Chiromantis petersii`
-- `Chiromantis xerampelina`
-- `Chlidonoptera werneri`
-- `Chlorocala africana`
-- `Chloropoea boisduvalii`
-- `Chloropoea eurytus`
-- `Chloropoea lucretia`
-- `Chlorurus sordidus`
-- `Chondrorrhina specularis`
-- `Chromis fieldi`
-- `Chrysomya chloropyga`
-- `Chrysomya megacephala`
-- `Chrysops`
-- `Chrysosoma leucopogon`
-- `Chrysotoxum intermedium`
-- `Chrysotus africanus`
-- `Chrysotus arduus`
-- `Chrysotus latealatus`
-- `Cirina forda`
-- `Citrinophila erastus`
-- `Clarias gariepinus`
-- `Clarias liocephalus`
-- `Cletus ochraceus`
-- `Clitodoca fenestralis`
-- `Coeliades forestan`
-- `Coeliades keithloa`
-- `Coenobita rugosus`
-- `Coenobita violascens`
-- `Colias electo`
-- `Colotis antevippe`
-- `Colotis aurigineus`
-- `Colotis danae`
-- `Colotis euippe`
-- `Colotis evagore`
-- `Colotis hetaera`
-- `Congolacerta vauereselli`
-- `Conops flavifrons`
-- `Conus archiepiscopus`
-- `Coptodon rendalli`
-- `Cordylus tropidosternum`
-- `Coris formosa`
-- `Corythoichthys flavofasciatus`
-- `Crataraea suturalis`
-- `Crematogaster castanea`
-- `Crematogaster clariventris`
-- `Crematogaster jeanneli`
-- `Crematogaster peringueyi`
-- `Crematogaster sjostedti`
-- `Crenigomphus renei`
-- `Crocodylus niloticus`
-- `Crocothemis erythraea`
-- `Crocothemis sanguinolenta`
-- `Crotaphopeltis hotamboeia`
-- `Cryptacrus comes`
-- `Cryptoblepharus africanus`
-- `Ctenochaetus striatus`
-- `Ctenochaetus truncatus`
-- `Culcita schmideliana`
-- `Cyligramma latona`
-- `Cymothoe caenis`
-- `Cymothoe herminia`
-- `Cynandra opis`
-- `Cypholoba perspicillaris`
-- `Cyphomyrus discorhynchus`
-- `Cypraea tigris`
-- `Cyprinus carpio`
-- `Daclera punctata`
-- `Daphnis nerii`
-- `Dardanus megistos`
-- `Dasychira georgiana`
-- `Dasypeltis medici`
-- `Deckenia mitis`
-- `Delta`
-- `Delta dimidiatipenne`
-- `Dendroaspis angusticeps`
-- `Dendroaspis polylepis`
-- `Diabolocatantops axillaris`
-- `Diagrynia africana`
-- `Diaphanosoma excisum`
-- `Diaphorus rita`
-- `Dictyophorus griseus`
-- `Dilophus erythraeus`
-- `Dilophus nuptus`
-- `Dilophus vicarius`
-- `Diodon liturosus`
-- `Dioncomena ornata`
-- `Diplognatha gagates`
-- `Dipsadoboa flavida`
-- `Dispholidus typus`
-- `Dolabella auricularia`
-- `Donax faba`
-- `Dorylus affinis`
-- `Dorylus kohli`
-- `Dorylus nigricans`
-- `Dorylus wilverthi`
-- `Dotilla fenestrata`
-- `Drosophila melanogaster`
-- `Dysdercus fasciatus`
-- `Dysgonia torrida`
-- `Earias biplaga`
-- `Earias insulana`
-- `Echinometra mathaei`
-- `Echinopora hirsutissima`
-- `Ectemnius cephalotes`
-- `Enteromius cercops`
-- `Epibolus pulchripes`
-- `Epinephelus fasciatus`
-- `Epinephelus merra`
-- `Epinephelus spilotoceps`
-- `Epiphora mythimnia`
-- `Episyron histrio`
-- `Episyrphus balteatus`
-- `Erebus walkeri`
-- `Eretis lugens`
-- `Eretis umbra`
-- `Eretmocera laetissima`
-- `Eriphia smithii`
-- `Eristalinus taeniops`
-- `Eristalis arbustorum`
-- `Ethmostigmus trigonopodus`
-- `Euchloron megaera`
-- `Euchrysops malathana`
-- `Eudocima materna`
-- `Euphaedra alacris`
-- `Euphaedra imitans`
-- `Euphaedra medon`
-- `Euphaedra neophron`
-- `Euphaedra rattrayi`
-- `Euphaedra rex`
-- `Euphaedra uganda`
-- `Euproctis fasciata`
-- `Euptera kinugnana`
-- `Eurema brigitta`
-- `Eurema desjardinsii`
-- `Eurema floricola`
-- `Eurema hapale`
-- `Eurema hecabe`
-- `Eurema senegalensis`
-- `Eurrhyparodes bracteolalis`
-- `Eurytela dryope`
-- `Eurytela hiarbas`
-- `Falcatula falcatus`
-- `Falcuna orientalis`
-- `Filinia opoliensis`
-- `Fungia fungites`
-- `Gasteracantha falcicornis`
-- `Gasteracantha sanguinolenta`
-- `Glutophrissa epaphia`
-- `Goetghebueromyia paradoxa`
-- `Gomphosus caeruleus`
-- `Grallatotermes africanus`
-- `Grammodes stolida`
-- `Graphium antheus`
-- `Graphium leonidas`
-- `Grapsus tenuicrustatus`
-- `Graptostethus servus`
-- `Gronoceras cinctum`
-- `Gymnodoris ceylonica`
-- `Gymnothorax flavimarginatus`
-- `Gymnothorax griseus`
-- `Gynacantha victoriae`
-- `Gyraulus connollyi`
-- `Hadrothemis coacta`
-- `Hadrothemis defecta`
-- `Hadrothemis infesta`
-- `Halichoeres hortulanus`
-- `Halictus centrosus`
-- `Halictus ligatus`
-- `Hamanumida daedalus`
-- `Haplochromis crebridens`
-- `Haplochromis kamiranzovu`
-- `Haplochromis vittatus`
-- `Harpendyreus marungensis`
-- `Hasarius adansoni`
-- `Heliobolus spekii`
-- `Heliocopris japetus`
-- `Hemerophanes libyra`
-- `Hemidactylus mabouia`
-- `Hemigymnus fasciatus`
-- `Hemistigma albipunctum`
-- `Hemisus marmoratus`
-- `Hermetia illucens`
-- `Heteracris brevipennis`
-- `Heteropoda venatoria`
-- `Heterorrhina elegans`
-- `Hildebrandtia ornata`
-- `Hodotermes mossambicus`
-- `Holmelgonia afromontana`
-- `Holmelgonia bosnasutus`
-- `Holmelgonia disconveniens`
-- `Holothuria atra`
-- `Holothuria hilla`
-- `Hoplobatrachus occipitalis`
-- `Hottentotta ugandaensis`
-- `Hydara tenuicornis`
-- `Hydrophilus aculeatus`
-- `Hyllus argyrotoxus`
-- `Hymenia perspectalis`
-- `Hypena commixtalis`
-- `Hyperolius castaneus`
-- `Hyperolius cinnamomeoventris`
-- `Hyperolius glandicolor`
-- `Hyperolius howelli`
-- `Hyperolius hutsebauti`
-- `Hyperolius kivuensis`
-- `Hyperolius tuberculatus`
-- `Hyperolius tuberilinguis`
-- `Hyperolius viridiflavus`
-- `Hypolimnas dinarcha`
-- `Hypolimnas dubius`
-- `Hypolimnas misippus`
-- `Hypolimnas salmacis`
-- `Hypolycaena hatita`
-- `Hypolycaena philippus`
-- `Hypoponera cammerunensis`
-- `Hypoponera dulcis`
-- `Hypoponera fatiga`
-- `Hypoponera occidentalis`
-- `Hypoponera perparva`
-- `Hypoponera punctatissima`
-- `Hypoponera ragusai`
-- `Ictinogomphus ferox`
-- `Insignorthezia insignis`
-- `Isturgia deerraria`
-- `Junonia antilope`
-- `Junonia archesia`
-- `Junonia chorimene`
-- `Junonia hierta`
-- `Junonia limnoria`
-- `Junonia natalica`
-- `Junonia oenone`
-- `Junonia sinuata`
-- `Junonia sophia`
-- `Junonia stygia`
-- `Junonia terea`
-- `Junonia westermanni`
-- `Karasekia pugionata`
-- `Kassina senegalensis`
-- `Keratella cochlearis`
-- `Keratella tropica`
-- `Kheper nigroaeneus`
-- `Kinixys spekii`
-- `Kinixys zombensis`
-- `Kinyongia boehmei`
-- `Kinyongia matschiei`
-- `Kinyongia multituberculata`
-- `Kinyongia tavetana`
-- `Kinyongia tenuis`
-- `Kyphosus cinerascens`
-- `Labroides bicolor`
-- `Labroides dimidiatus`
-- `Lachnoptera ayresii`
-- `Lachnoptera iole`
-- `Laelia fracta`
-- `Lagria villosa`
-- `Lampides boeticus`
-- `Lamprophaia ablactalis`
-- `Larinopoda tera`
-- `Latastia longicaudata`
-- `Latona madagascariensis`
-- `Lecane bulla`
-- `Lepas indica`
-- `Lepella lepeletier`
-- `Lepisiota capensis`
-- `Leptoglossus gonagra`
-- `Leptomyrina hirundo`
-- `Leptopelis bocagii`
-- `Leptopelis grandiceps`
-- `Leptopelis kivuensis`
-- `Leptopelis mtoewaate`
-- `Leptosia alcesta`
-- `Leptosia nina`
-- `Leptosia nupta`
-- `Leucauge argyrescens`
-- `Leucauge auronotum`
-- `Leucauge medjensis`
-- `Leucostrophus alterhirundo`
-- `Libythea labdaca`
-- `Likoma apicalis`
-- `Limaformosa capensis`
-- `Linckia multifora`
-- `Lissachatina fulica`
-- `Lissonota`
-- `Lucilia sericata`
-- `Lycaena phlaeas`
-- `Lycophidion capense`
-- `Lygodactylus capensis`
-- `Lygodactylus keniensis`
-- `Lygodactylus mombasicus`
-- `Lygodactylus picturatus`
-- `Macroscytus brunneus`
-- `Macrotermes bellicosus`
-- `Macrotermes subhyalinus`
-- `Malacochersus tornieri`
-- `Maruca vitrata`
-- `Medetera maynei`
-- `Medetera normalis`
-- `Megaponera analis`
-- `Megaraneus gabonensis`
-- `Meiacanthus mossambicus`
-- `Melanitis leda`
-- `Melanoides tuberculata`
-- `Melanostoma mellina`
-- `Merostenus speculum`
-- `Mesocnemis singularis`
-- `Micraphe lateritia`
-- `Microcerotermes parvulus`
-- `Mimacraea krausi`
-- `Miomantis binotata`
-- `Mochlus sundevallii`
-- `Moina micrura`
-- `Monetaria annulus`
-- `Monomorium invidium`
-- `Monomorium manir`
-- `Montatheris hindii`
-- `Morphacris fasciata`
-- `Mota`
-- `Murphydrela kreagra`
-- `Murphydrela neptuna`
-- `Musca domestica`
-- `Mycalesis anynana`
-- `Mycalesis rhacotis`
-- `Mycalesis vulgaris`
-- `Mylothris agathina`
-- `Mylothris bernice`
-- `Mylothris chloris`
-- `Myrmicaria natalensis`
-- `Myrmicaria opaciventris`
-- `Naja nigricollis`
-- `Naja subfulva`
-- `Nardoa variolata`
-- `Naso brevirostris`
-- `Nausinoe geometralis`
-- `Neoitamus angusticornis`
-- `Neostylopyga rhombifolia`
-- `Nephele aequivalens`
-- `Nephele comma`
-- `Nepheronia argia`
-- `Nepheronia thalassina`
-- `Nephilingis cruentata`
-- `Nephotettix afer`
-- `Neptidopsis ophione`
-- `Neptis agouale`
-- `Neptis melicerta`
-- `Neptis nemetes`
-- `Neptis nysiades`
-- `Neptis saclava`
-- `Neptis serena`
-- `Nerita plicata`
-- `Nesciothemis farinosa`
-- `Notarcha quaternalis`
-- `Notiothemis robertsi`
-- `Novaculichthys taeniourus`
-- `Octopus cyanea`
-- `Ocymyrmex weitzeckeri`
-- `Ocypode ryderi`
-- `Odontomachus assiniensis`
-- `Odontomachus troglodytes`
-- `Odontotermes amaniensis`
-- `Odontotermes badius`
-- `Odontotermes boranicus`
-- `Odontotermes lacustris`
-- `Oecophylla longinoda`
-- `Omalus aeneus`
-- `Oncopeltus famelicus`
-- `Ophiocoma scolopendrina`
-- `Ophiomastix venosa`
-- `Ophiomyia phaseoli`
-- `Oreochromis niloticus`
-- `Oreochromis variabilis`
-- `Orthetrum austeni`
-- `Orthetrum brachiale`
-- `Orthetrum caffrum`
-- `Orthetrum camerunense`
-- `Orthetrum chrysostigma`
-- `Orthetrum hintzi`
-- `Orthetrum stemmale`
-- `Orthetrum trinacria`
-- `Orthomorpha coarctata`
-- `Oryctes monoceros`
-- `Osmodes hollandi`
-- `Ostracion cubicus`
-- `Ostracion meleagris`
-- `Ovula ovum`
-- `Pachnoda ephippiata`
-- `Pachnoda fissipuncta`
-- `Pachnoda sinuata`
-- `Pachycondyla pachyderma`
-- `Pachycondyla stigma`
-- `Pachygnatha bispiralis`
-- `Pachygnatha intermedia`
-- `Pachygnatha procincta`
-- `Pachygnatha ventricosa`
-- `Paleopragma cabellai`
-- `Palloptera ustulata`
-- `Palpita vitrealis`
-- `Palpopleura jucunda`
-- `Palpopleura lucia`
-- `Palpopleura portia`
-- `Paltothyreus tarsatus`
-- `Panaspis wahlbergii`
-- `Pandinoides cavimanus`
-- `Pandinurus exitialis`
-- `Pantala flavescens`
-- `Papilio chrapkowskii`
-- `Papilio constantinus`
-- `Papilio dardanus`
-- `Papilio echerioides`
-- `Papilio hesperus`
-- `Papilio lormieri`
-- `Papilio mackinnoni`
-- `Papilio nireus`
-- `Papilio phorcas`
-- `Papilio rex`
-- `Papilio sosia`
-- `Paracleros biguttulus`
-- `Paragomphus genei`
-- `Paraleptuca chlorophthalmus`
-- `Parancistrocerus perennis`
-- `Parapercis hexophtalma`
-- `Paraptecticus viduatus`
-- `Parasesarma guttatum`
-- `Parasesarma samawati`
-- `Paratrechina jaegerskioeldi`
-- `Parazyxomma flavicans`
-- `Pardaleodes incerta`
-- `Paropioxys jucundus`
-- `Pelomedusa subrufa`
-- `Pelusios gabonensis`
-- `Pentila pauli`
-- `Periplaneta americana`
-- `Phalanta columbina`
-- `Phalanta phalantha`
-- `Phaon iridipennis`
-- `Phasia pusilla`
-- `Pheidole aurivillii`
-- `Pheidole crassinoda`
-- `Pheidole dea`
-- `Pheidole liengmei`
-- `Pheidole megacephala`
-- `Pheidole nigeriensis`
-- `Pheidole speculifera`
-- `Pheidologeton diversus`
-- `Philematium femorale`
-- `Philothamnus bequaerti`
-- `Philothamnus heterolepidotus`
-- `Philothamnus macrops`
-- `Philothamnus punctatus`
-- `Phlugidia kisarawe`
-- `Phrynobatrachus acridoides`
-- `Phrynobatrachus auritus`
-- `Phrynobatrachus keniensis`
-- `Phrynobatrachus latifrons`
-- `Phrynobatrachus mababiensis`
-- `Phrynobatrachus natalensis`
-- `Phrynobatrachus parvulus`
-- `Phrynobatrachus scheffleri`
-- `Phrynomantis bifasciatus`
-- `Phrynoponera gabonensis`
-- `Phyllidia varicosa`
-- `Phyllocrania paradoxa`
-- `Physella acuta`
-- `Pinacopteryx eriphia`
-- `Pisilus tipuliformis`
-- `Plagiolepis alluaudi`
-- `Plationus patulus`
-- `Platycorynus dejeani`
-- `Platycypha caligata`
-- `Platythyrea cribrinodis`
-- `Plectroglyphidodon dickii`
-- `Plectroglyphidodon lacrymatus`
-- `Plexippus petersi`
-- `Poecilia reticulata`
-- `Polistes africanus`
-- `Polistes badius`
-- `Polistes fuscatus`
-- `Polistes instabilis`
-- `Pollimyrus nigricans`
-- `Polyptychoides grayii`
-- `Polyrhachis gagates`
-- `Polyrhachis schistacea`
-- `Polytoxon robustum`
-- `Pomacanthus semicirculatus`
-- `Precis octavia`
-- `Pristomyrmex africanus`
-- `Prosopalpus styla`
-- `Prosymna stuhlmanni`
-- `Protogoniomorpha parhassus`
-- `Protopterus aethiopicus`
-- `Protoreaster lincki`
-- `Psammophis mossambicus`
-- `Psammophis orientalis`
-- `Pseudagrion hageni`
-- `Pseudagrion kersteni`
-- `Pseudagrion nubicum`
-- `Pseudaphelia apollinaris`
-- `Pseudocrenilabrus multicolor`
-- `Pseudoneptis bugandensis`
-- `Psyllobora variegata`
-- `Pteredoa monosticta`
-- `Pterinochilus murinus`
-- `Pterois antennata`
-- `Pterois miles`
-- `Pteroteinon caenira`
-- `Ptychadena anchietae`
-- `Ptychadena mascareniensis`
-- `Ptychadena nilotica`
-- `Ptychadena oxyrhynchus`
-- `Ptychadena schillukorum`
-- `Pyrausta gemmiferalis`
-- `Python natalensis`
-- `Python sebae`
-- `Quamtana kitahurira`
-- `Radianthus magnifica`
-- `Radix natalensis`
-- `Rhainopomma usambaricum`
-- `Rhamphiophis rostratus`
-- `Rhampholeon boulengeri`
-- `Rhampholeon temporalis`
-- `Rhinomuraena quaesita`
-- `Rhipicephalus pulchellus`
-- `Rhynocoris segmentarius`
-- `Rhyothemis fenestrina`
-- `Rieppeleon brevicaudatus`
-- `Roduniella insipida`
-- `Ropalidia nobilis`
-- `Ropalidia unidentata`
-- `Rufoclanis numosae`
-- `Salamis anacardii`
-- `Salamis cacta`
-- `Sameodes cancellalis`
-- `Sarangesa maculata`
-- `Sarcophaga`
-- `Sarcophaga bullata`
-- `Scarus frenatus`
-- `Scarus rubroviolaceus`
-- `Sclerophrys garmani`
-- `Sclerophrys gutturalis`
-- `Sclerophrys maculata`
-- `Sclerophrys pusilla`
-- `Scutigera coleoptrata`
-- `Sepsis thoracica`
-- `Sibylla pretiosa`
-- `Sobarocephala myllolabis`
-- `Solenopsis punctaticeps`
-- `Sphaerocoris annulus`
-- `Sphaerophoria scripta`
-- `Sphex satanas`
-- `Sphex tomentosus`
-- `Sphingomorpha chlorea`
-- `Spialia diomus`
-- `Spialia spio`
-- `Spilostethus pandurus`
-- `Spirula spirula`
-- `Spoladea recurvalis`
-- `Stenichnus scutellaris`
-- `Stenochora lancinalis`
-- `Stenoschmidtia elegans`
-- `Sternocera castanea`
-- `Sternotomis variabilis`
-- `Stigmochelys pardalis`
-- `Strongylopus merumontanus`
-- `Strumigenys rukha`
-- `Sufflamen chrysopterum`
-- `Suragina bezzii`
-- `Synagris analis`
-- `Synapta maculata`
-- `Synclera traducalis`
-- `Syritta pipiens`
-- `Syrphus ribesii`
-- `Tachytrechus bracteatus`
-- `Tachytrechus tessellatus`
-- `Taenianotus triacanthus`
-- `Taeniura lymma`
-- `Tagiades flesus`
-- `Tanzanimyia ugandaensis`
-- `Technomyrmex albipes`
-- `Technomyrmex ilgi`
-- `Telchinia acerata`
-- `Telchinia bonasia`
-- `Telchinia encedon`
-- `Telchinia lycoa`
-- `Telchinia serena`
-- `Tenebrio molitor`
-- `Terastia meticulosalis`
-- `Teratoneura isabellae`
-- `Terpnistria zebrata`
-- `Tetramorium aculeatum`
-- `Tetramorium brevispinosum`
-- `Tetramorium caldarium`
-- `Tetramorium cristatum`
-- `Tetramorium delagoense`
-- `Tetramorium lucayanum`
-- `Tetramorium nodiferum`
-- `Tetramorium pinnipilum`
-- `Tetramorium pullulum`
-- `Tetramorium sericeiventre`
-- `Tetramorium snellingi`
-- `Tetraponera pumila`
-- `Tetrathemis corduliformis`
-- `Tettigoniella nigrinervis`
-- `Thalassoma hardwicke`
-- `Thalassoma hebraicum`
-- `Thalassoma lunare`
-- `Thelotornis mossambicanus`
-- `Thelotornis usambaricus`
-- `Theretra capensis`
-- `Thermocyclops emini`
-- `Thermoniphas alberici`
-- `Thinophilus indigenus`
-- `Thinophilus splendidus`
-- `Tholymis tillarga`
-- `Thomisus blandus`
-- `Thyene inflata`
-- `Thyreus nitidulus`
-- `Tirumala formosa`
-- `Tirumala petiverana`
-- `Tivela damaoides`
-- `Tomopterna marmorata`
-- `Trachylepis maculilabris`
-- `Trachylepis perrotetii`
-- `Trachylepis planifrons`
-- `Trachylepis quinquetaeniata`
-- `Trachylepis striata`
-- `Trachylepis varia`
-- `Trachylepis wahlbergii`
-- `Tramea basilaris`
-- `Trichonephila fenestrata`
-- `Trichonephila inaurata`
-- `Trichrysis inops`
-- `Tridacna maxima`
-- `Trigonodes hyppasia`
-- `Trinervitermes dispar`
-- `Trioceros deremensis`
-- `Trioceros ellioti`
-- `Trioceros hoehnelii`
-- `Trioceros johnstoni`
-- `Trioceros kinangopensis`
-- `Trioceros rudis`
-- `Trioceros werneri`
-- `Tripneustes gratilla`
-- `Trithemis annulata`
-- `Trithemis arteriosa`
-- `Trithemis hecate`
-- `Trithemis nuptialis`
-- `Tropocyclops confinis`
-- `Tropocyclops tenellus`
-- `Tubuca urvillei`
-- `Ulopeza conigeralis`
-- `Umma saphirina`
-- `Uranothauma falkensteini`
-- `Uroplectes fischeri`
-- `Urothemis assignata`
-- `Urothemis edwardsii`
-- `Utetheisa elata`
-- `Utetheisa pulchella`
-- `Vanessa cardui`
-- `Vanessula milca`
-- `Varanus albigularis`
-- `Varanus niloticus`
-- `Volucella pellucens`
-- `Xenopus borealis`
-- `Xenopus muelleri`
-- `Xenopus victorianus`
-- `Xenopus wittei`
-- `Xiphoceriana atrox`
-- `Xylocopa`
-- `Xylocopa caffra`
-- `Xylocopa flavicollis`
-- `Xylocopa flavorufa`
-- `Xylocopa inconstans`
-- `Xylocopa nigrita`
-- `Xylocopa olivacea`
-- `Xylocopa pubescens`
-- `Xylocopa virginica`
-- `Ypthima albida`
-- `Ypthimomorpha itonia`
-- `Zabalius ophthalmicus`
-- `Zanclus cornutus`
-- `Zebrasoma scopas`
-- `Zebronia phenice`
-- `Zizeeria knysna`
-- `Zizina antanossa`
-- `Zygonyx torridus`
+- `Abisara neavei` — not confident of an established English name
+- `Abisares depressus` — not confident of an established English name
+- `Abisares viridipenne` — not confident of an established English name
+- `Abudefduf sexfasciatus` — not confident of an established English name
+- `Abudefduf sparoides` — not confident of an established English name
+- `Acanthocephala terminalis` — not confident of an established English name
+- `Acanthocercus ugandaensis` — not confident of an established English name
+- `Acanthothelphusa niloticus` — not confident of an established English name
+- `Acanthurus nigricauda` — not confident of an established English name
+- `Acanthurus nigrofuscus` — not confident of an established English name
+- `Acanthurus triostegus` — not confident of an established English name
+- `Acanthurus xanthopterus` — not confident of an established English name
+- `Achaea lienardi` — not confident of an established English name
+- `Acherontia atropos` — not confident of an established English name
+- `Acisoma trifidum` — not confident of an established English name
+- `Acontia discoidea` — not confident of an established English name
+- `Acraea bonasia` — not confident of an established English name
+- `Acraea cabira` — not confident of an established English name
+- `Acraea encedana` — not confident of an established English name
+- `Acraea encedon` — not confident of an established English name
+- `Acraea endoscota` — not confident of an established English name
+- `Acraea insignis` — not confident of an established English name
+- `Acraea jodutta` — not confident of an established English name
+- `Acraea pharsalus` — not confident of an established English name
+- `Acropsilus perminutus` — not confident of an established English name
+- `Adolfus africanus` — not confident of an established English name
+- `Adolfus jacksoni` — not confident of an established English name
+- `Adolfus kibonotensis` — not confident of an established English name
+- `Aenictus eugenii` — not confident of an established English name
+- `Aethriamanta rezia` — not confident of an established English name
+- `Afroanomalia pseudoclistopyga` — not confident of an established English name
+- `Afroanthracites viridis` — not confident of an established English name
+- `Afrolychas burdoi` — not confident of an established English name
+- `Agama dodomae` — not confident of an established English name
+- `Agama finchi` — not confident of an established English name
+- `Agama lionotus` — not confident of an established English name
+- `Agama mwanzae` — not confident of an established English name
+- `Agoma trimenii` — not confident of an established English name
+- `Agriocnemis maclachlani` — not confident of an established English name
+- `Agriocnemis victoria` — not confident of an established English name
+- `Agrius convolvuli` — not confident of an established English name
+- `Agrotera citrina` — not confident of an established English name
+- `Allocnemis nigripes` — not confident of an established English name
+- `Allograpta amphotera` — not confident of an established English name
+- `Altica lythri` — not confident of an established English name
+- `Amauris niavius` — not confident of an established English name
+- `Amauris ochlea` — not confident of an established English name
+- `Amblypsilopus pallidicornis` — not confident of an established English name
+- `Amegilla` — not confident of an established English name
+- `Amerila vitrea` — not confident of an established English name
+- `Amietia nutti` — not confident of an established English name
+- `Amnirana galamensis` — not confident of an established English name
+- `Amphicallia bellatrix` — not confident of an established English name
+- `Amphiprion akallopisos` — not confident of an established English name
+- `Amphiprion allardi` — not confident of an established English name
+- `Anacridium wernerellum` — not confident of an established English name
+- `Anadara antiquata` — not confident of an established English name
+- `Anax speratus` — not confident of an established English name
+- `Andromma deogratias` — not confident of an established English name
+- `Andromma divinagraciae` — not confident of an established English name
+- `Anisolabis vosseleri` — not confident of an established English name
+- `Anochetus katonae` — not confident of an established English name
+- `Anomis flava` — not confident of an established English name
+- `Antanartia schaeneia` — not confident of an established English name
+- `Anterhynchium natalense` — not confident of an established English name
+- `Anthene definita` — not confident of an established English name
+- `Anthene larydas` — not confident of an established English name
+- `Anthene ligures` — not confident of an established English name
+- `Anthia cavernosa` — not confident of an established English name
+- `Apelastoneurus biadimbi` — not confident of an established English name
+- `Apotmetus dilatatus` — not confident of an established English name
+- `Appias sylvia` — not confident of an established English name
+- `Archanara dissoluta` — not confident of an established English name
+- `Aresceutica subnuda` — not confident of an established English name
+- `Argiope australis` — not confident of an established English name
+- `Argiope flavipalpis` — not confident of an established English name
+- `Ariadne albifascia` — not confident of an established English name
+- `Ariadne enotrea` — not confident of an established English name
+- `Aroa discalis` — not confident of an established English name
+- `Arothron meleagris` — not confident of an established English name
+- `Arthroleptis stenodactylus` — not confident of an established English name
+- `Asota speciosa` — not confident of an established English name
+- `Aspidimorpha angolensis` — not confident of an established English name
+- `Asyndetus virgatus` — not confident of an established English name
+- `Atelocera serrata` — not confident of an established English name
+- `Aterica galene` — not confident of an established English name
+- `Atheris nitschei` — not confident of an established English name
+- `Atheris squamigera` — not confident of an established English name
+- `Atractaspis bibronii` — not confident of an established English name
+- `Atractaspis irregularis` — not confident of an established English name
+- `Auplopus mellipes` — not confident of an established English name
+- `Austruca occidentalis` — not confident of an established English name
+- `Azanus jesous` — not confident of an established English name
+- `Azanus moriqua` — not confident of an established English name
+- `Azanus natalensis` — not confident of an established English name
+- `Balistapus undulatus` — not confident of an established English name
+- `Baoris fatuellus` — not confident of an established English name
+- `Baris stacesmithi` — not confident of an established English name
+- `Batocnema africanus` — not confident of an established English name
+- `Bebearia carshena` — not confident of an established English name
+- `Bebearia cocalia` — not confident of an established English name
+- `Belenois aurota` — not confident of an established English name
+- `Belenois creona` — not confident of an established English name
+- `Belenois theora` — not confident of an established English name
+- `Belenois thysa` — not confident of an established English name
+- `Belonogaster brevitarsa` — not confident of an established English name
+- `Belonogaster juncea` — not confident of an established English name
+- `Belonogaster neavei` — not confident of an established English name
+- `Bematistes macaria` — not confident of an established English name
+- `Bicyclus ignobilis` — not confident of an established English name
+- `Bicyclus istaris` — not confident of an established English name
+- `Bicyclus jefferyi` — not confident of an established English name
+- `Bicyclus mollitia` — not confident of an established English name
+- `Biomphalaria pfeifferi` — not confident of an established English name
+- `Bipalium kewense` — not confident of an established English name
+- `Bitis arietans` — not confident of an established English name
+- `Blattella germanica` — not confident of an established English name
+- `Boaedon capensis` — not confident of an established English name
+- `Bocchoris inspersalis` — not confident of an established English name
+- `Boisea fulcrata` — not confident of an established English name
+- `Bothroponera talpa` — not confident of an established English name
+- `Brachionus angularis` — not confident of an established English name
+- `Brachionus budapestinensis` — not confident of an established English name
+- `Brachionus falcatus` — not confident of an established English name
+- `Brachionus plicatilis` — not confident of an established English name
+- `Brachionus urceolaris` — not confident of an established English name
+- `Brachypeplus planus` — not confident of an established English name
+- `Brachythemis impartita` — not confident of an established English name
+- `Brachythemis lacustris` — not confident of an established English name
+- `Brachythemis leucosticta` — not confident of an established English name
+- `Bradinopyga strachani` — not confident of an established English name
+- `Broadleysaurus major` — not confident of an established English name
+- `Buhoma depressiceps` — not confident of an established English name
+- `Bulinus forskalii` — not confident of an established English name
+- `Byblia anvatara` — not confident of an established English name
+- `Byblia ilithyia` — not confident of an established English name
+- `Cacyreus lingeus` — not confident of an established English name
+- `Cadarena pudoraria` — not confident of an established English name
+- `Calappa hepatica` — not confident of an established English name
+- `Calcinus laevimanus` — not confident of an established English name
+- `Calycomyza lantanae` — not confident of an established English name
+- `Calyptomyrmex duhun` — not confident of an established English name
+- `Camponotus acvapimensis` — not confident of an established English name
+- `Camponotus caesar` — not confident of an established English name
+- `Camponotus chrysurus` — not confident of an established English name
+- `Camponotus etiolipes` — not confident of an established English name
+- `Camponotus flavomarginatus` — not confident of an established English name
+- `Camponotus maculatus` — not confident of an established English name
+- `Camponotus rufoglaucus` — not confident of an established English name
+- `Camponotus vividus` — not confident of an established English name
+- `Cardioglossa cyaneospila` — not confident of an established English name
+- `Cardisoma carnifex` — not confident of an established English name
+- `Carpophilus hemipterus` — not confident of an established English name
+- `Cassiopea andromeda` — not confident of an established English name
+- `Catantops momboensis` — not confident of an established English name
+- `Catopsilia` — not confident of an established English name
+- `Catopsilia florella` — not confident of an established English name
+- `Catuna crithea` — not confident of an established English name
+- `Caura rufiventris` — not confident of an established English name
+- `Cephalopholis argus` — not confident of an established English name
+- `Cephonodes hylas` — not confident of an established English name
+- `Ceratophaga vastellus` — not confident of an established English name
+- `Ceratrichia flava` — not confident of an established English name
+- `Ceratrichia hollandi` — not confident of an established English name
+- `Ceriagrion glabrum` — not confident of an established English name
+- `Ceriagrion platystigma` — not confident of an established English name
+- `Ceriagrion whellani` — not confident of an established English name
+- `Ceriodaphnia cornuta` — not confident of an established English name
+- `Ceroplesis semitrabeata` — not confident of an established English name
+- `Ceryx burtti` — not confident of an established English name
+- `Chaetodera regalis` — not confident of an established English name
+- `Chaetodon auriga` — not confident of an established English name
+- `Chaetodon lunula` — not confident of an established English name
+- `Chaetodon trifasciatus` — not confident of an established English name
+- `Chaetodon xanthocephalus` — not confident of an established English name
+- `Chalcostephia flavifrons` — not confident of an established English name
+- `Chamaeleo dilepis` — not confident of an established English name
+- `Chamaeleo gracilis` — not confident of an established English name
+- `Charaxes cynthia` — not confident of an established English name
+- `Charaxes varanes` — not confident of an established English name
+- `Charaxes virilis` — not confident of an established English name
+- `Charaxes wakefieldi` — not confident of an established English name
+- `Cheilinus trilobatus` — not confident of an established English name
+- `Cheilomenes lunata` — not confident of an established English name
+- `Cheilomenes propinqua` — not confident of an established English name
+- `Cheilomenes sulphurea` — not confident of an established English name
+- `Chiasmia subcurvaria` — not confident of an established English name
+- `Chiloglanis kazumbei` — not confident of an established English name
+- `Chiromantis petersii` — not confident of an established English name
+- `Chiromantis xerampelina` — not confident of an established English name
+- `Chlidonoptera werneri` — not confident of an established English name
+- `Chlorocala africana` — not confident of an established English name
+- `Chloropoea boisduvalii` — not confident of an established English name
+- `Chloropoea eurytus` — not confident of an established English name
+- `Chloropoea lucretia` — not confident of an established English name
+- `Chlorurus sordidus` — not confident of an established English name
+- `Chondrorrhina specularis` — not confident of an established English name
+- `Chromis fieldi` — not confident of an established English name
+- `Chrysomya chloropyga` — not confident of an established English name
+- `Chrysomya megacephala` — not confident of an established English name
+- `Chrysops` — not confident of an established English name
+- `Chrysosoma leucopogon` — not confident of an established English name
+- `Chrysotoxum intermedium` — not confident of an established English name
+- `Chrysotus africanus` — not confident of an established English name
+- `Chrysotus arduus` — not confident of an established English name
+- `Chrysotus latealatus` — not confident of an established English name
+- `Cirina forda` — not confident of an established English name
+- `Citrinophila erastus` — not confident of an established English name
+- `Clarias gariepinus` — not confident of an established English name
+- `Clarias liocephalus` — not confident of an established English name
+- `Cletus ochraceus` — not confident of an established English name
+- `Clitodoca fenestralis` — not confident of an established English name
+- `Coeliades forestan` — not confident of an established English name
+- `Coeliades keithloa` — not confident of an established English name
+- `Coenobita rugosus` — not confident of an established English name
+- `Coenobita violascens` — not confident of an established English name
+- `Colias electo` — not confident of an established English name
+- `Colotis antevippe` — not confident of an established English name
+- `Colotis aurigineus` — not confident of an established English name
+- `Colotis danae` — not confident of an established English name
+- `Colotis euippe` — not confident of an established English name
+- `Colotis evagore` — not confident of an established English name
+- `Colotis hetaera` — not confident of an established English name
+- `Congolacerta vauereselli` — not confident of an established English name
+- `Conops flavifrons` — not confident of an established English name
+- `Conus archiepiscopus` — not confident of an established English name
+- `Coptodon rendalli` — not confident of an established English name
+- `Cordylus tropidosternum` — not confident of an established English name
+- `Coris formosa` — not confident of an established English name
+- `Corythoichthys flavofasciatus` — not confident of an established English name
+- `Crataraea suturalis` — not confident of an established English name
+- `Crematogaster castanea` — not confident of an established English name
+- `Crematogaster clariventris` — not confident of an established English name
+- `Crematogaster jeanneli` — not confident of an established English name
+- `Crematogaster peringueyi` — not confident of an established English name
+- `Crematogaster sjostedti` — not confident of an established English name
+- `Crenigomphus renei` — not confident of an established English name
+- `Crocodylus niloticus` — not confident of an established English name
+- `Crocothemis erythraea` — not confident of an established English name
+- `Crocothemis sanguinolenta` — not confident of an established English name
+- `Crotaphopeltis hotamboeia` — not confident of an established English name
+- `Cryptacrus comes` — not confident of an established English name
+- `Cryptoblepharus africanus` — not confident of an established English name
+- `Ctenochaetus striatus` — not confident of an established English name
+- `Ctenochaetus truncatus` — not confident of an established English name
+- `Culcita schmideliana` — not confident of an established English name
+- `Cyligramma latona` — not confident of an established English name
+- `Cymothoe caenis` — not confident of an established English name
+- `Cymothoe herminia` — not confident of an established English name
+- `Cynandra opis` — not confident of an established English name
+- `Cypholoba perspicillaris` — not confident of an established English name
+- `Cyphomyrus discorhynchus` — not confident of an established English name
+- `Cypraea tigris` — not confident of an established English name
+- `Cyprinus carpio` — not confident of an established English name
+- `Daclera punctata` — not confident of an established English name
+- `Daphnis nerii` — not confident of an established English name
+- `Dardanus megistos` — not confident of an established English name
+- `Dasychira georgiana` — not confident of an established English name
+- `Dasypeltis medici` — not confident of an established English name
+- `Deckenia mitis` — not confident of an established English name
+- `Delta` — not confident of an established English name
+- `Delta dimidiatipenne` — not confident of an established English name
+- `Dendroaspis angusticeps` — not confident of an established English name
+- `Dendroaspis polylepis` — not confident of an established English name
+- `Diabolocatantops axillaris` — not confident of an established English name
+- `Diagrynia africana` — not confident of an established English name
+- `Diaphanosoma excisum` — not confident of an established English name
+- `Diaphorus rita` — not confident of an established English name
+- `Dictyophorus griseus` — not confident of an established English name
+- `Dilophus erythraeus` — not confident of an established English name
+- `Dilophus nuptus` — not confident of an established English name
+- `Dilophus vicarius` — not confident of an established English name
+- `Diodon liturosus` — not confident of an established English name
+- `Dioncomena ornata` — not confident of an established English name
+- `Diplognatha gagates` — not confident of an established English name
+- `Dipsadoboa flavida` — not confident of an established English name
+- `Dispholidus typus` — not confident of an established English name
+- `Dolabella auricularia` — not confident of an established English name
+- `Donax faba` — not confident of an established English name
+- `Dorylus affinis` — not confident of an established English name
+- `Dorylus kohli` — not confident of an established English name
+- `Dorylus nigricans` — not confident of an established English name
+- `Dorylus wilverthi` — not confident of an established English name
+- `Dotilla fenestrata` — not confident of an established English name
+- `Drosophila melanogaster` — not confident of an established English name
+- `Dysdercus fasciatus` — not confident of an established English name
+- `Dysgonia torrida` — not confident of an established English name
+- `Earias biplaga` — not confident of an established English name
+- `Earias insulana` — not confident of an established English name
+- `Echinometra mathaei` — not confident of an established English name
+- `Echinopora hirsutissima` — not confident of an established English name
+- `Ectemnius cephalotes` — not confident of an established English name
+- `Enteromius cercops` — not confident of an established English name
+- `Epibolus pulchripes` — not confident of an established English name
+- `Epinephelus fasciatus` — not confident of an established English name
+- `Epinephelus merra` — not confident of an established English name
+- `Epinephelus spilotoceps` — not confident of an established English name
+- `Epiphora mythimnia` — not confident of an established English name
+- `Episyron histrio` — not confident of an established English name
+- `Episyrphus balteatus` — not confident of an established English name
+- `Erebus walkeri` — not confident of an established English name
+- `Eretis lugens` — not confident of an established English name
+- `Eretis umbra` — not confident of an established English name
+- `Eretmocera laetissima` — not confident of an established English name
+- `Eriphia smithii` — not confident of an established English name
+- `Eristalinus taeniops` — not confident of an established English name
+- `Eristalis arbustorum` — not confident of an established English name
+- `Ethmostigmus trigonopodus` — not confident of an established English name
+- `Euchloron megaera` — not confident of an established English name
+- `Euchrysops malathana` — not confident of an established English name
+- `Eudocima materna` — not confident of an established English name
+- `Euphaedra alacris` — not confident of an established English name
+- `Euphaedra imitans` — not confident of an established English name
+- `Euphaedra medon` — not confident of an established English name
+- `Euphaedra neophron` — not confident of an established English name
+- `Euphaedra rattrayi` — not confident of an established English name
+- `Euphaedra rex` — not confident of an established English name
+- `Euphaedra uganda` — not confident of an established English name
+- `Euproctis fasciata` — not confident of an established English name
+- `Euptera kinugnana` — not confident of an established English name
+- `Eurema brigitta` — not confident of an established English name
+- `Eurema desjardinsii` — not confident of an established English name
+- `Eurema floricola` — not confident of an established English name
+- `Eurema hapale` — not confident of an established English name
+- `Eurema hecabe` — not confident of an established English name
+- `Eurema senegalensis` — not confident of an established English name
+- `Eurrhyparodes bracteolalis` — not confident of an established English name
+- `Eurytela dryope` — not confident of an established English name
+- `Eurytela hiarbas` — not confident of an established English name
+- `Falcatula falcatus` — not confident of an established English name
+- `Falcuna orientalis` — not confident of an established English name
+- `Filinia opoliensis` — not confident of an established English name
+- `Fungia fungites` — not confident of an established English name
+- `Gasteracantha falcicornis` — not confident of an established English name
+- `Gasteracantha sanguinolenta` — not confident of an established English name
+- `Glutophrissa epaphia` — not confident of an established English name
+- `Goetghebueromyia paradoxa` — not confident of an established English name
+- `Gomphosus caeruleus` — not confident of an established English name
+- `Grallatotermes africanus` — not confident of an established English name
+- `Grammodes stolida` — not confident of an established English name
+- `Graphium antheus` — not confident of an established English name
+- `Graphium leonidas` — not confident of an established English name
+- `Grapsus tenuicrustatus` — not confident of an established English name
+- `Graptostethus servus` — not confident of an established English name
+- `Gronoceras cinctum` — not confident of an established English name
+- `Gymnodoris ceylonica` — not confident of an established English name
+- `Gymnothorax flavimarginatus` — not confident of an established English name
+- `Gymnothorax griseus` — not confident of an established English name
+- `Gynacantha victoriae` — not confident of an established English name
+- `Gyraulus connollyi` — not confident of an established English name
+- `Hadrothemis coacta` — not confident of an established English name
+- `Hadrothemis defecta` — not confident of an established English name
+- `Hadrothemis infesta` — not confident of an established English name
+- `Halichoeres hortulanus` — not confident of an established English name
+- `Halictus centrosus` — not confident of an established English name
+- `Halictus ligatus` — not confident of an established English name
+- `Hamanumida daedalus` — not confident of an established English name
+- `Haplochromis crebridens` — not confident of an established English name
+- `Haplochromis kamiranzovu` — not confident of an established English name
+- `Haplochromis vittatus` — not confident of an established English name
+- `Harpendyreus marungensis` — not confident of an established English name
+- `Hasarius adansoni` — not confident of an established English name
+- `Heliobolus spekii` — not confident of an established English name
+- `Heliocopris japetus` — not confident of an established English name
+- `Hemerophanes libyra` — not confident of an established English name
+- `Hemidactylus mabouia` — not confident of an established English name
+- `Hemigymnus fasciatus` — not confident of an established English name
+- `Hemistigma albipunctum` — not confident of an established English name
+- `Hemisus marmoratus` — not confident of an established English name
+- `Hermetia illucens` — not confident of an established English name
+- `Heteracris brevipennis` — not confident of an established English name
+- `Heteropoda venatoria` — not confident of an established English name
+- `Heterorrhina elegans` — not confident of an established English name
+- `Hildebrandtia ornata` — not confident of an established English name
+- `Hodotermes mossambicus` — not confident of an established English name
+- `Holmelgonia afromontana` — not confident of an established English name
+- `Holmelgonia bosnasutus` — not confident of an established English name
+- `Holmelgonia disconveniens` — not confident of an established English name
+- `Holothuria atra` — not confident of an established English name
+- `Holothuria hilla` — not confident of an established English name
+- `Hoplobatrachus occipitalis` — not confident of an established English name
+- `Hottentotta ugandaensis` — not confident of an established English name
+- `Hydara tenuicornis` — not confident of an established English name
+- `Hydrophilus aculeatus` — not confident of an established English name
+- `Hyllus argyrotoxus` — not confident of an established English name
+- `Hymenia perspectalis` — not confident of an established English name
+- `Hypena commixtalis` — not confident of an established English name
+- `Hyperolius castaneus` — not confident of an established English name
+- `Hyperolius cinnamomeoventris` — not confident of an established English name
+- `Hyperolius glandicolor` — not confident of an established English name
+- `Hyperolius howelli` — not confident of an established English name
+- `Hyperolius hutsebauti` — not confident of an established English name
+- `Hyperolius kivuensis` — not confident of an established English name
+- `Hyperolius tuberculatus` — not confident of an established English name
+- `Hyperolius tuberilinguis` — not confident of an established English name
+- `Hyperolius viridiflavus` — not confident of an established English name
+- `Hypolimnas dinarcha` — not confident of an established English name
+- `Hypolimnas dubius` — not confident of an established English name
+- `Hypolimnas misippus` — not confident of an established English name
+- `Hypolimnas salmacis` — not confident of an established English name
+- `Hypolycaena hatita` — not confident of an established English name
+- `Hypolycaena philippus` — not confident of an established English name
+- `Hypoponera cammerunensis` — not confident of an established English name
+- `Hypoponera dulcis` — not confident of an established English name
+- `Hypoponera fatiga` — not confident of an established English name
+- `Hypoponera occidentalis` — not confident of an established English name
+- `Hypoponera perparva` — not confident of an established English name
+- `Hypoponera punctatissima` — not confident of an established English name
+- `Hypoponera ragusai` — not confident of an established English name
+- `Ictinogomphus ferox` — not confident of an established English name
+- `Insignorthezia insignis` — not confident of an established English name
+- `Isturgia deerraria` — not confident of an established English name
+- `Junonia antilope` — not confident of an established English name
+- `Junonia archesia` — not confident of an established English name
+- `Junonia chorimene` — not confident of an established English name
+- `Junonia hierta` — not confident of an established English name
+- `Junonia limnoria` — not confident of an established English name
+- `Junonia natalica` — not confident of an established English name
+- `Junonia oenone` — not confident of an established English name
+- `Junonia sinuata` — not confident of an established English name
+- `Junonia sophia` — not confident of an established English name
+- `Junonia stygia` — not confident of an established English name
+- `Junonia terea` — not confident of an established English name
+- `Junonia westermanni` — not confident of an established English name
+- `Karasekia pugionata` — not confident of an established English name
+- `Kassina senegalensis` — not confident of an established English name
+- `Keratella cochlearis` — not confident of an established English name
+- `Keratella tropica` — not confident of an established English name
+- `Kheper nigroaeneus` — not confident of an established English name
+- `Kinixys spekii` — not confident of an established English name
+- `Kinixys zombensis` — not confident of an established English name
+- `Kinyongia boehmei` — not confident of an established English name
+- `Kinyongia matschiei` — not confident of an established English name
+- `Kinyongia multituberculata` — not confident of an established English name
+- `Kinyongia tavetana` — not confident of an established English name
+- `Kinyongia tenuis` — not confident of an established English name
+- `Kyphosus cinerascens` — not confident of an established English name
+- `Labroides bicolor` — not confident of an established English name
+- `Labroides dimidiatus` — not confident of an established English name
+- `Lachnoptera ayresii` — not confident of an established English name
+- `Lachnoptera iole` — not confident of an established English name
+- `Laelia fracta` — not confident of an established English name
+- `Lagria villosa` — not confident of an established English name
+- `Lampides boeticus` — not confident of an established English name
+- `Lamprophaia ablactalis` — not confident of an established English name
+- `Larinopoda tera` — not confident of an established English name
+- `Latastia longicaudata` — not confident of an established English name
+- `Latona madagascariensis` — not confident of an established English name
+- `Lecane bulla` — not confident of an established English name
+- `Lepas indica` — not confident of an established English name
+- `Lepella lepeletier` — not confident of an established English name
+- `Lepisiota capensis` — not confident of an established English name
+- `Leptoglossus gonagra` — not confident of an established English name
+- `Leptomyrina hirundo` — not confident of an established English name
+- `Leptopelis bocagii` — not confident of an established English name
+- `Leptopelis grandiceps` — not confident of an established English name
+- `Leptopelis kivuensis` — not confident of an established English name
+- `Leptopelis mtoewaate` — not confident of an established English name
+- `Leptosia alcesta` — not confident of an established English name
+- `Leptosia nina` — not confident of an established English name
+- `Leptosia nupta` — not confident of an established English name
+- `Leucauge argyrescens` — not confident of an established English name
+- `Leucauge auronotum` — not confident of an established English name
+- `Leucauge medjensis` — not confident of an established English name
+- `Leucostrophus alterhirundo` — not confident of an established English name
+- `Libythea labdaca` — not confident of an established English name
+- `Likoma apicalis` — not confident of an established English name
+- `Limaformosa capensis` — not confident of an established English name
+- `Linckia multifora` — not confident of an established English name
+- `Lissachatina fulica` — not confident of an established English name
+- `Lissonota` — not confident of an established English name
+- `Lucilia sericata` — not confident of an established English name
+- `Lycaena phlaeas` — not confident of an established English name
+- `Lycophidion capense` — not confident of an established English name
+- `Lygodactylus capensis` — not confident of an established English name
+- `Lygodactylus keniensis` — not confident of an established English name
+- `Lygodactylus mombasicus` — not confident of an established English name
+- `Lygodactylus picturatus` — not confident of an established English name
+- `Macroscytus brunneus` — not confident of an established English name
+- `Macrotermes bellicosus` — not confident of an established English name
+- `Macrotermes subhyalinus` — not confident of an established English name
+- `Malacochersus tornieri` — not confident of an established English name
+- `Maruca vitrata` — not confident of an established English name
+- `Medetera maynei` — not confident of an established English name
+- `Medetera normalis` — not confident of an established English name
+- `Megaponera analis` — not confident of an established English name
+- `Megaraneus gabonensis` — not confident of an established English name
+- `Meiacanthus mossambicus` — not confident of an established English name
+- `Melanitis leda` — not confident of an established English name
+- `Melanoides tuberculata` — not confident of an established English name
+- `Melanostoma mellina` — not confident of an established English name
+- `Merostenus speculum` — not confident of an established English name
+- `Mesocnemis singularis` — not confident of an established English name
+- `Micraphe lateritia` — not confident of an established English name
+- `Microcerotermes parvulus` — not confident of an established English name
+- `Mimacraea krausi` — not confident of an established English name
+- `Miomantis binotata` — not confident of an established English name
+- `Mochlus sundevallii` — not confident of an established English name
+- `Moina micrura` — not confident of an established English name
+- `Monetaria annulus` — not confident of an established English name
+- `Monomorium invidium` — not confident of an established English name
+- `Monomorium manir` — not confident of an established English name
+- `Montatheris hindii` — not confident of an established English name
+- `Morphacris fasciata` — not confident of an established English name
+- `Mota` — not confident of an established English name
+- `Murphydrela kreagra` — not confident of an established English name
+- `Murphydrela neptuna` — not confident of an established English name
+- `Musca domestica` — not confident of an established English name
+- `Mycalesis anynana` — not confident of an established English name
+- `Mycalesis rhacotis` — not confident of an established English name
+- `Mycalesis vulgaris` — not confident of an established English name
+- `Mylothris agathina` — not confident of an established English name
+- `Mylothris bernice` — not confident of an established English name
+- `Mylothris chloris` — not confident of an established English name
+- `Myrmicaria natalensis` — not confident of an established English name
+- `Myrmicaria opaciventris` — not confident of an established English name
+- `Naja nigricollis` — not confident of an established English name
+- `Naja subfulva` — not confident of an established English name
+- `Nardoa variolata` — not confident of an established English name
+- `Naso brevirostris` — not confident of an established English name
+- `Nausinoe geometralis` — not confident of an established English name
+- `Neoitamus angusticornis` — not confident of an established English name
+- `Neostylopyga rhombifolia` — not confident of an established English name
+- `Nephele aequivalens` — not confident of an established English name
+- `Nephele comma` — not confident of an established English name
+- `Nepheronia argia` — not confident of an established English name
+- `Nepheronia thalassina` — not confident of an established English name
+- `Nephilingis cruentata` — not confident of an established English name
+- `Nephotettix afer` — not confident of an established English name
+- `Neptidopsis ophione` — not confident of an established English name
+- `Neptis agouale` — not confident of an established English name
+- `Neptis melicerta` — not confident of an established English name
+- `Neptis nemetes` — not confident of an established English name
+- `Neptis nysiades` — not confident of an established English name
+- `Neptis saclava` — not confident of an established English name
+- `Neptis serena` — not confident of an established English name
+- `Nerita plicata` — not confident of an established English name
+- `Nesciothemis farinosa` — not confident of an established English name
+- `Notarcha quaternalis` — not confident of an established English name
+- `Notiothemis robertsi` — not confident of an established English name
+- `Novaculichthys taeniourus` — not confident of an established English name
+- `Octopus cyanea` — not confident of an established English name
+- `Ocymyrmex weitzeckeri` — not confident of an established English name
+- `Ocypode ryderi` — not confident of an established English name
+- `Odontomachus assiniensis` — not confident of an established English name
+- `Odontomachus troglodytes` — not confident of an established English name
+- `Odontotermes amaniensis` — not confident of an established English name
+- `Odontotermes badius` — not confident of an established English name
+- `Odontotermes boranicus` — not confident of an established English name
+- `Odontotermes lacustris` — not confident of an established English name
+- `Oecophylla longinoda` — not confident of an established English name
+- `Omalus aeneus` — not confident of an established English name
+- `Oncopeltus famelicus` — not confident of an established English name
+- `Ophiocoma scolopendrina` — not confident of an established English name
+- `Ophiomastix venosa` — not confident of an established English name
+- `Ophiomyia phaseoli` — not confident of an established English name
+- `Oreochromis niloticus` — not confident of an established English name
+- `Oreochromis variabilis` — not confident of an established English name
+- `Orthetrum austeni` — not confident of an established English name
+- `Orthetrum brachiale` — not confident of an established English name
+- `Orthetrum caffrum` — not confident of an established English name
+- `Orthetrum camerunense` — not confident of an established English name
+- `Orthetrum chrysostigma` — not confident of an established English name
+- `Orthetrum hintzi` — not confident of an established English name
+- `Orthetrum stemmale` — not confident of an established English name
+- `Orthetrum trinacria` — not confident of an established English name
+- `Orthomorpha coarctata` — not confident of an established English name
+- `Oryctes monoceros` — not confident of an established English name
+- `Osmodes hollandi` — not confident of an established English name
+- `Ostracion cubicus` — not confident of an established English name
+- `Ostracion meleagris` — not confident of an established English name
+- `Ovula ovum` — not confident of an established English name
+- `Pachnoda ephippiata` — not confident of an established English name
+- `Pachnoda fissipuncta` — not confident of an established English name
+- `Pachnoda sinuata` — not confident of an established English name
+- `Pachycondyla pachyderma` — not confident of an established English name
+- `Pachycondyla stigma` — not confident of an established English name
+- `Pachygnatha bispiralis` — not confident of an established English name
+- `Pachygnatha intermedia` — not confident of an established English name
+- `Pachygnatha procincta` — not confident of an established English name
+- `Pachygnatha ventricosa` — not confident of an established English name
+- `Paleopragma cabellai` — not confident of an established English name
+- `Palloptera ustulata` — not confident of an established English name
+- `Palpita vitrealis` — not confident of an established English name
+- `Palpopleura jucunda` — not confident of an established English name
+- `Palpopleura lucia` — not confident of an established English name
+- `Palpopleura portia` — not confident of an established English name
+- `Paltothyreus tarsatus` — not confident of an established English name
+- `Panaspis wahlbergii` — not confident of an established English name
+- `Pandinoides cavimanus` — not confident of an established English name
+- `Pandinurus exitialis` — not confident of an established English name
+- `Pantala flavescens` — not confident of an established English name
+- `Papilio chrapkowskii` — not confident of an established English name
+- `Papilio constantinus` — not confident of an established English name
+- `Papilio dardanus` — not confident of an established English name
+- `Papilio echerioides` — not confident of an established English name
+- `Papilio hesperus` — not confident of an established English name
+- `Papilio lormieri` — not confident of an established English name
+- `Papilio mackinnoni` — not confident of an established English name
+- `Papilio nireus` — not confident of an established English name
+- `Papilio phorcas` — not confident of an established English name
+- `Papilio rex` — not confident of an established English name
+- `Papilio sosia` — not confident of an established English name
+- `Paracleros biguttulus` — not confident of an established English name
+- `Paragomphus genei` — not confident of an established English name
+- `Paraleptuca chlorophthalmus` — not confident of an established English name
+- `Parancistrocerus perennis` — not confident of an established English name
+- `Parapercis hexophtalma` — not confident of an established English name
+- `Paraptecticus viduatus` — not confident of an established English name
+- `Parasesarma guttatum` — not confident of an established English name
+- `Parasesarma samawati` — not confident of an established English name
+- `Paratrechina jaegerskioeldi` — not confident of an established English name
+- `Parazyxomma flavicans` — not confident of an established English name
+- `Pardaleodes incerta` — not confident of an established English name
+- `Paropioxys jucundus` — not confident of an established English name
+- `Pelomedusa subrufa` — not confident of an established English name
+- `Pelusios gabonensis` — not confident of an established English name
+- `Pentila pauli` — not confident of an established English name
+- `Periplaneta americana` — not confident of an established English name
+- `Phalanta columbina` — not confident of an established English name
+- `Phalanta phalantha` — not confident of an established English name
+- `Phaon iridipennis` — not confident of an established English name
+- `Phasia pusilla` — not confident of an established English name
+- `Pheidole aurivillii` — not confident of an established English name
+- `Pheidole crassinoda` — not confident of an established English name
+- `Pheidole dea` — not confident of an established English name
+- `Pheidole liengmei` — not confident of an established English name
+- `Pheidole megacephala` — not confident of an established English name
+- `Pheidole nigeriensis` — not confident of an established English name
+- `Pheidole speculifera` — not confident of an established English name
+- `Pheidologeton diversus` — not confident of an established English name
+- `Philematium femorale` — not confident of an established English name
+- `Philothamnus bequaerti` — not confident of an established English name
+- `Philothamnus heterolepidotus` — not confident of an established English name
+- `Philothamnus macrops` — not confident of an established English name
+- `Philothamnus punctatus` — not confident of an established English name
+- `Phlugidia kisarawe` — not confident of an established English name
+- `Phrynobatrachus acridoides` — not confident of an established English name
+- `Phrynobatrachus auritus` — not confident of an established English name
+- `Phrynobatrachus keniensis` — not confident of an established English name
+- `Phrynobatrachus latifrons` — not confident of an established English name
+- `Phrynobatrachus mababiensis` — not confident of an established English name
+- `Phrynobatrachus natalensis` — not confident of an established English name
+- `Phrynobatrachus parvulus` — not confident of an established English name
+- `Phrynobatrachus scheffleri` — not confident of an established English name
+- `Phrynomantis bifasciatus` — not confident of an established English name
+- `Phrynoponera gabonensis` — not confident of an established English name
+- `Phyllidia varicosa` — not confident of an established English name
+- `Phyllocrania paradoxa` — not confident of an established English name
+- `Physella acuta` — not confident of an established English name
+- `Pinacopteryx eriphia` — not confident of an established English name
+- `Pisilus tipuliformis` — not confident of an established English name
+- `Plagiolepis alluaudi` — not confident of an established English name
+- `Plationus patulus` — not confident of an established English name
+- `Platycorynus dejeani` — not confident of an established English name
+- `Platycypha caligata` — not confident of an established English name
+- `Platythyrea cribrinodis` — not confident of an established English name
+- `Plectroglyphidodon dickii` — not confident of an established English name
+- `Plectroglyphidodon lacrymatus` — not confident of an established English name
+- `Plexippus petersi` — not confident of an established English name
+- `Poecilia reticulata` — not confident of an established English name
+- `Polistes africanus` — not confident of an established English name
+- `Polistes badius` — not confident of an established English name
+- `Polistes fuscatus` — not confident of an established English name
+- `Polistes instabilis` — not confident of an established English name
+- `Pollimyrus nigricans` — not confident of an established English name
+- `Polyptychoides grayii` — not confident of an established English name
+- `Polyrhachis gagates` — not confident of an established English name
+- `Polyrhachis schistacea` — not confident of an established English name
+- `Polytoxon robustum` — not confident of an established English name
+- `Pomacanthus semicirculatus` — not confident of an established English name
+- `Precis octavia` — not confident of an established English name
+- `Pristomyrmex africanus` — not confident of an established English name
+- `Prosopalpus styla` — not confident of an established English name
+- `Prosymna stuhlmanni` — not confident of an established English name
+- `Protogoniomorpha parhassus` — not confident of an established English name
+- `Protopterus aethiopicus` — not confident of an established English name
+- `Protoreaster lincki` — not confident of an established English name
+- `Psammophis mossambicus` — not confident of an established English name
+- `Psammophis orientalis` — not confident of an established English name
+- `Pseudagrion hageni` — not confident of an established English name
+- `Pseudagrion kersteni` — not confident of an established English name
+- `Pseudagrion nubicum` — not confident of an established English name
+- `Pseudaphelia apollinaris` — not confident of an established English name
+- `Pseudocrenilabrus multicolor` — not confident of an established English name
+- `Pseudoneptis bugandensis` — not confident of an established English name
+- `Psyllobora variegata` — not confident of an established English name
+- `Pteredoa monosticta` — not confident of an established English name
+- `Pterinochilus murinus` — not confident of an established English name
+- `Pterois antennata` — not confident of an established English name
+- `Pterois miles` — not confident of an established English name
+- `Pteroteinon caenira` — not confident of an established English name
+- `Ptychadena anchietae` — not confident of an established English name
+- `Ptychadena mascareniensis` — not confident of an established English name
+- `Ptychadena nilotica` — not confident of an established English name
+- `Ptychadena oxyrhynchus` — not confident of an established English name
+- `Ptychadena schillukorum` — not confident of an established English name
+- `Pyrausta gemmiferalis` — not confident of an established English name
+- `Python natalensis` — not confident of an established English name
+- `Python sebae` — not confident of an established English name
+- `Quamtana kitahurira` — not confident of an established English name
+- `Radianthus magnifica` — not confident of an established English name
+- `Radix natalensis` — not confident of an established English name
+- `Rhainopomma usambaricum` — not confident of an established English name
+- `Rhamphiophis rostratus` — not confident of an established English name
+- `Rhampholeon boulengeri` — not confident of an established English name
+- `Rhampholeon temporalis` — not confident of an established English name
+- `Rhinomuraena quaesita` — not confident of an established English name
+- `Rhipicephalus pulchellus` — not confident of an established English name
+- `Rhynocoris segmentarius` — not confident of an established English name
+- `Rhyothemis fenestrina` — not confident of an established English name
+- `Rieppeleon brevicaudatus` — not confident of an established English name
+- `Roduniella insipida` — not confident of an established English name
+- `Ropalidia nobilis` — not confident of an established English name
+- `Ropalidia unidentata` — not confident of an established English name
+- `Rufoclanis numosae` — not confident of an established English name
+- `Salamis anacardii` — not confident of an established English name
+- `Salamis cacta` — not confident of an established English name
+- `Sameodes cancellalis` — not confident of an established English name
+- `Sarangesa maculata` — not confident of an established English name
+- `Sarcophaga` — not confident of an established English name
+- `Sarcophaga bullata` — not confident of an established English name
+- `Scarus frenatus` — not confident of an established English name
+- `Scarus rubroviolaceus` — not confident of an established English name
+- `Sclerophrys garmani` — not confident of an established English name
+- `Sclerophrys gutturalis` — not confident of an established English name
+- `Sclerophrys maculata` — not confident of an established English name
+- `Sclerophrys pusilla` — not confident of an established English name
+- `Scutigera coleoptrata` — not confident of an established English name
+- `Sepsis thoracica` — not confident of an established English name
+- `Sibylla pretiosa` — not confident of an established English name
+- `Sobarocephala myllolabis` — not confident of an established English name
+- `Solenopsis punctaticeps` — not confident of an established English name
+- `Sphaerocoris annulus` — not confident of an established English name
+- `Sphaerophoria scripta` — not confident of an established English name
+- `Sphex satanas` — not confident of an established English name
+- `Sphex tomentosus` — not confident of an established English name
+- `Sphingomorpha chlorea` — not confident of an established English name
+- `Spialia diomus` — not confident of an established English name
+- `Spialia spio` — not confident of an established English name
+- `Spilostethus pandurus` — not confident of an established English name
+- `Spirula spirula` — not confident of an established English name
+- `Spoladea recurvalis` — not confident of an established English name
+- `Stenichnus scutellaris` — not confident of an established English name
+- `Stenochora lancinalis` — not confident of an established English name
+- `Stenoschmidtia elegans` — not confident of an established English name
+- `Sternocera castanea` — not confident of an established English name
+- `Sternotomis variabilis` — not confident of an established English name
+- `Stigmochelys pardalis` — not confident of an established English name
+- `Strongylopus merumontanus` — not confident of an established English name
+- `Strumigenys rukha` — not confident of an established English name
+- `Sufflamen chrysopterum` — not confident of an established English name
+- `Suragina bezzii` — not confident of an established English name
+- `Synagris analis` — not confident of an established English name
+- `Synapta maculata` — not confident of an established English name
+- `Synclera traducalis` — not confident of an established English name
+- `Syritta pipiens` — not confident of an established English name
+- `Syrphus ribesii` — not confident of an established English name
+- `Tachytrechus bracteatus` — not confident of an established English name
+- `Tachytrechus tessellatus` — not confident of an established English name
+- `Taenianotus triacanthus` — not confident of an established English name
+- `Taeniura lymma` — not confident of an established English name
+- `Tagiades flesus` — not confident of an established English name
+- `Tanzanimyia ugandaensis` — not confident of an established English name
+- `Technomyrmex albipes` — not confident of an established English name
+- `Technomyrmex ilgi` — not confident of an established English name
+- `Telchinia acerata` — not confident of an established English name
+- `Telchinia bonasia` — not confident of an established English name
+- `Telchinia encedon` — not confident of an established English name
+- `Telchinia lycoa` — not confident of an established English name
+- `Telchinia serena` — not confident of an established English name
+- `Tenebrio molitor` — not confident of an established English name
+- `Terastia meticulosalis` — not confident of an established English name
+- `Teratoneura isabellae` — not confident of an established English name
+- `Terpnistria zebrata` — not confident of an established English name
+- `Tetramorium aculeatum` — not confident of an established English name
+- `Tetramorium brevispinosum` — not confident of an established English name
+- `Tetramorium caldarium` — not confident of an established English name
+- `Tetramorium cristatum` — not confident of an established English name
+- `Tetramorium delagoense` — not confident of an established English name
+- `Tetramorium lucayanum` — not confident of an established English name
+- `Tetramorium nodiferum` — not confident of an established English name
+- `Tetramorium pinnipilum` — not confident of an established English name
+- `Tetramorium pullulum` — not confident of an established English name
+- `Tetramorium sericeiventre` — not confident of an established English name
+- `Tetramorium snellingi` — not confident of an established English name
+- `Tetraponera pumila` — not confident of an established English name
+- `Tetrathemis corduliformis` — not confident of an established English name
+- `Tettigoniella nigrinervis` — not confident of an established English name
+- `Thalassoma hardwicke` — not confident of an established English name
+- `Thalassoma hebraicum` — not confident of an established English name
+- `Thalassoma lunare` — not confident of an established English name
+- `Thelotornis mossambicanus` — not confident of an established English name
+- `Thelotornis usambaricus` — not confident of an established English name
+- `Theretra capensis` — not confident of an established English name
+- `Thermocyclops emini` — not confident of an established English name
+- `Thermoniphas alberici` — not confident of an established English name
+- `Thinophilus indigenus` — not confident of an established English name
+- `Thinophilus splendidus` — not confident of an established English name
+- `Tholymis tillarga` — not confident of an established English name
+- `Thomisus blandus` — not confident of an established English name
+- `Thyene inflata` — not confident of an established English name
+- `Thyreus nitidulus` — not confident of an established English name
+- `Tirumala formosa` — not confident of an established English name
+- `Tirumala petiverana` — not confident of an established English name
+- `Tivela damaoides` — not confident of an established English name
+- `Tomopterna marmorata` — not confident of an established English name
+- `Trachylepis maculilabris` — not confident of an established English name
+- `Trachylepis perrotetii` — not confident of an established English name
+- `Trachylepis planifrons` — not confident of an established English name
+- `Trachylepis quinquetaeniata` — not confident of an established English name
+- `Trachylepis striata` — not confident of an established English name
+- `Trachylepis varia` — not confident of an established English name
+- `Trachylepis wahlbergii` — not confident of an established English name
+- `Tramea basilaris` — not confident of an established English name
+- `Trichonephila fenestrata` — not confident of an established English name
+- `Trichonephila inaurata` — not confident of an established English name
+- `Trichrysis inops` — not confident of an established English name
+- `Tridacna maxima` — not confident of an established English name
+- `Trigonodes hyppasia` — not confident of an established English name
+- `Trinervitermes dispar` — not confident of an established English name
+- `Trioceros deremensis` — not confident of an established English name
+- `Trioceros ellioti` — not confident of an established English name
+- `Trioceros hoehnelii` — not confident of an established English name
+- `Trioceros johnstoni` — not confident of an established English name
+- `Trioceros kinangopensis` — not confident of an established English name
+- `Trioceros rudis` — not confident of an established English name
+- `Trioceros werneri` — not confident of an established English name
+- `Tripneustes gratilla` — not confident of an established English name
+- `Trithemis annulata` — not confident of an established English name
+- `Trithemis arteriosa` — not confident of an established English name
+- `Trithemis hecate` — not confident of an established English name
+- `Trithemis nuptialis` — not confident of an established English name
+- `Tropocyclops confinis` — not confident of an established English name
+- `Tropocyclops tenellus` — not confident of an established English name
+- `Tubuca urvillei` — not confident of an established English name
+- `Ulopeza conigeralis` — not confident of an established English name
+- `Umma saphirina` — not confident of an established English name
+- `Uranothauma falkensteini` — not confident of an established English name
+- `Uroplectes fischeri` — not confident of an established English name
+- `Urothemis assignata` — not confident of an established English name
+- `Urothemis edwardsii` — not confident of an established English name
+- `Utetheisa elata` — not confident of an established English name
+- `Utetheisa pulchella` — not confident of an established English name
+- `Vanessa cardui` — not confident of an established English name
+- `Vanessula milca` — not confident of an established English name
+- `Varanus albigularis` — not confident of an established English name
+- `Varanus niloticus` — not confident of an established English name
+- `Volucella pellucens` — not confident of an established English name
+- `Xenopus borealis` — not confident of an established English name
+- `Xenopus muelleri` — not confident of an established English name
+- `Xenopus victorianus` — not confident of an established English name
+- `Xenopus wittei` — not confident of an established English name
+- `Xiphoceriana atrox` — not confident of an established English name
+- `Xylocopa` — not confident of an established English name
+- `Xylocopa caffra` — not confident of an established English name
+- `Xylocopa flavicollis` — not confident of an established English name
+- `Xylocopa flavorufa` — not confident of an established English name
+- `Xylocopa inconstans` — not confident of an established English name
+- `Xylocopa nigrita` — not confident of an established English name
+- `Xylocopa olivacea` — not confident of an established English name
+- `Xylocopa pubescens` — not confident of an established English name
+- `Xylocopa virginica` — not confident of an established English name
+- `Ypthima albida` — not confident of an established English name
+- `Ypthimomorpha itonia` — not confident of an established English name
+- `Zabalius ophthalmicus` — not confident of an established English name
+- `Zanclus cornutus` — not confident of an established English name
+- `Zebrasoma scopas` — not confident of an established English name
+- `Zebronia phenice` — not confident of an established English name
+- `Zizeeria knysna` — not confident of an established English name
+- `Zizina antanossa` — not confident of an established English name
+- `Zygonyx torridus` — not confident of an established English name
 
 ## flora (2867 unresolved of 2896)
 
-- `Abacopteris afra`
-- `Abildgaardia ovata`
-- `Abrus canescens`
-- `Abrus precatorius`
-- `Abutilon angulatum`
-- `Abutilon bidentatum`
-- `Abutilon grandiflorum`
-- `Abutilon guineense`
-- `Abutilon mauritianum`
-- `Abutilon pannosum`
-- `Acacia auriculiformis`
-- `Acacia mearnsii`
-- `Acacia melanoxylon`
-- `Acacia podalyriifolia`
-- `Acalypha echinus`
-- `Acalypha lanceolata`
-- `Acalypha manniana`
-- `Acalypha ornata`
-- `Acalypha psilostachya`
-- `Acalypha welwitschiana`
-- `Acalypha wilkesiana`
-- `Acanthopale confertiflora`
-- `Acanthophora spicifera`
-- `Acanthospermum hispidum`
-- `Acanthus eminens`
-- `Acanthus polystachyus`
-- `Acanthus ueleensis`
-- `Achyranthes aspera`
-- `Achyranthes fasciculata`
-- `Achyranthes sicula`
-- `Achyrospermum micranthum`
-- `Achyrospermum parviflorum`
-- `Achyrospermum schimperi`
-- `Acmella caulirhiza`
-- `Acroceras amplectens`
-- `Acroceras zizanioides`
-- `Acrolejeunea emergens`
-- `Actinastrum hantzschii`
-- `Actiniopteris australis`
-- `Adenia bequaertii`
-- `Adenia cissampeloides`
-- `Adenium obesum`
-- `Adenochloa adenophora`
-- `Adenochloa flacciflora`
-- `Adenochloa hymeniochila`
-- `Adenostemma mauritianum`
-- `Adiantum capillus-veneris`
-- `Adiantum patens`
-- `Adiantum philippense`
-- `Aeollanthus densiflorus`
-- `Aeollanthus pubescens`
-- `Aeollanthus repens`
-- `Aeollanthus suaveolens`
-- `Aerangis coriacea`
-- `Aerangis kirkii`
-- `Aerangis luteoalba`
-- `Aerangis ugandensis`
-- `Aerangis verdickii`
-- `Aeschynomene abyssinica`
-- `Aeschynomene americana`
-- `Aeschynomene baumii`
-- `Aeschynomene elaphroxylon`
-- `Aeschynomene indica`
-- `Aeschynomene multicaulis`
-- `Aeschynomene uniflora`
-- `Aframomum alboviolaceum`
-- `Aframomum angustifolium`
-- `Aframomum mala`
-- `Aframomum wuerthii`
-- `Afroamphica africana`
-- `Afrocanthium lactescens`
-- `Afrocarpus dawei`
-- `Afrocarpus gracilior`
-- `Afrocayratia ibuensis`
-- `Afroligusticum runssoricum`
-- `Afromorus mesozygia`
-- `Afrosciadium kerstenii`
-- `Afzelia africana`
-- `Afzelia quanzensis`
-- `Agarista salicifolia`
-- `Agathisanthemum bojeri`
-- `Agathisanthemum globosum`
-- `Agelaea pentagyna`
-- `Agelanthus sansibarensis`
-- `Agelanthus zizyphifolius`
-- `Ageratum conyzoides`
-- `Ageratum houstonianum`
-- `Aidia micrantha`
-- `Ajuga integrifolia`
-- `Alafia microstylis`
-- `Alangium chinense`
-- `Alangium salviifolium`
-- `Albizia adianthifolia`
-- `Albizia amara`
-- `Albizia antunesiana`
-- `Albizia glaberrima`
-- `Albizia grandibracteata`
-- `Albizia gummifera`
-- `Albizia petersiana`
-- `Albizia versicolor`
-- `Albuca abyssinica`
-- `Alchemilla argyrophylla`
-- `Alchemilla cryptantha`
-- `Alchemilla johnstonii`
-- `Alchemilla kiwuensis`
-- `Alchemilla pedata`
-- `Alchemilla stuhlmannii`
-- `Alchornea cordifolia`
-- `Alchornea laxiflora`
-- `Aldrovanda vesiculosa`
-- `Alectra orobanchoides`
-- `Alectra sessiliflora`
-- `Aleuritopteris farinosa`
-- `Allamanda cathartica`
-- `Alleniella platyantha`
-- `Alleniella submacrocarpa`
-- `Allophylus africanus`
-- `Allophylus chaunostachys`
-- `Allophylus ferrugineus`
-- `Allophylus pseudopaniculatus`
-- `Allophylus rubifolius`
-- `Alnus acuminata`
-- `Alocasia macrorrhizos`
-- `Aloe arborescens`
-- `Aloe bukobana`
-- `Aloe chabaudii`
-- `Aloe lateritia`
-- `Aloe volkensii`
-- `Alpinia purpurata`
-- `Alsophila dregei`
-- `Alsophila humilis`
-- `Alsophila manniana`
-- `Alsophila mossambicensis`
-- `Alstroemeria psittacina`
-- `Alternanthera pungens`
-- `Alternanthera sessilis`
-- `Alvesia clerodendroides`
-- `Amaranthus caudatus`
-- `Amaranthus graecizans`
-- `Amaranthus hybridus`
-- `Amaranthus spinosus`
-- `Amaranthus viridis`
-- `Amauropelta bergiana`
-- `Ambassa hochstetteri`
-- `Ammannia`
-- `Ammocharis tinneana`
-- `Amorphophallus stuhlmannii`
-- `Ampelopteris prolifera`
-- `Anchomanes abbreviatus`
-- `Ancistrorhynchus clandestinus`
-- `Ancistrorhynchus tenuicaulis`
-- `Ancylobothrys petersiana`
-- `Andropogon abyssinicus`
-- `Andropogon amethystinus`
-- `Andropogon canaliculatus`
-- `Andropogon eucomus`
-- `Andropogon gayanus`
-- `Andropogon perligulatus`
-- `Andropogon schirensis`
-- `Aneilema aequinoctiale`
-- `Aneilema beniniense`
-- `Aneilema spekei`
-- `Angraecopsis gracillima`
-- `Angraecum distichum`
-- `Angraecum dives`
-- `Angraecum infundibulare`
-- `Angraecum moandense`
-- `Aningeria adolfi-friederici`
-- `Anisocycla blepharosepala`
-- `Anisopappus africanus`
-- `Anisopappus oliverianus`
-- `Anisophyllea boehmii`
-- `Anisosepalum alboviolaceum`
-- `Anisosepalum humbertii`
-- `Anisostachya tenella`
-- `Ankistrodesmus`
-- `Ankistrodesmus falcatus`
-- `Ankistrodesmus fusiformis`
-- `Annickia kummerae`
-- `Annona senegalensis`
-- `Annona squamosa`
-- `Anredera cordifolia`
-- `Ansellia africana`
-- `Anthemis tigreensis`
-- `Antherotoma debilis`
-- `Antherotoma naudinii`
-- `Antherotoma phaeotricha`
-- `Anthocleista grandiflora`
-- `Anthocleista schweinfurthii`
-- `Antiaris toxicaria`
-- `Antidesma membranaceum`
-- `Antidesma rufescens`
-- `Antidesma venosum`
-- `Antidesma vogelianum`
-- `Antigonon leptopus`
-- `Antitrichia curtipendula`
-- `Antopetitia abyssinica`
-- `Antrophyopsis manniana`
-- `Apodytes dimidiata`
-- `Aponogeton abyssinicus`
-- `Araucaria cunninghamii`
-- `Archidium ohioense`
-- `Ardisiandra sibthorpioides`
-- `Ardisiandra wettsteinii`
-- `Argemone mexicana`
-- `Argemone ochroleuca`
-- `Argyrolobium rupestre`
-- `Arisaema mildbraedii`
-- `Aristea ecklonii`
-- `Aristida adoensis`
-- `Aristida hordeacea`
-- `Aristida kerstingii`
-- `Aristolochia littoralis`
-- `Artabotrys modestus`
-- `Artabotrys monteiroae`
-- `Arthraxon hispidus`
-- `Arthropteris monocarpa`
-- `Artocarpus altilis`
-- `Artocarpus heterophyllus`
-- `Arundo donax`
-- `Asclepias curassavica`
-- `Asparagus africanus`
-- `Asparagus asparagoides`
-- `Asparagus falcatus`
-- `Asparagus flagellaris`
-- `Asparagus racemosus`
-- `Aspilia africana`
-- `Aspilia ciliata`
-- `Aspilia kotschyi`
-- `Asplenium actiniopteroides`
-- `Asplenium aethiopicum`
-- `Asplenium africanum`
-- `Asplenium angolense`
-- `Asplenium anisophyllum`
-- `Asplenium buettneri`
-- `Asplenium ceii`
-- `Asplenium christii`
-- `Asplenium dregeanum`
-- `Asplenium emarginatum`
-- `Asplenium erectum`
-- `Asplenium gemmascens`
-- `Asplenium gemmiferum`
-- `Asplenium gueinzianum`
-- `Asplenium holstii`
-- `Asplenium hypomelas`
-- `Asplenium inaequilaterale`
-- `Asplenium laurentii`
-- `Asplenium lividum`
-- `Asplenium macrophlebium`
-- `Asplenium mannii`
-- `Asplenium monanthes`
-- `Asplenium pellucidum`
-- `Asplenium pocsii`
-- `Asplenium protensum`
-- `Asplenium rukaraense`
-- `Asplenium rutifolium`
-- `Asplenium sandersonii`
-- `Asplenium tenuicaudatum`
-- `Asplenium theciferum`
-- `Asplenium variabile`
-- `Asplenium warneckei`
-- `Asteranthe asterias`
-- `Asteranthe lutea`
-- `Astragalus atropilosulus`
-- `Astripomoea grantii`
-- `Astripomoea malvacea`
-- `Astropanax goetzenii`
-- `Asystasia ansellioides`
-- `Asystasia gangetica`
-- `Asystasia intrusa`
-- `Asystasia mysorensis`
-- `Asystasia mysurensis`
-- `Athrixia rosmarinifolia`
-- `Athyrium scandicinum`
-- `Austrocylindropuntia subulata`
-- `Avicennia marina`
-- `Axonopus compressus`
-- `Azima tetracantha`
-- `Azolla filiculoides`
-- `Azolla pinnata`
-- `Baccharoides adoensis`
-- `Baccharoides calvoana`
-- `Baccharoides kirungae`
-- `Baccharoides lasiopus`
-- `Balanites aegyptiaca`
-- `Balanites maughamii`
-- `Balthasaria schliebenii`
-- `Bambusa vulgaris`
-- `Baphia wollastonii`
-- `Barleria acanthoides`
-- `Barleria argentea`
-- `Barleria delamerei`
-- `Barleria eranthemoides`
-- `Barleria grandicalyx`
-- `Barleria ramulosa`
-- `Barleria ventricosa`
-- `Barringtonia racemosa`
-- `Basella alba`
-- `Basilicum polystachyon`
-- `Bauhinia petersiana`
-- `Bauhinia variegata`
-- `Begonia eminii`
-- `Begonia meyeri-johannis`
-- `Begonia oxyloba`
-- `Begonia poculifera`
-- `Begonia pulcherrima`
-- `Begonia subscutata`
-- `Begonia sutherlandii`
-- `Beilschmiedia kweo`
-- `Beilschmiedia ugandensis`
-- `Berberis holstii`
-- `Berkheya spekeana`
-- `Bersama abyssinica`
-- `Bertiera aethiopica`
-- `Berula erecta`
-- `Biancaea decapetala`
-- `Bidens alba`
-- `Bidens biternata`
-- `Bidens burundiensis`
-- `Bidens grantii`
-- `Bidens lineariloba`
-- `Bidens magnifolia`
-- `Bidens pilosa`
-- `Bidens ternata`
-- `Bidens ugandensis`
-- `Biophytum abyssinicum`
-- `Biophytum helenae`
-- `Biophytum umbraculum`
-- `Bivinia jalbertii`
-- `Blepharis buchneri`
-- `Blepharis burundiensis`
-- `Blepharis edulis`
-- `Blepharis maderaspatensis`
-- `Blepharis reekmansii`
-- `Blighia unijugata`
-- `Blitum virgatum`
-- `Blotiella natalensis`
-- `Blotiella stipitata`
-- `Boechera cobrensis`
-- `Boehmeria virgata`
-- `Boerhavia coccinea`
-- `Boerhavia diffusa`
-- `Boerhavia erecta`
-- `Boerhavia repens`
-- `Bolbitis acrostichoides`
-- `Bolbitis auriculata`
-- `Bolbitis gemmifer`
-- `Borassus aethiopum`
-- `Boscia angustifolia`
-- `Bothriochloa insculpta`
-- `Bothriochloa pertusa`
-- `Bothriocline argentea`
-- `Bothriocline globosa`
-- `Bothriocline longipes`
-- `Bothriocline ruwenzoriensis`
-- `Bothriocline ugandensis`
-- `Botryococcus braunii`
-- `Bougainvillea glabra`
-- `Bourreria petiolaris`
-- `Brachychiton acerifolius`
-- `Brachycorythis tenuior`
-- `Brachypodium flexum`
-- `Brachystegia bussei`
-- `Brachystegia spiciformis`
-- `Brachystegia utilis`
-- `Brasenia schreberi`
-- `Brassica juncea`
-- `Bridelia atroviridis`
-- `Bridelia brideliifolia`
-- `Bridelia cathartica`
-- `Bridelia micrantha`
-- `Bridelia scleroneura`
-- `Brillantaisia cicatricosa`
-- `Brillantaisia owariensis`
-- `Bromus catharticus`
-- `Broussonetia papyrifera`
-- `Brucea tenuifolia`
-- `Brugmansia suaveolens`
-- `Bryocrumia vivicolor`
-- `Bryoerythrophyllum rubrum`
-- `Bryum argenteum`
-- `Buchnera capitata`
-- `Buchnera ruwenzoriensis`
-- `Buckollia volubilis`
-- `Buddleja madagascariensis`
-- `Bulbine abyssinica`
-- `Bulbophyllum cochleatum`
-- `Bulbophyllum josephi`
-- `Bulbostylis abortiva`
-- `Bulbostylis filamentosa`
-- `Bulbostylis hensii`
-- `Bulbostylis hispidula`
-- `Bulbostylis schimperiana`
-- `Buxus obtusifolia`
-- `Cadaba farinosa`
-- `Caesalpinia pulcherrima`
-- `Cajanus cajan`
-- `Caladium bicolor`
-- `Calanthe sylvatica`
-- `Calendula arvensis`
-- `Calliandra haematocephala`
-- `Calliandra houstoniana`
-- `Calodendrum eickii`
-- `Calotropis gigantea`
-- `Calotropis procera`
-- `Calvoa orientalis`
-- `Calycosiphonia spathicalyx`
-- `Calymperes afzelii`
-- `Calymperes pallidum`
-- `Calyptocarpus vialis`
-- `Calyptrochilum christyanum`
-- `Camellia sinensis`
-- `Camptolepis ramiflora`
-- `Campylopus decaryi`
-- `Campylospermum lunzuensis`
-- `Campylospermum reticulatum`
-- `Campylospermum vogelii`
-- `Canarina eminii`
-- `Canavalia africana`
-- `Canna indica`
-- `Canthium oligocarpum`
-- `Caperonia fistulosa`
-- `Capparis erythrocarpos`
-- `Capparis sepiaria`
-- `Capparis tomentosa`
-- `Capparis viminea`
-- `Capsicum annuum`
-- `Carapa procera`
-- `Carapa wohllebenii`
-- `Cardamine obliqua`
-- `Cardamine occulta`
-- `Cardiospermum halicacabum`
-- `Carex bequaertii`
-- `Carex chlorosaccus`
-- `Carex conferta`
-- `Carex congolensis`
-- `Carex echinochloe`
-- `Carex fischeri`
-- `Carex lycurus`
-- `Carex mildbraediana`
-- `Carex petitiana`
-- `Carex runssoroensis`
-- `Carex vallis-rosetto`
-- `Carica papaya`
-- `Carissa spinarum`
-- `Carpha angustissima`
-- `Carpha eminii`
-- `Carpolobia goetzei`
-- `Cascabela thevetia`
-- `Casearia barteri`
-- `Casearia runssorica`
-- `Cassia abbreviata`
-- `Cassia afrofistula`
-- `Cassipourea congoensis`
-- `Cassipourea euryoides`
-- `Cassipourea ruwensorensis`
-- `Casuarina equisetifolia`
-- `Catharanthus roseus`
-- `Catunaregam pentandra`
-- `Catunaregam spinosa`
-- `Catunaregam taylorii`
-- `Caucanthus auriculatus`
-- `Caylusea abyssinica`
-- `Ceiba pentandra`
-- `Celosia globosa`
-- `Celosia schweinfurthiana`
-- `Celosia trigyna`
-- `Celtis africana`
-- `Celtis biondii`
-- `Celtis gomphophylla`
-- `Celtis mildbraedii`
-- `Cenchrus caudatus`
-- `Cenchrus ciliaris`
-- `Cenchrus clandestinus`
-- `Cenchrus geniculatus`
-- `Cenchrus hohenackeri`
-- `Cenchrus pedicellatus`
-- `Cenchrus ramosus`
-- `Cenchrus sphacelatus`
-- `Cenchrus unisetus`
-- `Centaurea melitensis`
-- `Centella asiatica`
-- `Centemopsis filiformis`
-- `Centemopsis trinervis`
-- `Cephaloziella vaginans`
-- `Cerastium octandrum`
-- `Ceratophyllum demersum`
-- `Ceriops tagal`
-- `Ceropegia codonoides`
-- `Ceropegia nilotica`
-- `Ceropegia racemosa`
-- `Ceropegia sordida`
-- `Cerosora argentea`
-- `Cestrum elegans`
-- `Chaetachme aristata`
-- `Chamaecrista absus`
-- `Chamaecrista kirkii`
-- `Chamaecrista mimosoides`
-- `Chamaecrista parva`
-- `Chamaecrista rotundifolia`
-- `Chassalia cristata`
-- `Chassalia discolor`
-- `Chassalia parvifolia`
-- `Chassalia subherbacea`
-- `Chassalia subochreata`
-- `Chassalia umbraticola`
-- `Cheilanthes inaequalis`
-- `Cheilanthes quadripinnata`
-- `Cheilanthes similis`
-- `Cheilanthes viridis`
-- `Cheilolejeunea trifaria`
-- `Cheilolejeunea unciloba`
-- `Chenopodiastrum murale`
-- `Chenopodium album`
-- `Chionoloma bombayense`
-- `Chionoloma tenuirostre`
-- `Chlorella minutissima`
-- `Chlorella vulgaris`
-- `Chloris barbata`
-- `Chloris gayana`
-- `Chloris halophila`
-- `Chloris pectinata`
-- `Chloris pilosa`
-- `Chloris pycnothrix`
-- `Chloris virgata`
-- `Chlorophytum andongense`
-- `Chlorophytum blepharophyllum`
-- `Chlorophytum brachystachyum`
-- `Chlorophytum cameronii`
-- `Chlorophytum comosum`
-- `Chlorophytum filipendulum`
-- `Chlorophytum subpetiolatum`
-- `Chlorophytum tuberosum`
-- `Christella hispidula`
-- `Chromolaena odorata`
-- `Chrysochloa hindsii`
-- `Chytranthus prieurianus`
-- `Cincinnobotrys oreophila`
-- `Cincinnobotrys speciosa`
-- `Cineraria deltoidea`
-- `Cirsium vulgare`
-- `Cissampelos mucronata`
-- `Cissus oliveri`
-- `Cissus polyantha`
-- `Cissus quadrangularis`
-- `Cissus rotundifolia`
-- `Cissus rubiginosa`
-- `Citropsis articulata`
-- `Citrullus lanatus`
-- `Cladium mariscus`
-- `Claopodium pellucinerve`
-- `Clappertonia ficifolia`
-- `Clausena anisata`
-- `Clematis aethusifolia`
-- `Clematis hirsuta`
-- `Clematis simensis`
-- `Clematis villosa`
-- `Clerodendrum cephalanthum`
-- `Clerodendrum formicarum`
-- `Clerodendrum fuscum`
-- `Clerodendrum johnstonii`
-- `Clerodendrum poggei`
-- `Clerodendrum rotundifolium`
-- `Clerodendrum schweinfurthii`
-- `Clerodendrum silvanum`
-- `Clerodendrum tanganyikense`
-- `Clerodendrum thomsoniae`
-- `Clerodendrum umbellatum`
-- `Cliffortia nitidula`
-- `Clinopodium abyssinicum`
-- `Clinopodium simense`
-- `Clinopodium uhligii`
-- `Clitandra cymulosa`
-- `Clitoria ternatea`
-- `Closterium acerosum`
-- `Closterium aciculare`
-- `Clutia abyssinica`
-- `Clutia paxii`
-- `Coccinia grandis`
-- `Coccinia mildbraedii`
-- `Coelastrum microporum`
-- `Coffea kivuensis`
-- `Coffea mongensis`
-- `Coffea sessiliflora`
-- `Coix lacryma-jobi`
-- `Cola greenwayi`
-- `Cola minor`
-- `Cola pseudoclavata`
-- `Cola usambarensis`
-- `Coldenia procumbens`
-- `Coleochloa microcephala`
-- `Coleus autranii`
-- `Coleus barbatus`
-- `Coleus bojeri`
-- `Coleus caninus`
-- `Coleus elliotii`
-- `Coleus eminii`
-- `Coleus erici-rosenii`
-- `Coleus goetzenii`
-- `Coleus lanuginosus`
-- `Coleus maculosus`
-- `Coleus melleri`
-- `Coleus neochilus`
-- `Coleus rhodesianum`
-- `Coleus ruandensis`
-- `Coleus succulentus`
-- `Coleus welwitschii`
-- `Coleus yemenensis`
-- `Cololejeunea lanciloba`
-- `Cololejeunea latilobula`
-- `Cololejeunea obliqua`
-- `Cololejeunea obtusifolia`
-- `Colubrina asiatica`
-- `Combretum aculeatum`
-- `Combretum adenogonium`
-- `Combretum butyrosum`
-- `Combretum collinum`
-- `Combretum constrictum`
-- `Combretum hereroense`
-- `Combretum indicum`
-- `Combretum longispicatum`
-- `Combretum molle`
-- `Combretum mossambicense`
-- `Combretum padoides`
-- `Combretum paniculatum`
-- `Combretum purpureiflorum`
-- `Combretum schumannii`
-- `Combretum zeyheri`
-- `Commelina africana`
-- `Commelina aspera`
-- `Commelina benghalensis`
-- `Commelina benghalensis`
-- `Commelina capitata`
-- `Commelina diffusa`
-- `Commelina erecta`
-- `Commelina foliacea`
-- `Commelina forskaolii`
-- `Commelina latifolia`
-- `Commelina mascarenica`
-- `Commelina nigritana`
-- `Commelina purpurea`
-- `Commelina reptans`
-- `Commelina subulata`
-- `Commicarpus pedunculosus`
-- `Commiphora`
-- `Commiphora africana`
-- `Commiphora edulis`
-- `Commiphora kua`
-- `Commiphora schimperi`
-- `Congolanthus longidens`
-- `Convolvulus farinosus`
-- `Convolvulus sagittatus`
-- `Conyza steudelii`
-- `Corchorus trilocularis`
-- `Cordia africana`
-- `Cordia faulknerae`
-- `Cordia goetzei`
-- `Cordia guineensis`
-- `Cordia monoica`
-- `Cordia quercifolia`
-- `Cordia sinensis`
-- `Cordyla africana`
-- `Cornus volkensii`
-- `Corymbia citriodora`
-- `Cosmos sulphureus`
-- `Costus spectabilis`
-- `Cotula anthemoides`
-- `Cotula australis`
-- `Couroupita guianensis`
-- `Crabbea velutina`
-- `Craibia zimmermannii`
-- `Crassocephalum crepidioides`
-- `Crassocephalum ducis-aprutii`
-- `Crassocephalum montuosum`
-- `Crassocephalum paludum`
-- `Crassocephalum rubens`
-- `Crassocephalum vitellinum`
-- `Crassula alsinoides`
-- `Crassula granvikii`
-- `Crassula schimperi`
-- `Craterispermum schweinfurthii`
-- `Craterosiphon beniensis`
-- `Craterostigma hirsutum`
-- `Craterostigma newtonii`
-- `Craterostigma plantagineum`
-- `Craterostigma pumilum`
-- `Cremaspora triflora`
-- `Crepidomanes clarenceanum`
-- `Crepidomanes melanotrichum`
-- `Crepidorhopalon goetzei`
-- `Crepidorhopalon whytei`
-- `Crinum macowanii`
-- `Crinum stuhlmannii`
-- `Crocosmia aurea`
-- `Crossandra cephalostachya`
-- `Crossandra infundibuliformis`
-- `Crossandra massaica`
-- `Crossandra nilotica`
-- `Crossandra pungens`
-- `Crossandra subacaulis`
-- `Crossandrella dusenii`
-- `Crossopteryx febrifuga`
-- `Crotalaria adenocarpoides`
-- `Crotalaria agatiflora`
-- `Crotalaria andromedifolia`
-- `Crotalaria anthyllopsis`
-- `Crotalaria axillaris`
-- `Crotalaria balbi`
-- `Crotalaria boehmii`
-- `Crotalaria brevidens`
-- `Crotalaria caudata`
-- `Crotalaria cephalotes`
-- `Crotalaria chrysochlora`
-- `Crotalaria comosa`
-- `Crotalaria cylindrocarpa`
-- `Crotalaria dewildemaniana`
-- `Crotalaria karagwensis`
-- `Crotalaria laburnifolia`
-- `Crotalaria lachnocarpoides`
-- `Crotalaria lachnophora`
-- `Crotalaria lanceolata`
-- `Crotalaria mesopontica`
-- `Crotalaria minutissima`
-- `Crotalaria ochroleuca`
-- `Crotalaria ononoides`
-- `Crotalaria pallida`
-- `Crotalaria petitiana`
-- `Crotalaria retusa`
-- `Crotalaria spartea`
-- `Crotalaria spinosa`
-- `Crotalaria subcapitata`
-- `Croton dichogamus`
-- `Croton macrostachyus`
-- `Croton pseudopulchellus`
-- `Crucigenia fenestrata`
-- `Crucigenia tetrapedia`
-- `Cryphaea jamesonii`
-- `Cryptocarya liebertiana`
-- `Cryptolepis nigrescens`
-- `Cryptolepis oblongifolia`
-- `Cryptomeria japonica`
-- `Cryptostephanus haemanthoides`
-- `Crystallopollen chloropappum`
-- `Crystallopollen serratuloides`
-- `Ctenium concinnum`
-- `Ctenium newtonii`
-- `Cucumis aculeatus`
-- `Cucumis carolinus`
-- `Cucumis dipsaceus`
-- `Cucumis ficifolius`
-- `Cucumis hirsutus`
-- `Cucumis metuliferus`
-- `Cucumis oreosyce`
-- `Cucurbita moschata`
-- `Culcasia falcifolia`
-- `Culcasia orientalis`
-- `Cuphea hyssopifolia`
-- `Cussonia arborea`
-- `Cussonia holstii`
-- `Cussonia zimmermannii`
-- `Cyanotis foecunda`
-- `Cyanotis lanata`
-- `Cyanotis repens`
-- `Cyanotis vaga`
-- `Cyanthillium cinereum`
-- `Cyanthillium stelluliferum`
-- `Cyathula cylindrica`
-- `Cyathula polycephala`
-- `Cyathula prostrata`
-- `Cyathula uncinulata`
-- `Cyclantheropsis parviflora`
-- `Cyclosorus interruptus`
-- `Cyclospermum leptophyllum`
-- `Cycnium cameronianum`
-- `Cycnium herzfeldianum`
-- `Cycnium jamesii`
-- `Cycnium tubulosum`
-- `Cylindrocolea kiaeri`
-- `Cymbopogon citratus`
-- `Cynanchum altiscandens`
-- `Cynanchum ellipticum`
-- `Cynanchum gonoloboides`
-- `Cynanchum schistoglossum`
-- `Cynanchum validum`
-- `Cynanchum viminale`
-- `Cynodon aethiopicus`
-- `Cynodon dactylon`
-- `Cynodon nlemfuensis`
-- `Cynometra lukei`
-- `Cynometra webberi`
-- `Cynorkis anacamptoides`
-- `Cynorkis usambarae`
-- `Cyperus ajax`
-- `Cyperus alatus`
-- `Cyperus albescens`
-- `Cyperus alopecuroides`
-- `Cyperus alternifolius`
-- `Cyperus amabilis`
-- `Cyperus articulatus`
-- `Cyperus ascocapensis`
-- `Cyperus aterrimus`
-- `Cyperus aureostramineus`
-- `Cyperus boreochrysocephalus`
-- `Cyperus camerunensis`
-- `Cyperus cyperoides`
-- `Cyperus denudatus`
-- `Cyperus derreilema`
-- `Cyperus dichrostachyus`
-- `Cyperus difformis`
-- `Cyperus digitatus`
-- `Cyperus distans`
-- `Cyperus dives`
-- `Cyperus dubius`
-- `Cyperus elegantulus`
-- `Cyperus esculentus`
-- `Cyperus exaltatus`
-- `Cyperus ferrugineoviridis`
-- `Cyperus flavescens`
-- `Cyperus haspan`
-- `Cyperus hemisphaericus`
-- `Cyperus hortensis`
-- `Cyperus imbricatus`
-- `Cyperus kipasensis`
-- `Cyperus latifolius`
-- `Cyperus longus`
-- `Cyperus luteus`
-- `Cyperus maculatus`
-- `Cyperus maderaspatanus`
-- `Cyperus melanostachyus`
-- `Cyperus michelianus`
-- `Cyperus microbolbos`
-- `Cyperus mundii`
-- `Cyperus nigricans`
-- `Cyperus nitidus`
-- `Cyperus pectinatus`
-- `Cyperus pelophilus`
-- `Cyperus polystachyos`
-- `Cyperus pustulatus`
-- `Cyperus richardii`
-- `Cyperus rigidifolius`
-- `Cyperus rohlfsii`
-- `Cyperus rotundus`
-- `Cyperus rubicundus`
-- `Cyperus ruwenzoriensis`
-- `Cyperus sesquiflorus`
-- `Cyperus smithianus`
-- `Cyperus sphacelatus`
-- `Cyperus tenuiculmis`
-- `Cyperus thomensis`
-- `Cyperus tomaiophyllus`
-- `Cyperus xantholepis`
-- `Cyphostemma adenocaule`
-- `Cyphostemma cyphopetalum`
-- `Cyphostemma kilimandscharicum`
-- `Cyphostemma maranguensis`
-- `Cyphostemma mildbraedii`
-- `Cyrtanthus breviflorus`
-- `Cyrtorchis arcuata`
-- `Cyrtorchis neglecta`
-- `Cyrtorchis praetermissa`
-- `Cyrtorchis ringens`
-- `Dactyloctenium aegyptium`
-- `Dactyloctenium geminatum`
-- `Dactyloctenium giganteum`
-- `Dahlia imperialis`
-- `Dahlia pinnata`
-- `Dalbergia lactea`
-- `Dalbergia melanoxylon`
-- `Dalbergia nitidula`
-- `Dalechampia scandens`
-- `Danais xanthorrhoea`
-- `Dasylepis eggelingii`
-- `Dasylepis integra`
-- `Datura stramonium`
-- `Daucus incognitus`
-- `Daucus melananthus`
-- `Davallia chaerophylloides`
-- `Deinbollia borbonica`
-- `Delonix elata`
-- `Delonix regia`
-- `Delphinium macrocentrum`
-- `Dendrocalamus hamiltonii`
-- `Dendrosenecio adnivalis`
-- `Dendrosenecio erici-rosenii`
-- `Dendrosenecio keniensis`
-- `Dendrosenecio kilimanjari`
-- `Desmodesmus communis`
-- `Desmodesmus denticulatus`
-- `Desmodesmus perforatus`
-- `Desmodium intortum`
-- `Desmodium tortuosum`
-- `Desmodium uncinatum`
-- `Dialium holtzii`
-- `Diaphananthe divitiflora`
-- `Diaphananthe odoratissima`
-- `Diaphananthe sarcophylla`
-- `Diaphananthe vesicata`
-- `Dibrachiella africana`
-- `Dicerocaryum zanguebarium`
-- `Dichaetanthera corymbosa`
-- `Dichapetalum madagascariense`
-- `Dichrocephala integrifolia`
-- `Dichrostachys cinerea`
-- `Dicliptera capitata`
-- `Dicliptera elliotii`
-- `Dicliptera laxata`
-- `Dicliptera maculata`
-- `Dicliptera paniculata`
-- `Dicoma anomala`
-- `Dicranopteris linearis`
-- `Dictyophleba lucida`
-- `Didymochlaena spinulosa`
-- `Digitaria`
-- `Digitaria abyssinica`
-- `Digitaria angolensis`
-- `Digitaria argillacea`
-- `Digitaria ciliaris`
-- `Digitaria diagonalis`
-- `Digitaria horizontalis`
-- `Digitaria longiflora`
-- `Digitaria nuda`
-- `Digitaria perrottetii`
-- `Digitaria siderograpta`
-- `Digitaria ternata`
-- `Digitaria thouarsiana`
-- `Digitaria velutina`
-- `Dinebra retroflexa`
-- `Dinophora spenneroides`
-- `Dioscorea praehensilis`
-- `Dioscorea quartiniana`
-- `Dioscorea schimperiana`
-- `Diospyros abyssinica`
-- `Diospyros consolatae`
-- `Diospyros greenwayi`
-- `Diospyros kabuyeana`
-- `Diospyros mespiliformis`
-- `Diospyros zombensis`
-- `Diplachne fusca`
-- `Diplazium cyamudongoense`
-- `Diplocyclos palmatus`
-- `Diplorhynchus condylocarpon`
-- `Disa eminii`
-- `Disa ornithantha`
-- `Disa robusta`
-- `Disa stairsii`
-- `Disa zombica`
-- `Discopodium penninervium`
-- `Disperis natascha-oppeltiae`
-- `Disperis thomensis`
-- `Dissotidendron caloneurum`
-- `Dissotis sizenandii`
-- `Distephanus divaricatus`
-- `Distimake quinquefolius`
-- `Dobera glabra`
-- `Dobera loranthifolia`
-- `Dodonaea viscosa`
-- `Dolichopentas longiflora`
-- `Dolichos oliveri`
-- `Dombeya rotundifolia`
-- `Dorstenia hildebrandtii`
-- `Dorstenia holstii`
-- `Dorstenia kameruniana`
-- `Dorstenia nyungwensis`
-- `Dorstenia psilurus`
-- `Dovyalis macrocarpa`
-- `Dracaena afromontana`
-- `Dracaena bagamoyensis`
-- `Dracaena dawei`
-- `Dracaena ellenbeckiana`
-- `Dracaena fragrans`
-- `Dracaena laxissima`
-- `Dracaena pethera`
-- `Dracaena powellii`
-- `Dracaena steudneri`
-- `Drimia altissima`
-- `Drimiopsis botryoides`
-- `Drosera burkeana`
-- `Drosera madagascariensis`
-- `Drymaria cordata`
-- `Drynaria volkensii`
-- `Dryopteris filipaleata`
-- `Dryopteris inaequalis`
-- `Dryopteris lewalleana`
-- `Dryopteris ruwenzoriensis`
-- `Dryopteris schizopaleata`
-- `Drypetes bipindensis`
-- `Drypetes gerrardii`
-- `Drypetes natalensis`
-- `Drypetes parvifolia`
-- `Drypetes usambarica`
-- `Dumortiera hirsuta`
-- `Dupineta brazzae`
-- `Duranta erecta`
-- `Dypsis lutescens`
-- `Dyschoriste multicaulis`
-- `Dyschoriste nagchana`
-- `Dyschoriste radicans`
-- `Dysphania carinata`
-- `Dysphania congolana`
-- `Dysphania procera`
-- `Dysphania schraderiana`
-- `Echinochloa colonum`
-- `Echinochloa crus-galli`
-- `Echinochloa crus-pavonis`
-- `Echinochloa frumentacea`
-- `Echinochloa obtusiflora`
-- `Echinochloa pyramidalis`
-- `Echinochloa stagnina`
-- `Echinops angustilobus`
-- `Echinops hoehnelii`
-- `Echium plantagineum`
-- `Eclipta prostrata`
-- `Edrastima angolensis`
-- `Edrastima goreensis`
-- `Eggelingia ligulifolia`
-- `Ehretia bakeri`
-- `Ekebergia benguelensis`
-- `Ekebergia capensis`
-- `Elaeis guineensis`
-- `Elaeodendron buchananii`
-- `Elaeodendron schweinfurthianum`
-- `Elaphoglossum angulatum`
-- `Elaphoglossum aubertii`
-- `Elatostema monticola`
-- `Elatostema welwitschii`
-- `Eleocharis acutangula`
-- `Eleocharis marginulata`
-- `Eleocharis variegata`
-- `Elephantopus mollis`
-- `Elephantopus scaber`
-- `Eleusine indica`
-- `Eleusine multiflora`
-- `Ellipanthus madagascariensis`
-- `Elytraria marginata`
-- `Emilia abyssinica`
-- `Emilia coccinea`
-- `Emilia discifolia`
-- `Encephalartos hildebrandtii`
-- `Endostemon tenuiflorus`
-- `Englerina woodfordioides`
-- `Ensete ventricosum`
-- `Entada abyssinica`
-- `Entandrophragma excelsum`
-- `Entodon dregeanus`
-- `Entodon vulcanicus`
-- `Epilobium hirsutum`
-- `Epilobium stereophyllum`
-- `Epipactis africana`
-- `Epipremnum aureum`
-- `Epistemma assianum`
-- `Epistemma neuerburgii`
-- `Epistemma rupestre`
-- `Equilabium equisetiforme`
-- `Equilabium flaccidum`
-- `Equilabium laxiflorum`
-- `Equilabium parvum`
-- `Equilabium pauciflorum`
-- `Equilabium wollastonii`
-- `Equisetum ramosissimum`
-- `Eragrostis aethiopica`
-- `Eragrostis chapelieri`
-- `Eragrostis ciliaris`
-- `Eragrostis curvula`
-- `Eragrostis cylindriflora`
-- `Eragrostis exasperata`
-- `Eragrostis heteromera`
-- `Eragrostis hispida`
-- `Eragrostis mollior`
-- `Eragrostis olivacea`
-- `Eragrostis paniciformis`
-- `Eragrostis patens`
-- `Eragrostis pilosa`
-- `Eragrostis schweinfurthii`
-- `Eragrostis superba`
-- `Eragrostis tenella`
-- `Eragrostis turgida`
-- `Eremomastax speciosa`
-- `Eremosphaera gigas`
-- `Erianthemum dregei`
-- `Erica arborea`
-- `Erica benguelensis`
-- `Erica kingaensis`
-- `Erica silvatica`
-- `Erigeron bonariensis`
-- `Erigeron karvinskianus`
-- `Erigeron sumatrensis`
-- `Eriocaulon schimperi`
-- `Eriochloa parvispiculata`
-- `Eriosema chrysadenium`
-- `Eriosema glomeratum`
-- `Eriosema laurentii`
-- `Eriosema lebrunii`
-- `Eriosema montanum`
-- `Eriosema psoraleoides`
-- `Eriosema scioanum`
-- `Eriosema shirense`
-- `Erythranthe suksdorfii`
-- `Erythrina abyssinica`
-- `Erythrina sacleuxii`
-- `Erythrococca atrovirens`
-- `Erythrococca bongensis`
-- `Erythrococca fischeri`
-- `Erythrococca kirkii`
-- `Erythrococca pubescens`
-- `Erythrococca trichogyne`
-- `Erythrophleum suaveolens`
-- `Erythroxylum fischeri`
-- `Eschenbachia subscaposa`
-- `Eschenbachia tigrensis`
-- `Ethulia vernonioides`
-- `Etlingera elatior`
-- `Euadenia eminens`
-- `Eucalyptus leucoxylon`
-- `Euclea divinorum`
-- `Eugenia bukobensis`
-- `Eugenia capensis`
-- `Eulophia caricifolia`
-- `Eulophia cristata`
-- `Eulophia galeoloides`
-- `Eulophia guineensis`
-- `Eulophia horsfallii`
-- `Eulophia maculata`
-- `Eulophia streptopetala`
-- `Eumachia abrupta`
-- `Euphorbia abyssinica`
-- `Euphorbia bussei`
-- `Euphorbia candelabrum`
-- `Euphorbia cotinifolia`
-- `Euphorbia cryptospinosa`
-- `Euphorbia graminea`
-- `Euphorbia heterophylla`
-- `Euphorbia hirta`
-- `Euphorbia hyssopifolia`
-- `Euphorbia inaequilatera`
-- `Euphorbia indica`
-- `Euphorbia ingens`
-- `Euphorbia milii`
-- `Euphorbia murielii`
-- `Euphorbia prostrata`
-- `Euphorbia roseana`
-- `Euphorbia schimperiana`
-- `Euphorbia schinzii`
-- `Euphorbia tanaensis`
-- `Euphorbia teke`
-- `Euphorbia tirucalli`
-- `Euploca ovalifolia`
-- `Euploca strigosa`
-- `Eureiandra fasciculata`
-- `Euryops brownei`
-- `Euryops dacrydioides`
-- `Eustachys paspaloides`
-- `Evolvulus alsinoides`
-- `Exochaenium pumilum`
-- `Exotheca abyssinica`
-- `Fabronia abyssinica`
-- `Fabronia bizotii`
-- `Fabronia claviramea`
-- `Fabronia pilifera`
-- `Fadogia ancylantha`
-- `Fadogia elskensii`
-- `Fadogia triphylla`
-- `Fagopyrum esculentum`
-- `Faidherbia albida`
-- `Falkia canescens`
-- `Faroa acuminata`
-- `Faurea rochetiana`
-- `Faurea saligna`
-- `Felicia muricata`
-- `Feliciotis alata`
-- `Feliciotis pterocaulos`
-- `Feliciotis ruandensis`
-- `Festuca abyssinica`
-- `Ficalhoa laurifolia`
-- `Ficus`
-- `Ficus asperifolia`
-- `Ficus bubu`
-- `Ficus bussei`
-- `Ficus conraui`
-- `Ficus craterostoma`
-- `Ficus elastica`
-- `Ficus exasperata`
-- `Ficus ingens`
-- `Ficus mucuso`
-- `Ficus natalensis`
-- `Ficus salicifolia`
-- `Ficus sur`
-- `Ficus thonningii`
-- `Ficus vallis-choudae`
-- `Ficus verruculosa`
-- `Ficus vogeliana`
-- `Fimbristylis bisumbellata`
-- `Fimbristylis complanata`
-- `Fimbristylis dichotoma`
-- `Fissidens androgynus`
-- `Fissidens unipapillosus`
-- `Fissidens zollingeri`
-- `Flacourtia indica`
-- `Flagellaria guineensis`
-- `Flaveria trinervia`
-- `Flemingia grahamiana`
-- `Floscopa africana`
-- `Floscopa glomerata`
-- `Flueggea virosa`
-- `Frullania depressa`
-- `Frullania ericoides`
-- `Frullanoides tristis`
-- `Fuirena ciliaris`
-- `Fuirena pachyrrhiza`
-- `Fuirena pubescens`
-- `Fuirena stricta`
-- `Fuirena umbellata`
-- `Galiniera saxifraga`
-- `Galinsoga parviflora`
-- `Galinsoga quadriradiata`
-- `Galium aparinoides`
-- `Galium bussei`
-- `Galium ossirwaense`
-- `Galium scioanum`
-- `Galium spurium`
-- `Gambeya gorungosana`
-- `Gamochaeta purpurea`
-- `Garcinia livingstonei`
-- `Garcinia tanzaniensis`
-- `Gardenia imperialis`
-- `Gardenia transvenulosa`
-- `Gardenia vogelii`
-- `Gardenia volkensii`
-- `Geophila herbacea`
-- `Geophila obvallata`
-- `Geophila repens`
-- `Geranium aculeolatum`
-- `Geranium arabicum`
-- `Gerbera viridifolia`
-- `Gerrardanthus lobatus`
-- `Girardinia bullosa`
-- `Gisekia pharnaceoides`
-- `Gladiolus dalenii`
-- `Gladiolus gregarius`
-- `Glinus lotoides`
-- `Glinus oppositifolius`
-- `Gliricidia sepium`
-- `Gloriosa superba`
-- `Glyphaea brevis`
-- `Gmelina philippensis`
-- `Gnaphalium unionis`
-- `Gnidia eminii`
-- `Gnidia kraussiana`
-- `Gnidia stenophylla`
-- `Gomphocarpus kaessneri`
-- `Gomphocarpus physocarpus`
-- `Gomphocarpus semilunatus`
-- `Gomphocarpus stenophyllus`
-- `Gomphrena celosioides`
-- `Gonatopus boivinii`
-- `Gorteria beguinotii`
-- `Gouania longispicata`
-- `Grammitis kyimbilensis`
-- `Grandidiera boivinii`
-- `Grangea maderaspatana`
-- `Gravesia pulchra`
-- `Greenwayodendron suaveolens`
-- `Grevillea robusta`
-- `Grewia bicolor`
-- `Grewia densa`
-- `Grewia flavescens`
-- `Grewia forbesii`
-- `Grewia glandulosa`
-- `Grewia holstii`
-- `Grewia kakothamnos`
-- `Grewia lilacina`
-- `Grewia microcarpa`
-- `Grewia mollis`
-- `Grewia occidentalis`
-- `Grewia plagiophylla`
-- `Grewia similis`
-- `Grewia stuhlmannii`
-- `Grewia tenax`
-- `Grewia truncata`
-- `Grewia villosa`
-- `Grimmia obtusolinealis`
-- `Grona adscendens`
-- `Grona barbata`
-- `Grona hirta`
-- `Grona ramosissima`
-- `Grona setigera`
-- `Grona triflora`
-- `Guettarda speciosa`
-- `Guilandina bonduc`
-- `Guilleminea densa`
-- `Guizotia scabra`
-- `Gutenbergia cordifolia`
-- `Gutenbergia leiocarpa`
-- `Gutenbergia rueppellii`
-- `Guyonia ciliata`
-- `Gymnanthemum amygdalinum`
-- `Gymnanthemum auriculiferum`
-- `Gymnanthemum myrianthum`
-- `Gymnosphaera schliebenii`
-- `Gymnosporia acuminata`
-- `Gymnosporia gracilipes`
-- `Gymnosporia gracilis`
-- `Gymnosporia heterophylla`
-- `Gymnosporia senegalensis`
-- `Gymnosporia undata`
-- `Gynandropsis gynandra`
-- `Gynura scandens`
-- `Gyrocarpus americanus`
-- `Habenaria huillensis`
-- `Habenaria zambesina`
-- `Hackelochloa granularis`
-- `Hagenia abyssinica`
-- `Haplocarpha rueppelii`
-- `Haplocoelum foliolosum`
-- `Haplocoelum inoploeum`
-- `Haplopteris guineensis`
-- `Haplopteris reekmansii`
-- `Haplosciadium abyssinicum`
-- `Harpachne schimperi`
-- `Harpagocarpus snowdenii`
-- `Harrisonia abyssinica`
-- `Harungana madagascariensis`
-- `Harungana montana`
-- `Harveya tanzanica`
-- `Haumaniastrum caeruleum`
-- `Haumaniastrum villosum`
-- `Hebenstretia angolensis`
-- `Hedbergia abyssinica`
-- `Hedythyrsus thamnoideus`
-- `Heinsia zanzibarica`
-- `Helichrysum argyranthum`
-- `Helichrysum cymosum`
-- `Helichrysum formosissimum`
-- `Helichrysum forskahlii`
-- `Helichrysum globosum`
-- `Helichrysum longiramum`
-- `Helichrysum luteoalbum`
-- `Helichrysum mechowianum`
-- `Helichrysum newii`
-- `Helichrysum schimperi`
-- `Helichrysum stuhlmannii`
-- `Helichrysum tillandsiifolium`
-- `Helicodontium guineense`
-- `Helicodontium lanceolatum`
-- `Heliconia collinsiana`
-- `Heliconia rostrata`
-- `Heliotropium longiflorum`
-- `Heliotropium pectinatum`
-- `Heliotropium steudneri`
-- `Heliotropium subulatum`
-- `Heliotropium supinum`
-- `Heliotropium zeylanicum`
-- `Hemarthria altissima`
-- `Heteromorpha arborescens`
-- `Heteropogon contortus`
-- `Hewittia malabarica`
-- `Hexasepalum sarmentosum`
-- `Hibiscus aponeurus`
-- `Hibiscus calyphyllus`
-- `Hibiscus cannabinus`
-- `Hibiscus diversifolius`
-- `Hibiscus flavifolius`
-- `Hibiscus meyeri`
-- `Hibiscus micranthus`
-- `Hibiscus panduriformis`
-- `Hibiscus pycnostemon`
-- `Hibiscus rosa-sinensis`
-- `Hibiscus schizopetalus`
-- `Hibiscus vitifolius`
-- `Hijmania alta`
-- `Hilleria latifolia`
-- `Hirpicium diffusum`
-- `Histiopteris incisa`
-- `Hoffmannanthus abbotianus`
-- `Hoslundia opposita`
-- `Hubera verdcourtii`
-- `Humularia reekmansii`
-- `Hunteria zeylanica`
-- `Hydnora sinandevu`
-- `Hydrocotyle mannii`
-- `Hydrocotyle ranunculoides`
-- `Hydrocotyle sibthorpioides`
-- `Hygrophila auriculata`
-- `Hygrophila uliginosa`
-- `Hylodesmum repandum`
-- `Hymenasplenium obscurum`
-- `Hymenasplenium unilaterale`
-- `Hymenocardia acida`
-- `Hymenocoleus hirsutus`
-- `Hymenodictyon floribundum`
-- `Hymenophyllum kuhnii`
-- `Hymenophyllum sibthorpioides`
-- `Hymenophyllum splendidum`
-- `Hymenophyllum triangulare`
-- `Hymenostylium recurvirostrum`
-- `Hyparrhenia collina`
-- `Hyparrhenia cymbaria`
-- `Hyparrhenia diplandra`
-- `Hyparrhenia figariana`
-- `Hyparrhenia filipendula`
-- `Hyparrhenia gazensis`
-- `Hyparrhenia madaropoda`
-- `Hyparrhenia newtonii`
-- `Hyparrhenia pilgeriana`
-- `Hyparrhenia rudis`
-- `Hyparrhenia rufa`
-- `Hypericophyllum elatum`
-- `Hypericum humbertii`
-- `Hypericum revolutum`
-- `Hypericum scioanum`
-- `Hyphaene compressa`
-- `Hyphaene coriacea`
-- `Hyphaene petersiana`
-- `Hypochaeris glabra`
-- `Hypoestes aristata`
-- `Hypoestes forskaolii`
-- `Hypoestes triflora`
-- `Hypolepis sparsisora`
-- `Hypolytrum heteromorphum`
-- `Hypoxis angustifolia`
-- `Hypoxis kilimanjarica`
-- `Hyptis lanceolata`
-- `Ilex mitis`
-- `Imbribryum alpinum`
-- `Impatiens bequaertii`
-- `Impatiens bombycina`
-- `Impatiens briartii`
-- `Impatiens burtonii`
-- `Impatiens bururiensis`
-- `Impatiens cinnabarina`
-- `Impatiens gesneroidea`
-- `Impatiens hochstetteri`
-- `Impatiens irvingii`
-- `Impatiens keilii`
-- `Impatiens kilimanjari`
-- `Impatiens kivuensis`
-- `Impatiens lutzmannii`
-- `Impatiens meruensis`
-- `Impatiens ndovu`
-- `Impatiens niamniamensis`
-- `Impatiens noli-tangere`
-- `Impatiens nyungwensis`
-- `Impatiens pallide-rosea`
-- `Impatiens pseudoviola`
-- `Impatiens purpureoviolacea`
-- `Impatiens runssorensis`
-- `Impatiens sodenii`
-- `Impatiens stuhlmannii`
-- `Impatiens usambarensis`
-- `Impatiens walleriana`
-- `Imperata cylindrica`
-- `Indigofera arrecta`
-- `Indigofera atriceps`
-- `Indigofera brevicalyx`
-- `Indigofera colutea`
-- `Indigofera congesta`
-- `Indigofera congolensis`
-- `Indigofera drepanocarpa`
-- `Indigofera emarginella`
-- `Indigofera garckeana`
-- `Indigofera hirsuta`
-- `Indigofera longibarbata`
-- `Indigofera microcalyx`
-- `Indigofera microcarpa`
-- `Indigofera monantha`
-- `Indigofera paracapitata`
-- `Indigofera podocarpa`
-- `Indigofera pulchra`
-- `Indigofera roseocaerulea`
-- `Indigofera schimperi`
-- `Indigofera simplicifolia`
-- `Indigofera spicata`
-- `Indigofera spinosa`
-- `Indigofera subulata`
-- `Indigofera tinctoria`
-- `Indigofera trita`
-- `Indigofera volkensii`
-- `Indigofera zenkeri`
-- `Iochroma arborescens`
-- `Iodes usambarensis`
-- `Ipomoea aquatica`
-- `Ipomoea barteri`
-- `Ipomoea batatas`
-- `Ipomoea biflora`
-- `Ipomoea cairica`
-- `Ipomoea coptica`
-- `Ipomoea eriocarpa`
-- `Ipomoea heterotricha`
-- `Ipomoea hildebrandtii`
-- `Ipomoea indica`
-- `Ipomoea involucrata`
-- `Ipomoea macrosiphon`
-- `Ipomoea mauritiana`
-- `Ipomoea mombassana`
-- `Ipomoea obscura`
-- `Ipomoea pes-caprae`
-- `Ipomoea purpurea`
-- `Ipomoea rubens`
-- `Ipomoea sinensis`
-- `Ipomoea wightii`
-- `Isachne mauritiana`
-- `Ischaemum afrum`
-- `Ischaemum rugosum`
-- `Isoberlinia angolensis`
-- `Isoberlinia scheffleri`
-- `Isoberlinia tomentosa`
-- `Isodon ramosissimus`
-- `Isoglossa laxa`
-- `Isoglossa vulcanicola`
-- `Isolepis fluitans`
-- `Isolepis setacea`
-- `Isolona cauliflora`
-- `Isolona heinsenii`
-- `Isolona linearis`
-- `Isopterygium mbangae`
-- `Ixora burundiensis`
-- `Ixora coccinea`
-- `Jacaranda mimosifolia`
-- `Jasminum fluminense`
-- `Jasminum grandiflorum`
-- `Jasminum pauciflorum`
-- `Jasminum streptopus`
-- `Jateorhiza palmata`
-- `Jeffreycia hildebrandtii`
-- `Julbernardia globiflora`
-- `Juncus oxycarpus`
-- `Justicia`
-- `Justicia amanda`
-- `Justicia asystasioides`
-- `Justicia betonica`
-- `Justicia brandegeeana`
-- `Justicia diclipteroides`
-- `Justicia engleriana`
-- `Justicia exigua`
-- `Justicia extensa`
-- `Justicia flava`
-- `Justicia francoiseana`
-- `Justicia gendarussa`
-- `Justicia grandis`
-- `Justicia ladanoides`
-- `Justicia matammensis`
-- `Justicia scandens`
-- `Justicia schimperiana`
-- `Justicia striata`
-- `Justicia unyorensis`
-- `Kabuyea hostifolia`
-- `Kalanchoe auriculata`
-- `Kalanchoe beharensis`
-- `Kalanchoe citrina`
-- `Kalanchoe delagoensis`
-- `Kalanchoe densiflora`
-- `Kalanchoe fedtschenkoi`
-- `Kalanchoe glaucescens`
-- `Kalanchoe lanceolata`
-- `Kalanchoe lateritia`
-- `Kedrostis gijef`
-- `Kedrostis leloja`
-- `Kedrostis pseudogijef`
-- `Keetia gueinzii`
-- `Keetia venosa`
-- `Keetia zanzibarica`
-- `Kenyacanthus ndorensis`
-- `Khaya anthotheca`
-- `Kirchneriella lunaris`
-- `Kirchneriella obesa`
-- `Kleinia petraea`
-- `Kleinia polycotoma`
-- `Kniphofia bequaertii`
-- `Kniphofia grantii`
-- `Kniphofia thomsonii`
-- `Kniphofia vandeweghei`
-- `Kohautia coccinea`
-- `Kosteletzkya adoensis`
-- `Kotschya aeschynomenoides`
-- `Kotschya africana`
-- `Kotschya strigosa`
-- `Kylicanthe rohrii`
-- `Lactuca attenuata`
-- `Lactuca glandulifera`
-- `Lactuca inermis`
-- `Lactuca serriola`
-- `Lagenaria abyssinica`
-- `Lagenaria rufa`
-- `Lagenaria siceraria`
-- `Lagenaria sphaerica`
-- `Lagerheimia longiseta`
-- `Lagerheimia subsalsa`
-- `Laggera alata`
-- `Lampropappus turbinellus`
-- `Lamprothamnus zanguebaricus`
-- `Landolphia buchananii`
-- `Landolphia kirkii`
-- `Landolphia parvifolia`
-- `Lankesteria alba`
-- `Lankesteria elegans`
-- `Lannea barteri`
-- `Lannea fulva`
-- `Lannea schweinfurthii`
-- `Lantana camara`
-- `Lantana trifolia`
-- `Laportea aestuans`
-- `Laportea alatipes`
-- `Lasianthus batangensis`
-- `Lasianthus kilimandscharicus`
-- `Lasiodiscus mildbraedii`
-- `Lasiodiscus pervillei`
-- `Launaea cornuta`
-- `Laurembergia repens`
-- `Laurembergia tetrandra`
-- `Lawsonia inermis`
-- `Lecaniodiscus fraxinifolius`
-- `Ledebouria edulis`
-- `Leea guineensis`
-- `Leersia hexandra`
-- `Lemna gibba`
-- `Leonotis nepetifolia`
-- `Lepidagathis andersoniana`
-- `Lepidium didymum`
-- `Lepidotrichilia volkensii`
-- `Lepidotrichilia volkensii`
-- `Lepisanthes senegalensis`
-- `Lepisorus excavatus`
-- `Leplaea mayombensis`
-- `Leptactina arborescens`
-- `Leptactina benguelensis`
-- `Leptactina platyphylla`
-- `Leptaspis zeylanica`
-- `Leptaulus holstii`
-- `Leptochloa caerulescens`
-- `Leptodon smithii`
-- `Leptodontium pungens`
-- `Leptodontium viticulosoides`
-- `Leptodontium wallisii`
-- `Leptonychia mildbraedii`
-- `Leptonychia semlikensis`
-- `Leptonychia usambarensis`
-- `Lethocolea congesta`
-- `Leucas alluaudii`
-- `Leucas deflexa`
-- `Leucas grandis`
-- `Leucas martinicensis`
-- `Leucas menthifolia`
-- `Leucas oligocephala`
-- `Leucas urundensis`
-- `Leucophanes molleri`
-- `Levierella neckeroides`
-- `Lewinskya arborescens`
-- `Lewinskya firma`
-- `Limnophyton angolense`
-- `Lindackeria bukobensis`
-- `Lindackeria schweinfurthii`
-- `Lindernia parviflora`
-- `Linderniella wilmsii`
-- `Linzia glabra`
-- `Linzia infundibularis`
-- `Linzia ituriensis`
-- `Lipotriche pungens`
-- `Lipotriche scandens`
-- `Lippia javanica`
-- `Lippia kituiensis`
-- `Listia angolensis`
-- `Lobelia baumannii`
-- `Lobelia bequaertii`
-- `Lobelia deckenii`
-- `Lobelia flaccida`
-- `Lobelia giberroa`
-- `Lobelia gregoriana`
-- `Lobelia hartlaubii`
-- `Lobelia holstii`
-- `Lobelia mildbraedii`
-- `Lobelia minutula`
-- `Lobelia petiolata`
-- `Lobelia stuhlmannii`
-- `Lobelia telekii`
-- `Lobelia wollastonii`
-- `Loeseneriella africana`
-- `Lolium multiflorum`
-- `Lolium perenne`
-- `Lomaridium attenuatum`
-- `Lomariocycas tabularis`
-- `Lonicera japonica`
-- `Lopholejeunea subfusca`
-- `Lotus becquetii`
-- `Lotus corniculatus`
-- `Loudetia arundinacea`
-- `Loudetia kagerensis`
-- `Loudetia phragmitoides`
-- `Loudetia simplex`
-- `Lovoa trichilioides`
-- `Loxogramme abyssinica`
-- `Loxogramme lanceolata`
-- `Ludia mauritiana`
-- `Ludwigia abyssinica`
-- `Ludwigia adscendens`
-- `Ludwigia hyssopifolia`
-- `Luffa aegyptiaca`
-- `Lunularia cruciata`
-- `Luzula abyssinica`
-- `Luzula johnstonii`
-- `Lycium shawii`
-- `Lycopodium clavatum`
-- `Lygodium microphyllum`
-- `Lysimachia angustiloba`
-- `Lysimachia djalonis`
-- `Lysimachia ruhmeriana`
-- `Lysimachia serpens`
-- `Lythrum rotundifolium`
-- `Macadamia integrifolia`
-- `Macaranga indica`
-- `Macaranga kilimandscharica`
-- `Macaranga monandra`
-- `Macrocoma abyssinica`
-- `Macromitrium orthostichum`
-- `Macromitrium sulcatum`
-- `Macrotyloma oliganthum`
-- `Maerua angolensis`
-- `Maerua calantha`
-- `Maerua decumbens`
-- `Maerua denhardtiorum`
-- `Maerua kaessneri`
-- `Maerua kirkii`
-- `Maerua oblongifolia`
-- `Maerua subcordata`
-- `Maerua triphylla`
-- `Maesa lanceolata`
-- `Maesopsis eminii`
-- `Majidea zanguebarica`
-- `Mallotus oppositifolius`
-- `Malva verticillata`
-- `Malvastrum coromandelianum`
-- `Malvaviscus penduliflorus`
-- `Mammea usambarensis`
-- `Manihot esculenta`
-- `Manilkara mochisia`
-- `Manilkara sansibarensis`
-- `Marantochloa leucantha`
-- `Marchantia debilis`
-- `Margaritaria discoidea`
-- `Markhamia lutea`
-- `Markhamia obtusifolia`
-- `Massularia acuminata`
-- `Medicago laciniata`
-- `Medicago lupulina`
-- `Medinilla engleri`
-- `Medinilla mannii`
-- `Megalochlamys trinervia`
-- `Megathyrsus maximus`
-- `Melastomastrum capitatum`
-- `Melhania velutina`
-- `Melinis repens`
-- `Mellera lobulata`
-- `Melochia melissifolia`
-- `Melpomene flabelliformis`
-- `Memecylon myrtilloides`
-- `Memecylon verruculosum`
-- `Mendoncia gilgiana`
-- `Menisorus pauciflorus`
-- `Mentha aquatica`
-- `Mentha spicata`
-- `Merremia emarginata`
-- `Mesanthemum radicans`
-- `Mesogyne insignis`
-- `Mesosphaerum suaveolens`
-- `Meyna tetraphylla`
-- `Mezoneuron angolense`
-- `Micrargeria filiformis`
-- `Microcharis asparagoides`
-- `Microcharis butayei`
-- `Microchloa kunthii`
-- `Microcoelia globulosa`
-- `Microcos calymmatosepala`
-- `Microglossa pyrifolia`
-- `Microglossa pyrrhopappa`
-- `Microgramma mauritiana`
-- `Micromeria biflora`
-- `Micromeria imbricata`
-- `Microsorum punctatum`
-- `Microsorum scolopendria`
-- `Mikania chenopodifolia`
-- `Mildbraedia carpinifolia`
-- `Milicia excelsa`
-- `Millettia usaramensis`
-- `Mimosa diplotricha`
-- `Mimosa pigra`
-- `Mimosa pudica`
-- `Mimulopsis alpina`
-- `Mimulopsis arborescens`
-- `Mimulopsis solmsii`
-- `Mimusops fruticosa`
-- `Mimusops kummel`
-- `Mimusops obtusifolia`
-- `Mirabilis jalapa`
-- `Mischogyne iddii`
-- `Mitracarpus hirtus`
-- `Mitragyna stipulosa`
-- `Mitrasacmopsis quadrivalvis`
-- `Momordica boivinii`
-- `Momordica cardiospermoides`
-- `Momordica charantia`
-- `Momordica cissoides`
-- `Momordica foetida`
-- `Momordica rostrata`
-- `Momordica trifoliolata`
-- `Monactinus simplex`
-- `Monanthotaxis fornicata`
-- `Monanthotaxis trichocarpa`
-- `Monechma subsessile`
-- `Monocymbium ceresiiforme`
-- `Monodora grandidieri`
-- `Monodora junodii`
-- `Monodora myristica`
-- `Monopsis stellarioides`
-- `Monoraphidium contortum`
-- `Monoraphidium convolutum`
-- `Monoraphidium irregulare`
-- `Monoraphidium minutum`
-- `Monothecium aristatum`
-- `Monothecium glandulosum`
-- `Monsonia angustifolia`
-- `Monstera deliciosa`
-- `Montanoa bipinnatifida`
-- `Morella salicifolia`
-- `Morinda citrifolia`
-- `Moringa oleifera`
-- `Morus alba`
-- `Mostuea brunonis`
-- `Multidentia crassa`
-- `Mundulea sericea`
-- `Muntingia calabura`
-- `Murdannia simplex`
-- `Musanga cecropioides`
-- `Musanga leo-errerae`
-- `Mussaenda arcuata`
-- `Mussaenda microdonta`
-- `Mussaenda monticola`
-- `Mwasumbia alba`
-- `Myrianthus holstii`
-- `Myristica fragrans`
-- `Myrothamnus flabellifolius`
-- `Myrsine africana`
-- `Myrsine melanophloeos`
-- `Mystroxylon aethiopicum`
-- `Nageia wallichiana`
-- `Nasturtium officinale`
-- `Neoboutonia macrocalyx`
-- `Neocussonia lukwangulensis`
-- `Neonotonia wightii`
-- `Neorautanenia mitis`
-- `Nepeta azurea`
-- `Nephelium lappaceum`
-- `Nephrangis filiformis`
-- `Nephrolepis biserrata`
-- `Nephrolepis undulata`
-- `Nerium oleander`
-- `Nerophila senegambiensis`
-- `Nesogordonia holtzii`
-- `Neuracanthus tephrophyllus`
-- `Neurotheca loeselioides`
-- `Newtonia buchananii`
-- `Newtonia hildebrandtii`
-- `Nicandra physalodes`
-- `Nicoteba betonica`
-- `Nicoteba fittonioides`
-- `Nicotiana glauca`
-- `Nidorella aegyptiaca`
-- `Noronhia mildbraedii`
-- `Nothosaerva brachiata`
-- `Nothovernonia purpurea`
-- `Nuxia floribunda`
-- `Nymphaea lotus`
-- `Nymphaea nouchali`
-- `Nymphaea stuhlmannii`
-- `Nymphoides senegalensis`
-- `Nymphoides thunbergiana`
-- `Obetia radula`
-- `Ochna atropurpurea`
-- `Ochna bracteosa`
-- `Ochna holstii`
-- `Ochna kirkii`
-- `Ochna oxyphylla`
-- `Ochna polyneura`
-- `Ochna puberula`
-- `Ochna schweinfurthiana`
-- `Ochna thomasiana`
-- `Ocimum americanum`
-- `Ocimum basilicum`
-- `Ocimum filamentosum`
-- `Ocimum gratissimum`
-- `Ocimum lamiifolium`
-- `Ocimum obovatum`
-- `Ocotea kenyensis`
-- `Octoblepharum albidum`
-- `Odyendyea klaineana`
-- `Oenothera tetraptera`
-- `Oldeania alpina`
-- `Oldenlandia affinis`
-- `Oldenlandia corymbosa`
-- `Oldenlandia duemmeri`
-- `Oldenlandia echinulosa`
-- `Oldenlandia fastigiata`
-- `Oldenlandia herbacea`
-- `Oldenlandia lancifolia`
-- `Oldenlandia monanthos`
-- `Oldenlandia rosulata`
-- `Olea capensis`
-- `Olea europaea`
-- `Oleandra distenta`
-- `Olyra latifolia`
-- `Oncoba spinosa`
-- `Oocystis borgei`
-- `Ophrypetalum odoratum`
-- `Opilia amentacea`
-- `Oplismenus burmanni`
-- `Oplismenus hirtellus`
-- `Oplismenus undulatifolius`
-- `Opuntia dillenii`
-- `Opuntia engelmannii`
-- `Opuntia ficus-indica`
-- `Opuntia monacantha`
-- `Opuntia retrorsa`
-- `Opuntia stricta`
-- `Orbivestus karaguensis`
-- `Ormocarpum kirkii`
-- `Ormocarpum sennoides`
-- `Ormocarpum trichocarpum`
-- `Orobanche minor`
-- `Orthosiphon rubicundus`
-- `Orthosiphon thymiflorus`
-- `Orthostichidium pentastichum`
-- `Oryza barthii`
-- `Oryza glaberrima`
-- `Oryza longistaminata`
-- `Oryza sativa`
-- `Osmunda acuta`
-- `Osteospermum moniliferum`
-- `Osyris lanceolata`
-- `Otiophora lebruniana`
-- `Otiophora pauciflora`
-- `Otiophora pycnostachys`
-- `Otiophora scabra`
-- `Otomeria elatior`
-- `Ottelia ulvifolia`
-- `Ouret lanata`
-- `Oxalis corniculata`
-- `Oxalis latifolia`
-- `Oxyanthus speciosus`
-- `Oxyanthus troupinii`
-- `Oxyanthus unilocularis`
-- `Oxyanthus zanguebaricus`
-- `Oxygonum sinuatum`
-- `Oxygonum stuhlmannii`
-- `Oxystelma bornouense`
-- `Oxytenanthera abyssinica`
-- `Palhinhaea cernua`
-- `Palisota mannii`
-- `Panicum atrosanguineum`
-- `Panicum brevifolium`
-- `Panicum chionachne`
-- `Panicum coloratum`
-- `Panicum deustum`
-- `Panicum eickii`
-- `Panicum hirtum`
-- `Panicum hochstetteri`
-- `Panicum humile`
-- `Panicum hygrocharis`
-- `Panicum issongense`
-- `Panicum maximum`
-- `Panicum monticola`
-- `Panicum pansum`
-- `Panicum phragmitoides`
-- `Panicum pusillum`
-- `Panicum repens`
-- `Panicum subalbidum`
-- `Panicum trichocladum`
-- `Pappea capensis`
-- `Paracynoglossum lanceolatum`
-- `Parietaria debilis`
-- `Parinari curatellifolia`
-- `Parinari excelsa`
-- `Parkia filicoidea`
-- `Parkinsonia aculeata`
-- `Parochetus africanus`
-- `Parthenium hysterophorus`
-- `Paspalum conjugatum`
-- `Paspalum dilatatum`
-- `Paspalum scrobiculatum`
-- `Paspalum vaginatum`
-- `Passiflora foetida`
-- `Passiflora subpeltata`
-- `Paullinia pinnata`
-- `Pauridiantha paucinervis`
-- `Pavetta abyssinica`
-- `Pavetta ankolensis`
-- `Pavetta bagshawei`
-- `Pavetta crebrifolia`
-- `Pavetta molundensis`
-- `Pavetta schumanniana`
-- `Pavetta sphaerobotrys`
-- `Pavetta ternifolia`
-- `Pavetta ternifolia`
-- `Pavetta urundensis`
-- `Pavonia burchellii`
-- `Pavonia urens`
-- `Peddiea fischeri`
-- `Peddiea rapaneoides`
-- `Peddiea subcordata`
-- `Pediastrum duplex`
-- `Pelargonium multibracteatum`
-- `Pelargonium quinquelobatum`
-- `Pelazoneuron kunthii`
-- `Pelekium chenagonii`
-- `Pellaea angulosa`
-- `Pellaea doniana`
-- `Pellaea pectiniformis`
-- `Pemphis acidula`
-- `Pentadesma reyndersii`
-- `Pentameris borussica`
-- `Pentanisia ouranogyne`
-- `Pentanisia prunelloides`
-- `Pentarhopalopilia umbellulata`
-- `Pentas lanceolata`
-- `Pentas zanzibarica`
-- `Pentodon pentandrus`
-- `Peperomia abyssinica`
-- `Peperomia bangroana`
-- `Peperomia fernandopoiana`
-- `Peperomia leptostachya`
-- `Peperomia molleri`
-- `Peperomia retusa`
-- `Peperomia rotundifolia`
-- `Peperomia tetraphylla`
-- `Peponium vogelii`
-- `Pergularia daemia`
-- `Pericopsis angolensis`
-- `Perotis patens`
-- `Perotis vaginata`
-- `Persicaria capitata`
-- `Persicaria decipiens`
-- `Persicaria madagascariensis`
-- `Persicaria nepalensis`
-- `Persicaria pulchra`
-- `Persicaria senegalensis`
-- `Persicaria setosula`
-- `Persicaria strigosa`
-- `Phacelia pulchella`
-- `Phalaris arundinacea`
-- `Phaulopsis imbricata`
-- `Philenoptera bussei`
-- `Philenoptera eriocalyx`
-- `Philenoptera violacea`
-- `Phlegmariurus dacrydioides`
-- `Phlegmariurus holstii`
-- `Phlegmariurus ophioglossoides`
-- `Phlegmariurus saururus`
-- `Phragmanthera dschallensis`
-- `Phragmanthera usuiensis`
-- `Phragmites mauritianus`
-- `Phyla nodiflora`
-- `Phyllanthus amarus`
-- `Phyllanthus fischeri`
-- `Phyllanthus harrisii`
-- `Phyllanthus inflatus`
-- `Phyllanthus leucanthus`
-- `Phyllanthus niruroides`
-- `Phyllanthus nummulariifolius`
-- `Phyllanthus paxii`
-- `Phyllanthus reticulatus`
-- `Phyllanthus sepialis`
-- `Phyllanthus somalensis`
-- `Phyllanthus tenellus`
-- `Phyllanthus ukagurensis`
-- `Physalis angulata`
-- `Physalis peruviana`
-- `Phytolacca dioica`
-- `Phytolacca dodecandra`
-- `Phytolacca icosandra`
-- `Pilea bambuseti`
-- `Pilea johnstonii`
-- `Pilea microphylla`
-- `Pilea rivularis`
-- `Pilea tetraphylla`
-- `Piliostigma thonningii`
-- `Piloselloides hirsuta`
-- `Piper capense`
-- `Piper guineense`
-- `Piper umbellatum`
-- `Pithecellobium dulce`
-- `Pittosporum viridiflorum`
-- `Pityrogramma calomelanos`
-- `Plantago lanceolata`
-- `Plantago major`
-- `Plantago palmata`
-- `Platostoma denticulatum`
-- `Platostoma montanum`
-- `Platostoma rotundifolium`
-- `Platycerium elephantotis`
-- `Pleopeltis macrocarpa`
-- `Pleroma urvilleanum`
-- `Pluchea dioscorides`
-- `Pluchea dioscoridis`
-- `Pluchea ovalis`
-- `Pluchea sordida`
-- `Plumbago auriculata`
-- `Plumbago zeylanica`
-- `Plumeria obtusa`
-- `Plumeria rubra`
-- `Poa annua`
-- `Poa schimperiana`
-- `Podangis dactyloceras`
-- `Podocarpus latifolius`
-- `Podocarpus milanjianus`
-- `Pohlia afrocruda`
-- `Polhillides velutina`
-- `Pollia condensata`
-- `Pollia mannii`
-- `Pollichia campestris`
-- `Polyalthia longifolia`
-- `Polycarpaea corymbosa`
-- `Polycarpaea eriantha`
-- `Polycarpaea repens`
-- `Polygala albida`
-- `Polygala bakeriana`
-- `Polygala capillaris`
-- `Polygala engleri`
-- `Polygala melilotoides`
-- `Polygala persicariifolia`
-- `Polygala petitiana`
-- `Polygala ruwenzoriensis`
-- `Polygala sphenoptera`
-- `Polygala spicata`
-- `Polygonum aviculare`
-- `Polyphlebium diaphanum`
-- `Polypogon monspeliensis`
-- `Polyscias fulva`
-- `Polyscias kikuyuensis`
-- `Polysphaeria multiflora`
-- `Polysphaeria parvifolia`
-- `Polystachya aconitiflora`
-- `Polystachya bifida`
-- `Polystachya caespitifica`
-- `Polystachya cultriformis`
-- `Polystachya dewanckeliana`
-- `Polystachya disticha`
-- `Polystachya fallax`
-- `Polystachya leonardiana`
-- `Polystachya longiscapa`
-- `Polystachya modesta`
-- `Polystachya subdiphylla`
-- `Polystachya transvaalensis`
-- `Polystichum transvaalense`
-- `Polytrichum commune`
-- `Pontederia cordata`
-- `Populus ilicifolia`
-- `Porpax cupuligera`
-- `Porpax repens`
-- `Porphyrostemma grantii`
-- `Portulaca grandiflora`
-- `Portulaca oleracea`
-- `Portulaca quadrifida`
-- `Potamogeton nodosus`
-- `Potamogeton schweinfurthii`
-- `Praxelis clematidea`
-- `Premna hildebrandtii`
-- `Premna resinosa`
-- `Premna velutina`
-- `Prioria msoo`
-- `Prosopis juliflora`
-- `Protea gaguedi`
-- `Protea madiensis`
-- `Pseudarthria hookeri`
-- `Pseudechinolaena polystachya`
-- `Pseuderanthemum ludovicianum`
-- `Pseuderanthemum subviscosum`
-- `Pseuderanthemum usambarensis`
-- `Pseudoeriosema borianii`
-- `Pseudomussaenda flava`
-- `Pseudopediastrum boryanum`
-- `Pseudosopubia hildebrandtii`
-- `Pseudospondias microcarpa`
-- `Psiadia punctulata`
-- `Psidium cattleianum`
-- `Psorospermum febrifugum`
-- `Psychotria articulata`
-- `Psychotria capensis`
-- `Psychotria ceratoloba`
-- `Psychotria cryptogrammata`
-- `Psychotria ealaensis`
-- `Psychotria globiceps`
-- `Psychotria goetzei`
-- `Psychotria heterosticta`
-- `Psychotria laxithyrsa`
-- `Psychotria lebrunii`
-- `Psychotria mahonii`
-- `Psychotria mildbraedii`
-- `Psychotria peduncularis`
-- `Psychotria punctata`
-- `Psychotria sublyrata`
-- `Psychotria tanganyicensis`
-- `Psychotria usambarensis`
-- `Psydrax parviflorus`
-- `Psydrax polhillii`
-- `Psydrax schimperianus`
-- `Pteridium aquilinum`
-- `Pteris auquieri`
-- `Pteris catoptera`
-- `Pteris dentata`
-- `Pteris mkomaziensis`
-- `Pteris pteridioides`
-- `Pteris usambarensis`
-- `Pteris vittata`
-- `Pterolobium stellatum`
-- `Pterygota mildbraedii`
-- `Ptisana africana`
-- `Ptychanthus africanus`
-- `Punica granatum`
-- `Pycnosphaera buchananii`
-- `Pyrenacantha kaurabassana`
-- `Pyrostegia venusta`
-- `Rangaeris muscicola`
-- `Ranunculus multifidus`
-- `Raphanus raphanistrum`
-- `Raphidiocystis phyllocalyx`
-- `Rauvolfia mombasiana`
-- `Rauvolfia volkensii`
-- `Rawsonia lucida`
-- `Rhabdotosperma brevipedicellata`
-- `Rhamnus prinoides`
-- `Rhamnus staddo`
-- `Rhaphiolepis bibas`
-- `Rhaphiostylis beninensis`
-- `Rhipidoglossum arbonnieri`
-- `Rhipidoglossum bilobatum`
-- `Rhipidoglossum brachyceras`
-- `Rhipidoglossum burttii`
-- `Rhipidoglossum delepierreanum`
-- `Rhipidoglossum densiflorum`
-- `Rhipidoglossum eggelingii`
-- `Rhipidoglossum kamerunense`
-- `Rhipidoglossum microphyllum`
-- `Rhipidoglossum ovale`
-- `Rhipidoglossum rutilum`
-- `Rhipidoglossum ugandense`
-- `Rhipsalis baccifera`
-- `Rhizofabronia perpilosa`
-- `Rhizofabronia persoonii`
-- `Rhizophora mucronata`
-- `Rhodopentas bussei`
-- `Rhoicissus revoilii`
-- `Rhoicissus tridentata`
-- `Rhynchosia ferruginea`
-- `Rhynchosia minima`
-- `Rhynchosia resinosa`
-- `Rhynchosia sublobata`
-- `Rhynchosia velutina`
-- `Rhynchosia viscosa`
-- `Rhynchospora angolensis`
-- `Rhynchospora candida`
-- `Rhynchospora corymbosa`
-- `Rhynchospora gracillima`
-- `Rhytachne rottboellioides`
-- `Rhytidium rugosum`
-- `Riccardia chamedryfolia`
-- `Riccardia longispica`
-- `Riccardia saccatiflora`
-- `Richardia brasiliensis`
-- `Richardia scabra`
-- `Ricinus communis`
-- `Rinorea angustifolia`
-- `Rinorea beniensis`
-- `Rinorea brachypetala`
-- `Rinorea elliptica`
-- `Rinorea ferruginea`
-- `Rinorea ilicifolia`
-- `Rinorea oblongifolia`
-- `Rinorea tshingandaensis`
-- `Riocreuxia polyantha`
-- `Ritchiea albersii`
-- `Ritchiea capparoides`
-- `Rivina humilis`
-- `Romulea congoensis`
-- `Romulea fischeri`
-- `Rorippa cryptantha`
-- `Rorippa micrantha`
-- `Rorippa nudiuscula`
-- `Rosettea trothae`
-- `Rotheca makanjana`
-- `Rotheca microphylla`
-- `Rotheca myricoides`
-- `Rothmannia engleriana`
-- `Rothmannia macrosiphon`
-- `Rothmannia whitfieldii`
-- `Rottboellia cochinchinensis`
-- `Rottboellia purpurascens`
-- `Rourea coccinea`
-- `Rourea orientalis`
-- `Rourea thomsonii`
-- `Rubia cordifolia`
-- `Rubus apetalus`
-- `Rubus kirungensis`
-- `Rubus pinnatus`
-- `Rubus rosifolius`
-- `Rubus runssorensis`
-- `Rubus volkensii`
-- `Ruellia patula`
-- `Ruellia simplex`
-- `Rumex abyssinicus`
-- `Rumex bequaertii`
-- `Rumex nepalensis`
-- `Rumex usambarensis`
-- `Russelia equisetiformis`
-- `Rutidea orientalis`
-- `Rutidea smithii`
-- `Rytigynia acuminatissima`
-- `Rytigynia bagshawei`
-- `Rytigynia bridsoniae`
-- `Rytigynia bugoyensis`
-- `Rytigynia dubiosa`
-- `Rytigynia kigeziensis`
-- `Rytigynia kiwuensis`
-- `Rytigynia monantha`
-- `Rytigynia uhligii`
-- `Saba comorensis`
-- `Sabicea becquetii`
-- `Sacciolepis africana`
-- `Saintpauliopsis lebrunii`
-- `Salacia elegans`
-- `Salacia madagascariensis`
-- `Salacia stuhlmanniana`
-- `Salix mucronata`
-- `Salvadora persica`
-- `Salvia coccinea`
-- `Salvia merjamie`
-- `Salvia nilotica`
-- `Salvinia molesta`
-- `Sanchezia parvibracteata`
-- `Sanicula elata`
-- `Sanrafaelia ruffonammari`
-- `Sansevieria arborescens`
-- `Sarcophrynium schweinfurthianum`
-- `Sarcophyte piriei`
-- `Sarcorrhiza epiphytica`
-- `Sarga versicolor`
-- `Satyrium breve`
-- `Satyrium crassicaule`
-- `Satyrium sceptrum`
-- `Satyrium trinerve`
-- `Sauvagesia africana`
-- `Sauvagesia erecta`
-- `Scabiosa columbaria`
-- `Scadoxus cyrtanthiflorus`
-- `Scadoxus multiflorus`
-- `Scaevola plumieri`
-- `Scaevola taccada`
-- `Scenedesmus apiculatus`
-- `Scenedesmus obtusus`
-- `Scepocarpus hypselodendron`
-- `Scepocarpus rigidus`
-- `Scepocarpus trinervis`
-- `Schiffneriolejeunea polycarpa`
-- `Schizozygia coffaeoides`
-- `Schizozygia coffeoides`
-- `Schkuhria pinnata`
-- `Schlechterina mitostemmatoides`
-- `Schlotheimia ferruginea`
-- `Schlotheimia percuspidata`
-- `Schoenoplectiella corymbosa`
-- `Schrebera alata`
-- `Schrebera trichoclada`
-- `Schroederia setigera`
-- `Schwetschkea fabronioides`
-- `Scleria achtenii`
-- `Scleria catophylla`
-- `Scleria iostephana`
-- `Scleria nyasensis`
-- `Sclerochiton vogelii`
-- `Scolopia rhamniphylla`
-- `Scoparia dulcis`
-- `Scorodophloeus fischeri`
-- `Scutia myrtina`
-- `Searsia anchietae`
-- `Searsia crenulata`
-- `Searsia pyroides`
-- `Searsia ruspolii`
-- `Sebaea brachyphylla`
-- `Secamone schweinfurthii`
-- `Sechium edule`
-- `Securidaca longepedunculata`
-- `Securidaca longipedunculata`
-- `Securidaca welwitschii`
-- `Sedum crassularia`
-- `Sedum ruwenzoriense`
-- `Selaginella goudotiana`
-- `Selaginella kraussiana`
-- `Selaginella tenerrima`
-- `Selenastrum bibraianum`
-- `Selenicereus anthonyanus`
-- `Senecio cyaneus`
-- `Senecio deltoideus`
-- `Senecio madagascariensis`
-- `Senecio maranguensis`
-- `Senecio sabinjoensis`
-- `Senecio schweinfurthii`
-- `Senecio subsessilis`
-- `Senecio transmarinus`
-- `Senegalia ataxacantha`
-- `Senegalia brevispica`
-- `Senegalia mellifera`
-- `Senegalia montigena`
-- `Senegalia polyacantha`
-- `Senegalia rovumae`
-- `Senegalia tanganyikensis`
-- `Senna alata`
-- `Senna bicapsularis`
-- `Senna didymobotrya`
-- `Senna hirsuta`
-- `Senna multiglandulosa`
-- `Senna obtusifolia`
-- `Senna occidentalis`
-- `Senna septemtrionalis`
-- `Senna siamea`
-- `Senna singueana`
-- `Senna spectabilis`
-- `Sericanthe burundensis`
-- `Sericostachys scandens`
-- `Sesamum angolense`
-- `Sesamum angustifolium`
-- `Sesbania hepperi`
-- `Sesbania keniensis`
-- `Sesbania macrantha`
-- `Sesbania sesban`
-- `Setaria barbata`
-- `Setaria geminata`
-- `Setaria homonyma`
-- `Setaria longiseta`
-- `Setaria megaphylla`
-- `Setaria obtusifolia`
-- `Setaria parviflora`
-- `Setaria pumila`
-- `Setaria restioidea`
-- `Setaria sphacelata`
-- `Setaria verticillata`
-- `Shirakiopsis elliptica`
-- `Sida acuta`
-- `Sida alba`
-- `Sida cordifolia`
-- `Sida rhombifolia`
-- `Sida schimperiana`
-- `Sida tenuicarpa`
-- `Sida ulmifolia`
-- `Sideroxylon inerme`
-- `Sieruela hirta`
-- `Sieruela monophylla`
-- `Sieruela rubella`
-- `Sieruela rutidosperma`
-- `Sieruela strigosa`
-- `Silene gallica`
-- `Silene kiwuensis`
-- `Siphonochilus aethiopicus`
-- `Siphonochilus kirkii`
-- `Sisymbrium officinale`
-- `Smilax anceps`
-- `Solandra maxima`
-- `Solanecio cydoniifolius`
-- `Solanecio kanzibiensis`
-- `Solanecio mannii`
-- `Solanum aculeastrum`
-- `Solanum aculeatissimum`
-- `Solanum americanum`
-- `Solanum anguivi`
-- `Solanum arundo`
-- `Solanum betaceum`
-- `Solanum campylacanthum`
-- `Solanum cerasiferum`
-- `Solanum chrysotrichum`
-- `Solanum dasyphyllum`
-- `Solanum dennekense`
-- `Solanum incanum`
-- `Solanum linnaeanum`
-- `Solanum mauritianum`
-- `Solanum nigrum`
-- `Solanum robustum`
-- `Solanum seaforthianum`
-- `Solanum sisymbriifolium`
-- `Solanum tarderemotum`
-- `Solanum terminale`
-- `Solanum torvum`
-- `Solanum violaceum`
-- `Solanum wrightii`
-- `Solenangis clavata`
-- `Solenostoma confertissimum`
-- `Sonchus luxurians`
-- `Sonchus oleraceus`
-- `Sonneratia alba`
-- `Sopubia ramosa`
-- `Sorghum arundinaceum`
-- `Sorghum bicolor`
-- `Sorindeia madagascariensis`
-- `Spathodea campanulata`
-- `Spergula arvensis`
-- `Spermacoce dibrachiata`
-- `Spermacoce ocymoides`
-- `Spermacoce princeae`
-- `Spermacoce pusilla`
-- `Spermacoce senensis`
-- `Spermacoce sphaerostigma`
-- `Sphaeranthus africanus`
-- `Sphaeranthus kirkii`
-- `Sphaeranthus suaveolens`
-- `Sphaeranthus ukambensis`
-- `Sphaerocoryne gracilis`
-- `Sphagneticola trilobata`
-- `Sphyrarhynchus brevilobus`
-- `Spirostachys venenifera`
-- `Sporobolus helvolus`
-- `Sporobolus paniculatus`
-- `Sporobolus pilifer`
-- `Sporobolus pyramidalis`
-- `Sporobolus sanguineus`
-- `Sporobolus tenuissimus`
-- `Spragueanella rhamnifolia`
-- `Spruceanthus abbreviatus`
-- `Spruceanthus floreus`
-- `Stachys aculeolata`
-- `Stachytarpheta indica`
-- `Stachytarpheta urticifolia`
-- `Stanfieldiella imperforata`
-- `Stapfiella claoxyloides`
-- `Stathmostelma rhacodes`
-- `Staudtia kamerunensis`
-- `Staurastrum anatinum`
-- `Staurastrum gracile`
-- `Staurastrum longiradiatum`
-- `Staurastrum paradoxum`
-- `Stauridium tetras`
-- `Steganotaenia araliacea`
-- `Stellaria mannii`
-- `Stellaria sennii`
-- `Stenandriopsis afromontana`
-- `Stenandriopsis guineensis`
-- `Stenandriopsis warneckei`
-- `Stenotaphrum dimidiatum`
-- `Stephania abyssinica`
-- `Sterculia appendiculata`
-- `Sterculia appendiculata`
-- `Sterculia quinqueloba`
-- `Sterculia rhynchocarpa`
-- `Sterculia tragacantha`
-- `Sticherus flagellaris`
-- `Stichococcus bacillaris`
-- `Stictocardia beraviensis`
-- `Stomatanthes africanus`
-- `Streptocarpus burttianus`
-- `Streptocarpus glandulosissimus`
-- `Streptocarpus kirkii`
-- `Streptocarpus montanus`
-- `Streptocarpus schliebenii`
-- `Strombosia scheffleri`
-- `Strophanthus courmontii`
-- `Strophanthus eminii`
-- `Struchium sparganophorum`
-- `Struthiola thomsonii`
-- `Strychnos decussata`
-- `Strychnos innocua`
-- `Strychnos scheffleri`
-- `Strychnos usambarensis`
-- `Stuhlmannia moavi`
-- `Stylosanthes fruticosa`
-- `Subularia monticola`
-- `Suregada zanzibariensis`
-- `Swertia brownii`
-- `Swertia eminii`
-- `Swertia erosula`
-- `Swertia macrosepala`
-- `Swertia usambarensis`
-- `Syagrus romanzoffiana`
-- `Symphonia globulifera`
-- `Synaptolepis kirkii`
-- `Syngonanthus wahlbergii`
-- `Synsepalum msolo`
-- `Synsepalum stipulatum`
-- `Syntrichia cavallii`
-- `Syrrhopodon africanus`
-- `Syrrhopodon asper`
-- `Syrrhopodon gardneri`
-- `Syrrhopodon gaudichaudii`
-- `Syrrhopodon incompletus`
-- `Syrrhopodon lamprocarpus`
-- `Syzygium cordatum`
-- `Syzygium cumini`
-- `Syzygium guineense`
-- `Syzygium malaccense`
-- `Syzygium parvifolium`
-- `Syzygium subcordatum`
-- `Tabernaemontana columbiensis`
-- `Tabernaemontana elegans`
-- `Tabernaemontana stapfiana`
-- `Tabernaemontana ventricosa`
-- `Tacazzea apiculata`
-- `Tacca leontopetaloides`
-- `Tagetes minuta`
-- `Talinum fruticosum`
-- `Talinum paniculatum`
-- `Talinum portulacifolium`
-- `Tanacetum cinerariifolium`
-- `Tapura fischeri`
-- `Taraxacum officinale`
-- `Tarchonanthus camphoratus`
-- `Tarenna pavettoides`
-- `Tecoma stans`
-- `Tecomaria capensis`
-- `Tephrosia aequilata`
-- `Tephrosia argyrotricha`
-- `Tephrosia elata`
-- `Tephrosia lepida`
-- `Tephrosia linearis`
-- `Tephrosia micrantha`
-- `Tephrosia nana`
-- `Tephrosia obovata`
-- `Tephrosia pumila`
-- `Tephrosia purpurea`
-- `Tephrosia reptans`
-- `Tephrosia rhodesica`
-- `Tephrosia vogelii`
-- `Teramnus labialis`
-- `Teramnus repens`
-- `Terminalia brevipes`
-- `Terminalia catappa`
-- `Terminalia macroptera`
-- `Terminalia mollis`
-- `Terminalia neotaliala`
-- `Terminalia sambesiaca`
-- `Terminalia sericea`
-- `Terminalia spinosa`
-- `Terminalia stuhlmannii`
-- `Ternstroemia polypetala`
-- `Tessmannia martiniana`
-- `Tetradenia riparia`
-- `Tetradesmus lagerheimii`
-- `Tetraedron trigonum`
-- `Tetraplodon mnioides`
-- `Tetrorchidium didymostemon`
-- `Thalassodendron ciliatum`
-- `Thalictrum rhynchocarpum`
-- `Thecacoris lucida`
-- `Thelepogon elegans`
-- `Thelypteris confluens`
-- `Thespesia danis`
-- `Thespesia garckeana`
-- `Thilachium africanum`
-- `Thonningia sanguinea`
-- `Thunbergia alata`
-- `Thunbergia erecta`
-- `Thunbergia fischeri`
-- `Thunbergia laurifolia`
-- `Thunbergia mildbraediana`
-- `Thunbergianthus ruwenzoriensis`
-- `Thylachium thomasii`
-- `Thysananthus auriculatus`
-- `Tiliacora funifera`
-- `Tillandsia usneoides`
-- `Tinnea aethiopica`
-- `Tinospora caffra`
-- `Tinospora oblongifolia`
-- `Tithonia diversifolia`
-- `Tithonia rotundifolia`
-- `Toona sinensis`
-- `Torenia thouarsii`
-- `Tortella humilis`
-- `Trachelium caeruleum`
-- `Trachypogon spicatus`
-- `Tradescantia pallida`
-- `Tradescantia spathacea`
-- `Tradescantia zebrina`
-- `Tragia furialis`
-- `Trema orientale`
-- `Trematodon paradoxus`
-- `Trianthema ceratosepalum`
-- `Triaspis macropteron`
-- `Tribulus terrestris`
-- `Tricalysia bagshawei`
-- `Tricalysia elegans`
-- `Tricalysia vanroechoudtii`
-- `Trichanthecium gracilicaule`
-- `Trichanthecium nervatum`
-- `Trichanthecium parvifolium`
-- `Trichaulax mwasumbii`
-- `Tricherpodium beccarii`
-- `Trichilia dregeana`
-- `Trichilia emetica`
-- `Trichilia rubescens`
-- `Trichocladus ellipticus`
-- `Trichocladus goetzei`
-- `Trichodesma zeylanicum`
-- `Trichopteryx elegantula`
-- `Trichoscypha lucens`
-- `Trichosteleum debettei`
-- `Trichosteleum pervilleanum`
-- `Trichostomopsis umbrosa`
-- `Triclisia sacleuxii`
-- `Tridactyle anthomaniaca`
-- `Tridactyle bicaudata`
-- `Tridactyle eggelingii`
-- `Tridactyle filifolia`
-- `Tridactyle gentilii`
-- `Tridactyle nanne-ritzkae`
-- `Tridactyle nigrescens`
-- `Tridactyle phaeocephala`
-- `Tridactyle scottellii`
-- `Tridactyle tridentata`
-- `Tridax procumbens`
-- `Trifolium baccarinii`
-- `Trifolium repens`
-- `Trifolium rueppellianum`
-- `Trifolium semipilosum`
-- `Trifolium usambarense`
-- `Trimezia steyermarkii`
-- `Trisetopsis elongata`
-- `Tristachya superba`
-- `Tritonia laxifolia`
-- `Triumfetta annua`
-- `Triumfetta brachyceras`
-- `Triumfetta cordifolia`
-- `Triumfetta rhomboidea`
-- `Triumfetta tomentosa`
-- `Tropaeolum majus`
-- `Turraea holstii`
-- `Turraea mombassana`
-- `Turraea vogelioides`
-- `Tylosema fassoglense`
-- `Typha domingensis`
-- `Typha latifolia`
-- `Uapaca kirkiana`
-- `Uapaca mole`
-- `Uapaca nitida`
-- `Uapaca sansibarica`
-- `Urelytrum digitatum`
-- `Urena lobata`
-- `Urochloa comata`
-- `Urochloa deflexa`
-- `Urochloa dictyoneura`
-- `Urochloa eminii`
-- `Urochloa jubata`
-- `Urochloa leersioides`
-- `Urochloa reptans`
-- `Urochloa sclerochlaena`
-- `Urochloa setigera`
-- `Urochloa subquadripara`
-- `Urochloa trichopus`
-- `Urochloa villosa`
-- `Urogentias ulugurensis`
-- `Urtica massaica`
-- `Utricularia andongensis`
-- `Utricularia gibba`
-- `Utricularia reflexa`
-- `Utricularia stellaris`
-- `Utricularia troupinii`
-- `Uvaria acuminata`
-- `Uvaria angolensis`
-- `Uvaria faulknerae`
-- `Uvaria kirkii`
-- `Uvaria leptocladon`
-- `Uvaria lucida`
-- `Uvaria pandensis`
-- `Uvariodendron gorgonis`
-- `Uvariodendron kirkii`
-- `Uvariodendron mbagoi`
-- `Uvariodendron oligocarpum`
-- `Uvariodendron pycnophyllum`
-- `Uvariodendron usambarense`
-- `Uvariopsis lovettiana`
-- `Vaccinium stanleyi`
-- `Vachellia abyssinica`
-- `Vachellia gerrardii`
-- `Vachellia hockii`
-- `Vachellia kirkii`
-- `Vachellia nilotica`
-- `Vachellia robusta`
-- `Vachellia sieberiana`
-- `Vachellia zanzibarica`
-- `Vandellia diffusa`
-- `Vandellia subracemosa`
-- `Vangueria discolor`
-- `Vangueria infausta`
-- `Vangueria madagascariensis`
-- `Vanilla roscheri`
-- `Venturiella schimperi`
-- `Vepris amaniensis`
-- `Vepris nobilis`
-- `Vepris simplicifolia`
-- `Verbascum thapsus`
-- `Verbena bonariensis`
-- `Verbena officinalis`
-- `Vernonia brachycalyx`
-- `Vernonia galamensis`
-- `Vernonia miombicola`
-- `Vernoniastrum aemulans`
-- `Vernoniastrum nestor`
-- `Vernoniastrum ugandense`
-- `Veronica abyssinica`
-- `Veronica anagallis-aquatica`
-- `Veronica glandulosa`
-- `Vicia eriocarpa`
-- `Vigna comosa`
-- `Vigna luteola`
-- `Vigna oblongifolia`
-- `Vigna parkeri`
-- `Vigna racemosa`
-- `Vigna subterranea`
-- `Vigna unguiculata`
-- `Vigna vexillata`
-- `Vincetoxicum anomalum`
-- `Vincetoxicum heterophyllum`
-- `Viola abyssinica`
-- `Viola eminii`
-- `Virectaria major`
-- `Viscum bagshawei`
-- `Viscum tenue`
-- `Vitex madiensis`
-- `Vitex mombassae`
-- `Volkameria acerbiana`
-- `Vossia cuspidata`
-- `Wahlenbergia napiformis`
-- `Wahlenbergia pulchella`
-- `Waltheria indica`
-- `Warneckea bequaertii`
-- `Warneckea erubescens`
-- `Warneckea jasminoides`
-- `Whitfieldia orientalis`
-- `Willea crucifera`
-- `Wissadula periplocifolia`
-- `Withania somnifera`
-- `Xanthium spinosum`
-- `Xanthium strumarium`
-- `Xanthosoma sagittifolium`
-- `Xenostegia tridentata`
-- `Ximenia americana`
-- `Xylopia aethiopica`
-- `Xylopia gracilipes`
-- `Xylopia parviflora`
-- `Xymalos monospora`
-- `Xyris angularis`
-- `Xyris capensis`
-- `Xyris congensis`
-- `Xyris ednae`
-- `Ypsilopus amaniensis`
-- `Zaleya pentandra`
-- `Zamioculcas zamiifolia`
-- `Zantedeschia aethiopica`
-- `Zanthoxylum chalybaeum`
-- `Zanthoxylum deremense`
-- `Zanthoxylum mildbraedii`
-- `Zehneria oligosperma`
-- `Zehneria pallidinervia`
-- `Zehneria scabra`
-- `Zenkerella egregia`
-- `Zeuxine elongata`
-- `Ziziphus abyssinica`
-- `Ziziphus mucronata`
-- `Ziziphus pubescens`
-- `Zornia glochidiata`
-- `Zornia pratensis`
-- `Zornia setosa`
-- `Zygodon elatus`
-- `Zygodon erosus`
-- `Zygodon fragilifolius`
-- `Zygodon oeneus`
-- `Zygodon robustus`
-- `Zygodon seriatus`
+- `Abacopteris afra` — not confident of an established English name
+- `Abildgaardia ovata` — not confident of an established English name
+- `Abrus canescens` — not confident of an established English name
+- `Abrus precatorius` — not confident of an established English name
+- `Abutilon angulatum` — not confident of an established English name
+- `Abutilon bidentatum` — not confident of an established English name
+- `Abutilon grandiflorum` — not confident of an established English name
+- `Abutilon guineense` — not confident of an established English name
+- `Abutilon mauritianum` — not confident of an established English name
+- `Abutilon pannosum` — not confident of an established English name
+- `Acacia auriculiformis` — not confident of an established English name
+- `Acacia mearnsii` — not confident of an established English name
+- `Acacia melanoxylon` — not confident of an established English name
+- `Acacia podalyriifolia` — not confident of an established English name
+- `Acalypha echinus` — not confident of an established English name
+- `Acalypha lanceolata` — not confident of an established English name
+- `Acalypha manniana` — not confident of an established English name
+- `Acalypha ornata` — not confident of an established English name
+- `Acalypha psilostachya` — not confident of an established English name
+- `Acalypha welwitschiana` — not confident of an established English name
+- `Acalypha wilkesiana` — not confident of an established English name
+- `Acanthopale confertiflora` — not confident of an established English name
+- `Acanthophora spicifera` — not confident of an established English name
+- `Acanthospermum hispidum` — not confident of an established English name
+- `Acanthus eminens` — not confident of an established English name
+- `Acanthus polystachyus` — not confident of an established English name
+- `Acanthus ueleensis` — not confident of an established English name
+- `Achyranthes aspera` — not confident of an established English name
+- `Achyranthes fasciculata` — not confident of an established English name
+- `Achyranthes sicula` — not confident of an established English name
+- `Achyrospermum micranthum` — not confident of an established English name
+- `Achyrospermum parviflorum` — not confident of an established English name
+- `Achyrospermum schimperi` — not confident of an established English name
+- `Acmella caulirhiza` — not confident of an established English name
+- `Acroceras amplectens` — not confident of an established English name
+- `Acroceras zizanioides` — not confident of an established English name
+- `Acrolejeunea emergens` — not confident of an established English name
+- `Actinastrum hantzschii` — not confident of an established English name
+- `Actiniopteris australis` — not confident of an established English name
+- `Adenia bequaertii` — not confident of an established English name
+- `Adenia cissampeloides` — not confident of an established English name
+- `Adenium obesum` — not confident of an established English name
+- `Adenochloa adenophora` — not confident of an established English name
+- `Adenochloa flacciflora` — not confident of an established English name
+- `Adenochloa hymeniochila` — not confident of an established English name
+- `Adenostemma mauritianum` — not confident of an established English name
+- `Adiantum capillus-veneris` — not confident of an established English name
+- `Adiantum patens` — not confident of an established English name
+- `Adiantum philippense` — not confident of an established English name
+- `Aeollanthus densiflorus` — not confident of an established English name
+- `Aeollanthus pubescens` — not confident of an established English name
+- `Aeollanthus repens` — not confident of an established English name
+- `Aeollanthus suaveolens` — not confident of an established English name
+- `Aerangis coriacea` — not confident of an established English name
+- `Aerangis kirkii` — not confident of an established English name
+- `Aerangis luteoalba` — not confident of an established English name
+- `Aerangis ugandensis` — not confident of an established English name
+- `Aerangis verdickii` — not confident of an established English name
+- `Aeschynomene abyssinica` — not confident of an established English name
+- `Aeschynomene americana` — not confident of an established English name
+- `Aeschynomene baumii` — not confident of an established English name
+- `Aeschynomene elaphroxylon` — not confident of an established English name
+- `Aeschynomene indica` — not confident of an established English name
+- `Aeschynomene multicaulis` — not confident of an established English name
+- `Aeschynomene uniflora` — not confident of an established English name
+- `Aframomum alboviolaceum` — not confident of an established English name
+- `Aframomum angustifolium` — not confident of an established English name
+- `Aframomum mala` — not confident of an established English name
+- `Aframomum wuerthii` — not confident of an established English name
+- `Afroamphica africana` — not confident of an established English name
+- `Afrocanthium lactescens` — not confident of an established English name
+- `Afrocarpus dawei` — not confident of an established English name
+- `Afrocarpus gracilior` — not confident of an established English name
+- `Afrocayratia ibuensis` — not confident of an established English name
+- `Afroligusticum runssoricum` — not confident of an established English name
+- `Afromorus mesozygia` — not confident of an established English name
+- `Afrosciadium kerstenii` — not confident of an established English name
+- `Afzelia africana` — not confident of an established English name
+- `Afzelia quanzensis` — not confident of an established English name
+- `Agarista salicifolia` — not confident of an established English name
+- `Agathisanthemum bojeri` — not confident of an established English name
+- `Agathisanthemum globosum` — not confident of an established English name
+- `Agelaea pentagyna` — not confident of an established English name
+- `Agelanthus sansibarensis` — not confident of an established English name
+- `Agelanthus zizyphifolius` — not confident of an established English name
+- `Ageratum conyzoides` — not confident of an established English name
+- `Ageratum houstonianum` — not confident of an established English name
+- `Aidia micrantha` — not confident of an established English name
+- `Ajuga integrifolia` — not confident of an established English name
+- `Alafia microstylis` — not confident of an established English name
+- `Alangium chinense` — not confident of an established English name
+- `Alangium salviifolium` — not confident of an established English name
+- `Albizia adianthifolia` — not confident of an established English name
+- `Albizia amara` — not confident of an established English name
+- `Albizia antunesiana` — not confident of an established English name
+- `Albizia glaberrima` — not confident of an established English name
+- `Albizia grandibracteata` — not confident of an established English name
+- `Albizia gummifera` — not confident of an established English name
+- `Albizia petersiana` — not confident of an established English name
+- `Albizia versicolor` — not confident of an established English name
+- `Albuca abyssinica` — not confident of an established English name
+- `Alchemilla argyrophylla` — not confident of an established English name
+- `Alchemilla cryptantha` — not confident of an established English name
+- `Alchemilla johnstonii` — not confident of an established English name
+- `Alchemilla kiwuensis` — not confident of an established English name
+- `Alchemilla pedata` — not confident of an established English name
+- `Alchemilla stuhlmannii` — not confident of an established English name
+- `Alchornea cordifolia` — not confident of an established English name
+- `Alchornea laxiflora` — not confident of an established English name
+- `Aldrovanda vesiculosa` — not confident of an established English name
+- `Alectra orobanchoides` — not confident of an established English name
+- `Alectra sessiliflora` — not confident of an established English name
+- `Aleuritopteris farinosa` — not confident of an established English name
+- `Allamanda cathartica` — not confident of an established English name
+- `Alleniella platyantha` — not confident of an established English name
+- `Alleniella submacrocarpa` — not confident of an established English name
+- `Allophylus africanus` — not confident of an established English name
+- `Allophylus chaunostachys` — not confident of an established English name
+- `Allophylus ferrugineus` — not confident of an established English name
+- `Allophylus pseudopaniculatus` — not confident of an established English name
+- `Allophylus rubifolius` — not confident of an established English name
+- `Alnus acuminata` — not confident of an established English name
+- `Alocasia macrorrhizos` — not confident of an established English name
+- `Aloe arborescens` — not confident of an established English name
+- `Aloe bukobana` — not confident of an established English name
+- `Aloe chabaudii` — not confident of an established English name
+- `Aloe lateritia` — not confident of an established English name
+- `Aloe volkensii` — not confident of an established English name
+- `Alpinia purpurata` — not confident of an established English name
+- `Alsophila dregei` — not confident of an established English name
+- `Alsophila humilis` — not confident of an established English name
+- `Alsophila manniana` — not confident of an established English name
+- `Alsophila mossambicensis` — not confident of an established English name
+- `Alstroemeria psittacina` — not confident of an established English name
+- `Alternanthera pungens` — not confident of an established English name
+- `Alternanthera sessilis` — not confident of an established English name
+- `Alvesia clerodendroides` — not confident of an established English name
+- `Amaranthus caudatus` — not confident of an established English name
+- `Amaranthus graecizans` — not confident of an established English name
+- `Amaranthus hybridus` — not confident of an established English name
+- `Amaranthus spinosus` — not confident of an established English name
+- `Amaranthus viridis` — not confident of an established English name
+- `Amauropelta bergiana` — not confident of an established English name
+- `Ambassa hochstetteri` — not confident of an established English name
+- `Ammannia` — not confident of an established English name
+- `Ammocharis tinneana` — not confident of an established English name
+- `Amorphophallus stuhlmannii` — not confident of an established English name
+- `Ampelopteris prolifera` — not confident of an established English name
+- `Anchomanes abbreviatus` — not confident of an established English name
+- `Ancistrorhynchus clandestinus` — not confident of an established English name
+- `Ancistrorhynchus tenuicaulis` — not confident of an established English name
+- `Ancylobothrys petersiana` — not confident of an established English name
+- `Andropogon abyssinicus` — not confident of an established English name
+- `Andropogon amethystinus` — not confident of an established English name
+- `Andropogon canaliculatus` — not confident of an established English name
+- `Andropogon eucomus` — not confident of an established English name
+- `Andropogon gayanus` — not confident of an established English name
+- `Andropogon perligulatus` — not confident of an established English name
+- `Andropogon schirensis` — not confident of an established English name
+- `Aneilema aequinoctiale` — not confident of an established English name
+- `Aneilema beniniense` — not confident of an established English name
+- `Aneilema spekei` — not confident of an established English name
+- `Angraecopsis gracillima` — not confident of an established English name
+- `Angraecum distichum` — not confident of an established English name
+- `Angraecum dives` — not confident of an established English name
+- `Angraecum infundibulare` — not confident of an established English name
+- `Angraecum moandense` — not confident of an established English name
+- `Aningeria adolfi-friederici` — not confident of an established English name
+- `Anisocycla blepharosepala` — not confident of an established English name
+- `Anisopappus africanus` — not confident of an established English name
+- `Anisopappus oliverianus` — not confident of an established English name
+- `Anisophyllea boehmii` — not confident of an established English name
+- `Anisosepalum alboviolaceum` — not confident of an established English name
+- `Anisosepalum humbertii` — not confident of an established English name
+- `Anisostachya tenella` — not confident of an established English name
+- `Ankistrodesmus` — not confident of an established English name
+- `Ankistrodesmus falcatus` — not confident of an established English name
+- `Ankistrodesmus fusiformis` — not confident of an established English name
+- `Annickia kummerae` — not confident of an established English name
+- `Annona senegalensis` — not confident of an established English name
+- `Annona squamosa` — not confident of an established English name
+- `Anredera cordifolia` — not confident of an established English name
+- `Ansellia africana` — not confident of an established English name
+- `Anthemis tigreensis` — not confident of an established English name
+- `Antherotoma debilis` — not confident of an established English name
+- `Antherotoma naudinii` — not confident of an established English name
+- `Antherotoma phaeotricha` — not confident of an established English name
+- `Anthocleista grandiflora` — not confident of an established English name
+- `Anthocleista schweinfurthii` — not confident of an established English name
+- `Antiaris toxicaria` — not confident of an established English name
+- `Antidesma membranaceum` — not confident of an established English name
+- `Antidesma rufescens` — not confident of an established English name
+- `Antidesma venosum` — not confident of an established English name
+- `Antidesma vogelianum` — not confident of an established English name
+- `Antigonon leptopus` — not confident of an established English name
+- `Antitrichia curtipendula` — not confident of an established English name
+- `Antopetitia abyssinica` — not confident of an established English name
+- `Antrophyopsis manniana` — not confident of an established English name
+- `Apodytes dimidiata` — not confident of an established English name
+- `Aponogeton abyssinicus` — not confident of an established English name
+- `Araucaria cunninghamii` — not confident of an established English name
+- `Archidium ohioense` — not confident of an established English name
+- `Ardisiandra sibthorpioides` — not confident of an established English name
+- `Ardisiandra wettsteinii` — not confident of an established English name
+- `Argemone mexicana` — not confident of an established English name
+- `Argemone ochroleuca` — not confident of an established English name
+- `Argyrolobium rupestre` — not confident of an established English name
+- `Arisaema mildbraedii` — not confident of an established English name
+- `Aristea ecklonii` — not confident of an established English name
+- `Aristida adoensis` — not confident of an established English name
+- `Aristida hordeacea` — not confident of an established English name
+- `Aristida kerstingii` — not confident of an established English name
+- `Aristolochia littoralis` — not confident of an established English name
+- `Artabotrys modestus` — not confident of an established English name
+- `Artabotrys monteiroae` — not confident of an established English name
+- `Arthraxon hispidus` — not confident of an established English name
+- `Arthropteris monocarpa` — not confident of an established English name
+- `Artocarpus altilis` — not confident of an established English name
+- `Artocarpus heterophyllus` — not confident of an established English name
+- `Arundo donax` — not confident of an established English name
+- `Asclepias curassavica` — not confident of an established English name
+- `Asparagus africanus` — not confident of an established English name
+- `Asparagus asparagoides` — not confident of an established English name
+- `Asparagus falcatus` — not confident of an established English name
+- `Asparagus flagellaris` — not confident of an established English name
+- `Asparagus racemosus` — not confident of an established English name
+- `Aspilia africana` — not confident of an established English name
+- `Aspilia ciliata` — not confident of an established English name
+- `Aspilia kotschyi` — not confident of an established English name
+- `Asplenium actiniopteroides` — not confident of an established English name
+- `Asplenium aethiopicum` — not confident of an established English name
+- `Asplenium africanum` — not confident of an established English name
+- `Asplenium angolense` — not confident of an established English name
+- `Asplenium anisophyllum` — not confident of an established English name
+- `Asplenium buettneri` — not confident of an established English name
+- `Asplenium ceii` — not confident of an established English name
+- `Asplenium christii` — not confident of an established English name
+- `Asplenium dregeanum` — not confident of an established English name
+- `Asplenium emarginatum` — not confident of an established English name
+- `Asplenium erectum` — not confident of an established English name
+- `Asplenium gemmascens` — not confident of an established English name
+- `Asplenium gemmiferum` — not confident of an established English name
+- `Asplenium gueinzianum` — not confident of an established English name
+- `Asplenium holstii` — not confident of an established English name
+- `Asplenium hypomelas` — not confident of an established English name
+- `Asplenium inaequilaterale` — not confident of an established English name
+- `Asplenium laurentii` — not confident of an established English name
+- `Asplenium lividum` — not confident of an established English name
+- `Asplenium macrophlebium` — not confident of an established English name
+- `Asplenium mannii` — not confident of an established English name
+- `Asplenium monanthes` — not confident of an established English name
+- `Asplenium pellucidum` — not confident of an established English name
+- `Asplenium pocsii` — not confident of an established English name
+- `Asplenium protensum` — not confident of an established English name
+- `Asplenium rukaraense` — not confident of an established English name
+- `Asplenium rutifolium` — not confident of an established English name
+- `Asplenium sandersonii` — not confident of an established English name
+- `Asplenium tenuicaudatum` — not confident of an established English name
+- `Asplenium theciferum` — not confident of an established English name
+- `Asplenium variabile` — not confident of an established English name
+- `Asplenium warneckei` — not confident of an established English name
+- `Asteranthe asterias` — not confident of an established English name
+- `Asteranthe lutea` — not confident of an established English name
+- `Astragalus atropilosulus` — not confident of an established English name
+- `Astripomoea grantii` — not confident of an established English name
+- `Astripomoea malvacea` — not confident of an established English name
+- `Astropanax goetzenii` — not confident of an established English name
+- `Asystasia ansellioides` — not confident of an established English name
+- `Asystasia gangetica` — not confident of an established English name
+- `Asystasia intrusa` — not confident of an established English name
+- `Asystasia mysorensis` — not confident of an established English name
+- `Asystasia mysurensis` — not confident of an established English name
+- `Athrixia rosmarinifolia` — not confident of an established English name
+- `Athyrium scandicinum` — not confident of an established English name
+- `Austrocylindropuntia subulata` — not confident of an established English name
+- `Avicennia marina` — not confident of an established English name
+- `Axonopus compressus` — not confident of an established English name
+- `Azima tetracantha` — not confident of an established English name
+- `Azolla filiculoides` — not confident of an established English name
+- `Azolla pinnata` — not confident of an established English name
+- `Baccharoides adoensis` — not confident of an established English name
+- `Baccharoides calvoana` — not confident of an established English name
+- `Baccharoides kirungae` — not confident of an established English name
+- `Baccharoides lasiopus` — not confident of an established English name
+- `Balanites aegyptiaca` — not confident of an established English name
+- `Balanites maughamii` — not confident of an established English name
+- `Balthasaria schliebenii` — not confident of an established English name
+- `Bambusa vulgaris` — not confident of an established English name
+- `Baphia wollastonii` — not confident of an established English name
+- `Barleria acanthoides` — not confident of an established English name
+- `Barleria argentea` — not confident of an established English name
+- `Barleria delamerei` — not confident of an established English name
+- `Barleria eranthemoides` — not confident of an established English name
+- `Barleria grandicalyx` — not confident of an established English name
+- `Barleria ramulosa` — not confident of an established English name
+- `Barleria ventricosa` — not confident of an established English name
+- `Barringtonia racemosa` — not confident of an established English name
+- `Basella alba` — not confident of an established English name
+- `Basilicum polystachyon` — not confident of an established English name
+- `Bauhinia petersiana` — not confident of an established English name
+- `Bauhinia variegata` — not confident of an established English name
+- `Begonia eminii` — not confident of an established English name
+- `Begonia meyeri-johannis` — not confident of an established English name
+- `Begonia oxyloba` — not confident of an established English name
+- `Begonia poculifera` — not confident of an established English name
+- `Begonia pulcherrima` — not confident of an established English name
+- `Begonia subscutata` — not confident of an established English name
+- `Begonia sutherlandii` — not confident of an established English name
+- `Beilschmiedia kweo` — not confident of an established English name
+- `Beilschmiedia ugandensis` — not confident of an established English name
+- `Berberis holstii` — not confident of an established English name
+- `Berkheya spekeana` — not confident of an established English name
+- `Bersama abyssinica` — not confident of an established English name
+- `Bertiera aethiopica` — not confident of an established English name
+- `Berula erecta` — not confident of an established English name
+- `Biancaea decapetala` — not confident of an established English name
+- `Bidens alba` — not confident of an established English name
+- `Bidens biternata` — not confident of an established English name
+- `Bidens burundiensis` — not confident of an established English name
+- `Bidens grantii` — not confident of an established English name
+- `Bidens lineariloba` — not confident of an established English name
+- `Bidens magnifolia` — not confident of an established English name
+- `Bidens pilosa` — not confident of an established English name
+- `Bidens ternata` — not confident of an established English name
+- `Bidens ugandensis` — not confident of an established English name
+- `Biophytum abyssinicum` — not confident of an established English name
+- `Biophytum helenae` — not confident of an established English name
+- `Biophytum umbraculum` — not confident of an established English name
+- `Bivinia jalbertii` — not confident of an established English name
+- `Blepharis buchneri` — not confident of an established English name
+- `Blepharis burundiensis` — not confident of an established English name
+- `Blepharis edulis` — not confident of an established English name
+- `Blepharis maderaspatensis` — not confident of an established English name
+- `Blepharis reekmansii` — not confident of an established English name
+- `Blighia unijugata` — not confident of an established English name
+- `Blitum virgatum` — not confident of an established English name
+- `Blotiella natalensis` — not confident of an established English name
+- `Blotiella stipitata` — not confident of an established English name
+- `Boechera cobrensis` — not confident of an established English name
+- `Boehmeria virgata` — not confident of an established English name
+- `Boerhavia coccinea` — not confident of an established English name
+- `Boerhavia diffusa` — not confident of an established English name
+- `Boerhavia erecta` — not confident of an established English name
+- `Boerhavia repens` — not confident of an established English name
+- `Bolbitis acrostichoides` — not confident of an established English name
+- `Bolbitis auriculata` — not confident of an established English name
+- `Bolbitis gemmifer` — not confident of an established English name
+- `Borassus aethiopum` — not confident of an established English name
+- `Boscia angustifolia` — not confident of an established English name
+- `Bothriochloa insculpta` — not confident of an established English name
+- `Bothriochloa pertusa` — not confident of an established English name
+- `Bothriocline argentea` — not confident of an established English name
+- `Bothriocline globosa` — not confident of an established English name
+- `Bothriocline longipes` — not confident of an established English name
+- `Bothriocline ruwenzoriensis` — not confident of an established English name
+- `Bothriocline ugandensis` — not confident of an established English name
+- `Botryococcus braunii` — not confident of an established English name
+- `Bougainvillea glabra` — not confident of an established English name
+- `Bourreria petiolaris` — not confident of an established English name
+- `Brachychiton acerifolius` — not confident of an established English name
+- `Brachycorythis tenuior` — not confident of an established English name
+- `Brachypodium flexum` — not confident of an established English name
+- `Brachystegia bussei` — not confident of an established English name
+- `Brachystegia spiciformis` — not confident of an established English name
+- `Brachystegia utilis` — not confident of an established English name
+- `Brasenia schreberi` — not confident of an established English name
+- `Brassica juncea` — not confident of an established English name
+- `Bridelia atroviridis` — not confident of an established English name
+- `Bridelia brideliifolia` — not confident of an established English name
+- `Bridelia cathartica` — not confident of an established English name
+- `Bridelia micrantha` — not confident of an established English name
+- `Bridelia scleroneura` — not confident of an established English name
+- `Brillantaisia cicatricosa` — not confident of an established English name
+- `Brillantaisia owariensis` — not confident of an established English name
+- `Bromus catharticus` — not confident of an established English name
+- `Broussonetia papyrifera` — not confident of an established English name
+- `Brucea tenuifolia` — not confident of an established English name
+- `Brugmansia suaveolens` — not confident of an established English name
+- `Bryocrumia vivicolor` — not confident of an established English name
+- `Bryoerythrophyllum rubrum` — not confident of an established English name
+- `Bryum argenteum` — not confident of an established English name
+- `Buchnera capitata` — not confident of an established English name
+- `Buchnera ruwenzoriensis` — not confident of an established English name
+- `Buckollia volubilis` — not confident of an established English name
+- `Buddleja madagascariensis` — not confident of an established English name
+- `Bulbine abyssinica` — not confident of an established English name
+- `Bulbophyllum cochleatum` — not confident of an established English name
+- `Bulbophyllum josephi` — not confident of an established English name
+- `Bulbostylis abortiva` — not confident of an established English name
+- `Bulbostylis filamentosa` — not confident of an established English name
+- `Bulbostylis hensii` — not confident of an established English name
+- `Bulbostylis hispidula` — not confident of an established English name
+- `Bulbostylis schimperiana` — not confident of an established English name
+- `Buxus obtusifolia` — not confident of an established English name
+- `Cadaba farinosa` — not confident of an established English name
+- `Caesalpinia pulcherrima` — not confident of an established English name
+- `Cajanus cajan` — not confident of an established English name
+- `Caladium bicolor` — not confident of an established English name
+- `Calanthe sylvatica` — not confident of an established English name
+- `Calendula arvensis` — not confident of an established English name
+- `Calliandra haematocephala` — not confident of an established English name
+- `Calliandra houstoniana` — not confident of an established English name
+- `Calodendrum eickii` — not confident of an established English name
+- `Calotropis gigantea` — not confident of an established English name
+- `Calotropis procera` — not confident of an established English name
+- `Calvoa orientalis` — not confident of an established English name
+- `Calycosiphonia spathicalyx` — not confident of an established English name
+- `Calymperes afzelii` — not confident of an established English name
+- `Calymperes pallidum` — not confident of an established English name
+- `Calyptocarpus vialis` — not confident of an established English name
+- `Calyptrochilum christyanum` — not confident of an established English name
+- `Camellia sinensis` — not confident of an established English name
+- `Camptolepis ramiflora` — not confident of an established English name
+- `Campylopus decaryi` — not confident of an established English name
+- `Campylospermum lunzuensis` — not confident of an established English name
+- `Campylospermum reticulatum` — not confident of an established English name
+- `Campylospermum vogelii` — not confident of an established English name
+- `Canarina eminii` — not confident of an established English name
+- `Canavalia africana` — not confident of an established English name
+- `Canna indica` — not confident of an established English name
+- `Canthium oligocarpum` — not confident of an established English name
+- `Caperonia fistulosa` — not confident of an established English name
+- `Capparis erythrocarpos` — not confident of an established English name
+- `Capparis sepiaria` — not confident of an established English name
+- `Capparis tomentosa` — not confident of an established English name
+- `Capparis viminea` — not confident of an established English name
+- `Capsicum annuum` — not confident of an established English name
+- `Carapa procera` — not confident of an established English name
+- `Carapa wohllebenii` — not confident of an established English name
+- `Cardamine obliqua` — not confident of an established English name
+- `Cardamine occulta` — not confident of an established English name
+- `Cardiospermum halicacabum` — not confident of an established English name
+- `Carex bequaertii` — not confident of an established English name
+- `Carex chlorosaccus` — not confident of an established English name
+- `Carex conferta` — not confident of an established English name
+- `Carex congolensis` — not confident of an established English name
+- `Carex echinochloe` — not confident of an established English name
+- `Carex fischeri` — not confident of an established English name
+- `Carex lycurus` — not confident of an established English name
+- `Carex mildbraediana` — not confident of an established English name
+- `Carex petitiana` — not confident of an established English name
+- `Carex runssoroensis` — not confident of an established English name
+- `Carex vallis-rosetto` — not confident of an established English name
+- `Carica papaya` — not confident of an established English name
+- `Carissa spinarum` — not confident of an established English name
+- `Carpha angustissima` — not confident of an established English name
+- `Carpha eminii` — not confident of an established English name
+- `Carpolobia goetzei` — not confident of an established English name
+- `Cascabela thevetia` — not confident of an established English name
+- `Casearia barteri` — not confident of an established English name
+- `Casearia runssorica` — not confident of an established English name
+- `Cassia abbreviata` — not confident of an established English name
+- `Cassia afrofistula` — not confident of an established English name
+- `Cassipourea congoensis` — not confident of an established English name
+- `Cassipourea euryoides` — not confident of an established English name
+- `Cassipourea ruwensorensis` — not confident of an established English name
+- `Casuarina equisetifolia` — not confident of an established English name
+- `Catharanthus roseus` — not confident of an established English name
+- `Catunaregam pentandra` — not confident of an established English name
+- `Catunaregam spinosa` — not confident of an established English name
+- `Catunaregam taylorii` — not confident of an established English name
+- `Caucanthus auriculatus` — not confident of an established English name
+- `Caylusea abyssinica` — not confident of an established English name
+- `Ceiba pentandra` — not confident of an established English name
+- `Celosia globosa` — not confident of an established English name
+- `Celosia schweinfurthiana` — not confident of an established English name
+- `Celosia trigyna` — not confident of an established English name
+- `Celtis africana` — not confident of an established English name
+- `Celtis biondii` — not confident of an established English name
+- `Celtis gomphophylla` — not confident of an established English name
+- `Celtis mildbraedii` — not confident of an established English name
+- `Cenchrus caudatus` — not confident of an established English name
+- `Cenchrus ciliaris` — not confident of an established English name
+- `Cenchrus clandestinus` — not confident of an established English name
+- `Cenchrus geniculatus` — not confident of an established English name
+- `Cenchrus hohenackeri` — not confident of an established English name
+- `Cenchrus pedicellatus` — not confident of an established English name
+- `Cenchrus ramosus` — not confident of an established English name
+- `Cenchrus sphacelatus` — not confident of an established English name
+- `Cenchrus unisetus` — not confident of an established English name
+- `Centaurea melitensis` — not confident of an established English name
+- `Centella asiatica` — not confident of an established English name
+- `Centemopsis filiformis` — not confident of an established English name
+- `Centemopsis trinervis` — not confident of an established English name
+- `Cephaloziella vaginans` — not confident of an established English name
+- `Cerastium octandrum` — not confident of an established English name
+- `Ceratophyllum demersum` — not confident of an established English name
+- `Ceriops tagal` — not confident of an established English name
+- `Ceropegia codonoides` — not confident of an established English name
+- `Ceropegia nilotica` — not confident of an established English name
+- `Ceropegia racemosa` — not confident of an established English name
+- `Ceropegia sordida` — not confident of an established English name
+- `Cerosora argentea` — not confident of an established English name
+- `Cestrum elegans` — not confident of an established English name
+- `Chaetachme aristata` — not confident of an established English name
+- `Chamaecrista absus` — not confident of an established English name
+- `Chamaecrista kirkii` — not confident of an established English name
+- `Chamaecrista mimosoides` — not confident of an established English name
+- `Chamaecrista parva` — not confident of an established English name
+- `Chamaecrista rotundifolia` — not confident of an established English name
+- `Chassalia cristata` — not confident of an established English name
+- `Chassalia discolor` — not confident of an established English name
+- `Chassalia parvifolia` — not confident of an established English name
+- `Chassalia subherbacea` — not confident of an established English name
+- `Chassalia subochreata` — not confident of an established English name
+- `Chassalia umbraticola` — not confident of an established English name
+- `Cheilanthes inaequalis` — not confident of an established English name
+- `Cheilanthes quadripinnata` — not confident of an established English name
+- `Cheilanthes similis` — not confident of an established English name
+- `Cheilanthes viridis` — not confident of an established English name
+- `Cheilolejeunea trifaria` — not confident of an established English name
+- `Cheilolejeunea unciloba` — not confident of an established English name
+- `Chenopodiastrum murale` — not confident of an established English name
+- `Chenopodium album` — not confident of an established English name
+- `Chionoloma bombayense` — not confident of an established English name
+- `Chionoloma tenuirostre` — not confident of an established English name
+- `Chlorella minutissima` — not confident of an established English name
+- `Chlorella vulgaris` — not confident of an established English name
+- `Chloris barbata` — not confident of an established English name
+- `Chloris gayana` — not confident of an established English name
+- `Chloris halophila` — not confident of an established English name
+- `Chloris pectinata` — not confident of an established English name
+- `Chloris pilosa` — not confident of an established English name
+- `Chloris pycnothrix` — not confident of an established English name
+- `Chloris virgata` — not confident of an established English name
+- `Chlorophytum andongense` — not confident of an established English name
+- `Chlorophytum blepharophyllum` — not confident of an established English name
+- `Chlorophytum brachystachyum` — not confident of an established English name
+- `Chlorophytum cameronii` — not confident of an established English name
+- `Chlorophytum comosum` — not confident of an established English name
+- `Chlorophytum filipendulum` — not confident of an established English name
+- `Chlorophytum subpetiolatum` — not confident of an established English name
+- `Chlorophytum tuberosum` — not confident of an established English name
+- `Christella hispidula` — not confident of an established English name
+- `Chromolaena odorata` — not confident of an established English name
+- `Chrysochloa hindsii` — not confident of an established English name
+- `Chytranthus prieurianus` — not confident of an established English name
+- `Cincinnobotrys oreophila` — not confident of an established English name
+- `Cincinnobotrys speciosa` — not confident of an established English name
+- `Cineraria deltoidea` — not confident of an established English name
+- `Cirsium vulgare` — not confident of an established English name
+- `Cissampelos mucronata` — not confident of an established English name
+- `Cissus oliveri` — not confident of an established English name
+- `Cissus polyantha` — not confident of an established English name
+- `Cissus quadrangularis` — not confident of an established English name
+- `Cissus rotundifolia` — not confident of an established English name
+- `Cissus rubiginosa` — not confident of an established English name
+- `Citropsis articulata` — not confident of an established English name
+- `Citrullus lanatus` — not confident of an established English name
+- `Cladium mariscus` — not confident of an established English name
+- `Claopodium pellucinerve` — not confident of an established English name
+- `Clappertonia ficifolia` — not confident of an established English name
+- `Clausena anisata` — not confident of an established English name
+- `Clematis aethusifolia` — not confident of an established English name
+- `Clematis hirsuta` — not confident of an established English name
+- `Clematis simensis` — not confident of an established English name
+- `Clematis villosa` — not confident of an established English name
+- `Clerodendrum cephalanthum` — not confident of an established English name
+- `Clerodendrum formicarum` — not confident of an established English name
+- `Clerodendrum fuscum` — not confident of an established English name
+- `Clerodendrum johnstonii` — not confident of an established English name
+- `Clerodendrum poggei` — not confident of an established English name
+- `Clerodendrum rotundifolium` — not confident of an established English name
+- `Clerodendrum schweinfurthii` — not confident of an established English name
+- `Clerodendrum silvanum` — not confident of an established English name
+- `Clerodendrum tanganyikense` — not confident of an established English name
+- `Clerodendrum thomsoniae` — not confident of an established English name
+- `Clerodendrum umbellatum` — not confident of an established English name
+- `Cliffortia nitidula` — not confident of an established English name
+- `Clinopodium abyssinicum` — not confident of an established English name
+- `Clinopodium simense` — not confident of an established English name
+- `Clinopodium uhligii` — not confident of an established English name
+- `Clitandra cymulosa` — not confident of an established English name
+- `Clitoria ternatea` — not confident of an established English name
+- `Closterium acerosum` — not confident of an established English name
+- `Closterium aciculare` — not confident of an established English name
+- `Clutia abyssinica` — not confident of an established English name
+- `Clutia paxii` — not confident of an established English name
+- `Coccinia grandis` — not confident of an established English name
+- `Coccinia mildbraedii` — not confident of an established English name
+- `Coelastrum microporum` — not confident of an established English name
+- `Coffea kivuensis` — not confident of an established English name
+- `Coffea mongensis` — not confident of an established English name
+- `Coffea sessiliflora` — not confident of an established English name
+- `Coix lacryma-jobi` — not confident of an established English name
+- `Cola greenwayi` — not confident of an established English name
+- `Cola minor` — not confident of an established English name
+- `Cola pseudoclavata` — not confident of an established English name
+- `Cola usambarensis` — not confident of an established English name
+- `Coldenia procumbens` — not confident of an established English name
+- `Coleochloa microcephala` — not confident of an established English name
+- `Coleus autranii` — not confident of an established English name
+- `Coleus barbatus` — not confident of an established English name
+- `Coleus bojeri` — not confident of an established English name
+- `Coleus caninus` — not confident of an established English name
+- `Coleus elliotii` — not confident of an established English name
+- `Coleus eminii` — not confident of an established English name
+- `Coleus erici-rosenii` — not confident of an established English name
+- `Coleus goetzenii` — not confident of an established English name
+- `Coleus lanuginosus` — not confident of an established English name
+- `Coleus maculosus` — not confident of an established English name
+- `Coleus melleri` — not confident of an established English name
+- `Coleus neochilus` — not confident of an established English name
+- `Coleus rhodesianum` — not confident of an established English name
+- `Coleus ruandensis` — not confident of an established English name
+- `Coleus succulentus` — not confident of an established English name
+- `Coleus welwitschii` — not confident of an established English name
+- `Coleus yemenensis` — not confident of an established English name
+- `Cololejeunea lanciloba` — not confident of an established English name
+- `Cololejeunea latilobula` — not confident of an established English name
+- `Cololejeunea obliqua` — not confident of an established English name
+- `Cololejeunea obtusifolia` — not confident of an established English name
+- `Colubrina asiatica` — not confident of an established English name
+- `Combretum aculeatum` — not confident of an established English name
+- `Combretum adenogonium` — not confident of an established English name
+- `Combretum butyrosum` — not confident of an established English name
+- `Combretum collinum` — not confident of an established English name
+- `Combretum constrictum` — not confident of an established English name
+- `Combretum hereroense` — not confident of an established English name
+- `Combretum indicum` — not confident of an established English name
+- `Combretum longispicatum` — not confident of an established English name
+- `Combretum molle` — not confident of an established English name
+- `Combretum mossambicense` — not confident of an established English name
+- `Combretum padoides` — not confident of an established English name
+- `Combretum paniculatum` — not confident of an established English name
+- `Combretum purpureiflorum` — not confident of an established English name
+- `Combretum schumannii` — not confident of an established English name
+- `Combretum zeyheri` — not confident of an established English name
+- `Commelina africana` — not confident of an established English name
+- `Commelina aspera` — not confident of an established English name
+- `Commelina benghalensis` — not confident of an established English name
+- `Commelina benghalensis` — not confident of an established English name
+- `Commelina capitata` — not confident of an established English name
+- `Commelina diffusa` — not confident of an established English name
+- `Commelina erecta` — not confident of an established English name
+- `Commelina foliacea` — not confident of an established English name
+- `Commelina forskaolii` — not confident of an established English name
+- `Commelina latifolia` — not confident of an established English name
+- `Commelina mascarenica` — not confident of an established English name
+- `Commelina nigritana` — not confident of an established English name
+- `Commelina purpurea` — not confident of an established English name
+- `Commelina reptans` — not confident of an established English name
+- `Commelina subulata` — not confident of an established English name
+- `Commicarpus pedunculosus` — not confident of an established English name
+- `Commiphora` — not confident of an established English name
+- `Commiphora africana` — not confident of an established English name
+- `Commiphora edulis` — not confident of an established English name
+- `Commiphora kua` — not confident of an established English name
+- `Commiphora schimperi` — not confident of an established English name
+- `Congolanthus longidens` — not confident of an established English name
+- `Convolvulus farinosus` — not confident of an established English name
+- `Convolvulus sagittatus` — not confident of an established English name
+- `Conyza steudelii` — not confident of an established English name
+- `Corchorus trilocularis` — not confident of an established English name
+- `Cordia africana` — not confident of an established English name
+- `Cordia faulknerae` — not confident of an established English name
+- `Cordia goetzei` — not confident of an established English name
+- `Cordia guineensis` — not confident of an established English name
+- `Cordia monoica` — not confident of an established English name
+- `Cordia quercifolia` — not confident of an established English name
+- `Cordia sinensis` — not confident of an established English name
+- `Cordyla africana` — not confident of an established English name
+- `Cornus volkensii` — not confident of an established English name
+- `Corymbia citriodora` — not confident of an established English name
+- `Cosmos sulphureus` — not confident of an established English name
+- `Costus spectabilis` — not confident of an established English name
+- `Cotula anthemoides` — not confident of an established English name
+- `Cotula australis` — not confident of an established English name
+- `Couroupita guianensis` — not confident of an established English name
+- `Crabbea velutina` — not confident of an established English name
+- `Craibia zimmermannii` — not confident of an established English name
+- `Crassocephalum crepidioides` — not confident of an established English name
+- `Crassocephalum ducis-aprutii` — not confident of an established English name
+- `Crassocephalum montuosum` — not confident of an established English name
+- `Crassocephalum paludum` — not confident of an established English name
+- `Crassocephalum rubens` — not confident of an established English name
+- `Crassocephalum vitellinum` — not confident of an established English name
+- `Crassula alsinoides` — not confident of an established English name
+- `Crassula granvikii` — not confident of an established English name
+- `Crassula schimperi` — not confident of an established English name
+- `Craterispermum schweinfurthii` — not confident of an established English name
+- `Craterosiphon beniensis` — not confident of an established English name
+- `Craterostigma hirsutum` — not confident of an established English name
+- `Craterostigma newtonii` — not confident of an established English name
+- `Craterostigma plantagineum` — not confident of an established English name
+- `Craterostigma pumilum` — not confident of an established English name
+- `Cremaspora triflora` — not confident of an established English name
+- `Crepidomanes clarenceanum` — not confident of an established English name
+- `Crepidomanes melanotrichum` — not confident of an established English name
+- `Crepidorhopalon goetzei` — not confident of an established English name
+- `Crepidorhopalon whytei` — not confident of an established English name
+- `Crinum macowanii` — not confident of an established English name
+- `Crinum stuhlmannii` — not confident of an established English name
+- `Crocosmia aurea` — not confident of an established English name
+- `Crossandra cephalostachya` — not confident of an established English name
+- `Crossandra infundibuliformis` — not confident of an established English name
+- `Crossandra massaica` — not confident of an established English name
+- `Crossandra nilotica` — not confident of an established English name
+- `Crossandra pungens` — not confident of an established English name
+- `Crossandra subacaulis` — not confident of an established English name
+- `Crossandrella dusenii` — not confident of an established English name
+- `Crossopteryx febrifuga` — not confident of an established English name
+- `Crotalaria adenocarpoides` — not confident of an established English name
+- `Crotalaria agatiflora` — not confident of an established English name
+- `Crotalaria andromedifolia` — not confident of an established English name
+- `Crotalaria anthyllopsis` — not confident of an established English name
+- `Crotalaria axillaris` — not confident of an established English name
+- `Crotalaria balbi` — not confident of an established English name
+- `Crotalaria boehmii` — not confident of an established English name
+- `Crotalaria brevidens` — not confident of an established English name
+- `Crotalaria caudata` — not confident of an established English name
+- `Crotalaria cephalotes` — not confident of an established English name
+- `Crotalaria chrysochlora` — not confident of an established English name
+- `Crotalaria comosa` — not confident of an established English name
+- `Crotalaria cylindrocarpa` — not confident of an established English name
+- `Crotalaria dewildemaniana` — not confident of an established English name
+- `Crotalaria karagwensis` — not confident of an established English name
+- `Crotalaria laburnifolia` — not confident of an established English name
+- `Crotalaria lachnocarpoides` — not confident of an established English name
+- `Crotalaria lachnophora` — not confident of an established English name
+- `Crotalaria lanceolata` — not confident of an established English name
+- `Crotalaria mesopontica` — not confident of an established English name
+- `Crotalaria minutissima` — not confident of an established English name
+- `Crotalaria ochroleuca` — not confident of an established English name
+- `Crotalaria ononoides` — not confident of an established English name
+- `Crotalaria pallida` — not confident of an established English name
+- `Crotalaria petitiana` — not confident of an established English name
+- `Crotalaria retusa` — not confident of an established English name
+- `Crotalaria spartea` — not confident of an established English name
+- `Crotalaria spinosa` — not confident of an established English name
+- `Crotalaria subcapitata` — not confident of an established English name
+- `Croton dichogamus` — not confident of an established English name
+- `Croton macrostachyus` — not confident of an established English name
+- `Croton pseudopulchellus` — not confident of an established English name
+- `Crucigenia fenestrata` — not confident of an established English name
+- `Crucigenia tetrapedia` — not confident of an established English name
+- `Cryphaea jamesonii` — not confident of an established English name
+- `Cryptocarya liebertiana` — not confident of an established English name
+- `Cryptolepis nigrescens` — not confident of an established English name
+- `Cryptolepis oblongifolia` — not confident of an established English name
+- `Cryptomeria japonica` — not confident of an established English name
+- `Cryptostephanus haemanthoides` — not confident of an established English name
+- `Crystallopollen chloropappum` — not confident of an established English name
+- `Crystallopollen serratuloides` — not confident of an established English name
+- `Ctenium concinnum` — not confident of an established English name
+- `Ctenium newtonii` — not confident of an established English name
+- `Cucumis aculeatus` — not confident of an established English name
+- `Cucumis carolinus` — not confident of an established English name
+- `Cucumis dipsaceus` — not confident of an established English name
+- `Cucumis ficifolius` — not confident of an established English name
+- `Cucumis hirsutus` — not confident of an established English name
+- `Cucumis metuliferus` — not confident of an established English name
+- `Cucumis oreosyce` — not confident of an established English name
+- `Cucurbita moschata` — not confident of an established English name
+- `Culcasia falcifolia` — not confident of an established English name
+- `Culcasia orientalis` — not confident of an established English name
+- `Cuphea hyssopifolia` — not confident of an established English name
+- `Cussonia arborea` — not confident of an established English name
+- `Cussonia holstii` — not confident of an established English name
+- `Cussonia zimmermannii` — not confident of an established English name
+- `Cyanotis foecunda` — not confident of an established English name
+- `Cyanotis lanata` — not confident of an established English name
+- `Cyanotis repens` — not confident of an established English name
+- `Cyanotis vaga` — not confident of an established English name
+- `Cyanthillium cinereum` — not confident of an established English name
+- `Cyanthillium stelluliferum` — not confident of an established English name
+- `Cyathula cylindrica` — not confident of an established English name
+- `Cyathula polycephala` — not confident of an established English name
+- `Cyathula prostrata` — not confident of an established English name
+- `Cyathula uncinulata` — not confident of an established English name
+- `Cyclantheropsis parviflora` — not confident of an established English name
+- `Cyclosorus interruptus` — not confident of an established English name
+- `Cyclospermum leptophyllum` — not confident of an established English name
+- `Cycnium cameronianum` — not confident of an established English name
+- `Cycnium herzfeldianum` — not confident of an established English name
+- `Cycnium jamesii` — not confident of an established English name
+- `Cycnium tubulosum` — not confident of an established English name
+- `Cylindrocolea kiaeri` — not confident of an established English name
+- `Cymbopogon citratus` — not confident of an established English name
+- `Cynanchum altiscandens` — not confident of an established English name
+- `Cynanchum ellipticum` — not confident of an established English name
+- `Cynanchum gonoloboides` — not confident of an established English name
+- `Cynanchum schistoglossum` — not confident of an established English name
+- `Cynanchum validum` — not confident of an established English name
+- `Cynanchum viminale` — not confident of an established English name
+- `Cynodon aethiopicus` — not confident of an established English name
+- `Cynodon dactylon` — not confident of an established English name
+- `Cynodon nlemfuensis` — not confident of an established English name
+- `Cynometra lukei` — not confident of an established English name
+- `Cynometra webberi` — not confident of an established English name
+- `Cynorkis anacamptoides` — not confident of an established English name
+- `Cynorkis usambarae` — not confident of an established English name
+- `Cyperus ajax` — not confident of an established English name
+- `Cyperus alatus` — not confident of an established English name
+- `Cyperus albescens` — not confident of an established English name
+- `Cyperus alopecuroides` — not confident of an established English name
+- `Cyperus alternifolius` — not confident of an established English name
+- `Cyperus amabilis` — not confident of an established English name
+- `Cyperus articulatus` — not confident of an established English name
+- `Cyperus ascocapensis` — not confident of an established English name
+- `Cyperus aterrimus` — not confident of an established English name
+- `Cyperus aureostramineus` — not confident of an established English name
+- `Cyperus boreochrysocephalus` — not confident of an established English name
+- `Cyperus camerunensis` — not confident of an established English name
+- `Cyperus cyperoides` — not confident of an established English name
+- `Cyperus denudatus` — not confident of an established English name
+- `Cyperus derreilema` — not confident of an established English name
+- `Cyperus dichrostachyus` — not confident of an established English name
+- `Cyperus difformis` — not confident of an established English name
+- `Cyperus digitatus` — not confident of an established English name
+- `Cyperus distans` — not confident of an established English name
+- `Cyperus dives` — not confident of an established English name
+- `Cyperus dubius` — not confident of an established English name
+- `Cyperus elegantulus` — not confident of an established English name
+- `Cyperus esculentus` — not confident of an established English name
+- `Cyperus exaltatus` — not confident of an established English name
+- `Cyperus ferrugineoviridis` — not confident of an established English name
+- `Cyperus flavescens` — not confident of an established English name
+- `Cyperus haspan` — not confident of an established English name
+- `Cyperus hemisphaericus` — not confident of an established English name
+- `Cyperus hortensis` — not confident of an established English name
+- `Cyperus imbricatus` — not confident of an established English name
+- `Cyperus kipasensis` — not confident of an established English name
+- `Cyperus latifolius` — not confident of an established English name
+- `Cyperus longus` — not confident of an established English name
+- `Cyperus luteus` — not confident of an established English name
+- `Cyperus maculatus` — not confident of an established English name
+- `Cyperus maderaspatanus` — not confident of an established English name
+- `Cyperus melanostachyus` — not confident of an established English name
+- `Cyperus michelianus` — not confident of an established English name
+- `Cyperus microbolbos` — not confident of an established English name
+- `Cyperus mundii` — not confident of an established English name
+- `Cyperus nigricans` — not confident of an established English name
+- `Cyperus nitidus` — not confident of an established English name
+- `Cyperus pectinatus` — not confident of an established English name
+- `Cyperus pelophilus` — not confident of an established English name
+- `Cyperus polystachyos` — not confident of an established English name
+- `Cyperus pustulatus` — not confident of an established English name
+- `Cyperus richardii` — not confident of an established English name
+- `Cyperus rigidifolius` — not confident of an established English name
+- `Cyperus rohlfsii` — not confident of an established English name
+- `Cyperus rotundus` — not confident of an established English name
+- `Cyperus rubicundus` — not confident of an established English name
+- `Cyperus ruwenzoriensis` — not confident of an established English name
+- `Cyperus sesquiflorus` — not confident of an established English name
+- `Cyperus smithianus` — not confident of an established English name
+- `Cyperus sphacelatus` — not confident of an established English name
+- `Cyperus tenuiculmis` — not confident of an established English name
+- `Cyperus thomensis` — not confident of an established English name
+- `Cyperus tomaiophyllus` — not confident of an established English name
+- `Cyperus xantholepis` — not confident of an established English name
+- `Cyphostemma adenocaule` — not confident of an established English name
+- `Cyphostemma cyphopetalum` — not confident of an established English name
+- `Cyphostemma kilimandscharicum` — not confident of an established English name
+- `Cyphostemma maranguensis` — not confident of an established English name
+- `Cyphostemma mildbraedii` — not confident of an established English name
+- `Cyrtanthus breviflorus` — not confident of an established English name
+- `Cyrtorchis arcuata` — not confident of an established English name
+- `Cyrtorchis neglecta` — not confident of an established English name
+- `Cyrtorchis praetermissa` — not confident of an established English name
+- `Cyrtorchis ringens` — not confident of an established English name
+- `Dactyloctenium aegyptium` — not confident of an established English name
+- `Dactyloctenium geminatum` — not confident of an established English name
+- `Dactyloctenium giganteum` — not confident of an established English name
+- `Dahlia imperialis` — not confident of an established English name
+- `Dahlia pinnata` — not confident of an established English name
+- `Dalbergia lactea` — not confident of an established English name
+- `Dalbergia melanoxylon` — not confident of an established English name
+- `Dalbergia nitidula` — not confident of an established English name
+- `Dalechampia scandens` — not confident of an established English name
+- `Danais xanthorrhoea` — not confident of an established English name
+- `Dasylepis eggelingii` — not confident of an established English name
+- `Dasylepis integra` — not confident of an established English name
+- `Datura stramonium` — not confident of an established English name
+- `Daucus incognitus` — not confident of an established English name
+- `Daucus melananthus` — not confident of an established English name
+- `Davallia chaerophylloides` — not confident of an established English name
+- `Deinbollia borbonica` — not confident of an established English name
+- `Delonix elata` — not confident of an established English name
+- `Delonix regia` — not confident of an established English name
+- `Delphinium macrocentrum` — not confident of an established English name
+- `Dendrocalamus hamiltonii` — not confident of an established English name
+- `Dendrosenecio adnivalis` — not confident of an established English name
+- `Dendrosenecio erici-rosenii` — not confident of an established English name
+- `Dendrosenecio keniensis` — not confident of an established English name
+- `Dendrosenecio kilimanjari` — not confident of an established English name
+- `Desmodesmus communis` — not confident of an established English name
+- `Desmodesmus denticulatus` — not confident of an established English name
+- `Desmodesmus perforatus` — not confident of an established English name
+- `Desmodium intortum` — not confident of an established English name
+- `Desmodium tortuosum` — not confident of an established English name
+- `Desmodium uncinatum` — not confident of an established English name
+- `Dialium holtzii` — not confident of an established English name
+- `Diaphananthe divitiflora` — not confident of an established English name
+- `Diaphananthe odoratissima` — not confident of an established English name
+- `Diaphananthe sarcophylla` — not confident of an established English name
+- `Diaphananthe vesicata` — not confident of an established English name
+- `Dibrachiella africana` — not confident of an established English name
+- `Dicerocaryum zanguebarium` — not confident of an established English name
+- `Dichaetanthera corymbosa` — not confident of an established English name
+- `Dichapetalum madagascariense` — not confident of an established English name
+- `Dichrocephala integrifolia` — not confident of an established English name
+- `Dichrostachys cinerea` — not confident of an established English name
+- `Dicliptera capitata` — not confident of an established English name
+- `Dicliptera elliotii` — not confident of an established English name
+- `Dicliptera laxata` — not confident of an established English name
+- `Dicliptera maculata` — not confident of an established English name
+- `Dicliptera paniculata` — not confident of an established English name
+- `Dicoma anomala` — not confident of an established English name
+- `Dicranopteris linearis` — not confident of an established English name
+- `Dictyophleba lucida` — not confident of an established English name
+- `Didymochlaena spinulosa` — not confident of an established English name
+- `Digitaria` — not confident of an established English name
+- `Digitaria abyssinica` — not confident of an established English name
+- `Digitaria angolensis` — not confident of an established English name
+- `Digitaria argillacea` — not confident of an established English name
+- `Digitaria ciliaris` — not confident of an established English name
+- `Digitaria diagonalis` — not confident of an established English name
+- `Digitaria horizontalis` — not confident of an established English name
+- `Digitaria longiflora` — not confident of an established English name
+- `Digitaria nuda` — not confident of an established English name
+- `Digitaria perrottetii` — not confident of an established English name
+- `Digitaria siderograpta` — not confident of an established English name
+- `Digitaria ternata` — not confident of an established English name
+- `Digitaria thouarsiana` — not confident of an established English name
+- `Digitaria velutina` — not confident of an established English name
+- `Dinebra retroflexa` — not confident of an established English name
+- `Dinophora spenneroides` — not confident of an established English name
+- `Dioscorea praehensilis` — not confident of an established English name
+- `Dioscorea quartiniana` — not confident of an established English name
+- `Dioscorea schimperiana` — not confident of an established English name
+- `Diospyros abyssinica` — not confident of an established English name
+- `Diospyros consolatae` — not confident of an established English name
+- `Diospyros greenwayi` — not confident of an established English name
+- `Diospyros kabuyeana` — not confident of an established English name
+- `Diospyros mespiliformis` — not confident of an established English name
+- `Diospyros zombensis` — not confident of an established English name
+- `Diplachne fusca` — not confident of an established English name
+- `Diplazium cyamudongoense` — not confident of an established English name
+- `Diplocyclos palmatus` — not confident of an established English name
+- `Diplorhynchus condylocarpon` — not confident of an established English name
+- `Disa eminii` — not confident of an established English name
+- `Disa ornithantha` — not confident of an established English name
+- `Disa robusta` — not confident of an established English name
+- `Disa stairsii` — not confident of an established English name
+- `Disa zombica` — not confident of an established English name
+- `Discopodium penninervium` — not confident of an established English name
+- `Disperis natascha-oppeltiae` — not confident of an established English name
+- `Disperis thomensis` — not confident of an established English name
+- `Dissotidendron caloneurum` — not confident of an established English name
+- `Dissotis sizenandii` — not confident of an established English name
+- `Distephanus divaricatus` — not confident of an established English name
+- `Distimake quinquefolius` — not confident of an established English name
+- `Dobera glabra` — not confident of an established English name
+- `Dobera loranthifolia` — not confident of an established English name
+- `Dodonaea viscosa` — not confident of an established English name
+- `Dolichopentas longiflora` — not confident of an established English name
+- `Dolichos oliveri` — not confident of an established English name
+- `Dombeya rotundifolia` — not confident of an established English name
+- `Dorstenia hildebrandtii` — not confident of an established English name
+- `Dorstenia holstii` — not confident of an established English name
+- `Dorstenia kameruniana` — not confident of an established English name
+- `Dorstenia nyungwensis` — not confident of an established English name
+- `Dorstenia psilurus` — not confident of an established English name
+- `Dovyalis macrocarpa` — not confident of an established English name
+- `Dracaena afromontana` — not confident of an established English name
+- `Dracaena bagamoyensis` — not confident of an established English name
+- `Dracaena dawei` — not confident of an established English name
+- `Dracaena ellenbeckiana` — not confident of an established English name
+- `Dracaena fragrans` — not confident of an established English name
+- `Dracaena laxissima` — not confident of an established English name
+- `Dracaena pethera` — not confident of an established English name
+- `Dracaena powellii` — not confident of an established English name
+- `Dracaena steudneri` — not confident of an established English name
+- `Drimia altissima` — not confident of an established English name
+- `Drimiopsis botryoides` — not confident of an established English name
+- `Drosera burkeana` — not confident of an established English name
+- `Drosera madagascariensis` — not confident of an established English name
+- `Drymaria cordata` — not confident of an established English name
+- `Drynaria volkensii` — not confident of an established English name
+- `Dryopteris filipaleata` — not confident of an established English name
+- `Dryopteris inaequalis` — not confident of an established English name
+- `Dryopteris lewalleana` — not confident of an established English name
+- `Dryopteris ruwenzoriensis` — not confident of an established English name
+- `Dryopteris schizopaleata` — not confident of an established English name
+- `Drypetes bipindensis` — not confident of an established English name
+- `Drypetes gerrardii` — not confident of an established English name
+- `Drypetes natalensis` — not confident of an established English name
+- `Drypetes parvifolia` — not confident of an established English name
+- `Drypetes usambarica` — not confident of an established English name
+- `Dumortiera hirsuta` — not confident of an established English name
+- `Dupineta brazzae` — not confident of an established English name
+- `Duranta erecta` — not confident of an established English name
+- `Dypsis lutescens` — not confident of an established English name
+- `Dyschoriste multicaulis` — not confident of an established English name
+- `Dyschoriste nagchana` — not confident of an established English name
+- `Dyschoriste radicans` — not confident of an established English name
+- `Dysphania carinata` — not confident of an established English name
+- `Dysphania congolana` — not confident of an established English name
+- `Dysphania procera` — not confident of an established English name
+- `Dysphania schraderiana` — not confident of an established English name
+- `Echinochloa colonum` — not confident of an established English name
+- `Echinochloa crus-galli` — not confident of an established English name
+- `Echinochloa crus-pavonis` — not confident of an established English name
+- `Echinochloa frumentacea` — not confident of an established English name
+- `Echinochloa obtusiflora` — not confident of an established English name
+- `Echinochloa pyramidalis` — not confident of an established English name
+- `Echinochloa stagnina` — not confident of an established English name
+- `Echinops angustilobus` — not confident of an established English name
+- `Echinops hoehnelii` — not confident of an established English name
+- `Echium plantagineum` — not confident of an established English name
+- `Eclipta prostrata` — not confident of an established English name
+- `Edrastima angolensis` — not confident of an established English name
+- `Edrastima goreensis` — not confident of an established English name
+- `Eggelingia ligulifolia` — not confident of an established English name
+- `Ehretia bakeri` — not confident of an established English name
+- `Ekebergia benguelensis` — not confident of an established English name
+- `Ekebergia capensis` — not confident of an established English name
+- `Elaeis guineensis` — not confident of an established English name
+- `Elaeodendron buchananii` — not confident of an established English name
+- `Elaeodendron schweinfurthianum` — not confident of an established English name
+- `Elaphoglossum angulatum` — not confident of an established English name
+- `Elaphoglossum aubertii` — not confident of an established English name
+- `Elatostema monticola` — not confident of an established English name
+- `Elatostema welwitschii` — not confident of an established English name
+- `Eleocharis acutangula` — not confident of an established English name
+- `Eleocharis marginulata` — not confident of an established English name
+- `Eleocharis variegata` — not confident of an established English name
+- `Elephantopus mollis` — not confident of an established English name
+- `Elephantopus scaber` — not confident of an established English name
+- `Eleusine indica` — not confident of an established English name
+- `Eleusine multiflora` — not confident of an established English name
+- `Ellipanthus madagascariensis` — not confident of an established English name
+- `Elytraria marginata` — not confident of an established English name
+- `Emilia abyssinica` — not confident of an established English name
+- `Emilia coccinea` — not confident of an established English name
+- `Emilia discifolia` — not confident of an established English name
+- `Encephalartos hildebrandtii` — not confident of an established English name
+- `Endostemon tenuiflorus` — not confident of an established English name
+- `Englerina woodfordioides` — not confident of an established English name
+- `Ensete ventricosum` — not confident of an established English name
+- `Entada abyssinica` — not confident of an established English name
+- `Entandrophragma excelsum` — not confident of an established English name
+- `Entodon dregeanus` — not confident of an established English name
+- `Entodon vulcanicus` — not confident of an established English name
+- `Epilobium hirsutum` — not confident of an established English name
+- `Epilobium stereophyllum` — not confident of an established English name
+- `Epipactis africana` — not confident of an established English name
+- `Epipremnum aureum` — not confident of an established English name
+- `Epistemma assianum` — not confident of an established English name
+- `Epistemma neuerburgii` — not confident of an established English name
+- `Epistemma rupestre` — not confident of an established English name
+- `Equilabium equisetiforme` — not confident of an established English name
+- `Equilabium flaccidum` — not confident of an established English name
+- `Equilabium laxiflorum` — not confident of an established English name
+- `Equilabium parvum` — not confident of an established English name
+- `Equilabium pauciflorum` — not confident of an established English name
+- `Equilabium wollastonii` — not confident of an established English name
+- `Equisetum ramosissimum` — not confident of an established English name
+- `Eragrostis aethiopica` — not confident of an established English name
+- `Eragrostis chapelieri` — not confident of an established English name
+- `Eragrostis ciliaris` — not confident of an established English name
+- `Eragrostis curvula` — not confident of an established English name
+- `Eragrostis cylindriflora` — not confident of an established English name
+- `Eragrostis exasperata` — not confident of an established English name
+- `Eragrostis heteromera` — not confident of an established English name
+- `Eragrostis hispida` — not confident of an established English name
+- `Eragrostis mollior` — not confident of an established English name
+- `Eragrostis olivacea` — not confident of an established English name
+- `Eragrostis paniciformis` — not confident of an established English name
+- `Eragrostis patens` — not confident of an established English name
+- `Eragrostis pilosa` — not confident of an established English name
+- `Eragrostis schweinfurthii` — not confident of an established English name
+- `Eragrostis superba` — not confident of an established English name
+- `Eragrostis tenella` — not confident of an established English name
+- `Eragrostis turgida` — not confident of an established English name
+- `Eremomastax speciosa` — not confident of an established English name
+- `Eremosphaera gigas` — not confident of an established English name
+- `Erianthemum dregei` — not confident of an established English name
+- `Erica arborea` — not confident of an established English name
+- `Erica benguelensis` — not confident of an established English name
+- `Erica kingaensis` — not confident of an established English name
+- `Erica silvatica` — not confident of an established English name
+- `Erigeron bonariensis` — not confident of an established English name
+- `Erigeron karvinskianus` — not confident of an established English name
+- `Erigeron sumatrensis` — not confident of an established English name
+- `Eriocaulon schimperi` — not confident of an established English name
+- `Eriochloa parvispiculata` — not confident of an established English name
+- `Eriosema chrysadenium` — not confident of an established English name
+- `Eriosema glomeratum` — not confident of an established English name
+- `Eriosema laurentii` — not confident of an established English name
+- `Eriosema lebrunii` — not confident of an established English name
+- `Eriosema montanum` — not confident of an established English name
+- `Eriosema psoraleoides` — not confident of an established English name
+- `Eriosema scioanum` — not confident of an established English name
+- `Eriosema shirense` — not confident of an established English name
+- `Erythranthe suksdorfii` — not confident of an established English name
+- `Erythrina abyssinica` — not confident of an established English name
+- `Erythrina sacleuxii` — not confident of an established English name
+- `Erythrococca atrovirens` — not confident of an established English name
+- `Erythrococca bongensis` — not confident of an established English name
+- `Erythrococca fischeri` — not confident of an established English name
+- `Erythrococca kirkii` — not confident of an established English name
+- `Erythrococca pubescens` — not confident of an established English name
+- `Erythrococca trichogyne` — not confident of an established English name
+- `Erythrophleum suaveolens` — not confident of an established English name
+- `Erythroxylum fischeri` — not confident of an established English name
+- `Eschenbachia subscaposa` — not confident of an established English name
+- `Eschenbachia tigrensis` — not confident of an established English name
+- `Ethulia vernonioides` — not confident of an established English name
+- `Etlingera elatior` — not confident of an established English name
+- `Euadenia eminens` — not confident of an established English name
+- `Eucalyptus leucoxylon` — not confident of an established English name
+- `Euclea divinorum` — not confident of an established English name
+- `Eugenia bukobensis` — not confident of an established English name
+- `Eugenia capensis` — not confident of an established English name
+- `Eulophia caricifolia` — not confident of an established English name
+- `Eulophia cristata` — not confident of an established English name
+- `Eulophia galeoloides` — not confident of an established English name
+- `Eulophia guineensis` — not confident of an established English name
+- `Eulophia horsfallii` — not confident of an established English name
+- `Eulophia maculata` — not confident of an established English name
+- `Eulophia streptopetala` — not confident of an established English name
+- `Eumachia abrupta` — not confident of an established English name
+- `Euphorbia abyssinica` — not confident of an established English name
+- `Euphorbia bussei` — not confident of an established English name
+- `Euphorbia candelabrum` — not confident of an established English name
+- `Euphorbia cotinifolia` — not confident of an established English name
+- `Euphorbia cryptospinosa` — not confident of an established English name
+- `Euphorbia graminea` — not confident of an established English name
+- `Euphorbia heterophylla` — not confident of an established English name
+- `Euphorbia hirta` — not confident of an established English name
+- `Euphorbia hyssopifolia` — not confident of an established English name
+- `Euphorbia inaequilatera` — not confident of an established English name
+- `Euphorbia indica` — not confident of an established English name
+- `Euphorbia ingens` — not confident of an established English name
+- `Euphorbia milii` — not confident of an established English name
+- `Euphorbia murielii` — not confident of an established English name
+- `Euphorbia prostrata` — not confident of an established English name
+- `Euphorbia roseana` — not confident of an established English name
+- `Euphorbia schimperiana` — not confident of an established English name
+- `Euphorbia schinzii` — not confident of an established English name
+- `Euphorbia tanaensis` — not confident of an established English name
+- `Euphorbia teke` — not confident of an established English name
+- `Euphorbia tirucalli` — not confident of an established English name
+- `Euploca ovalifolia` — not confident of an established English name
+- `Euploca strigosa` — not confident of an established English name
+- `Eureiandra fasciculata` — not confident of an established English name
+- `Euryops brownei` — not confident of an established English name
+- `Euryops dacrydioides` — not confident of an established English name
+- `Eustachys paspaloides` — not confident of an established English name
+- `Evolvulus alsinoides` — not confident of an established English name
+- `Exochaenium pumilum` — not confident of an established English name
+- `Exotheca abyssinica` — not confident of an established English name
+- `Fabronia abyssinica` — not confident of an established English name
+- `Fabronia bizotii` — not confident of an established English name
+- `Fabronia claviramea` — not confident of an established English name
+- `Fabronia pilifera` — not confident of an established English name
+- `Fadogia ancylantha` — not confident of an established English name
+- `Fadogia elskensii` — not confident of an established English name
+- `Fadogia triphylla` — not confident of an established English name
+- `Fagopyrum esculentum` — not confident of an established English name
+- `Faidherbia albida` — not confident of an established English name
+- `Falkia canescens` — not confident of an established English name
+- `Faroa acuminata` — not confident of an established English name
+- `Faurea rochetiana` — not confident of an established English name
+- `Faurea saligna` — not confident of an established English name
+- `Felicia muricata` — not confident of an established English name
+- `Feliciotis alata` — not confident of an established English name
+- `Feliciotis pterocaulos` — not confident of an established English name
+- `Feliciotis ruandensis` — not confident of an established English name
+- `Festuca abyssinica` — not confident of an established English name
+- `Ficalhoa laurifolia` — not confident of an established English name
+- `Ficus` — not confident of an established English name
+- `Ficus asperifolia` — not confident of an established English name
+- `Ficus bubu` — not confident of an established English name
+- `Ficus bussei` — not confident of an established English name
+- `Ficus conraui` — not confident of an established English name
+- `Ficus craterostoma` — not confident of an established English name
+- `Ficus elastica` — not confident of an established English name
+- `Ficus exasperata` — not confident of an established English name
+- `Ficus ingens` — not confident of an established English name
+- `Ficus mucuso` — not confident of an established English name
+- `Ficus natalensis` — not confident of an established English name
+- `Ficus salicifolia` — not confident of an established English name
+- `Ficus sur` — not confident of an established English name
+- `Ficus thonningii` — not confident of an established English name
+- `Ficus vallis-choudae` — not confident of an established English name
+- `Ficus verruculosa` — not confident of an established English name
+- `Ficus vogeliana` — not confident of an established English name
+- `Fimbristylis bisumbellata` — not confident of an established English name
+- `Fimbristylis complanata` — not confident of an established English name
+- `Fimbristylis dichotoma` — not confident of an established English name
+- `Fissidens androgynus` — not confident of an established English name
+- `Fissidens unipapillosus` — not confident of an established English name
+- `Fissidens zollingeri` — not confident of an established English name
+- `Flacourtia indica` — not confident of an established English name
+- `Flagellaria guineensis` — not confident of an established English name
+- `Flaveria trinervia` — not confident of an established English name
+- `Flemingia grahamiana` — not confident of an established English name
+- `Floscopa africana` — not confident of an established English name
+- `Floscopa glomerata` — not confident of an established English name
+- `Flueggea virosa` — not confident of an established English name
+- `Frullania depressa` — not confident of an established English name
+- `Frullania ericoides` — not confident of an established English name
+- `Frullanoides tristis` — not confident of an established English name
+- `Fuirena ciliaris` — not confident of an established English name
+- `Fuirena pachyrrhiza` — not confident of an established English name
+- `Fuirena pubescens` — not confident of an established English name
+- `Fuirena stricta` — not confident of an established English name
+- `Fuirena umbellata` — not confident of an established English name
+- `Galiniera saxifraga` — not confident of an established English name
+- `Galinsoga parviflora` — not confident of an established English name
+- `Galinsoga quadriradiata` — not confident of an established English name
+- `Galium aparinoides` — not confident of an established English name
+- `Galium bussei` — not confident of an established English name
+- `Galium ossirwaense` — not confident of an established English name
+- `Galium scioanum` — not confident of an established English name
+- `Galium spurium` — not confident of an established English name
+- `Gambeya gorungosana` — not confident of an established English name
+- `Gamochaeta purpurea` — not confident of an established English name
+- `Garcinia livingstonei` — not confident of an established English name
+- `Garcinia tanzaniensis` — not confident of an established English name
+- `Gardenia imperialis` — not confident of an established English name
+- `Gardenia transvenulosa` — not confident of an established English name
+- `Gardenia vogelii` — not confident of an established English name
+- `Gardenia volkensii` — not confident of an established English name
+- `Geophila herbacea` — not confident of an established English name
+- `Geophila obvallata` — not confident of an established English name
+- `Geophila repens` — not confident of an established English name
+- `Geranium aculeolatum` — not confident of an established English name
+- `Geranium arabicum` — not confident of an established English name
+- `Gerbera viridifolia` — not confident of an established English name
+- `Gerrardanthus lobatus` — not confident of an established English name
+- `Girardinia bullosa` — not confident of an established English name
+- `Gisekia pharnaceoides` — not confident of an established English name
+- `Gladiolus dalenii` — not confident of an established English name
+- `Gladiolus gregarius` — not confident of an established English name
+- `Glinus lotoides` — not confident of an established English name
+- `Glinus oppositifolius` — not confident of an established English name
+- `Gliricidia sepium` — not confident of an established English name
+- `Gloriosa superba` — not confident of an established English name
+- `Glyphaea brevis` — not confident of an established English name
+- `Gmelina philippensis` — not confident of an established English name
+- `Gnaphalium unionis` — not confident of an established English name
+- `Gnidia eminii` — not confident of an established English name
+- `Gnidia kraussiana` — not confident of an established English name
+- `Gnidia stenophylla` — not confident of an established English name
+- `Gomphocarpus kaessneri` — not confident of an established English name
+- `Gomphocarpus physocarpus` — not confident of an established English name
+- `Gomphocarpus semilunatus` — not confident of an established English name
+- `Gomphocarpus stenophyllus` — not confident of an established English name
+- `Gomphrena celosioides` — not confident of an established English name
+- `Gonatopus boivinii` — not confident of an established English name
+- `Gorteria beguinotii` — not confident of an established English name
+- `Gouania longispicata` — not confident of an established English name
+- `Grammitis kyimbilensis` — not confident of an established English name
+- `Grandidiera boivinii` — not confident of an established English name
+- `Grangea maderaspatana` — not confident of an established English name
+- `Gravesia pulchra` — not confident of an established English name
+- `Greenwayodendron suaveolens` — not confident of an established English name
+- `Grevillea robusta` — not confident of an established English name
+- `Grewia bicolor` — not confident of an established English name
+- `Grewia densa` — not confident of an established English name
+- `Grewia flavescens` — not confident of an established English name
+- `Grewia forbesii` — not confident of an established English name
+- `Grewia glandulosa` — not confident of an established English name
+- `Grewia holstii` — not confident of an established English name
+- `Grewia kakothamnos` — not confident of an established English name
+- `Grewia lilacina` — not confident of an established English name
+- `Grewia microcarpa` — not confident of an established English name
+- `Grewia mollis` — not confident of an established English name
+- `Grewia occidentalis` — not confident of an established English name
+- `Grewia plagiophylla` — not confident of an established English name
+- `Grewia similis` — not confident of an established English name
+- `Grewia stuhlmannii` — not confident of an established English name
+- `Grewia tenax` — not confident of an established English name
+- `Grewia truncata` — not confident of an established English name
+- `Grewia villosa` — not confident of an established English name
+- `Grimmia obtusolinealis` — not confident of an established English name
+- `Grona adscendens` — not confident of an established English name
+- `Grona barbata` — not confident of an established English name
+- `Grona hirta` — not confident of an established English name
+- `Grona ramosissima` — not confident of an established English name
+- `Grona setigera` — not confident of an established English name
+- `Grona triflora` — not confident of an established English name
+- `Guettarda speciosa` — not confident of an established English name
+- `Guilandina bonduc` — not confident of an established English name
+- `Guilleminea densa` — not confident of an established English name
+- `Guizotia scabra` — not confident of an established English name
+- `Gutenbergia cordifolia` — not confident of an established English name
+- `Gutenbergia leiocarpa` — not confident of an established English name
+- `Gutenbergia rueppellii` — not confident of an established English name
+- `Guyonia ciliata` — not confident of an established English name
+- `Gymnanthemum amygdalinum` — not confident of an established English name
+- `Gymnanthemum auriculiferum` — not confident of an established English name
+- `Gymnanthemum myrianthum` — not confident of an established English name
+- `Gymnosphaera schliebenii` — not confident of an established English name
+- `Gymnosporia acuminata` — not confident of an established English name
+- `Gymnosporia gracilipes` — not confident of an established English name
+- `Gymnosporia gracilis` — not confident of an established English name
+- `Gymnosporia heterophylla` — not confident of an established English name
+- `Gymnosporia senegalensis` — not confident of an established English name
+- `Gymnosporia undata` — not confident of an established English name
+- `Gynandropsis gynandra` — not confident of an established English name
+- `Gynura scandens` — not confident of an established English name
+- `Gyrocarpus americanus` — not confident of an established English name
+- `Habenaria huillensis` — not confident of an established English name
+- `Habenaria zambesina` — not confident of an established English name
+- `Hackelochloa granularis` — not confident of an established English name
+- `Hagenia abyssinica` — not confident of an established English name
+- `Haplocarpha rueppelii` — not confident of an established English name
+- `Haplocoelum foliolosum` — not confident of an established English name
+- `Haplocoelum inoploeum` — not confident of an established English name
+- `Haplopteris guineensis` — not confident of an established English name
+- `Haplopteris reekmansii` — not confident of an established English name
+- `Haplosciadium abyssinicum` — not confident of an established English name
+- `Harpachne schimperi` — not confident of an established English name
+- `Harpagocarpus snowdenii` — not confident of an established English name
+- `Harrisonia abyssinica` — not confident of an established English name
+- `Harungana madagascariensis` — not confident of an established English name
+- `Harungana montana` — not confident of an established English name
+- `Harveya tanzanica` — not confident of an established English name
+- `Haumaniastrum caeruleum` — not confident of an established English name
+- `Haumaniastrum villosum` — not confident of an established English name
+- `Hebenstretia angolensis` — not confident of an established English name
+- `Hedbergia abyssinica` — not confident of an established English name
+- `Hedythyrsus thamnoideus` — not confident of an established English name
+- `Heinsia zanzibarica` — not confident of an established English name
+- `Helichrysum argyranthum` — not confident of an established English name
+- `Helichrysum cymosum` — not confident of an established English name
+- `Helichrysum formosissimum` — not confident of an established English name
+- `Helichrysum forskahlii` — not confident of an established English name
+- `Helichrysum globosum` — not confident of an established English name
+- `Helichrysum longiramum` — not confident of an established English name
+- `Helichrysum luteoalbum` — not confident of an established English name
+- `Helichrysum mechowianum` — not confident of an established English name
+- `Helichrysum newii` — not confident of an established English name
+- `Helichrysum schimperi` — not confident of an established English name
+- `Helichrysum stuhlmannii` — not confident of an established English name
+- `Helichrysum tillandsiifolium` — not confident of an established English name
+- `Helicodontium guineense` — not confident of an established English name
+- `Helicodontium lanceolatum` — not confident of an established English name
+- `Heliconia collinsiana` — not confident of an established English name
+- `Heliconia rostrata` — not confident of an established English name
+- `Heliotropium longiflorum` — not confident of an established English name
+- `Heliotropium pectinatum` — not confident of an established English name
+- `Heliotropium steudneri` — not confident of an established English name
+- `Heliotropium subulatum` — not confident of an established English name
+- `Heliotropium supinum` — not confident of an established English name
+- `Heliotropium zeylanicum` — not confident of an established English name
+- `Hemarthria altissima` — not confident of an established English name
+- `Heteromorpha arborescens` — not confident of an established English name
+- `Heteropogon contortus` — not confident of an established English name
+- `Hewittia malabarica` — not confident of an established English name
+- `Hexasepalum sarmentosum` — not confident of an established English name
+- `Hibiscus aponeurus` — not confident of an established English name
+- `Hibiscus calyphyllus` — not confident of an established English name
+- `Hibiscus cannabinus` — not confident of an established English name
+- `Hibiscus diversifolius` — not confident of an established English name
+- `Hibiscus flavifolius` — not confident of an established English name
+- `Hibiscus meyeri` — not confident of an established English name
+- `Hibiscus micranthus` — not confident of an established English name
+- `Hibiscus panduriformis` — not confident of an established English name
+- `Hibiscus pycnostemon` — not confident of an established English name
+- `Hibiscus rosa-sinensis` — not confident of an established English name
+- `Hibiscus schizopetalus` — not confident of an established English name
+- `Hibiscus vitifolius` — not confident of an established English name
+- `Hijmania alta` — not confident of an established English name
+- `Hilleria latifolia` — not confident of an established English name
+- `Hirpicium diffusum` — not confident of an established English name
+- `Histiopteris incisa` — not confident of an established English name
+- `Hoffmannanthus abbotianus` — not confident of an established English name
+- `Hoslundia opposita` — not confident of an established English name
+- `Hubera verdcourtii` — not confident of an established English name
+- `Humularia reekmansii` — not confident of an established English name
+- `Hunteria zeylanica` — not confident of an established English name
+- `Hydnora sinandevu` — not confident of an established English name
+- `Hydrocotyle mannii` — not confident of an established English name
+- `Hydrocotyle ranunculoides` — not confident of an established English name
+- `Hydrocotyle sibthorpioides` — not confident of an established English name
+- `Hygrophila auriculata` — not confident of an established English name
+- `Hygrophila uliginosa` — not confident of an established English name
+- `Hylodesmum repandum` — not confident of an established English name
+- `Hymenasplenium obscurum` — not confident of an established English name
+- `Hymenasplenium unilaterale` — not confident of an established English name
+- `Hymenocardia acida` — not confident of an established English name
+- `Hymenocoleus hirsutus` — not confident of an established English name
+- `Hymenodictyon floribundum` — not confident of an established English name
+- `Hymenophyllum kuhnii` — not confident of an established English name
+- `Hymenophyllum sibthorpioides` — not confident of an established English name
+- `Hymenophyllum splendidum` — not confident of an established English name
+- `Hymenophyllum triangulare` — not confident of an established English name
+- `Hymenostylium recurvirostrum` — not confident of an established English name
+- `Hyparrhenia collina` — not confident of an established English name
+- `Hyparrhenia cymbaria` — not confident of an established English name
+- `Hyparrhenia diplandra` — not confident of an established English name
+- `Hyparrhenia figariana` — not confident of an established English name
+- `Hyparrhenia filipendula` — not confident of an established English name
+- `Hyparrhenia gazensis` — not confident of an established English name
+- `Hyparrhenia madaropoda` — not confident of an established English name
+- `Hyparrhenia newtonii` — not confident of an established English name
+- `Hyparrhenia pilgeriana` — not confident of an established English name
+- `Hyparrhenia rudis` — not confident of an established English name
+- `Hyparrhenia rufa` — not confident of an established English name
+- `Hypericophyllum elatum` — not confident of an established English name
+- `Hypericum humbertii` — not confident of an established English name
+- `Hypericum revolutum` — not confident of an established English name
+- `Hypericum scioanum` — not confident of an established English name
+- `Hyphaene compressa` — not confident of an established English name
+- `Hyphaene coriacea` — not confident of an established English name
+- `Hyphaene petersiana` — not confident of an established English name
+- `Hypochaeris glabra` — not confident of an established English name
+- `Hypoestes aristata` — not confident of an established English name
+- `Hypoestes forskaolii` — not confident of an established English name
+- `Hypoestes triflora` — not confident of an established English name
+- `Hypolepis sparsisora` — not confident of an established English name
+- `Hypolytrum heteromorphum` — not confident of an established English name
+- `Hypoxis angustifolia` — not confident of an established English name
+- `Hypoxis kilimanjarica` — not confident of an established English name
+- `Hyptis lanceolata` — not confident of an established English name
+- `Ilex mitis` — not confident of an established English name
+- `Imbribryum alpinum` — not confident of an established English name
+- `Impatiens bequaertii` — not confident of an established English name
+- `Impatiens bombycina` — not confident of an established English name
+- `Impatiens briartii` — not confident of an established English name
+- `Impatiens burtonii` — not confident of an established English name
+- `Impatiens bururiensis` — not confident of an established English name
+- `Impatiens cinnabarina` — not confident of an established English name
+- `Impatiens gesneroidea` — not confident of an established English name
+- `Impatiens hochstetteri` — not confident of an established English name
+- `Impatiens irvingii` — not confident of an established English name
+- `Impatiens keilii` — not confident of an established English name
+- `Impatiens kilimanjari` — not confident of an established English name
+- `Impatiens kivuensis` — not confident of an established English name
+- `Impatiens lutzmannii` — not confident of an established English name
+- `Impatiens meruensis` — not confident of an established English name
+- `Impatiens ndovu` — not confident of an established English name
+- `Impatiens niamniamensis` — not confident of an established English name
+- `Impatiens noli-tangere` — not confident of an established English name
+- `Impatiens nyungwensis` — not confident of an established English name
+- `Impatiens pallide-rosea` — not confident of an established English name
+- `Impatiens pseudoviola` — not confident of an established English name
+- `Impatiens purpureoviolacea` — not confident of an established English name
+- `Impatiens runssorensis` — not confident of an established English name
+- `Impatiens sodenii` — not confident of an established English name
+- `Impatiens stuhlmannii` — not confident of an established English name
+- `Impatiens usambarensis` — not confident of an established English name
+- `Impatiens walleriana` — not confident of an established English name
+- `Imperata cylindrica` — not confident of an established English name
+- `Indigofera arrecta` — not confident of an established English name
+- `Indigofera atriceps` — not confident of an established English name
+- `Indigofera brevicalyx` — not confident of an established English name
+- `Indigofera colutea` — not confident of an established English name
+- `Indigofera congesta` — not confident of an established English name
+- `Indigofera congolensis` — not confident of an established English name
+- `Indigofera drepanocarpa` — not confident of an established English name
+- `Indigofera emarginella` — not confident of an established English name
+- `Indigofera garckeana` — not confident of an established English name
+- `Indigofera hirsuta` — not confident of an established English name
+- `Indigofera longibarbata` — not confident of an established English name
+- `Indigofera microcalyx` — not confident of an established English name
+- `Indigofera microcarpa` — not confident of an established English name
+- `Indigofera monantha` — not confident of an established English name
+- `Indigofera paracapitata` — not confident of an established English name
+- `Indigofera podocarpa` — not confident of an established English name
+- `Indigofera pulchra` — not confident of an established English name
+- `Indigofera roseocaerulea` — not confident of an established English name
+- `Indigofera schimperi` — not confident of an established English name
+- `Indigofera simplicifolia` — not confident of an established English name
+- `Indigofera spicata` — not confident of an established English name
+- `Indigofera spinosa` — not confident of an established English name
+- `Indigofera subulata` — not confident of an established English name
+- `Indigofera tinctoria` — not confident of an established English name
+- `Indigofera trita` — not confident of an established English name
+- `Indigofera volkensii` — not confident of an established English name
+- `Indigofera zenkeri` — not confident of an established English name
+- `Iochroma arborescens` — not confident of an established English name
+- `Iodes usambarensis` — not confident of an established English name
+- `Ipomoea aquatica` — not confident of an established English name
+- `Ipomoea barteri` — not confident of an established English name
+- `Ipomoea batatas` — not confident of an established English name
+- `Ipomoea biflora` — not confident of an established English name
+- `Ipomoea cairica` — not confident of an established English name
+- `Ipomoea coptica` — not confident of an established English name
+- `Ipomoea eriocarpa` — not confident of an established English name
+- `Ipomoea heterotricha` — not confident of an established English name
+- `Ipomoea hildebrandtii` — not confident of an established English name
+- `Ipomoea indica` — not confident of an established English name
+- `Ipomoea involucrata` — not confident of an established English name
+- `Ipomoea macrosiphon` — not confident of an established English name
+- `Ipomoea mauritiana` — not confident of an established English name
+- `Ipomoea mombassana` — not confident of an established English name
+- `Ipomoea obscura` — not confident of an established English name
+- `Ipomoea pes-caprae` — not confident of an established English name
+- `Ipomoea purpurea` — not confident of an established English name
+- `Ipomoea rubens` — not confident of an established English name
+- `Ipomoea sinensis` — not confident of an established English name
+- `Ipomoea wightii` — not confident of an established English name
+- `Isachne mauritiana` — not confident of an established English name
+- `Ischaemum afrum` — not confident of an established English name
+- `Ischaemum rugosum` — not confident of an established English name
+- `Isoberlinia angolensis` — not confident of an established English name
+- `Isoberlinia scheffleri` — not confident of an established English name
+- `Isoberlinia tomentosa` — not confident of an established English name
+- `Isodon ramosissimus` — not confident of an established English name
+- `Isoglossa laxa` — not confident of an established English name
+- `Isoglossa vulcanicola` — not confident of an established English name
+- `Isolepis fluitans` — not confident of an established English name
+- `Isolepis setacea` — not confident of an established English name
+- `Isolona cauliflora` — not confident of an established English name
+- `Isolona heinsenii` — not confident of an established English name
+- `Isolona linearis` — not confident of an established English name
+- `Isopterygium mbangae` — not confident of an established English name
+- `Ixora burundiensis` — not confident of an established English name
+- `Ixora coccinea` — not confident of an established English name
+- `Jacaranda mimosifolia` — not confident of an established English name
+- `Jasminum fluminense` — not confident of an established English name
+- `Jasminum grandiflorum` — not confident of an established English name
+- `Jasminum pauciflorum` — not confident of an established English name
+- `Jasminum streptopus` — not confident of an established English name
+- `Jateorhiza palmata` — not confident of an established English name
+- `Jeffreycia hildebrandtii` — not confident of an established English name
+- `Julbernardia globiflora` — not confident of an established English name
+- `Juncus oxycarpus` — not confident of an established English name
+- `Justicia` — not confident of an established English name
+- `Justicia amanda` — not confident of an established English name
+- `Justicia asystasioides` — not confident of an established English name
+- `Justicia betonica` — not confident of an established English name
+- `Justicia brandegeeana` — not confident of an established English name
+- `Justicia diclipteroides` — not confident of an established English name
+- `Justicia engleriana` — not confident of an established English name
+- `Justicia exigua` — not confident of an established English name
+- `Justicia extensa` — not confident of an established English name
+- `Justicia flava` — not confident of an established English name
+- `Justicia francoiseana` — not confident of an established English name
+- `Justicia gendarussa` — not confident of an established English name
+- `Justicia grandis` — not confident of an established English name
+- `Justicia ladanoides` — not confident of an established English name
+- `Justicia matammensis` — not confident of an established English name
+- `Justicia scandens` — not confident of an established English name
+- `Justicia schimperiana` — not confident of an established English name
+- `Justicia striata` — not confident of an established English name
+- `Justicia unyorensis` — not confident of an established English name
+- `Kabuyea hostifolia` — not confident of an established English name
+- `Kalanchoe auriculata` — not confident of an established English name
+- `Kalanchoe beharensis` — not confident of an established English name
+- `Kalanchoe citrina` — not confident of an established English name
+- `Kalanchoe delagoensis` — not confident of an established English name
+- `Kalanchoe densiflora` — not confident of an established English name
+- `Kalanchoe fedtschenkoi` — not confident of an established English name
+- `Kalanchoe glaucescens` — not confident of an established English name
+- `Kalanchoe lanceolata` — not confident of an established English name
+- `Kalanchoe lateritia` — not confident of an established English name
+- `Kedrostis gijef` — not confident of an established English name
+- `Kedrostis leloja` — not confident of an established English name
+- `Kedrostis pseudogijef` — not confident of an established English name
+- `Keetia gueinzii` — not confident of an established English name
+- `Keetia venosa` — not confident of an established English name
+- `Keetia zanzibarica` — not confident of an established English name
+- `Kenyacanthus ndorensis` — not confident of an established English name
+- `Khaya anthotheca` — not confident of an established English name
+- `Kirchneriella lunaris` — not confident of an established English name
+- `Kirchneriella obesa` — not confident of an established English name
+- `Kleinia petraea` — not confident of an established English name
+- `Kleinia polycotoma` — not confident of an established English name
+- `Kniphofia bequaertii` — not confident of an established English name
+- `Kniphofia grantii` — not confident of an established English name
+- `Kniphofia thomsonii` — not confident of an established English name
+- `Kniphofia vandeweghei` — not confident of an established English name
+- `Kohautia coccinea` — not confident of an established English name
+- `Kosteletzkya adoensis` — not confident of an established English name
+- `Kotschya aeschynomenoides` — not confident of an established English name
+- `Kotschya africana` — not confident of an established English name
+- `Kotschya strigosa` — not confident of an established English name
+- `Kylicanthe rohrii` — not confident of an established English name
+- `Lactuca attenuata` — not confident of an established English name
+- `Lactuca glandulifera` — not confident of an established English name
+- `Lactuca inermis` — not confident of an established English name
+- `Lactuca serriola` — not confident of an established English name
+- `Lagenaria abyssinica` — not confident of an established English name
+- `Lagenaria rufa` — not confident of an established English name
+- `Lagenaria siceraria` — not confident of an established English name
+- `Lagenaria sphaerica` — not confident of an established English name
+- `Lagerheimia longiseta` — not confident of an established English name
+- `Lagerheimia subsalsa` — not confident of an established English name
+- `Laggera alata` — not confident of an established English name
+- `Lampropappus turbinellus` — not confident of an established English name
+- `Lamprothamnus zanguebaricus` — not confident of an established English name
+- `Landolphia buchananii` — not confident of an established English name
+- `Landolphia kirkii` — not confident of an established English name
+- `Landolphia parvifolia` — not confident of an established English name
+- `Lankesteria alba` — not confident of an established English name
+- `Lankesteria elegans` — not confident of an established English name
+- `Lannea barteri` — not confident of an established English name
+- `Lannea fulva` — not confident of an established English name
+- `Lannea schweinfurthii` — not confident of an established English name
+- `Lantana camara` — not confident of an established English name
+- `Lantana trifolia` — not confident of an established English name
+- `Laportea aestuans` — not confident of an established English name
+- `Laportea alatipes` — not confident of an established English name
+- `Lasianthus batangensis` — not confident of an established English name
+- `Lasianthus kilimandscharicus` — not confident of an established English name
+- `Lasiodiscus mildbraedii` — not confident of an established English name
+- `Lasiodiscus pervillei` — not confident of an established English name
+- `Launaea cornuta` — not confident of an established English name
+- `Laurembergia repens` — not confident of an established English name
+- `Laurembergia tetrandra` — not confident of an established English name
+- `Lawsonia inermis` — not confident of an established English name
+- `Lecaniodiscus fraxinifolius` — not confident of an established English name
+- `Ledebouria edulis` — not confident of an established English name
+- `Leea guineensis` — not confident of an established English name
+- `Leersia hexandra` — not confident of an established English name
+- `Lemna gibba` — not confident of an established English name
+- `Leonotis nepetifolia` — not confident of an established English name
+- `Lepidagathis andersoniana` — not confident of an established English name
+- `Lepidium didymum` — not confident of an established English name
+- `Lepidotrichilia volkensii` — not confident of an established English name
+- `Lepidotrichilia volkensii` — not confident of an established English name
+- `Lepisanthes senegalensis` — not confident of an established English name
+- `Lepisorus excavatus` — not confident of an established English name
+- `Leplaea mayombensis` — not confident of an established English name
+- `Leptactina arborescens` — not confident of an established English name
+- `Leptactina benguelensis` — not confident of an established English name
+- `Leptactina platyphylla` — not confident of an established English name
+- `Leptaspis zeylanica` — not confident of an established English name
+- `Leptaulus holstii` — not confident of an established English name
+- `Leptochloa caerulescens` — not confident of an established English name
+- `Leptodon smithii` — not confident of an established English name
+- `Leptodontium pungens` — not confident of an established English name
+- `Leptodontium viticulosoides` — not confident of an established English name
+- `Leptodontium wallisii` — not confident of an established English name
+- `Leptonychia mildbraedii` — not confident of an established English name
+- `Leptonychia semlikensis` — not confident of an established English name
+- `Leptonychia usambarensis` — not confident of an established English name
+- `Lethocolea congesta` — not confident of an established English name
+- `Leucas alluaudii` — not confident of an established English name
+- `Leucas deflexa` — not confident of an established English name
+- `Leucas grandis` — not confident of an established English name
+- `Leucas martinicensis` — not confident of an established English name
+- `Leucas menthifolia` — not confident of an established English name
+- `Leucas oligocephala` — not confident of an established English name
+- `Leucas urundensis` — not confident of an established English name
+- `Leucophanes molleri` — not confident of an established English name
+- `Levierella neckeroides` — not confident of an established English name
+- `Lewinskya arborescens` — not confident of an established English name
+- `Lewinskya firma` — not confident of an established English name
+- `Limnophyton angolense` — not confident of an established English name
+- `Lindackeria bukobensis` — not confident of an established English name
+- `Lindackeria schweinfurthii` — not confident of an established English name
+- `Lindernia parviflora` — not confident of an established English name
+- `Linderniella wilmsii` — not confident of an established English name
+- `Linzia glabra` — not confident of an established English name
+- `Linzia infundibularis` — not confident of an established English name
+- `Linzia ituriensis` — not confident of an established English name
+- `Lipotriche pungens` — not confident of an established English name
+- `Lipotriche scandens` — not confident of an established English name
+- `Lippia javanica` — not confident of an established English name
+- `Lippia kituiensis` — not confident of an established English name
+- `Listia angolensis` — not confident of an established English name
+- `Lobelia baumannii` — not confident of an established English name
+- `Lobelia bequaertii` — not confident of an established English name
+- `Lobelia deckenii` — not confident of an established English name
+- `Lobelia flaccida` — not confident of an established English name
+- `Lobelia giberroa` — not confident of an established English name
+- `Lobelia gregoriana` — not confident of an established English name
+- `Lobelia hartlaubii` — not confident of an established English name
+- `Lobelia holstii` — not confident of an established English name
+- `Lobelia mildbraedii` — not confident of an established English name
+- `Lobelia minutula` — not confident of an established English name
+- `Lobelia petiolata` — not confident of an established English name
+- `Lobelia stuhlmannii` — not confident of an established English name
+- `Lobelia telekii` — not confident of an established English name
+- `Lobelia wollastonii` — not confident of an established English name
+- `Loeseneriella africana` — not confident of an established English name
+- `Lolium multiflorum` — not confident of an established English name
+- `Lolium perenne` — not confident of an established English name
+- `Lomaridium attenuatum` — not confident of an established English name
+- `Lomariocycas tabularis` — not confident of an established English name
+- `Lonicera japonica` — not confident of an established English name
+- `Lopholejeunea subfusca` — not confident of an established English name
+- `Lotus becquetii` — not confident of an established English name
+- `Lotus corniculatus` — not confident of an established English name
+- `Loudetia arundinacea` — not confident of an established English name
+- `Loudetia kagerensis` — not confident of an established English name
+- `Loudetia phragmitoides` — not confident of an established English name
+- `Loudetia simplex` — not confident of an established English name
+- `Lovoa trichilioides` — not confident of an established English name
+- `Loxogramme abyssinica` — not confident of an established English name
+- `Loxogramme lanceolata` — not confident of an established English name
+- `Ludia mauritiana` — not confident of an established English name
+- `Ludwigia abyssinica` — not confident of an established English name
+- `Ludwigia adscendens` — not confident of an established English name
+- `Ludwigia hyssopifolia` — not confident of an established English name
+- `Luffa aegyptiaca` — not confident of an established English name
+- `Lunularia cruciata` — not confident of an established English name
+- `Luzula abyssinica` — not confident of an established English name
+- `Luzula johnstonii` — not confident of an established English name
+- `Lycium shawii` — not confident of an established English name
+- `Lycopodium clavatum` — not confident of an established English name
+- `Lygodium microphyllum` — not confident of an established English name
+- `Lysimachia angustiloba` — not confident of an established English name
+- `Lysimachia djalonis` — not confident of an established English name
+- `Lysimachia ruhmeriana` — not confident of an established English name
+- `Lysimachia serpens` — not confident of an established English name
+- `Lythrum rotundifolium` — not confident of an established English name
+- `Macadamia integrifolia` — not confident of an established English name
+- `Macaranga indica` — not confident of an established English name
+- `Macaranga kilimandscharica` — not confident of an established English name
+- `Macaranga monandra` — not confident of an established English name
+- `Macrocoma abyssinica` — not confident of an established English name
+- `Macromitrium orthostichum` — not confident of an established English name
+- `Macromitrium sulcatum` — not confident of an established English name
+- `Macrotyloma oliganthum` — not confident of an established English name
+- `Maerua angolensis` — not confident of an established English name
+- `Maerua calantha` — not confident of an established English name
+- `Maerua decumbens` — not confident of an established English name
+- `Maerua denhardtiorum` — not confident of an established English name
+- `Maerua kaessneri` — not confident of an established English name
+- `Maerua kirkii` — not confident of an established English name
+- `Maerua oblongifolia` — not confident of an established English name
+- `Maerua subcordata` — not confident of an established English name
+- `Maerua triphylla` — not confident of an established English name
+- `Maesa lanceolata` — not confident of an established English name
+- `Maesopsis eminii` — not confident of an established English name
+- `Majidea zanguebarica` — not confident of an established English name
+- `Mallotus oppositifolius` — not confident of an established English name
+- `Malva verticillata` — not confident of an established English name
+- `Malvastrum coromandelianum` — not confident of an established English name
+- `Malvaviscus penduliflorus` — not confident of an established English name
+- `Mammea usambarensis` — not confident of an established English name
+- `Manihot esculenta` — not confident of an established English name
+- `Manilkara mochisia` — not confident of an established English name
+- `Manilkara sansibarensis` — not confident of an established English name
+- `Marantochloa leucantha` — not confident of an established English name
+- `Marchantia debilis` — not confident of an established English name
+- `Margaritaria discoidea` — not confident of an established English name
+- `Markhamia lutea` — not confident of an established English name
+- `Markhamia obtusifolia` — not confident of an established English name
+- `Massularia acuminata` — not confident of an established English name
+- `Medicago laciniata` — not confident of an established English name
+- `Medicago lupulina` — not confident of an established English name
+- `Medinilla engleri` — not confident of an established English name
+- `Medinilla mannii` — not confident of an established English name
+- `Megalochlamys trinervia` — not confident of an established English name
+- `Megathyrsus maximus` — not confident of an established English name
+- `Melastomastrum capitatum` — not confident of an established English name
+- `Melhania velutina` — not confident of an established English name
+- `Melinis repens` — not confident of an established English name
+- `Mellera lobulata` — not confident of an established English name
+- `Melochia melissifolia` — not confident of an established English name
+- `Melpomene flabelliformis` — not confident of an established English name
+- `Memecylon myrtilloides` — not confident of an established English name
+- `Memecylon verruculosum` — not confident of an established English name
+- `Mendoncia gilgiana` — not confident of an established English name
+- `Menisorus pauciflorus` — not confident of an established English name
+- `Mentha aquatica` — not confident of an established English name
+- `Mentha spicata` — not confident of an established English name
+- `Merremia emarginata` — not confident of an established English name
+- `Mesanthemum radicans` — not confident of an established English name
+- `Mesogyne insignis` — not confident of an established English name
+- `Mesosphaerum suaveolens` — not confident of an established English name
+- `Meyna tetraphylla` — not confident of an established English name
+- `Mezoneuron angolense` — not confident of an established English name
+- `Micrargeria filiformis` — not confident of an established English name
+- `Microcharis asparagoides` — not confident of an established English name
+- `Microcharis butayei` — not confident of an established English name
+- `Microchloa kunthii` — not confident of an established English name
+- `Microcoelia globulosa` — not confident of an established English name
+- `Microcos calymmatosepala` — not confident of an established English name
+- `Microglossa pyrifolia` — not confident of an established English name
+- `Microglossa pyrrhopappa` — not confident of an established English name
+- `Microgramma mauritiana` — not confident of an established English name
+- `Micromeria biflora` — not confident of an established English name
+- `Micromeria imbricata` — not confident of an established English name
+- `Microsorum punctatum` — not confident of an established English name
+- `Microsorum scolopendria` — not confident of an established English name
+- `Mikania chenopodifolia` — not confident of an established English name
+- `Mildbraedia carpinifolia` — not confident of an established English name
+- `Milicia excelsa` — not confident of an established English name
+- `Millettia usaramensis` — not confident of an established English name
+- `Mimosa diplotricha` — not confident of an established English name
+- `Mimosa pigra` — not confident of an established English name
+- `Mimosa pudica` — not confident of an established English name
+- `Mimulopsis alpina` — not confident of an established English name
+- `Mimulopsis arborescens` — not confident of an established English name
+- `Mimulopsis solmsii` — not confident of an established English name
+- `Mimusops fruticosa` — not confident of an established English name
+- `Mimusops kummel` — not confident of an established English name
+- `Mimusops obtusifolia` — not confident of an established English name
+- `Mirabilis jalapa` — not confident of an established English name
+- `Mischogyne iddii` — not confident of an established English name
+- `Mitracarpus hirtus` — not confident of an established English name
+- `Mitragyna stipulosa` — not confident of an established English name
+- `Mitrasacmopsis quadrivalvis` — not confident of an established English name
+- `Momordica boivinii` — not confident of an established English name
+- `Momordica cardiospermoides` — not confident of an established English name
+- `Momordica charantia` — not confident of an established English name
+- `Momordica cissoides` — not confident of an established English name
+- `Momordica foetida` — not confident of an established English name
+- `Momordica rostrata` — not confident of an established English name
+- `Momordica trifoliolata` — not confident of an established English name
+- `Monactinus simplex` — not confident of an established English name
+- `Monanthotaxis fornicata` — not confident of an established English name
+- `Monanthotaxis trichocarpa` — not confident of an established English name
+- `Monechma subsessile` — not confident of an established English name
+- `Monocymbium ceresiiforme` — not confident of an established English name
+- `Monodora grandidieri` — not confident of an established English name
+- `Monodora junodii` — not confident of an established English name
+- `Monodora myristica` — not confident of an established English name
+- `Monopsis stellarioides` — not confident of an established English name
+- `Monoraphidium contortum` — not confident of an established English name
+- `Monoraphidium convolutum` — not confident of an established English name
+- `Monoraphidium irregulare` — not confident of an established English name
+- `Monoraphidium minutum` — not confident of an established English name
+- `Monothecium aristatum` — not confident of an established English name
+- `Monothecium glandulosum` — not confident of an established English name
+- `Monsonia angustifolia` — not confident of an established English name
+- `Monstera deliciosa` — not confident of an established English name
+- `Montanoa bipinnatifida` — not confident of an established English name
+- `Morella salicifolia` — not confident of an established English name
+- `Morinda citrifolia` — not confident of an established English name
+- `Moringa oleifera` — not confident of an established English name
+- `Morus alba` — not confident of an established English name
+- `Mostuea brunonis` — not confident of an established English name
+- `Multidentia crassa` — not confident of an established English name
+- `Mundulea sericea` — not confident of an established English name
+- `Muntingia calabura` — not confident of an established English name
+- `Murdannia simplex` — not confident of an established English name
+- `Musanga cecropioides` — not confident of an established English name
+- `Musanga leo-errerae` — not confident of an established English name
+- `Mussaenda arcuata` — not confident of an established English name
+- `Mussaenda microdonta` — not confident of an established English name
+- `Mussaenda monticola` — not confident of an established English name
+- `Mwasumbia alba` — not confident of an established English name
+- `Myrianthus holstii` — not confident of an established English name
+- `Myristica fragrans` — not confident of an established English name
+- `Myrothamnus flabellifolius` — not confident of an established English name
+- `Myrsine africana` — not confident of an established English name
+- `Myrsine melanophloeos` — not confident of an established English name
+- `Mystroxylon aethiopicum` — not confident of an established English name
+- `Nageia wallichiana` — not confident of an established English name
+- `Nasturtium officinale` — not confident of an established English name
+- `Neoboutonia macrocalyx` — not confident of an established English name
+- `Neocussonia lukwangulensis` — not confident of an established English name
+- `Neonotonia wightii` — not confident of an established English name
+- `Neorautanenia mitis` — not confident of an established English name
+- `Nepeta azurea` — not confident of an established English name
+- `Nephelium lappaceum` — not confident of an established English name
+- `Nephrangis filiformis` — not confident of an established English name
+- `Nephrolepis biserrata` — not confident of an established English name
+- `Nephrolepis undulata` — not confident of an established English name
+- `Nerium oleander` — not confident of an established English name
+- `Nerophila senegambiensis` — not confident of an established English name
+- `Nesogordonia holtzii` — not confident of an established English name
+- `Neuracanthus tephrophyllus` — not confident of an established English name
+- `Neurotheca loeselioides` — not confident of an established English name
+- `Newtonia buchananii` — not confident of an established English name
+- `Newtonia hildebrandtii` — not confident of an established English name
+- `Nicandra physalodes` — not confident of an established English name
+- `Nicoteba betonica` — not confident of an established English name
+- `Nicoteba fittonioides` — not confident of an established English name
+- `Nicotiana glauca` — not confident of an established English name
+- `Nidorella aegyptiaca` — not confident of an established English name
+- `Noronhia mildbraedii` — not confident of an established English name
+- `Nothosaerva brachiata` — not confident of an established English name
+- `Nothovernonia purpurea` — not confident of an established English name
+- `Nuxia floribunda` — not confident of an established English name
+- `Nymphaea lotus` — not confident of an established English name
+- `Nymphaea nouchali` — not confident of an established English name
+- `Nymphaea stuhlmannii` — not confident of an established English name
+- `Nymphoides senegalensis` — not confident of an established English name
+- `Nymphoides thunbergiana` — not confident of an established English name
+- `Obetia radula` — not confident of an established English name
+- `Ochna atropurpurea` — not confident of an established English name
+- `Ochna bracteosa` — not confident of an established English name
+- `Ochna holstii` — not confident of an established English name
+- `Ochna kirkii` — not confident of an established English name
+- `Ochna oxyphylla` — not confident of an established English name
+- `Ochna polyneura` — not confident of an established English name
+- `Ochna puberula` — not confident of an established English name
+- `Ochna schweinfurthiana` — not confident of an established English name
+- `Ochna thomasiana` — not confident of an established English name
+- `Ocimum americanum` — not confident of an established English name
+- `Ocimum basilicum` — not confident of an established English name
+- `Ocimum filamentosum` — not confident of an established English name
+- `Ocimum gratissimum` — not confident of an established English name
+- `Ocimum lamiifolium` — not confident of an established English name
+- `Ocimum obovatum` — not confident of an established English name
+- `Ocotea kenyensis` — not confident of an established English name
+- `Octoblepharum albidum` — not confident of an established English name
+- `Odyendyea klaineana` — not confident of an established English name
+- `Oenothera tetraptera` — not confident of an established English name
+- `Oldeania alpina` — not confident of an established English name
+- `Oldenlandia affinis` — not confident of an established English name
+- `Oldenlandia corymbosa` — not confident of an established English name
+- `Oldenlandia duemmeri` — not confident of an established English name
+- `Oldenlandia echinulosa` — not confident of an established English name
+- `Oldenlandia fastigiata` — not confident of an established English name
+- `Oldenlandia herbacea` — not confident of an established English name
+- `Oldenlandia lancifolia` — not confident of an established English name
+- `Oldenlandia monanthos` — not confident of an established English name
+- `Oldenlandia rosulata` — not confident of an established English name
+- `Olea capensis` — not confident of an established English name
+- `Olea europaea` — not confident of an established English name
+- `Oleandra distenta` — not confident of an established English name
+- `Olyra latifolia` — not confident of an established English name
+- `Oncoba spinosa` — not confident of an established English name
+- `Oocystis borgei` — not confident of an established English name
+- `Ophrypetalum odoratum` — not confident of an established English name
+- `Opilia amentacea` — not confident of an established English name
+- `Oplismenus burmanni` — not confident of an established English name
+- `Oplismenus hirtellus` — not confident of an established English name
+- `Oplismenus undulatifolius` — not confident of an established English name
+- `Opuntia dillenii` — not confident of an established English name
+- `Opuntia engelmannii` — not confident of an established English name
+- `Opuntia ficus-indica` — not confident of an established English name
+- `Opuntia monacantha` — not confident of an established English name
+- `Opuntia retrorsa` — not confident of an established English name
+- `Opuntia stricta` — not confident of an established English name
+- `Orbivestus karaguensis` — not confident of an established English name
+- `Ormocarpum kirkii` — not confident of an established English name
+- `Ormocarpum sennoides` — not confident of an established English name
+- `Ormocarpum trichocarpum` — not confident of an established English name
+- `Orobanche minor` — not confident of an established English name
+- `Orthosiphon rubicundus` — not confident of an established English name
+- `Orthosiphon thymiflorus` — not confident of an established English name
+- `Orthostichidium pentastichum` — not confident of an established English name
+- `Oryza barthii` — not confident of an established English name
+- `Oryza glaberrima` — not confident of an established English name
+- `Oryza longistaminata` — not confident of an established English name
+- `Oryza sativa` — not confident of an established English name
+- `Osmunda acuta` — not confident of an established English name
+- `Osteospermum moniliferum` — not confident of an established English name
+- `Osyris lanceolata` — not confident of an established English name
+- `Otiophora lebruniana` — not confident of an established English name
+- `Otiophora pauciflora` — not confident of an established English name
+- `Otiophora pycnostachys` — not confident of an established English name
+- `Otiophora scabra` — not confident of an established English name
+- `Otomeria elatior` — not confident of an established English name
+- `Ottelia ulvifolia` — not confident of an established English name
+- `Ouret lanata` — not confident of an established English name
+- `Oxalis corniculata` — not confident of an established English name
+- `Oxalis latifolia` — not confident of an established English name
+- `Oxyanthus speciosus` — not confident of an established English name
+- `Oxyanthus troupinii` — not confident of an established English name
+- `Oxyanthus unilocularis` — not confident of an established English name
+- `Oxyanthus zanguebaricus` — not confident of an established English name
+- `Oxygonum sinuatum` — not confident of an established English name
+- `Oxygonum stuhlmannii` — not confident of an established English name
+- `Oxystelma bornouense` — not confident of an established English name
+- `Oxytenanthera abyssinica` — not confident of an established English name
+- `Palhinhaea cernua` — not confident of an established English name
+- `Palisota mannii` — not confident of an established English name
+- `Panicum atrosanguineum` — not confident of an established English name
+- `Panicum brevifolium` — not confident of an established English name
+- `Panicum chionachne` — not confident of an established English name
+- `Panicum coloratum` — not confident of an established English name
+- `Panicum deustum` — not confident of an established English name
+- `Panicum eickii` — not confident of an established English name
+- `Panicum hirtum` — not confident of an established English name
+- `Panicum hochstetteri` — not confident of an established English name
+- `Panicum humile` — not confident of an established English name
+- `Panicum hygrocharis` — not confident of an established English name
+- `Panicum issongense` — not confident of an established English name
+- `Panicum maximum` — not confident of an established English name
+- `Panicum monticola` — not confident of an established English name
+- `Panicum pansum` — not confident of an established English name
+- `Panicum phragmitoides` — not confident of an established English name
+- `Panicum pusillum` — not confident of an established English name
+- `Panicum repens` — not confident of an established English name
+- `Panicum subalbidum` — not confident of an established English name
+- `Panicum trichocladum` — not confident of an established English name
+- `Pappea capensis` — not confident of an established English name
+- `Paracynoglossum lanceolatum` — not confident of an established English name
+- `Parietaria debilis` — not confident of an established English name
+- `Parinari curatellifolia` — not confident of an established English name
+- `Parinari excelsa` — not confident of an established English name
+- `Parkia filicoidea` — not confident of an established English name
+- `Parkinsonia aculeata` — not confident of an established English name
+- `Parochetus africanus` — not confident of an established English name
+- `Parthenium hysterophorus` — not confident of an established English name
+- `Paspalum conjugatum` — not confident of an established English name
+- `Paspalum dilatatum` — not confident of an established English name
+- `Paspalum scrobiculatum` — not confident of an established English name
+- `Paspalum vaginatum` — not confident of an established English name
+- `Passiflora foetida` — not confident of an established English name
+- `Passiflora subpeltata` — not confident of an established English name
+- `Paullinia pinnata` — not confident of an established English name
+- `Pauridiantha paucinervis` — not confident of an established English name
+- `Pavetta abyssinica` — not confident of an established English name
+- `Pavetta ankolensis` — not confident of an established English name
+- `Pavetta bagshawei` — not confident of an established English name
+- `Pavetta crebrifolia` — not confident of an established English name
+- `Pavetta molundensis` — not confident of an established English name
+- `Pavetta schumanniana` — not confident of an established English name
+- `Pavetta sphaerobotrys` — not confident of an established English name
+- `Pavetta ternifolia` — not confident of an established English name
+- `Pavetta ternifolia` — not confident of an established English name
+- `Pavetta urundensis` — not confident of an established English name
+- `Pavonia burchellii` — not confident of an established English name
+- `Pavonia urens` — not confident of an established English name
+- `Peddiea fischeri` — not confident of an established English name
+- `Peddiea rapaneoides` — not confident of an established English name
+- `Peddiea subcordata` — not confident of an established English name
+- `Pediastrum duplex` — not confident of an established English name
+- `Pelargonium multibracteatum` — not confident of an established English name
+- `Pelargonium quinquelobatum` — not confident of an established English name
+- `Pelazoneuron kunthii` — not confident of an established English name
+- `Pelekium chenagonii` — not confident of an established English name
+- `Pellaea angulosa` — not confident of an established English name
+- `Pellaea doniana` — not confident of an established English name
+- `Pellaea pectiniformis` — not confident of an established English name
+- `Pemphis acidula` — not confident of an established English name
+- `Pentadesma reyndersii` — not confident of an established English name
+- `Pentameris borussica` — not confident of an established English name
+- `Pentanisia ouranogyne` — not confident of an established English name
+- `Pentanisia prunelloides` — not confident of an established English name
+- `Pentarhopalopilia umbellulata` — not confident of an established English name
+- `Pentas lanceolata` — not confident of an established English name
+- `Pentas zanzibarica` — not confident of an established English name
+- `Pentodon pentandrus` — not confident of an established English name
+- `Peperomia abyssinica` — not confident of an established English name
+- `Peperomia bangroana` — not confident of an established English name
+- `Peperomia fernandopoiana` — not confident of an established English name
+- `Peperomia leptostachya` — not confident of an established English name
+- `Peperomia molleri` — not confident of an established English name
+- `Peperomia retusa` — not confident of an established English name
+- `Peperomia rotundifolia` — not confident of an established English name
+- `Peperomia tetraphylla` — not confident of an established English name
+- `Peponium vogelii` — not confident of an established English name
+- `Pergularia daemia` — not confident of an established English name
+- `Pericopsis angolensis` — not confident of an established English name
+- `Perotis patens` — not confident of an established English name
+- `Perotis vaginata` — not confident of an established English name
+- `Persicaria capitata` — not confident of an established English name
+- `Persicaria decipiens` — not confident of an established English name
+- `Persicaria madagascariensis` — not confident of an established English name
+- `Persicaria nepalensis` — not confident of an established English name
+- `Persicaria pulchra` — not confident of an established English name
+- `Persicaria senegalensis` — not confident of an established English name
+- `Persicaria setosula` — not confident of an established English name
+- `Persicaria strigosa` — not confident of an established English name
+- `Phacelia pulchella` — not confident of an established English name
+- `Phalaris arundinacea` — not confident of an established English name
+- `Phaulopsis imbricata` — not confident of an established English name
+- `Philenoptera bussei` — not confident of an established English name
+- `Philenoptera eriocalyx` — not confident of an established English name
+- `Philenoptera violacea` — not confident of an established English name
+- `Phlegmariurus dacrydioides` — not confident of an established English name
+- `Phlegmariurus holstii` — not confident of an established English name
+- `Phlegmariurus ophioglossoides` — not confident of an established English name
+- `Phlegmariurus saururus` — not confident of an established English name
+- `Phragmanthera dschallensis` — not confident of an established English name
+- `Phragmanthera usuiensis` — not confident of an established English name
+- `Phragmites mauritianus` — not confident of an established English name
+- `Phyla nodiflora` — not confident of an established English name
+- `Phyllanthus amarus` — not confident of an established English name
+- `Phyllanthus fischeri` — not confident of an established English name
+- `Phyllanthus harrisii` — not confident of an established English name
+- `Phyllanthus inflatus` — not confident of an established English name
+- `Phyllanthus leucanthus` — not confident of an established English name
+- `Phyllanthus niruroides` — not confident of an established English name
+- `Phyllanthus nummulariifolius` — not confident of an established English name
+- `Phyllanthus paxii` — not confident of an established English name
+- `Phyllanthus reticulatus` — not confident of an established English name
+- `Phyllanthus sepialis` — not confident of an established English name
+- `Phyllanthus somalensis` — not confident of an established English name
+- `Phyllanthus tenellus` — not confident of an established English name
+- `Phyllanthus ukagurensis` — not confident of an established English name
+- `Physalis angulata` — not confident of an established English name
+- `Physalis peruviana` — not confident of an established English name
+- `Phytolacca dioica` — not confident of an established English name
+- `Phytolacca dodecandra` — not confident of an established English name
+- `Phytolacca icosandra` — not confident of an established English name
+- `Pilea bambuseti` — not confident of an established English name
+- `Pilea johnstonii` — not confident of an established English name
+- `Pilea microphylla` — not confident of an established English name
+- `Pilea rivularis` — not confident of an established English name
+- `Pilea tetraphylla` — not confident of an established English name
+- `Piliostigma thonningii` — not confident of an established English name
+- `Piloselloides hirsuta` — not confident of an established English name
+- `Piper capense` — not confident of an established English name
+- `Piper guineense` — not confident of an established English name
+- `Piper umbellatum` — not confident of an established English name
+- `Pithecellobium dulce` — not confident of an established English name
+- `Pittosporum viridiflorum` — not confident of an established English name
+- `Pityrogramma calomelanos` — not confident of an established English name
+- `Plantago lanceolata` — not confident of an established English name
+- `Plantago major` — not confident of an established English name
+- `Plantago palmata` — not confident of an established English name
+- `Platostoma denticulatum` — not confident of an established English name
+- `Platostoma montanum` — not confident of an established English name
+- `Platostoma rotundifolium` — not confident of an established English name
+- `Platycerium elephantotis` — not confident of an established English name
+- `Pleopeltis macrocarpa` — not confident of an established English name
+- `Pleroma urvilleanum` — not confident of an established English name
+- `Pluchea dioscorides` — not confident of an established English name
+- `Pluchea dioscoridis` — not confident of an established English name
+- `Pluchea ovalis` — not confident of an established English name
+- `Pluchea sordida` — not confident of an established English name
+- `Plumbago auriculata` — not confident of an established English name
+- `Plumbago zeylanica` — not confident of an established English name
+- `Plumeria obtusa` — not confident of an established English name
+- `Plumeria rubra` — not confident of an established English name
+- `Poa annua` — not confident of an established English name
+- `Poa schimperiana` — not confident of an established English name
+- `Podangis dactyloceras` — not confident of an established English name
+- `Podocarpus latifolius` — not confident of an established English name
+- `Podocarpus milanjianus` — not confident of an established English name
+- `Pohlia afrocruda` — not confident of an established English name
+- `Polhillides velutina` — not confident of an established English name
+- `Pollia condensata` — not confident of an established English name
+- `Pollia mannii` — not confident of an established English name
+- `Pollichia campestris` — not confident of an established English name
+- `Polyalthia longifolia` — not confident of an established English name
+- `Polycarpaea corymbosa` — not confident of an established English name
+- `Polycarpaea eriantha` — not confident of an established English name
+- `Polycarpaea repens` — not confident of an established English name
+- `Polygala albida` — not confident of an established English name
+- `Polygala bakeriana` — not confident of an established English name
+- `Polygala capillaris` — not confident of an established English name
+- `Polygala engleri` — not confident of an established English name
+- `Polygala melilotoides` — not confident of an established English name
+- `Polygala persicariifolia` — not confident of an established English name
+- `Polygala petitiana` — not confident of an established English name
+- `Polygala ruwenzoriensis` — not confident of an established English name
+- `Polygala sphenoptera` — not confident of an established English name
+- `Polygala spicata` — not confident of an established English name
+- `Polygonum aviculare` — not confident of an established English name
+- `Polyphlebium diaphanum` — not confident of an established English name
+- `Polypogon monspeliensis` — not confident of an established English name
+- `Polyscias fulva` — not confident of an established English name
+- `Polyscias kikuyuensis` — not confident of an established English name
+- `Polysphaeria multiflora` — not confident of an established English name
+- `Polysphaeria parvifolia` — not confident of an established English name
+- `Polystachya aconitiflora` — not confident of an established English name
+- `Polystachya bifida` — not confident of an established English name
+- `Polystachya caespitifica` — not confident of an established English name
+- `Polystachya cultriformis` — not confident of an established English name
+- `Polystachya dewanckeliana` — not confident of an established English name
+- `Polystachya disticha` — not confident of an established English name
+- `Polystachya fallax` — not confident of an established English name
+- `Polystachya leonardiana` — not confident of an established English name
+- `Polystachya longiscapa` — not confident of an established English name
+- `Polystachya modesta` — not confident of an established English name
+- `Polystachya subdiphylla` — not confident of an established English name
+- `Polystachya transvaalensis` — not confident of an established English name
+- `Polystichum transvaalense` — not confident of an established English name
+- `Polytrichum commune` — not confident of an established English name
+- `Pontederia cordata` — not confident of an established English name
+- `Populus ilicifolia` — not confident of an established English name
+- `Porpax cupuligera` — not confident of an established English name
+- `Porpax repens` — not confident of an established English name
+- `Porphyrostemma grantii` — not confident of an established English name
+- `Portulaca grandiflora` — not confident of an established English name
+- `Portulaca oleracea` — not confident of an established English name
+- `Portulaca quadrifida` — not confident of an established English name
+- `Potamogeton nodosus` — not confident of an established English name
+- `Potamogeton schweinfurthii` — not confident of an established English name
+- `Praxelis clematidea` — not confident of an established English name
+- `Premna hildebrandtii` — not confident of an established English name
+- `Premna resinosa` — not confident of an established English name
+- `Premna velutina` — not confident of an established English name
+- `Prioria msoo` — not confident of an established English name
+- `Prosopis juliflora` — not confident of an established English name
+- `Protea gaguedi` — not confident of an established English name
+- `Protea madiensis` — not confident of an established English name
+- `Pseudarthria hookeri` — not confident of an established English name
+- `Pseudechinolaena polystachya` — not confident of an established English name
+- `Pseuderanthemum ludovicianum` — not confident of an established English name
+- `Pseuderanthemum subviscosum` — not confident of an established English name
+- `Pseuderanthemum usambarensis` — not confident of an established English name
+- `Pseudoeriosema borianii` — not confident of an established English name
+- `Pseudomussaenda flava` — not confident of an established English name
+- `Pseudopediastrum boryanum` — not confident of an established English name
+- `Pseudosopubia hildebrandtii` — not confident of an established English name
+- `Pseudospondias microcarpa` — not confident of an established English name
+- `Psiadia punctulata` — not confident of an established English name
+- `Psidium cattleianum` — not confident of an established English name
+- `Psorospermum febrifugum` — not confident of an established English name
+- `Psychotria articulata` — not confident of an established English name
+- `Psychotria capensis` — not confident of an established English name
+- `Psychotria ceratoloba` — not confident of an established English name
+- `Psychotria cryptogrammata` — not confident of an established English name
+- `Psychotria ealaensis` — not confident of an established English name
+- `Psychotria globiceps` — not confident of an established English name
+- `Psychotria goetzei` — not confident of an established English name
+- `Psychotria heterosticta` — not confident of an established English name
+- `Psychotria laxithyrsa` — not confident of an established English name
+- `Psychotria lebrunii` — not confident of an established English name
+- `Psychotria mahonii` — not confident of an established English name
+- `Psychotria mildbraedii` — not confident of an established English name
+- `Psychotria peduncularis` — not confident of an established English name
+- `Psychotria punctata` — not confident of an established English name
+- `Psychotria sublyrata` — not confident of an established English name
+- `Psychotria tanganyicensis` — not confident of an established English name
+- `Psychotria usambarensis` — not confident of an established English name
+- `Psydrax parviflorus` — not confident of an established English name
+- `Psydrax polhillii` — not confident of an established English name
+- `Psydrax schimperianus` — not confident of an established English name
+- `Pteridium aquilinum` — not confident of an established English name
+- `Pteris auquieri` — not confident of an established English name
+- `Pteris catoptera` — not confident of an established English name
+- `Pteris dentata` — not confident of an established English name
+- `Pteris mkomaziensis` — not confident of an established English name
+- `Pteris pteridioides` — not confident of an established English name
+- `Pteris usambarensis` — not confident of an established English name
+- `Pteris vittata` — not confident of an established English name
+- `Pterolobium stellatum` — not confident of an established English name
+- `Pterygota mildbraedii` — not confident of an established English name
+- `Ptisana africana` — not confident of an established English name
+- `Ptychanthus africanus` — not confident of an established English name
+- `Punica granatum` — not confident of an established English name
+- `Pycnosphaera buchananii` — not confident of an established English name
+- `Pyrenacantha kaurabassana` — not confident of an established English name
+- `Pyrostegia venusta` — not confident of an established English name
+- `Rangaeris muscicola` — not confident of an established English name
+- `Ranunculus multifidus` — not confident of an established English name
+- `Raphanus raphanistrum` — not confident of an established English name
+- `Raphidiocystis phyllocalyx` — not confident of an established English name
+- `Rauvolfia mombasiana` — not confident of an established English name
+- `Rauvolfia volkensii` — not confident of an established English name
+- `Rawsonia lucida` — not confident of an established English name
+- `Rhabdotosperma brevipedicellata` — not confident of an established English name
+- `Rhamnus prinoides` — not confident of an established English name
+- `Rhamnus staddo` — not confident of an established English name
+- `Rhaphiolepis bibas` — not confident of an established English name
+- `Rhaphiostylis beninensis` — not confident of an established English name
+- `Rhipidoglossum arbonnieri` — not confident of an established English name
+- `Rhipidoglossum bilobatum` — not confident of an established English name
+- `Rhipidoglossum brachyceras` — not confident of an established English name
+- `Rhipidoglossum burttii` — not confident of an established English name
+- `Rhipidoglossum delepierreanum` — not confident of an established English name
+- `Rhipidoglossum densiflorum` — not confident of an established English name
+- `Rhipidoglossum eggelingii` — not confident of an established English name
+- `Rhipidoglossum kamerunense` — not confident of an established English name
+- `Rhipidoglossum microphyllum` — not confident of an established English name
+- `Rhipidoglossum ovale` — not confident of an established English name
+- `Rhipidoglossum rutilum` — not confident of an established English name
+- `Rhipidoglossum ugandense` — not confident of an established English name
+- `Rhipsalis baccifera` — not confident of an established English name
+- `Rhizofabronia perpilosa` — not confident of an established English name
+- `Rhizofabronia persoonii` — not confident of an established English name
+- `Rhizophora mucronata` — not confident of an established English name
+- `Rhodopentas bussei` — not confident of an established English name
+- `Rhoicissus revoilii` — not confident of an established English name
+- `Rhoicissus tridentata` — not confident of an established English name
+- `Rhynchosia ferruginea` — not confident of an established English name
+- `Rhynchosia minima` — not confident of an established English name
+- `Rhynchosia resinosa` — not confident of an established English name
+- `Rhynchosia sublobata` — not confident of an established English name
+- `Rhynchosia velutina` — not confident of an established English name
+- `Rhynchosia viscosa` — not confident of an established English name
+- `Rhynchospora angolensis` — not confident of an established English name
+- `Rhynchospora candida` — not confident of an established English name
+- `Rhynchospora corymbosa` — not confident of an established English name
+- `Rhynchospora gracillima` — not confident of an established English name
+- `Rhytachne rottboellioides` — not confident of an established English name
+- `Rhytidium rugosum` — not confident of an established English name
+- `Riccardia chamedryfolia` — not confident of an established English name
+- `Riccardia longispica` — not confident of an established English name
+- `Riccardia saccatiflora` — not confident of an established English name
+- `Richardia brasiliensis` — not confident of an established English name
+- `Richardia scabra` — not confident of an established English name
+- `Ricinus communis` — not confident of an established English name
+- `Rinorea angustifolia` — not confident of an established English name
+- `Rinorea beniensis` — not confident of an established English name
+- `Rinorea brachypetala` — not confident of an established English name
+- `Rinorea elliptica` — not confident of an established English name
+- `Rinorea ferruginea` — not confident of an established English name
+- `Rinorea ilicifolia` — not confident of an established English name
+- `Rinorea oblongifolia` — not confident of an established English name
+- `Rinorea tshingandaensis` — not confident of an established English name
+- `Riocreuxia polyantha` — not confident of an established English name
+- `Ritchiea albersii` — not confident of an established English name
+- `Ritchiea capparoides` — not confident of an established English name
+- `Rivina humilis` — not confident of an established English name
+- `Romulea congoensis` — not confident of an established English name
+- `Romulea fischeri` — not confident of an established English name
+- `Rorippa cryptantha` — not confident of an established English name
+- `Rorippa micrantha` — not confident of an established English name
+- `Rorippa nudiuscula` — not confident of an established English name
+- `Rosettea trothae` — not confident of an established English name
+- `Rotheca makanjana` — not confident of an established English name
+- `Rotheca microphylla` — not confident of an established English name
+- `Rotheca myricoides` — not confident of an established English name
+- `Rothmannia engleriana` — not confident of an established English name
+- `Rothmannia macrosiphon` — not confident of an established English name
+- `Rothmannia whitfieldii` — not confident of an established English name
+- `Rottboellia cochinchinensis` — not confident of an established English name
+- `Rottboellia purpurascens` — not confident of an established English name
+- `Rourea coccinea` — not confident of an established English name
+- `Rourea orientalis` — not confident of an established English name
+- `Rourea thomsonii` — not confident of an established English name
+- `Rubia cordifolia` — not confident of an established English name
+- `Rubus apetalus` — not confident of an established English name
+- `Rubus kirungensis` — not confident of an established English name
+- `Rubus pinnatus` — not confident of an established English name
+- `Rubus rosifolius` — not confident of an established English name
+- `Rubus runssorensis` — not confident of an established English name
+- `Rubus volkensii` — not confident of an established English name
+- `Ruellia patula` — not confident of an established English name
+- `Ruellia simplex` — not confident of an established English name
+- `Rumex abyssinicus` — not confident of an established English name
+- `Rumex bequaertii` — not confident of an established English name
+- `Rumex nepalensis` — not confident of an established English name
+- `Rumex usambarensis` — not confident of an established English name
+- `Russelia equisetiformis` — not confident of an established English name
+- `Rutidea orientalis` — not confident of an established English name
+- `Rutidea smithii` — not confident of an established English name
+- `Rytigynia acuminatissima` — not confident of an established English name
+- `Rytigynia bagshawei` — not confident of an established English name
+- `Rytigynia bridsoniae` — not confident of an established English name
+- `Rytigynia bugoyensis` — not confident of an established English name
+- `Rytigynia dubiosa` — not confident of an established English name
+- `Rytigynia kigeziensis` — not confident of an established English name
+- `Rytigynia kiwuensis` — not confident of an established English name
+- `Rytigynia monantha` — not confident of an established English name
+- `Rytigynia uhligii` — not confident of an established English name
+- `Saba comorensis` — not confident of an established English name
+- `Sabicea becquetii` — not confident of an established English name
+- `Sacciolepis africana` — not confident of an established English name
+- `Saintpauliopsis lebrunii` — not confident of an established English name
+- `Salacia elegans` — not confident of an established English name
+- `Salacia madagascariensis` — not confident of an established English name
+- `Salacia stuhlmanniana` — not confident of an established English name
+- `Salix mucronata` — not confident of an established English name
+- `Salvadora persica` — not confident of an established English name
+- `Salvia coccinea` — not confident of an established English name
+- `Salvia merjamie` — not confident of an established English name
+- `Salvia nilotica` — not confident of an established English name
+- `Salvinia molesta` — not confident of an established English name
+- `Sanchezia parvibracteata` — not confident of an established English name
+- `Sanicula elata` — not confident of an established English name
+- `Sanrafaelia ruffonammari` — not confident of an established English name
+- `Sansevieria arborescens` — not confident of an established English name
+- `Sarcophrynium schweinfurthianum` — not confident of an established English name
+- `Sarcophyte piriei` — not confident of an established English name
+- `Sarcorrhiza epiphytica` — not confident of an established English name
+- `Sarga versicolor` — not confident of an established English name
+- `Satyrium breve` — not confident of an established English name
+- `Satyrium crassicaule` — not confident of an established English name
+- `Satyrium sceptrum` — not confident of an established English name
+- `Satyrium trinerve` — not confident of an established English name
+- `Sauvagesia africana` — not confident of an established English name
+- `Sauvagesia erecta` — not confident of an established English name
+- `Scabiosa columbaria` — not confident of an established English name
+- `Scadoxus cyrtanthiflorus` — not confident of an established English name
+- `Scadoxus multiflorus` — not confident of an established English name
+- `Scaevola plumieri` — not confident of an established English name
+- `Scaevola taccada` — not confident of an established English name
+- `Scenedesmus apiculatus` — not confident of an established English name
+- `Scenedesmus obtusus` — not confident of an established English name
+- `Scepocarpus hypselodendron` — not confident of an established English name
+- `Scepocarpus rigidus` — not confident of an established English name
+- `Scepocarpus trinervis` — not confident of an established English name
+- `Schiffneriolejeunea polycarpa` — not confident of an established English name
+- `Schizozygia coffaeoides` — not confident of an established English name
+- `Schizozygia coffeoides` — not confident of an established English name
+- `Schkuhria pinnata` — not confident of an established English name
+- `Schlechterina mitostemmatoides` — not confident of an established English name
+- `Schlotheimia ferruginea` — not confident of an established English name
+- `Schlotheimia percuspidata` — not confident of an established English name
+- `Schoenoplectiella corymbosa` — not confident of an established English name
+- `Schrebera alata` — not confident of an established English name
+- `Schrebera trichoclada` — not confident of an established English name
+- `Schroederia setigera` — not confident of an established English name
+- `Schwetschkea fabronioides` — not confident of an established English name
+- `Scleria achtenii` — not confident of an established English name
+- `Scleria catophylla` — not confident of an established English name
+- `Scleria iostephana` — not confident of an established English name
+- `Scleria nyasensis` — not confident of an established English name
+- `Sclerochiton vogelii` — not confident of an established English name
+- `Scolopia rhamniphylla` — not confident of an established English name
+- `Scoparia dulcis` — not confident of an established English name
+- `Scorodophloeus fischeri` — not confident of an established English name
+- `Scutia myrtina` — not confident of an established English name
+- `Searsia anchietae` — not confident of an established English name
+- `Searsia crenulata` — not confident of an established English name
+- `Searsia pyroides` — not confident of an established English name
+- `Searsia ruspolii` — not confident of an established English name
+- `Sebaea brachyphylla` — not confident of an established English name
+- `Secamone schweinfurthii` — not confident of an established English name
+- `Sechium edule` — not confident of an established English name
+- `Securidaca longepedunculata` — not confident of an established English name
+- `Securidaca longipedunculata` — not confident of an established English name
+- `Securidaca welwitschii` — not confident of an established English name
+- `Sedum crassularia` — not confident of an established English name
+- `Sedum ruwenzoriense` — not confident of an established English name
+- `Selaginella goudotiana` — not confident of an established English name
+- `Selaginella kraussiana` — not confident of an established English name
+- `Selaginella tenerrima` — not confident of an established English name
+- `Selenastrum bibraianum` — not confident of an established English name
+- `Selenicereus anthonyanus` — not confident of an established English name
+- `Senecio cyaneus` — not confident of an established English name
+- `Senecio deltoideus` — not confident of an established English name
+- `Senecio madagascariensis` — not confident of an established English name
+- `Senecio maranguensis` — not confident of an established English name
+- `Senecio sabinjoensis` — not confident of an established English name
+- `Senecio schweinfurthii` — not confident of an established English name
+- `Senecio subsessilis` — not confident of an established English name
+- `Senecio transmarinus` — not confident of an established English name
+- `Senegalia ataxacantha` — not confident of an established English name
+- `Senegalia brevispica` — not confident of an established English name
+- `Senegalia mellifera` — not confident of an established English name
+- `Senegalia montigena` — not confident of an established English name
+- `Senegalia polyacantha` — not confident of an established English name
+- `Senegalia rovumae` — not confident of an established English name
+- `Senegalia tanganyikensis` — not confident of an established English name
+- `Senna alata` — not confident of an established English name
+- `Senna bicapsularis` — not confident of an established English name
+- `Senna didymobotrya` — not confident of an established English name
+- `Senna hirsuta` — not confident of an established English name
+- `Senna multiglandulosa` — not confident of an established English name
+- `Senna obtusifolia` — not confident of an established English name
+- `Senna occidentalis` — not confident of an established English name
+- `Senna septemtrionalis` — not confident of an established English name
+- `Senna siamea` — not confident of an established English name
+- `Senna singueana` — not confident of an established English name
+- `Senna spectabilis` — not confident of an established English name
+- `Sericanthe burundensis` — not confident of an established English name
+- `Sericostachys scandens` — not confident of an established English name
+- `Sesamum angolense` — not confident of an established English name
+- `Sesamum angustifolium` — not confident of an established English name
+- `Sesbania hepperi` — not confident of an established English name
+- `Sesbania keniensis` — not confident of an established English name
+- `Sesbania macrantha` — not confident of an established English name
+- `Sesbania sesban` — not confident of an established English name
+- `Setaria barbata` — not confident of an established English name
+- `Setaria geminata` — not confident of an established English name
+- `Setaria homonyma` — not confident of an established English name
+- `Setaria longiseta` — not confident of an established English name
+- `Setaria megaphylla` — not confident of an established English name
+- `Setaria obtusifolia` — not confident of an established English name
+- `Setaria parviflora` — not confident of an established English name
+- `Setaria pumila` — not confident of an established English name
+- `Setaria restioidea` — not confident of an established English name
+- `Setaria sphacelata` — not confident of an established English name
+- `Setaria verticillata` — not confident of an established English name
+- `Shirakiopsis elliptica` — not confident of an established English name
+- `Sida acuta` — not confident of an established English name
+- `Sida alba` — not confident of an established English name
+- `Sida cordifolia` — not confident of an established English name
+- `Sida rhombifolia` — not confident of an established English name
+- `Sida schimperiana` — not confident of an established English name
+- `Sida tenuicarpa` — not confident of an established English name
+- `Sida ulmifolia` — not confident of an established English name
+- `Sideroxylon inerme` — not confident of an established English name
+- `Sieruela hirta` — not confident of an established English name
+- `Sieruela monophylla` — not confident of an established English name
+- `Sieruela rubella` — not confident of an established English name
+- `Sieruela rutidosperma` — not confident of an established English name
+- `Sieruela strigosa` — not confident of an established English name
+- `Silene gallica` — not confident of an established English name
+- `Silene kiwuensis` — not confident of an established English name
+- `Siphonochilus aethiopicus` — not confident of an established English name
+- `Siphonochilus kirkii` — not confident of an established English name
+- `Sisymbrium officinale` — not confident of an established English name
+- `Smilax anceps` — not confident of an established English name
+- `Solandra maxima` — not confident of an established English name
+- `Solanecio cydoniifolius` — not confident of an established English name
+- `Solanecio kanzibiensis` — not confident of an established English name
+- `Solanecio mannii` — not confident of an established English name
+- `Solanum aculeastrum` — not confident of an established English name
+- `Solanum aculeatissimum` — not confident of an established English name
+- `Solanum americanum` — not confident of an established English name
+- `Solanum anguivi` — not confident of an established English name
+- `Solanum arundo` — not confident of an established English name
+- `Solanum betaceum` — not confident of an established English name
+- `Solanum campylacanthum` — not confident of an established English name
+- `Solanum cerasiferum` — not confident of an established English name
+- `Solanum chrysotrichum` — not confident of an established English name
+- `Solanum dasyphyllum` — not confident of an established English name
+- `Solanum dennekense` — not confident of an established English name
+- `Solanum incanum` — not confident of an established English name
+- `Solanum linnaeanum` — not confident of an established English name
+- `Solanum mauritianum` — not confident of an established English name
+- `Solanum nigrum` — not confident of an established English name
+- `Solanum robustum` — not confident of an established English name
+- `Solanum seaforthianum` — not confident of an established English name
+- `Solanum sisymbriifolium` — not confident of an established English name
+- `Solanum tarderemotum` — not confident of an established English name
+- `Solanum terminale` — not confident of an established English name
+- `Solanum torvum` — not confident of an established English name
+- `Solanum violaceum` — not confident of an established English name
+- `Solanum wrightii` — not confident of an established English name
+- `Solenangis clavata` — not confident of an established English name
+- `Solenostoma confertissimum` — not confident of an established English name
+- `Sonchus luxurians` — not confident of an established English name
+- `Sonchus oleraceus` — not confident of an established English name
+- `Sonneratia alba` — not confident of an established English name
+- `Sopubia ramosa` — not confident of an established English name
+- `Sorghum arundinaceum` — not confident of an established English name
+- `Sorghum bicolor` — not confident of an established English name
+- `Sorindeia madagascariensis` — not confident of an established English name
+- `Spathodea campanulata` — not confident of an established English name
+- `Spergula arvensis` — not confident of an established English name
+- `Spermacoce dibrachiata` — not confident of an established English name
+- `Spermacoce ocymoides` — not confident of an established English name
+- `Spermacoce princeae` — not confident of an established English name
+- `Spermacoce pusilla` — not confident of an established English name
+- `Spermacoce senensis` — not confident of an established English name
+- `Spermacoce sphaerostigma` — not confident of an established English name
+- `Sphaeranthus africanus` — not confident of an established English name
+- `Sphaeranthus kirkii` — not confident of an established English name
+- `Sphaeranthus suaveolens` — not confident of an established English name
+- `Sphaeranthus ukambensis` — not confident of an established English name
+- `Sphaerocoryne gracilis` — not confident of an established English name
+- `Sphagneticola trilobata` — not confident of an established English name
+- `Sphyrarhynchus brevilobus` — not confident of an established English name
+- `Spirostachys venenifera` — not confident of an established English name
+- `Sporobolus helvolus` — not confident of an established English name
+- `Sporobolus paniculatus` — not confident of an established English name
+- `Sporobolus pilifer` — not confident of an established English name
+- `Sporobolus pyramidalis` — not confident of an established English name
+- `Sporobolus sanguineus` — not confident of an established English name
+- `Sporobolus tenuissimus` — not confident of an established English name
+- `Spragueanella rhamnifolia` — not confident of an established English name
+- `Spruceanthus abbreviatus` — not confident of an established English name
+- `Spruceanthus floreus` — not confident of an established English name
+- `Stachys aculeolata` — not confident of an established English name
+- `Stachytarpheta indica` — not confident of an established English name
+- `Stachytarpheta urticifolia` — not confident of an established English name
+- `Stanfieldiella imperforata` — not confident of an established English name
+- `Stapfiella claoxyloides` — not confident of an established English name
+- `Stathmostelma rhacodes` — not confident of an established English name
+- `Staudtia kamerunensis` — not confident of an established English name
+- `Staurastrum anatinum` — not confident of an established English name
+- `Staurastrum gracile` — not confident of an established English name
+- `Staurastrum longiradiatum` — not confident of an established English name
+- `Staurastrum paradoxum` — not confident of an established English name
+- `Stauridium tetras` — not confident of an established English name
+- `Steganotaenia araliacea` — not confident of an established English name
+- `Stellaria mannii` — not confident of an established English name
+- `Stellaria sennii` — not confident of an established English name
+- `Stenandriopsis afromontana` — not confident of an established English name
+- `Stenandriopsis guineensis` — not confident of an established English name
+- `Stenandriopsis warneckei` — not confident of an established English name
+- `Stenotaphrum dimidiatum` — not confident of an established English name
+- `Stephania abyssinica` — not confident of an established English name
+- `Sterculia appendiculata` — not confident of an established English name
+- `Sterculia appendiculata` — not confident of an established English name
+- `Sterculia quinqueloba` — not confident of an established English name
+- `Sterculia rhynchocarpa` — not confident of an established English name
+- `Sterculia tragacantha` — not confident of an established English name
+- `Sticherus flagellaris` — not confident of an established English name
+- `Stichococcus bacillaris` — not confident of an established English name
+- `Stictocardia beraviensis` — not confident of an established English name
+- `Stomatanthes africanus` — not confident of an established English name
+- `Streptocarpus burttianus` — not confident of an established English name
+- `Streptocarpus glandulosissimus` — not confident of an established English name
+- `Streptocarpus kirkii` — not confident of an established English name
+- `Streptocarpus montanus` — not confident of an established English name
+- `Streptocarpus schliebenii` — not confident of an established English name
+- `Strombosia scheffleri` — not confident of an established English name
+- `Strophanthus courmontii` — not confident of an established English name
+- `Strophanthus eminii` — not confident of an established English name
+- `Struchium sparganophorum` — not confident of an established English name
+- `Struthiola thomsonii` — not confident of an established English name
+- `Strychnos decussata` — not confident of an established English name
+- `Strychnos innocua` — not confident of an established English name
+- `Strychnos scheffleri` — not confident of an established English name
+- `Strychnos usambarensis` — not confident of an established English name
+- `Stuhlmannia moavi` — not confident of an established English name
+- `Stylosanthes fruticosa` — not confident of an established English name
+- `Subularia monticola` — not confident of an established English name
+- `Suregada zanzibariensis` — not confident of an established English name
+- `Swertia brownii` — not confident of an established English name
+- `Swertia eminii` — not confident of an established English name
+- `Swertia erosula` — not confident of an established English name
+- `Swertia macrosepala` — not confident of an established English name
+- `Swertia usambarensis` — not confident of an established English name
+- `Syagrus romanzoffiana` — not confident of an established English name
+- `Symphonia globulifera` — not confident of an established English name
+- `Synaptolepis kirkii` — not confident of an established English name
+- `Syngonanthus wahlbergii` — not confident of an established English name
+- `Synsepalum msolo` — not confident of an established English name
+- `Synsepalum stipulatum` — not confident of an established English name
+- `Syntrichia cavallii` — not confident of an established English name
+- `Syrrhopodon africanus` — not confident of an established English name
+- `Syrrhopodon asper` — not confident of an established English name
+- `Syrrhopodon gardneri` — not confident of an established English name
+- `Syrrhopodon gaudichaudii` — not confident of an established English name
+- `Syrrhopodon incompletus` — not confident of an established English name
+- `Syrrhopodon lamprocarpus` — not confident of an established English name
+- `Syzygium cordatum` — not confident of an established English name
+- `Syzygium cumini` — not confident of an established English name
+- `Syzygium guineense` — not confident of an established English name
+- `Syzygium malaccense` — not confident of an established English name
+- `Syzygium parvifolium` — not confident of an established English name
+- `Syzygium subcordatum` — not confident of an established English name
+- `Tabernaemontana columbiensis` — not confident of an established English name
+- `Tabernaemontana elegans` — not confident of an established English name
+- `Tabernaemontana stapfiana` — not confident of an established English name
+- `Tabernaemontana ventricosa` — not confident of an established English name
+- `Tacazzea apiculata` — not confident of an established English name
+- `Tacca leontopetaloides` — not confident of an established English name
+- `Tagetes minuta` — not confident of an established English name
+- `Talinum fruticosum` — not confident of an established English name
+- `Talinum paniculatum` — not confident of an established English name
+- `Talinum portulacifolium` — not confident of an established English name
+- `Tanacetum cinerariifolium` — not confident of an established English name
+- `Tapura fischeri` — not confident of an established English name
+- `Taraxacum officinale` — not confident of an established English name
+- `Tarchonanthus camphoratus` — not confident of an established English name
+- `Tarenna pavettoides` — not confident of an established English name
+- `Tecoma stans` — not confident of an established English name
+- `Tecomaria capensis` — not confident of an established English name
+- `Tephrosia aequilata` — not confident of an established English name
+- `Tephrosia argyrotricha` — not confident of an established English name
+- `Tephrosia elata` — not confident of an established English name
+- `Tephrosia lepida` — not confident of an established English name
+- `Tephrosia linearis` — not confident of an established English name
+- `Tephrosia micrantha` — not confident of an established English name
+- `Tephrosia nana` — not confident of an established English name
+- `Tephrosia obovata` — not confident of an established English name
+- `Tephrosia pumila` — not confident of an established English name
+- `Tephrosia purpurea` — not confident of an established English name
+- `Tephrosia reptans` — not confident of an established English name
+- `Tephrosia rhodesica` — not confident of an established English name
+- `Tephrosia vogelii` — not confident of an established English name
+- `Teramnus labialis` — not confident of an established English name
+- `Teramnus repens` — not confident of an established English name
+- `Terminalia brevipes` — not confident of an established English name
+- `Terminalia catappa` — not confident of an established English name
+- `Terminalia macroptera` — not confident of an established English name
+- `Terminalia mollis` — not confident of an established English name
+- `Terminalia neotaliala` — not confident of an established English name
+- `Terminalia sambesiaca` — not confident of an established English name
+- `Terminalia sericea` — not confident of an established English name
+- `Terminalia spinosa` — not confident of an established English name
+- `Terminalia stuhlmannii` — not confident of an established English name
+- `Ternstroemia polypetala` — not confident of an established English name
+- `Tessmannia martiniana` — not confident of an established English name
+- `Tetradenia riparia` — not confident of an established English name
+- `Tetradesmus lagerheimii` — not confident of an established English name
+- `Tetraedron trigonum` — not confident of an established English name
+- `Tetraplodon mnioides` — not confident of an established English name
+- `Tetrorchidium didymostemon` — not confident of an established English name
+- `Thalassodendron ciliatum` — not confident of an established English name
+- `Thalictrum rhynchocarpum` — not confident of an established English name
+- `Thecacoris lucida` — not confident of an established English name
+- `Thelepogon elegans` — not confident of an established English name
+- `Thelypteris confluens` — not confident of an established English name
+- `Thespesia danis` — not confident of an established English name
+- `Thespesia garckeana` — not confident of an established English name
+- `Thilachium africanum` — not confident of an established English name
+- `Thonningia sanguinea` — not confident of an established English name
+- `Thunbergia alata` — not confident of an established English name
+- `Thunbergia erecta` — not confident of an established English name
+- `Thunbergia fischeri` — not confident of an established English name
+- `Thunbergia laurifolia` — not confident of an established English name
+- `Thunbergia mildbraediana` — not confident of an established English name
+- `Thunbergianthus ruwenzoriensis` — not confident of an established English name
+- `Thylachium thomasii` — not confident of an established English name
+- `Thysananthus auriculatus` — not confident of an established English name
+- `Tiliacora funifera` — not confident of an established English name
+- `Tillandsia usneoides` — not confident of an established English name
+- `Tinnea aethiopica` — not confident of an established English name
+- `Tinospora caffra` — not confident of an established English name
+- `Tinospora oblongifolia` — not confident of an established English name
+- `Tithonia diversifolia` — not confident of an established English name
+- `Tithonia rotundifolia` — not confident of an established English name
+- `Toona sinensis` — not confident of an established English name
+- `Torenia thouarsii` — not confident of an established English name
+- `Tortella humilis` — not confident of an established English name
+- `Trachelium caeruleum` — not confident of an established English name
+- `Trachypogon spicatus` — not confident of an established English name
+- `Tradescantia pallida` — not confident of an established English name
+- `Tradescantia spathacea` — not confident of an established English name
+- `Tradescantia zebrina` — not confident of an established English name
+- `Tragia furialis` — not confident of an established English name
+- `Trema orientale` — not confident of an established English name
+- `Trematodon paradoxus` — not confident of an established English name
+- `Trianthema ceratosepalum` — not confident of an established English name
+- `Triaspis macropteron` — not confident of an established English name
+- `Tribulus terrestris` — not confident of an established English name
+- `Tricalysia bagshawei` — not confident of an established English name
+- `Tricalysia elegans` — not confident of an established English name
+- `Tricalysia vanroechoudtii` — not confident of an established English name
+- `Trichanthecium gracilicaule` — not confident of an established English name
+- `Trichanthecium nervatum` — not confident of an established English name
+- `Trichanthecium parvifolium` — not confident of an established English name
+- `Trichaulax mwasumbii` — not confident of an established English name
+- `Tricherpodium beccarii` — not confident of an established English name
+- `Trichilia dregeana` — not confident of an established English name
+- `Trichilia emetica` — not confident of an established English name
+- `Trichilia rubescens` — not confident of an established English name
+- `Trichocladus ellipticus` — not confident of an established English name
+- `Trichocladus goetzei` — not confident of an established English name
+- `Trichodesma zeylanicum` — not confident of an established English name
+- `Trichopteryx elegantula` — not confident of an established English name
+- `Trichoscypha lucens` — not confident of an established English name
+- `Trichosteleum debettei` — not confident of an established English name
+- `Trichosteleum pervilleanum` — not confident of an established English name
+- `Trichostomopsis umbrosa` — not confident of an established English name
+- `Triclisia sacleuxii` — not confident of an established English name
+- `Tridactyle anthomaniaca` — not confident of an established English name
+- `Tridactyle bicaudata` — not confident of an established English name
+- `Tridactyle eggelingii` — not confident of an established English name
+- `Tridactyle filifolia` — not confident of an established English name
+- `Tridactyle gentilii` — not confident of an established English name
+- `Tridactyle nanne-ritzkae` — not confident of an established English name
+- `Tridactyle nigrescens` — not confident of an established English name
+- `Tridactyle phaeocephala` — not confident of an established English name
+- `Tridactyle scottellii` — not confident of an established English name
+- `Tridactyle tridentata` — not confident of an established English name
+- `Tridax procumbens` — not confident of an established English name
+- `Trifolium baccarinii` — not confident of an established English name
+- `Trifolium repens` — not confident of an established English name
+- `Trifolium rueppellianum` — not confident of an established English name
+- `Trifolium semipilosum` — not confident of an established English name
+- `Trifolium usambarense` — not confident of an established English name
+- `Trimezia steyermarkii` — not confident of an established English name
+- `Trisetopsis elongata` — not confident of an established English name
+- `Tristachya superba` — not confident of an established English name
+- `Tritonia laxifolia` — not confident of an established English name
+- `Triumfetta annua` — not confident of an established English name
+- `Triumfetta brachyceras` — not confident of an established English name
+- `Triumfetta cordifolia` — not confident of an established English name
+- `Triumfetta rhomboidea` — not confident of an established English name
+- `Triumfetta tomentosa` — not confident of an established English name
+- `Tropaeolum majus` — not confident of an established English name
+- `Turraea holstii` — not confident of an established English name
+- `Turraea mombassana` — not confident of an established English name
+- `Turraea vogelioides` — not confident of an established English name
+- `Tylosema fassoglense` — not confident of an established English name
+- `Typha domingensis` — not confident of an established English name
+- `Typha latifolia` — not confident of an established English name
+- `Uapaca kirkiana` — not confident of an established English name
+- `Uapaca mole` — not confident of an established English name
+- `Uapaca nitida` — not confident of an established English name
+- `Uapaca sansibarica` — not confident of an established English name
+- `Urelytrum digitatum` — not confident of an established English name
+- `Urena lobata` — not confident of an established English name
+- `Urochloa comata` — not confident of an established English name
+- `Urochloa deflexa` — not confident of an established English name
+- `Urochloa dictyoneura` — not confident of an established English name
+- `Urochloa eminii` — not confident of an established English name
+- `Urochloa jubata` — not confident of an established English name
+- `Urochloa leersioides` — not confident of an established English name
+- `Urochloa reptans` — not confident of an established English name
+- `Urochloa sclerochlaena` — not confident of an established English name
+- `Urochloa setigera` — not confident of an established English name
+- `Urochloa subquadripara` — not confident of an established English name
+- `Urochloa trichopus` — not confident of an established English name
+- `Urochloa villosa` — not confident of an established English name
+- `Urogentias ulugurensis` — not confident of an established English name
+- `Urtica massaica` — not confident of an established English name
+- `Utricularia andongensis` — not confident of an established English name
+- `Utricularia gibba` — not confident of an established English name
+- `Utricularia reflexa` — not confident of an established English name
+- `Utricularia stellaris` — not confident of an established English name
+- `Utricularia troupinii` — not confident of an established English name
+- `Uvaria acuminata` — not confident of an established English name
+- `Uvaria angolensis` — not confident of an established English name
+- `Uvaria faulknerae` — not confident of an established English name
+- `Uvaria kirkii` — not confident of an established English name
+- `Uvaria leptocladon` — not confident of an established English name
+- `Uvaria lucida` — not confident of an established English name
+- `Uvaria pandensis` — not confident of an established English name
+- `Uvariodendron gorgonis` — not confident of an established English name
+- `Uvariodendron kirkii` — not confident of an established English name
+- `Uvariodendron mbagoi` — not confident of an established English name
+- `Uvariodendron oligocarpum` — not confident of an established English name
+- `Uvariodendron pycnophyllum` — not confident of an established English name
+- `Uvariodendron usambarense` — not confident of an established English name
+- `Uvariopsis lovettiana` — not confident of an established English name
+- `Vaccinium stanleyi` — not confident of an established English name
+- `Vachellia abyssinica` — not confident of an established English name
+- `Vachellia gerrardii` — not confident of an established English name
+- `Vachellia hockii` — not confident of an established English name
+- `Vachellia kirkii` — not confident of an established English name
+- `Vachellia nilotica` — not confident of an established English name
+- `Vachellia robusta` — not confident of an established English name
+- `Vachellia sieberiana` — not confident of an established English name
+- `Vachellia zanzibarica` — not confident of an established English name
+- `Vandellia diffusa` — not confident of an established English name
+- `Vandellia subracemosa` — not confident of an established English name
+- `Vangueria discolor` — not confident of an established English name
+- `Vangueria infausta` — not confident of an established English name
+- `Vangueria madagascariensis` — not confident of an established English name
+- `Vanilla roscheri` — not confident of an established English name
+- `Venturiella schimperi` — not confident of an established English name
+- `Vepris amaniensis` — not confident of an established English name
+- `Vepris nobilis` — not confident of an established English name
+- `Vepris simplicifolia` — not confident of an established English name
+- `Verbascum thapsus` — not confident of an established English name
+- `Verbena bonariensis` — not confident of an established English name
+- `Verbena officinalis` — not confident of an established English name
+- `Vernonia brachycalyx` — not confident of an established English name
+- `Vernonia galamensis` — not confident of an established English name
+- `Vernonia miombicola` — not confident of an established English name
+- `Vernoniastrum aemulans` — not confident of an established English name
+- `Vernoniastrum nestor` — not confident of an established English name
+- `Vernoniastrum ugandense` — not confident of an established English name
+- `Veronica abyssinica` — not confident of an established English name
+- `Veronica anagallis-aquatica` — not confident of an established English name
+- `Veronica glandulosa` — not confident of an established English name
+- `Vicia eriocarpa` — not confident of an established English name
+- `Vigna comosa` — not confident of an established English name
+- `Vigna luteola` — not confident of an established English name
+- `Vigna oblongifolia` — not confident of an established English name
+- `Vigna parkeri` — not confident of an established English name
+- `Vigna racemosa` — not confident of an established English name
+- `Vigna subterranea` — not confident of an established English name
+- `Vigna unguiculata` — not confident of an established English name
+- `Vigna vexillata` — not confident of an established English name
+- `Vincetoxicum anomalum` — not confident of an established English name
+- `Vincetoxicum heterophyllum` — not confident of an established English name
+- `Viola abyssinica` — not confident of an established English name
+- `Viola eminii` — not confident of an established English name
+- `Virectaria major` — not confident of an established English name
+- `Viscum bagshawei` — not confident of an established English name
+- `Viscum tenue` — not confident of an established English name
+- `Vitex madiensis` — not confident of an established English name
+- `Vitex mombassae` — not confident of an established English name
+- `Volkameria acerbiana` — not confident of an established English name
+- `Vossia cuspidata` — not confident of an established English name
+- `Wahlenbergia napiformis` — not confident of an established English name
+- `Wahlenbergia pulchella` — not confident of an established English name
+- `Waltheria indica` — not confident of an established English name
+- `Warneckea bequaertii` — not confident of an established English name
+- `Warneckea erubescens` — not confident of an established English name
+- `Warneckea jasminoides` — not confident of an established English name
+- `Whitfieldia orientalis` — not confident of an established English name
+- `Willea crucifera` — not confident of an established English name
+- `Wissadula periplocifolia` — not confident of an established English name
+- `Withania somnifera` — not confident of an established English name
+- `Xanthium spinosum` — not confident of an established English name
+- `Xanthium strumarium` — not confident of an established English name
+- `Xanthosoma sagittifolium` — not confident of an established English name
+- `Xenostegia tridentata` — not confident of an established English name
+- `Ximenia americana` — not confident of an established English name
+- `Xylopia aethiopica` — not confident of an established English name
+- `Xylopia gracilipes` — not confident of an established English name
+- `Xylopia parviflora` — not confident of an established English name
+- `Xymalos monospora` — not confident of an established English name
+- `Xyris angularis` — not confident of an established English name
+- `Xyris capensis` — not confident of an established English name
+- `Xyris congensis` — not confident of an established English name
+- `Xyris ednae` — not confident of an established English name
+- `Ypsilopus amaniensis` — not confident of an established English name
+- `Zaleya pentandra` — not confident of an established English name
+- `Zamioculcas zamiifolia` — not confident of an established English name
+- `Zantedeschia aethiopica` — not confident of an established English name
+- `Zanthoxylum chalybaeum` — not confident of an established English name
+- `Zanthoxylum deremense` — not confident of an established English name
+- `Zanthoxylum mildbraedii` — not confident of an established English name
+- `Zehneria oligosperma` — not confident of an established English name
+- `Zehneria pallidinervia` — not confident of an established English name
+- `Zehneria scabra` — not confident of an established English name
+- `Zenkerella egregia` — not confident of an established English name
+- `Zeuxine elongata` — not confident of an established English name
+- `Ziziphus abyssinica` — not confident of an established English name
+- `Ziziphus mucronata` — not confident of an established English name
+- `Ziziphus pubescens` — not confident of an established English name
+- `Zornia glochidiata` — not confident of an established English name
+- `Zornia pratensis` — not confident of an established English name
+- `Zornia setosa` — not confident of an established English name
+- `Zygodon elatus` — not confident of an established English name
+- `Zygodon erosus` — not confident of an established English name
+- `Zygodon fragilifolius` — not confident of an established English name
+- `Zygodon oeneus` — not confident of an established English name
+- `Zygodon robustus` — not confident of an established English name
+- `Zygodon seriatus` — not confident of an established English name
+
