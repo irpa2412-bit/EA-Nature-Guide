@@ -270,12 +270,25 @@ def write(path,obj,compact=False):
     tmp.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":") if compact else None,indent=None if compact else 2)+"\n",encoding="utf-8")
     tmp.replace(path)
 
+def load_manual_overrides():
+    """Load stable, human-authored English names after catalogue regeneration."""
+    path=Path("data/common-name-overrides.json")
+    if not path.is_file():
+        return {}
+    try:
+        payload=json.loads(path.read_text(encoding="utf-8"))
+        names=payload.get("names",{})
+        return names if isinstance(names,dict) else {}
+    except (OSError,ValueError,TypeError):
+        return {}
+
 def _main():
     global IOC
     mdd=mdd_index()
     IOC=ioc_index()
     all_data={}
     records_by_category={}
+    manual_overrides=load_manual_overrides()
     for category in CATEGORIES:
         path=Path("data/categories")/(category+".json")
         obj=json.loads(path.read_text(encoding="utf-8"))
@@ -302,6 +315,9 @@ def _main():
                 add(record["names"],mdd[key(record.get("scientific_name"))],"en","Mammal Diversity Database v2.5","https://zenodo.org/records/21654811")
             if category=="birds" and IOC.get(key(record.get("scientific_name"))):
                 add(record["names"],IOC[key(record.get("scientific_name"))],"en","IOC World Bird List v15.2 (CC BY 4.0)","https://www.worldbirdnames.org/new/")
+            manual_name=manual_overrides.get(category,{}).get(clean(record.get("scientific_name")).replace("_"," "))
+            if manual_name and not any(row.get("language")=="en" for row in record["names"]):
+                record["names"].append({"name":manual_name,"language":"en","source":"Manual editorial common-name assignment","licence":None,"primary":True,"descriptive":False,"manual":True})
             finalize_record(record,category)
         checkpoint(category,obj)
 
