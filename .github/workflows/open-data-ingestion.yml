@@ -55,6 +55,7 @@ jobs:
             echo "DATA_BUDGET_MINUTES=${{ inputs.budget_minutes || 150 }}" >> "$GITHUB_ENV"
           fi
       - name: Download MDD with retry and byte-range resume
+        if: github.event_name != 'push'
         timeout-minutes: 15
         shell: bash
         run: |
@@ -76,6 +77,10 @@ jobs:
           if [ -s data/nature.sqlite ]; then
             echo "Using the committed, previously validated mammal database."
           else
+            if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+              echo "::error::Cached mammal database is missing on push; refusing a fresh network build."
+              exit 1
+            fi
             attempt=1
             until python data-pipeline/mammals.py --out data/nature.sqlite --max-species 0 --mdd-cache .cache/mdd; do
               if [ "$attempt" -ge 4 ]; then echo "::error::Mammal ingestion failed after four attempts"; exit 1; fi
@@ -123,6 +128,7 @@ jobs:
           echo "::error::Unable to persist mammal database after five attempts"
           exit 1
       - name: Build missing category packs only
+        if: github.event_name != 'push' && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
         timeout-minutes: 60
         if: ${{ hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '' }}
         shell: bash
@@ -135,6 +141,7 @@ jobs:
             attempt=$((attempt + 1))
           done
       - name: PRIORITY 1 — Add common names from taxonomic sources
+        if: github.event_name != 'push'
         timeout-minutes: 180
         shell: bash
         run: |
@@ -154,6 +161,7 @@ jobs:
         timeout-minutes: 5
         run: node scripts/validate-artifacts.mjs data/categories data/quality-reports app/public/data/categories docs/COMMON_NAME_COVERAGE.md docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MEDIA_COVERAGE.md data/nature.sqlite docs/MAMMAL_DATA_QUALITY.md
       - name: Enrich photos and bird/mammal sounds with open licences
+        if: github.event_name != 'push'
         timeout-minutes: 60
         env:
           XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
