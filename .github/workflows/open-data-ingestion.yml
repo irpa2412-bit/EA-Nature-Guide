@@ -18,7 +18,7 @@ permissions:
   contents: write
 jobs:
   build-data:
-    if: github.ref == 'refs/heads/main' || github.event.head_commit.message == 'fix: resilient partial ingestion' || github.event.head_commit.message == 'run 4'
+    if: "github.ref == 'refs/heads/main' || github.event.head_commit.message == 'fix: resilient partial ingestion' || github.event.head_commit.message == 'fix: workflow condition quoting' || github.event.head_commit.message == 'run 4'"
     runs-on: ubuntu-latest
     timeout-minutes: 210
     outputs:
