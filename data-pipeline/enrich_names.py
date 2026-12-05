@@ -280,12 +280,14 @@ def main():
         path=Path("data/categories")/(category+".json")
         obj=json.loads(path.read_text(encoding="utf-8"))
         progress_path=Path(".cache/vernacular/progress")/(category+".json")
+        restored=False
         if progress_path.is_file():
             try:
                 progress=json.loads(progress_path.read_text(encoding="utf-8"))
                 old={(key(row.get("scientific_name")),str(row.get("gbif_key") or "")):row for row in progress.get("records",[]) if isinstance(row,dict)}
                 current={(key(row.get("scientific_name")),str(row.get("gbif_key") or "")) for row in obj.get("records",[]) if isinstance(row,dict)}
                 if current and current==set(old):
+                    restored=True
                     for row in obj.get("records",[]):
                         saved=old.get((key(row.get("scientific_name")),str(row.get("gbif_key") or "")))
                         if saved is not None and isinstance(saved.get("names"),list):row["names"]=saved["names"]
@@ -294,6 +296,7 @@ def main():
         all_data[category]=obj
         records_by_category[category]=[row for row in obj.get("records",[]) if isinstance(row,dict)]
         for record in records_by_category[category]:
+            if not restored:record["names"]=[]
             if not isinstance(record.get("names"),list):record["names"]=[]
             if category=="mammals" and mdd.get(key(record.get("scientific_name"))):
                 add(record["names"],mdd[key(record.get("scientific_name"))],"en","Mammal Diversity Database v2.5","https://zenodo.org/records/21654811")
