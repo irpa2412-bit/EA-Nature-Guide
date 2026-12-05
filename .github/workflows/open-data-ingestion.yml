@@ -1,10 +1,8 @@
 name: Open biodiversity data ingestion
 on:
-  # TEMP - remove before merge. GitHub has no branch-specific paths filter;
-  # the feature-branch job is gated on this exact changed path below.
   push:
-    branches: [main, fix/data-ingestion-resilience]
-    paths: ['**', '.github/ingest-trigger.txt']
+    branches: [main]
+  workflow_call:
   schedule:
     - cron: '17 2 * * *'
   workflow_dispatch:
@@ -20,7 +18,6 @@ permissions:
   contents: write
 jobs:
   build-data:
-    if: github.ref == 'refs/heads/main' || (github.ref == 'refs/heads/fix/data-ingestion-resilience' && contains(github.event.head_commit.modified, '.github/ingest-trigger.txt'))
     runs-on: ubuntu-latest
     timeout-minutes: 210
     outputs:
@@ -55,7 +52,7 @@ jobs:
         run: |
           if [ "${{ github.ref }}" = "refs/heads/main" ] && [ "${{ github.event_name }}" = "push" ]; then
             echo "DATA_BUDGET_MINUTES=0" >> "$GITHUB_ENV"
-          elif [ "${{ github.ref }}" = "refs/heads/fix/data-ingestion-resilience" ] && [ "${{ github.event_name }}" = "push" ]; then
+          elif [ "${{ github.ref }}" = "refs/heads/fix/data-ingestion-resilience" ]; then
             echo "DATA_BUDGET_MINUTES=20" >> "$GITHUB_ENV"
           else
             echo "DATA_BUDGET_MINUTES=${{ inputs.budget_minutes || 150 }}" >> "$GITHUB_ENV"
