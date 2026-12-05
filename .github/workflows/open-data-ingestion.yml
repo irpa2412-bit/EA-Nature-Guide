@@ -132,9 +132,8 @@ jobs:
           echo "::error::Unable to persist mammal database after five attempts"
           exit 1
       - name: Build missing category packs only
-        if: github.event_name != 'push' && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
+        if: (github.event_name != 'push' || github.ref == 'refs/heads/fix/partial-run-validation') && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
         timeout-minutes: 60
-        if: ${{ hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '' }}
         shell: bash
         run: |
           set -Eeuo pipefail
