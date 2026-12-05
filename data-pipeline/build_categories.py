@@ -18,20 +18,20 @@ S.headers.update({"User-Agent":"EA-Nature-Guide/0.3 (https://github.com/irpa2412
 _LAST_REQUEST=0.0
 def get(path,params=None):
  global _LAST_REQUEST
- for attempt in range(6):
+ for attempt in range(4):
   wait=0.3-(time.monotonic()-_LAST_REQUEST)
   if wait>0:time.sleep(wait)
   try:
-   r=S.get(BASE+path,params=params,timeout=90);_LAST_REQUEST=time.monotonic()
+   r=S.get(BASE+path,params=params,timeout=(8,30));_LAST_REQUEST=time.monotonic()
    if r.status_code==429 or 500<=r.status_code<=599:
     retry=r.headers.get("Retry-After")
-    delay=min(90,float(retry)) if retry and retry.isdigit() else min(60,3*(2**attempt))
-    if attempt==5:r.raise_for_status()
+    delay=min(90,float(retry)) if retry and retry.isdigit() else min(12,3*(2**attempt))
+    if attempt==3:r.raise_for_status()
     time.sleep(delay);continue
    r.raise_for_status();return r.json()
   except requests.RequestException:
-   if attempt==5:raise
-   time.sleep(min(60,3*(2**attempt)))
+   if attempt==3:raise
+   time.sleep(min(12,3*(2**attempt)))
 def license_name(v):
  raw=str(v or "").strip()
  if not raw:return None
