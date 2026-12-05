@@ -18,7 +18,7 @@ permissions:
   contents: write
 jobs:
   build-data:
-    if: "github.ref == 'refs/heads/main' || github.event.head_commit.message == 'fix: resilient partial ingestion' || github.event.head_commit.message == 'fix: workflow condition quoting' || github.event.head_commit.message == 'run 4'"
+    if: "github.ref == 'refs/heads/main' || github.event.head_commit.message == 'fix: resilient partial ingestion' || github.event.head_commit.message == 'fix: workflow condition quoting' || github.event.head_commit.message == 'fix: remove duplicate status step' || github.event.head_commit.message == 'run 4'"
     runs-on: ubuntu-latest
     timeout-minutes: 210
     outputs:
@@ -275,16 +275,6 @@ jobs:
           done
           echo "::error::Unable to push generated data after five synchronization attempts"
           exit 1
-        id: status
-        if: success()
-        timeout-minutes: 2
-        run: |
-          if [ -f build-status.json ] && grep -q '"complete":false' build-status.json; then
-            echo "complete=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "complete=true" >> "$GITHUB_OUTPUT"
-          fi
-
   validate:
     needs: build-data
     if: needs.build-data.outputs.complete == 'true'
