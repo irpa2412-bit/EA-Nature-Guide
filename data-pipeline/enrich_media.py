@@ -165,9 +165,18 @@ def enrich(species, category):
                 if lic and author:sounds.append({"url":rec.get("file"),"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Xeno-canto","source_url":rec.get("sono") or "https://xeno-canto.org"})
     species["sounds"]=[dict(x,recording_type="field recording") for x in sounds if x.get("url") and x.get("licence") in ALLOWED and x.get("creator") and x.get("source_url")][:5]
     return species
-def main():
+def _main():
     ap=argparse.ArgumentParser();ap.add_argument("--root",default=str(ROOT));ap.add_argument("--limit",type=int,default=0);args=ap.parse_args()
     root=Path(args.root);coverage={}
+    total=cached=0
+    for category in CATEGORIES:
+        source=root/'data/categories'/f'{category}.json'
+        if source.exists():
+            try:
+                rows=json.loads(source.read_text()).get('records',[]); total+=len(rows)
+                cached+=sum(1 for row in rows if row.get('photos') or row.get('sounds'))
+            except (OSError,ValueError): pass
+    print(f'[media] {total} total, {cached} cached, {total-cached} to fetch',flush=True)
     for category in CATEGORIES:
         path=root/"data/categories"/f"{category}.json"
         if not path.exists():continue
@@ -196,8 +205,35 @@ def main():
     report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_species_with_photos":sum(x["species_with_photos"] for x in coverage.values()),"total_photo_items":sum(x["photo_items"] for x in coverage.values()),"total_species_with_sounds":sum(x["species_with_sounds"] for x in coverage.values()),"total_sound_items":sum(x["sound_items"] for x in coverage.values()),"allowed_licences":sorted(ALLOWED)}
     quality=root/"data/quality-reports";quality.mkdir(parents=True,exist_ok=True)
     (quality/"media-coverage.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
-    lines=["# Open-licensed media coverage","", "| Category | Species | With photos | Photo items | With sounds | Sound items | No photo |","|---|---:|---:|---:|---:|---:|---:|"]
+    lines=["STATUS: COMPLETE","","# Open-licensed media coverage","", "| Category | Species | With photos | Photo items | With sounds | Sound items | No photo |","|---|---:|---:|---:|---:|---:|---:|"]
     for cat,v in coverage.items():lines.append(f"| {cat.title()} | {v['species']} | {v['species_with_photos']} | {v['photo_items']} | {v['species_with_sounds']} | {v['sound_items']} | {v['species_without_photos']} |")
     lines += ["","Allowed media licences: CC0, CC-BY and CC-BY-SA only. Each item retains its creator, licence and source URL. Media files are not downloaded into the repository."]
     docs=root/"docs";docs.mkdir(parents=True,exist_ok=True);(docs/"MEDIA_COVERAGE.md").write_text("\n".join(lines)+"\n")
+def _write_coverage(partial=False, root=ROOT):
+    total=processed=0
+    by_category={}
+    for category in CATEGORIES:
+        path=root/"data/categories"/f"{category}.json"
+        try: rows=json.loads(path.read_text()).get("records",[]) if path.exists() else []
+        except (OSError,ValueError): rows=[]
+        by_category[category]=rows
+        total += len(rows)
+        processed += sum(1 for row in rows if isinstance(row,dict) and (row.get("photos") or row.get("sounds")))
+    first=(f"STATUS: PARTIAL (budget reached), {processed} of {total} species processed" if partial else "STATUS: COMPLETE")
+    lines=[first,"","# Open-licensed media coverage","","| Category | Species | With media |","|---|---:|---:|"]
+    for category,rows in by_category.items():
+        lines.append(f"| {category.title()} | {len(rows)} | {sum(1 for row in rows if isinstance(row,dict) and (row.get('photos') or row.get('sounds')))} |")
+    lines += ["","Allowed media licences: CC0, CC-BY and CC-BY-SA only."]
+    docs=root/"docs";docs.mkdir(parents=True,exist_ok=True)
+    (docs/"MEDIA_COVERAGE.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+
+def main():
+    try:
+        _main()
+    except KeyboardInterrupt:
+        _write_coverage(True)
+        print("Media enrichment interrupted; partial coverage document written.",flush=True)
+        raise SystemExit(130)
+    _write_coverage(False)
+
 if __name__=="__main__":main()

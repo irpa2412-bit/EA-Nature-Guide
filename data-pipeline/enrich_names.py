@@ -270,7 +270,7 @@ def write(path,obj,compact=False):
     tmp.write_text(json.dumps(obj,ensure_ascii=False,separators=(",",":") if compact else None,indent=None if compact else 2)+"\n",encoding="utf-8")
     tmp.replace(path)
 
-def main():
+def _main():
     global IOC
     mdd=mdd_index()
     IOC=ioc_index()
@@ -304,6 +304,10 @@ def main():
                 add(record["names"],IOC[key(record.get("scientific_name"))],"en","IOC World Bird List v15.2 (CC BY 4.0)","https://www.worldbirdnames.org/new/")
             finalize_record(record,category)
         checkpoint(category,obj)
+
+    total=sum(len(rows) for rows in records_by_category.values())
+    cached=sum(1 for rows in records_by_category.values() for row in rows if not missing_languages(row.get('names',[])))
+    print(f'[common-name] {total} total, {cached} cached, {total-cached} to fetch',flush=True)
 
     # 1. GBIF: retrieve names only for languages not already filled by MDD or IOC.
     for category in CATEGORIES:
@@ -375,9 +379,35 @@ def main():
         write(Path("data/quality-reports")/(category+"-species-without-common-names.json"),ledger)
     report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_real_common_names":sum(x["real_common_name"] for x in coverage.values()),"total_descriptive":sum(x["descriptive"] for x in coverage.values()),"total_no_name":sum(x["no_name"] for x in coverage.values())}
     write(Path("data/quality-reports/common-name-coverage.json"),report)
-    lines=["# Common-name coverage","","| Category | Species | Real common name | Descriptive | No name |","|---|---:|---:|---:|---:|"]
+    lines=["STATUS: COMPLETE","","# Common-name coverage","","| Category | Species | Real common name | Descriptive | No name |","|---|---:|---:|---:|---:|"]
     for cat,row in coverage.items():lines.append(f"| {cat.title()} | {row['species']} | {row['real_common_name']} | {row['descriptive']} | {row['no_name']} |")
     Path("docs/COMMON_NAME_COVERAGE.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False,indent=2))
+
+def _write_coverage(partial=False):
+    total=processed=0
+    rows_by_category={}
+    for category in CATEGORIES:
+        path=Path("data/categories")/(category+".json")
+        try: rows=json.loads(path.read_text(encoding="utf-8")).get("records",[]) if path.exists() else []
+        except (OSError,ValueError): rows=[]
+        rows_by_category[category]=rows
+        total += len(rows)
+        processed += sum(1 for row in rows if isinstance(row,dict) and row.get("names"))
+    first=(f"STATUS: PARTIAL (budget reached), {processed} of {total} species processed" if partial else "STATUS: COMPLETE")
+    lines=[first,"","# Common-name coverage","","| Category | Species | With names |","|---|---:|---:|"]
+    for category,rows in rows_by_category.items():
+        lines.append(f"| {category.title()} | {len(rows)} | {sum(1 for row in rows if isinstance(row,dict) and row.get('names'))} |")
+    path=Path("docs/COMMON_NAME_COVERAGE.md");path.parent.mkdir(parents=True,exist_ok=True)
+    path.write_text("\n".join(lines)+"\n",encoding="utf-8")
+
+def main():
+    try:
+        _main()
+    except KeyboardInterrupt:
+        _write_coverage(True)
+        print("Common-name enrichment interrupted; partial coverage document written.",flush=True)
+        raise SystemExit(130)
+    _write_coverage(False)
 
 if __name__=="__main__":main()

@@ -1,7 +1,9 @@
 name: Open biodiversity data ingestion
 on:
   push:
-    branches: [main]
+    branches: [main, fix/partial-run-validation]
+    paths:
+      - '.github/ingest-trigger.txt'
   schedule:
     - cron: '17 2 * * *'
   workflow_dispatch:
@@ -49,7 +51,9 @@ jobs:
       - name: Set fetch budget
         timeout-minutes: 2
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
+          if [ "${{ github.ref }}" = "refs/heads/fix/partial-run-validation" ]; then
+            echo "DATA_BUDGET_MINUTES=20" >> "$GITHUB_ENV"
+          elif [ "${{ github.event_name }}" = "push" ]; then
             echo "DATA_BUDGET_MINUTES=0" >> "$GITHUB_ENV"
           else
             echo "DATA_BUDGET_MINUTES=${{ inputs.budget_minutes || 150 }}" >> "$GITHUB_ENV"
@@ -141,7 +145,7 @@ jobs:
             attempt=$((attempt + 1))
           done
       - name: PRIORITY 1 — Add common names from taxonomic sources
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || github.ref == 'refs/heads/fix/partial-run-validation'
         timeout-minutes: 150
         shell: bash
         run: |
@@ -159,9 +163,10 @@ jobs:
         run: python data-pipeline/validate_names.py
       - name: Validate required artifact inputs are non-empty
         timeout-minutes: 5
-        run: node scripts/validate-artifacts.mjs data/categories data/quality-reports app/public/data/categories docs/COMMON_NAME_COVERAGE.md docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MEDIA_COVERAGE.md data/nature.sqlite docs/MAMMAL_DATA_QUALITY.md
+        run: node scripts/validate-artifacts.mjs data/categories data/quality-reports app/public/data/categories data/nature.sqlite docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MAMMAL_DATA_QUALITY.md
       - name: Enrich photos and bird/mammal sounds with open licences
-        if: github.event_name != 'push'
+        id: media
+        if: github.event_name != 'push' || github.ref == 'refs/heads/fix/partial-run-validation'
         timeout-minutes: 60
         env:
           XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
@@ -172,6 +177,12 @@ jobs:
             if [ "$attempt" -eq 5 ]; then exit 1; fi
             sleep "$((attempt * 10))"
           done
+      - name: Write media coverage when media enrichment is skipped
+        if: steps.media.outcome == 'skipped'
+        shell: bash
+        run: |
+          mkdir -p docs
+          printf '%s\\n' 'STATUS: NOT RUN' '' '# Open-licensed media coverage' '' 'Media enrichment was skipped for this run.' > docs/MEDIA_COVERAGE.md
       - name: Upload generated category packs and quality reports
         timeout-minutes: 10
         if: always()
@@ -200,7 +211,24 @@ jobs:
             .cache/vernacular
             data/.checkpoint
           key: biodiversity-cache-${{ hashFiles('data-pipeline/enrich_names.py') }}-${{ hashFiles('data-pipeline/mammals.py', 'data-pipeline/build_categories.py', 'data-pipeline/enrich_media.py', 'data-pipeline/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Mark data build complete
+        id: status
+        if: success()
+        timeout-minutes: 2
+        run: |
+          if [ -f build-status.json ] && grep -q '"complete":false' build-status.json; then
+            echo "complete=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "complete=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validate coverage documents on complete builds only
+        if: steps.status.outputs.complete == 'true'
+        timeout-minutes: 5
+        run: node scripts/validate-artifacts.mjs docs/COMMON_NAME_COVERAGE.md docs/MEDIA_COVERAGE.md
+
       - name: Commit datasets and reports
+        if: steps.status.outputs.complete == 'true'
         timeout-minutes: 15
         shell: bash
         run: |
@@ -256,11 +284,6 @@ jobs:
           done
           echo "::error::Unable to push generated data after five synchronization attempts"
           exit 1
-      - name: Mark data build complete
-        id: status
-        if: success()
-        timeout-minutes: 2
-        run: echo "complete=true" >> "$GITHUB_OUTPUT"
 
   validate:
     needs: build-data
