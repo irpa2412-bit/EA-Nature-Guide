@@ -1,7 +1,10 @@
 name: Open biodiversity data ingestion
 on:
+  # TEMP - remove before merge. GitHub has no branch-specific paths filter;
+  # the feature-branch job is gated on this exact changed path below.
   push:
-    branches: [main]
+    branches: [main, fix/data-ingestion-resilience]
+    paths: ['**']
   schedule:
     - cron: '17 2 * * *'
   workflow_dispatch:
@@ -17,6 +20,7 @@ permissions:
   contents: write
 jobs:
   build-data:
+    if: github.ref == 'refs/heads/main' || (github.ref == 'refs/heads/fix/data-ingestion-resilience' && contains(github.event.head_commit.modified, '.github/ingest-trigger.txt'))
     runs-on: ubuntu-latest
     timeout-minutes: 210
     outputs:
@@ -49,13 +53,15 @@ jobs:
       - name: Set fetch budget
         timeout-minutes: 2
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
+          if [ "${{ github.ref }}" = "refs/heads/main" ] && [ "${{ github.event_name }}" = "push" ]; then
             echo "DATA_BUDGET_MINUTES=0" >> "$GITHUB_ENV"
+          elif [ "${{ github.ref }}" = "refs/heads/fix/data-ingestion-resilience" ] && [ "${{ github.event_name }}" = "push" ]; then
+            echo "DATA_BUDGET_MINUTES=20" >> "$GITHUB_ENV"
           else
             echo "DATA_BUDGET_MINUTES=${{ inputs.budget_minutes || 150 }}" >> "$GITHUB_ENV"
           fi
       - name: Download MDD with retry and byte-range resume
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || github.ref == 'refs/heads/fix/data-ingestion-resilience'
         timeout-minutes: 15
         shell: bash
         run: |
@@ -77,8 +83,8 @@ jobs:
           if [ -s data/nature.sqlite ]; then
             echo "Using the committed, previously validated mammal database."
           else
-            if [ "$GITHUB_EVENT_NAME" = "push" ]; then
-              echo "::error::Cached mammal database is missing on push; refusing a fresh network build."
+            if [ "$GITHUB_EVENT_NAME" = "push" ] && [ "$GITHUB_REF" != "refs/heads/fix/data-ingestion-resilience" ]; then
+              echo "::error::Cached mammal database is missing on main push; refusing a fresh network build."
               exit 1
             fi
             attempt=1
@@ -128,9 +134,8 @@ jobs:
           echo "::error::Unable to persist mammal database after five attempts"
           exit 1
       - name: Build missing category packs only
-        if: github.event_name != 'push' && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
+        if: (github.event_name != 'push' || github.ref == 'refs/heads/fix/data-ingestion-resilience') && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
         timeout-minutes: 60
-        if: ${{ hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '' }}
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -141,19 +146,32 @@ jobs:
             attempt=$((attempt + 1))
           done
       - name: PRIORITY 1 — Add common names from taxonomic sources
-        if: github.event_name != 'push'
-        timeout-minutes: 150
+        if: github.event_name != 'push' || github.ref == 'refs/heads/fix/data-ingestion-resilience'
+        timeout-minutes: 155
         shell: bash
         run: |
           set -Eeuo pipefail
-          for attempt in 1 2 3; do
-            if python data-pipeline/enrich_names.py; then exit 0; fi
-            if [ "$attempt" -eq 3 ]; then
-              echo "::error::Common-name enrichment failed after three attempts"
-              exit 1
+          if [ "$DATA_BUDGET_MINUTES" -gt 0 ]; then
+            echo '{"complete":false,"budget_minutes":'"$DATA_BUDGET_MINUTES"',"budget_expired":false}' > build-status.json
+            set +e
+            timeout --signal=INT --kill-after=30s "${DATA_BUDGET_MINUTES}m" python data-pipeline/enrich_names.py
+            rc=$?
+            set -e
+            if [ "$rc" -eq 124 ] || [ "$rc" -eq 130 ] || [ "$rc" -eq 137 ]; then
+              echo '{"complete":false,"budget_minutes":'"$DATA_BUDGET_MINUTES"',"budget_expired":true}' > build-status.json
+              echo "Fetch budget reached; checkpoint cache will be saved."
+              exit 0
+            elif [ "$rc" -ne 0 ]; then
+              exit "$rc"
             fi
-            sleep "$((attempt * 20))"
-          done
+          else
+            for attempt in 1 2 3; do
+              if python data-pipeline/enrich_names.py; then break; fi
+              if [ "$attempt" -eq 3 ]; then exit 1; fi
+              sleep "$((attempt * 20))"
+            done
+          fi
+          echo '{"complete":true,"budget_minutes":'"$DATA_BUDGET_MINUTES"',"budget_expired":false}' > build-status.json
       - name: Check malformed and duplicate common names only
         timeout-minutes: 10
         run: python data-pipeline/validate_names.py
@@ -161,7 +179,7 @@ jobs:
         timeout-minutes: 5
         run: node scripts/validate-artifacts.mjs data/categories data/quality-reports app/public/data/categories docs/COMMON_NAME_COVERAGE.md docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MEDIA_COVERAGE.md data/nature.sqlite docs/MAMMAL_DATA_QUALITY.md
       - name: Enrich photos and bird/mammal sounds with open licences
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || github.ref == 'refs/heads/fix/data-ingestion-resilience'
         timeout-minutes: 60
         env:
           XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
@@ -260,7 +278,12 @@ jobs:
         id: status
         if: success()
         timeout-minutes: 2
-        run: echo "complete=true" >> "$GITHUB_OUTPUT"
+        run: |
+          if [ -f build-status.json ] && grep -q '"complete":false' build-status.json; then
+            echo "complete=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "complete=true" >> "$GITHUB_OUTPUT"
+          fi
 
   validate:
     needs: build-data
