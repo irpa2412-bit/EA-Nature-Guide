@@ -1,5 +1,6 @@
 name: Open biodiversity data ingestion
 on:
+  # TEMP - remove before merge
   push:
     branches: [main, fix/partial-run-validation]
     paths:
