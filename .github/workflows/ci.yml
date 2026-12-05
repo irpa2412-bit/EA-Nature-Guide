@@ -46,6 +46,9 @@ jobs:
         with: {python-version: '3.12'}
       - run: pip install -r data-pipeline/requirements.txt
       - run: python -m unittest discover -s data-pipeline/tests -v
+      - name: Ingestion helper tests
+        timeout-minutes: 5
+        run: node --test tests/ingest-helpers.test.mjs
       - run: python -m py_compile data-pipeline/mammals.py data-pipeline/validate.py data-pipeline/enrich_media.py data-pipeline/enrich_names.py data-pipeline/initialize_name_metadata.py data-pipeline/validate_names.py data-pipeline/validate_media_pwa.py data-pipeline/build_identification_pack.py data-pipeline/validate_identification_pack.py
       - name: Normalize existing name metadata without creating names
         run: python data-pipeline/initialize_name_metadata.py
