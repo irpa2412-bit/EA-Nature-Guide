@@ -68,7 +68,7 @@ try{
  const overridePack=await overrideResponse.json() as {names?:Record<string,Record<string,string>>};
  for(const record of pack.records){
   const manualName=overridePack.names?.[active]?.[record.scientific_name.replaceAll('_',' ')];
-  if(manualName&&!hasCommonName(record)){
+  if(manualName&&!(record.names||[]).some(name=>name.language?.split('-')[0]==='en'&&String(name.name||'').trim()&&!name.descriptive)){
    const manual:CommonName={name:manualName,language:'en',source:'Manual editorial common-name assignment',licence:null,primary:true,descriptive:false,manual:true};
    record.names=[...(record.names||[]),manual];record.common_names=[...(record.common_names||[]),manualName];record.primary_english_name=manualName;
   }
