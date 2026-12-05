@@ -6,6 +6,7 @@ export type CommonNameRecord = {
   licence?: string | null;
   primary?: boolean;
   descriptive?: boolean;
+  manual?: boolean;
 };
 export type CommonNameSpecies = {
   primary_english_name?: string | null;
@@ -23,8 +24,8 @@ function entries(species: CommonNameSpecies): CommonNameRecord[] {
   return (species.names ?? []).filter((entry): entry is CommonNameRecord =>
     Boolean(entry && typeof entry.name === 'string' && entry.name.trim() &&
       normalizedLanguage(entry.language) !== null &&
-      typeof entry.source === 'string' && entry.source.trim() &&
-      typeof entry.source_url === 'string' && /^https:\/\//i.test(entry.source_url)),
+      (entry.manual === true || (typeof entry.source === 'string' && entry.source.trim() &&
+      typeof entry.source_url === 'string' && /^https:\/\//i.test(entry.source_url)))),
   );
 }
 export function displayCommonName(record: CommonNameRecord): string {

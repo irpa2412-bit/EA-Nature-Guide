@@ -1,0 +1,5269 @@
+# Species without a confidently assigned English common name
+
+These species remain blank because no standard English common name could be assigned confidently from existing knowledge. The scientific names are listed exactly as recorded; no taxonomic or scientific-name fields were changed.
+
+## mammals (746 unresolved of 815)
+
+- `Acomys_cahirinus`
+- `Acomys_cineraceus`
+- `Acomys_dimidiatus`
+- `Acomys_ignitus`
+- `Acomys_kempi`
+- `Acomys_louisae`
+- `Acomys_muzei`
+- `Acomys_ngurui`
+- `Acomys_percivali`
+- `Acomys_selousi`
+- `Acomys_spinosissimus`
+- `Acomys_subspinosus`
+- `Acomys_wilsoni`
+- `Aethomys_chrysophilus`
+- `Aethomys_hindei`
+- `Aethomys_ineptus`
+- `Aethomys_kaiseri`
+- `Aethomys_nyikae`
+- `Afronycteris_helios`
+- `Afronycteris_nanus`
+- `Afronycteris_rautenbachi`
+- `Afropipistrellus_crassulus`
+- `Afropipistrellus_grandidieri`
+- `Afropipistrellus_macrocephalus`
+- `Alces_alces`
+- `Allochrocebus_lhoesti`
+- `Ammodorcas_clarkei`
+- `Anomalurus_beecrofti`
+- `Anomalurus_derbianus`
+- `Anomalurus_pusillus`
+- `Antilope_cervicapra`
+- `Apodemus_sylvaticus`
+- `Arctocephalus_tropicalis`
+- `Arvicanthis_abyssinicus`
+- `Arvicanthis_nairobae`
+- `Arvicanthis_neumanni`
+- `Arvicanthis_niloticus`
+- `Arvicanthis_rufinus`
+- `Arvicanthis_somalicus`
+- `Asellia_tridens`
+- `Atelerix_sclateri`
+- `Atherurus_africanus`
+- `Atilax_paludinosus`
+- `Austronomus_australis`
+- `Balaenoptera_bonaerensis`
+- `Balaenoptera_brydei`
+- `Balaenoptera_edeni`
+- `Balaenoptera_musculus`
+- `Bdeogale_crassicauda`
+- `Bdeogale_jacksoni`
+- `Bdeogale_omnivora`
+- `Beamys_hindei`
+- `Beamys_major`
+- `Canis_aureus`
+- `Canis_lupaster`
+- `Canis_lupus`
+- `Capra_ibex`
+- `Capra_pyrenaica`
+- `Capreolus_capreolus`
+- `Caracal_auratus`
+- `Cardioderma_cor`
+- `Casinycteris_argynnis`
+- `Cephalophorus_kivuensis`
+- `Cephalophorus_natalensis`
+- `Cephalophorus_nigrifrons`
+- `Cephalophorus_rubidus`
+- `Cephalophorus_rufilatus`
+- `Cephalophorus_weynsi`
+- `Cephalophus_silvicultor`
+- `Cephalophus_spadix`
+- `Cercocebus_agilis`
+- `Cercocebus_atys`
+- `Cercocebus_galeritus`
+- `Cercocebus_sanjei`
+- `Cercocebus_torquatus`
+- `Cercopithecus_denti`
+- `Cercopithecus_diana`
+- `Cercopithecus_hamlyni`
+- `Cercopithecus_mona`
+- `Cercopithecus_nictitans`
+- `Cercopithecus_petaurista`
+- `Cervus_elaphus`
+- `Cervus_nippon`
+- `Chlorocebus_aethiops`
+- `Chlorocebus_sabaeus`
+- `Chlorocebus_tantalus`
+- `Chrysochloris_stuhlmanni`
+- `Cloeotis_percivali`
+- `Cnephaeus_hottentotus`
+- `Coleura_afra`
+- `Coleura_kibomalandy`
+- `Colobus_angolensis`
+- `Colobus_polykomos`
+- `Colobus_vellerosus`
+- `Colomys_goslingi`
+- `Congosorex_phillipsorum`
+- `Connochaetes_gnou`
+- `Cricetomys_ansorgei`
+- `Cricetomys_emini`
+- `Cricetomys_gambianus`
+- `Cricetomys_kivuensis`
+- `Crocidura_allex`
+- `Crocidura_attila`
+- `Crocidura_bloyeti`
+- `Crocidura_bottegi`
+- `Crocidura_cyanea`
+- `Crocidura_denti`
+- `Crocidura_desperata`
+- `Crocidura_dolichura`
+- `Crocidura_elgonius`
+- `Crocidura_fischeri`
+- `Crocidura_flavescens`
+- `Crocidura_fulvastra`
+- `Crocidura_fumosa`
+- `Crocidura_fuscomurina`
+- `Crocidura_gracilipes`
+- `Crocidura_hildegardeae`
+- `Crocidura_hirta`
+- `Crocidura_jacksoni`
+- `Crocidura_lanosa`
+- `Crocidura_littoralis`
+- `Crocidura_ludia`
+- `Crocidura_luna`
+- `Crocidura_macarthuri`
+- `Crocidura_macowi`
+- `Crocidura_mariquensis`
+- `Crocidura_maurisca`
+- `Crocidura_mdumai`
+- `Crocidura_monax`
+- `Crocidura_montis`
+- `Crocidura_munissii`
+- `Crocidura_mutesae`
+- `Crocidura_nana`
+- `Crocidura_nanilla`
+- `Crocidura_newmarki`
+- `Crocidura_nigricans`
+- `Crocidura_nigrofusca`
+- `Crocidura_niobe`
+- `Crocidura_olivieri`
+- `Crocidura_parvipes`
+- `Crocidura_planiceps`
+- `Crocidura_raineyi`
+- `Crocidura_roosevelti`
+- `Crocidura_russula`
+- `Crocidura_selina`
+- `Crocidura_silacea`
+- `Crocidura_somalica`
+- `Crocidura_stenocephala`
+- `Crocidura_tansaniana`
+- `Crocidura_tarella`
+- `Crocidura_telfordi`
+- `Crocidura_turba`
+- `Crocidura_ultima`
+- `Crocidura_usambarae`
+- `Crocidura_viaria`
+- `Crocidura_voi`
+- `Crocidura_xantippe`
+- `Crocidura_yankariensis`
+- `Crocidura_zaphiri`
+- `Crossarchus_alexandri`
+- `Crossarchus_obscurus`
+- `Cryptomys_hottentotus`
+- `Cynopterus_brachyotis`
+- `Dama_dama`
+- `Damaliscus_lunatus`
+- `Damaliscus_pygargus`
+- `Dasymys_alleni`
+- `Dasymys_incomtus`
+- `Dasymys_medius`
+- `Dasymys_montanus`
+- `Dasymys_rwandae`
+- `Dasymys_sua`
+- `Dasyurus_maculatus`
+- `Dasyurus_viverrinus`
+- `Delanymys_brooksi`
+- `Delphinus_delphis`
+- `Dendrohyrax_arboreus`
+- `Dendrohyrax_dorsalis`
+- `Dendrohyrax_validus`
+- `Dendromus_insignis`
+- `Dendromus_mesomelas`
+- `Dendromus_messorius`
+- `Dendromus_mystacalis`
+- `Dendromus_nyasae`
+- `Dendromus_rogersi`
+- `Deomys_ferrugineus`
+- `Desmomys_harringtoni`
+- `Dologale_dybowskii`
+- `Doryrhina_camerunensis`
+- `Doryrhina_cyclops`
+- `Elaphodus_cephalophus`
+- `Elephantulus_brachyrhynchus`
+- `Elephantulus_fuscipes`
+- `Elephantulus_fuscus`
+- `Elephantulus_myurus`
+- `Elephantulus_rupestris`
+- `Elephas_maximus`
+- `Epomophorus_anselli`
+- `Epomophorus_crypturus`
+- `Epomophorus_dobsonii`
+- `Epomophorus_gambianus`
+- `Epomophorus_labiatus`
+- `Epomophorus_minor`
+- `Epomophorus_pusillus`
+- `Epomophorus_wahlbergi`
+- `Epomops_franqueti`
+- `Equus_africanus`
+- `Equus_zebra`
+- `Erythrocebus_baumstarki`
+- `Eudorcas_rufifrons`
+- `Eulemur_fulvus`
+- `Eumops_auripendulus`
+- `Euxerus_erythropus`
+- `Felis_silvestris`
+- `Feresa_attenuata`
+- `Fukomys_hanangensis`
+- `Fukomys_livingstoni`
+- `Fukomys_mechowii`
+- `Fukomys_ochraceocinereus`
+- `Fukomys_whytei`
+- `Funisciurus_anerythrus`
+- `Funisciurus_carruthersi`
+- `Funisciurus_congicus`
+- `Funisciurus_pyrropus`
+- `Galago_gallarum`
+- `Galago_matschiei`
+- `Galago_moholi`
+- `Galago_senegalensis`
+- `Galagoides_demidoff`
+- `Galagoides_thomasi`
+- `Galegeeska_rufescens`
+- `Gazella_bennettii`
+- `Gazella_dorcas`
+- `Gazella_gazella`
+- `Gazella_spekei`
+- `Genetta_angolensis`
+- `Genetta_fieldiana`
+- `Genetta_genetta`
+- `Genetta_pardina`
+- `Genetta_piscivora`
+- `Genetta_servalina`
+- `Genetta_tigrina`
+- `Genetta_victoriae`
+- `Gerbilliscus_boehmi`
+- `Gerbilliscus_giffardi`
+- `Gerbilliscus_inclusus`
+- `Gerbilliscus_kempii`
+- `Gerbilliscus_leucogaster`
+- `Gerbilliscus_nigricaudus`
+- `Gerbilliscus_phillipsi`
+- `Gerbilliscus_robustus`
+- `Gerbilliscus_validus`
+- `Gerbilliscus_vicinus`
+- `Gerbillus_agag`
+- `Gerbillus_gerbillus`
+- `Gerbillus_harwoodi`
+- `Gerbillus_nanus`
+- `Gerbillus_pulvinatus`
+- `Gerbillus_pusillus`
+- `Gerbillus_pyramidum`
+- `Giraffa_camelopardalis`
+- `Glauconycteris_argentata`
+- `Glauconycteris_beatrix`
+- `Glauconycteris_egeria`
+- `Glauconycteris_gleni`
+- `Glauconycteris_humeralis`
+- `Glauconycteris_kenyacola`
+- `Glauconycteris_poensis`
+- `Glauconycteris_variegata`
+- `Globicephala_macrorhynchus`
+- `Gorilla_gorilla`
+- `Grammomys_cometes`
+- `Grammomys_dolichurus`
+- `Grammomys_dryas`
+- `Grammomys_ibeanus`
+- `Grammomys_macmillani`
+- `Grammomys_polionops`
+- `Grammomys_surdaster`
+- `Grampus_griseus`
+- `Graphiurus_christyi`
+- `Graphiurus_kelleni`
+- `Graphiurus_lorraineus`
+- `Graphiurus_microtis`
+- `Graphiurus_murinus`
+- `Gulo_gulo`
+- `Heliophobius_argenteocinereus`
+- `Heliophobius_kapiti`
+- `Heliosciurus_gambianus`
+- `Heliosciurus_mutabilis`
+- `Heliosciurus_rufobrachium`
+- `Heliosciurus_ruwenzorii`
+- `Heliosciurus_undulatus`
+- `Helogale_hirtula`
+- `Helogale_parvula`
+- `Hemiechinus_collaris`
+- `Herpestes_ichneumon`
+- `Herpestes_ochraceus`
+- `Herpestes_sanguineus`
+- `Heterohyrax_brucei`
+- `Hipposideros_abae`
+- `Hipposideros_beatus`
+- `Hipposideros_caffer`
+- `Hipposideros_fuliginosus`
+- `Hipposideros_megalotis`
+- `Hipposideros_ruber`
+- `Hipposideros_tephrus`
+- `Hippotragus_equinus`
+- `Homo_sapiens`
+- `Hybomys_lunaris`
+- `Hybomys_univittatus`
+- `Hydrictis_maculicollis`
+- `Hyemoschus_aquaticus`
+- `Hylochoerus_meinertzhageni`
+- `Hylomyscus_aeta`
+- `Hylomyscus_alleni`
+- `Hylomyscus_anselli`
+- `Hylomyscus_arcimontensis`
+- `Hylomyscus_denniae`
+- `Hylomyscus_endorobae`
+- `Hylomyscus_kerbispeterhansi`
+- `Hylomyscus_mpungamachagorum`
+- `Hylomyscus_parvus`
+- `Hylomyscus_stanleyi`
+- `Hylomyscus_stella`
+- `Hylomyscus_vulcanorum`
+- `Hypsignathus_monstrosus`
+- `Hypsugo_ariel`
+- `Hypsugo_macrotis`
+- `Hypsugo_savii`
+- `Hystrix_africaeaustralis`
+- `Hystrix_cristata`
+- `Ichneumia_albicauda`
+- `Ictonyx_striatus`
+- `Idiurus_zenkeri`
+- `Indopacetus_pacificus`
+- `Kerivoula_africana`
+- `Kerivoula_argentata`
+- `Kerivoula_cuprosa`
+- `Kerivoula_lanosa`
+- `Kerivoula_phalaena`
+- `Kerivoula_smithii`
+- `Kobus_vardonii`
+- `Kogia_breviceps`
+- `Kogia_sima`
+- `Laephotis_angolensis`
+- `Laephotis_capensis`
+- `Laephotis_kirinyaga`
+- `Laephotis_malagasyensis`
+- `Laephotis_stanleyi`
+- `Laephotis_wintoni`
+- `Lagenodelphis_hosei`
+- `Lavia_frons`
+- `Lemniscomys_barbarus`
+- `Lemniscomys_griselda`
+- `Lemniscomys_macculus`
+- `Lemniscomys_rosalia`
+- `Lemniscomys_striatus`
+- `Lemniscomys_zebra`
+- `Leopardus_pardalis`
+- `Lepus_capensis`
+- `Lepus_europaeus`
+- `Lepus_fagani`
+- `Lepus_habessinicus`
+- `Lepus_microtis`
+- `Lepus_saxatilis`
+- `Leucocephalophus_adersi`
+- `Lophiomys_imhausii`
+- `Lophocebus_albigena`
+- `Lophocebus_johnstoni`
+- `Lophocebus_ugandae`
+- `Lophuromys_ansorgei`
+- `Lophuromys_aquilus`
+- `Lophuromys_dudui`
+- `Lophuromys_flavopunctatus`
+- `Lophuromys_kilonzoi`
+- `Lophuromys_laticeps`
+- `Lophuromys_luteogaster`
+- `Lophuromys_machangui`
+- `Lophuromys_makundii`
+- `Lophuromys_margarettae`
+- `Lophuromys_medicaudatus`
+- `Lophuromys_rahmi`
+- `Lophuromys_rita`
+- `Lophuromys_sabunii`
+- `Lophuromys_sikapusi`
+- `Lophuromys_stanleyi`
+- `Lophuromys_verhageni`
+- `Lophuromys_woosnami`
+- `Lophuromys_zena`
+- `Lupulella_adusta`
+- `Lutra_capensis`
+- `Lutra_congica`
+- `Lynx_rufus`
+- `Macronycteris_commersonii`
+- `Macronycteris_gigas`
+- `Macronycteris_vittata`
+- `Macrophyllum_macrophyllum`
+- `Madoqua_cavendishi`
+- `Madoqua_guentheri`
+- `Madoqua_piacentinii`
+- `Madoqua_saltiana`
+- `Madoqua_thomasi`
+- `Malacomys_longipes`
+- `Mastomys_coucha`
+- `Mastomys_erythroleucus`
+- `Mastomys_natalensis`
+- `Mazama_americana`
+- `Megaloglossus_azagnyi`
+- `Megaloglossus_woermanni`
+- `Megaptera_novaeangliae`
+- `Mesocricetus_auratus`
+- `Mesoplodon_densirostris`
+- `Mesoplodon_ginkgodens`
+- `Micaelamys_namaquensis`
+- `Micropotamogale_ruwenzorii`
+- `Mimetillus_moloneyi`
+- `Miniopterus_africanus`
+- `Miniopterus_arenarius`
+- `Miniopterus_fraterculus`
+- `Miniopterus_inflatus`
+- `Miniopterus_minor`
+- `Miniopterus_mossambicus`
+- `Miniopterus_natalensis`
+- `Miniopterus_orianae`
+- `Miniopterus_schreibersii`
+- `Molossus_rufus`
+- `Monodon_monoceros`
+- `Montemys_delectorum`
+- `Mops_aloysiisabaudiae`
+- `Mops_ansorgei`
+- `Mops_bakarii`
+- `Mops_bemmeleni`
+- `Mops_bivittatus`
+- `Mops_brachypterus`
+- `Mops_chapini`
+- `Mops_condylurus`
+- `Mops_congicus`
+- `Mops_demonstrator`
+- `Mops_leucogaster`
+- `Mops_major`
+- `Mops_midas`
+- `Mops_nanulus`
+- `Mops_nigeriae`
+- `Mops_niveiventer`
+- `Mops_pumilus`
+- `Mops_russatus`
+- `Mops_sarasinorum`
+- `Mops_thersites`
+- `Mops_trevori`
+- `Moschiola_meminna`
+- `Mungos_mungo`
+- `Mus_bufo`
+- `Mus_callewaerti`
+- `Mus_mahomet`
+- `Mus_minutoides`
+- `Mus_musculoides`
+- `Mus_musculus`
+- `Mus_neavei`
+- `Mus_setulosus`
+- `Mus_sorella`
+- `Mus_tenellus`
+- `Mus_triton`
+- `Musonycteris_harrisoni`
+- `Mylomys_dybowskii`
+- `Myocastor_coypus`
+- `Myonycteris_angolensis`
+- `Myonycteris_leptodon`
+- `Myonycteris_relicta`
+- `Myonycteris_torquata`
+- `Myopterus_whitleyi`
+- `Myosorex_babaulti`
+- `Myosorex_blarina`
+- `Myosorex_bururiensis`
+- `Myosorex_geata`
+- `Myosorex_kihaulei`
+- `Myosorex_zinki`
+- `Myotis_albescens`
+- `Myotis_bocagii`
+- `Myotis_ruber`
+- `Myotis_tricolor`
+- `Myotis_welwitschii`
+- `Mystromys_albicaudatus`
+- `Nanger_dama`
+- `Nanger_granti`
+- `Nanger_notatus`
+- `Nanger_petersii`
+- `Nanger_soemmerringii`
+- `Neoromicia_guineensis`
+- `Neoromicia_somalica`
+- `Neoromicia_zuluensis`
+- `Nesotragus_batesi`
+- `Nesotragus_moschatus`
+- `Nycteris_arge`
+- `Nycteris_aurita`
+- `Nycteris_grandis`
+- `Nycteris_hispida`
+- `Nycteris_intermedia`
+- `Nycteris_macrotis`
+- `Nycteris_nana`
+- `Nycteris_thebaica`
+- `Nycteris_woodi`
+- `Nycticebus_coucang`
+- `Nycticeinops_schlieffenii`
+- `Nyctinomops_aurispinosus`
+- `Nyctinomus_aegyptiacus`
+- `Ochromyscus_niveiventris`
+- `Odocoileus_virginianus`
+- `Oenomys_hypoxanthus`
+- `Onychomys_leucogaster`
+- `Orcinus_orca`
+- `Oreotragus_oreotragus`
+- `Oryctolagus_cuniculus`
+- `Oryx_gazella`
+- `Otolemur_garnettii`
+- `Otomops_harrisoni`
+- `Otomops_martiensseni`
+- `Otomys_anchietae`
+- `Otomys_angoniensis`
+- `Otomys_barbouri`
+- `Otomys_dartmouthi`
+- `Otomys_denti`
+- `Otomys_dollmani`
+- `Otomys_irroratus`
+- `Otomys_jacksoni`
+- `Otomys_lacustris`
+- `Otomys_orestes`
+- `Otomys_sungae`
+- `Otomys_thomasi`
+- `Otomys_tropicalis`
+- `Otomys_typus`
+- `Otomys_uzungwensis`
+- `Otomys_zinki`
+- `Otospermophilus_beecheyi`
+- `Ourebia_ourebi`
+- `Panthera_tigris`
+- `Papio_hamadryas`
+- `Papio_kindae`
+- `Papio_papio`
+- `Papio_ursinus`
+- `Paracrocidura_maxima`
+- `Paragalago_cocos`
+- `Paragalago_granti`
+- `Paragalago_orinus`
+- `Paragalago_rondoensis`
+- `Paragalago_zanzibaricus`
+- `Paraxerus_alexandri`
+- `Paraxerus_boehmi`
+- `Paraxerus_cepapi`
+- `Paraxerus_flavovittis`
+- `Paraxerus_lucifer`
+- `Paraxerus_ochraceus`
+- `Paraxerus_palliatus`
+- `Paraxerus_vexillarius`
+- `Pedetes_capensis`
+- `Pedetes_surdaster`
+- `Pelomys_campanae`
+- `Pelomys_fallax`
+- `Pelomys_hopkinsi`
+- `Pelomys_isseli`
+- `Pelomys_minor`
+- `Peponocephala_electra`
+- `Perameles_nasuta`
+- `Perodicticus_ibeanus`
+- `Perodicticus_potto`
+- `Petrodromus_tetradactylus`
+- `Phacochoerus_aethiopicus`
+- `Phataginus_tetradactylus`
+- `Philantomba_maxwellii`
+- `Philantomba_monticola`
+- `Physeter_macrocephalus`
+- `Piliocolobus_badius`
+- `Piliocolobus_foai`
+- `Piliocolobus_gordonorum`
+- `Piliocolobus_kirkii`
+- `Piliocolobus_pennantii`
+- `Piliocolobus_rufomitratus`
+- `Piliocolobus_semlikiensis`
+- `Piliocolobus_tephrosceles`
+- `Pipistrellus_aero`
+- `Pipistrellus_hesperidus`
+- `Pipistrellus_inexspectatus`
+- `Pipistrellus_kuhlii`
+- `Pipistrellus_nanulus`
+- `Pipistrellus_permixtus`
+- `Pipistrellus_pipistrellus`
+- `Pipistrellus_rusticus`
+- `Platymops_setiger`
+- `Poecilogale_albinucha`
+- `Poelagus_marjorita`
+- `Poemys_melanotis`
+- `Poemys_nyikae`
+- `Potamochoerus_larvatus`
+- `Potamochoerus_porcus`
+- `Potamogale_velox`
+- `Praomys_daltoni`
+- `Praomys_degraaffi`
+- `Praomys_hartwigi`
+- `Praomys_jacksoni`
+- `Praomys_misonnei`
+- `Praomys_morio`
+- `Praomys_rostratus`
+- `Praomys_tullbergi`
+- `Pronolagus_rupestris`
+- `Proteles_septentrionalis`
+- `Protoxerus_stangeri`
+- `Pseudorca_crassidens`
+- `Pseudoromicia_kityoi`
+- `Pseudoromicia_nyanza`
+- `Pseudoromicia_rendalli`
+- `Pseudoromicia_tenuipinnis`
+- `Pteropus_comorensis`
+- `Pteropus_seychellensis`
+- `Pteropus_voeltzkowi`
+- `Rangifer_tarandus`
+- `Raphicerus_sharpei`
+- `Rattus_norvegicus`
+- `Rattus_rattus`
+- `Redunca_arundinum`
+- `Redunca_fulvorufula`
+- `Rhabdomys_dilectus`
+- `Rhabdomys_pumilio`
+- `Rhinolophus_acrotis`
+- `Rhinolophus_alcyone`
+- `Rhinolophus_blasii`
+- `Rhinolophus_capensis`
+- `Rhinolophus_clivosus`
+- `Rhinolophus_darlingi`
+- `Rhinolophus_deckenii`
+- `Rhinolophus_denti`
+- `Rhinolophus_eloquens`
+- `Rhinolophus_fumigatus`
+- `Rhinolophus_hildebrandtii`
+- `Rhinolophus_hilli`
+- `Rhinolophus_hillorum`
+- `Rhinolophus_landeri`
+- `Rhinolophus_lobatus`
+- `Rhinolophus_maclaudi`
+- `Rhinolophus_maendeleo`
+- `Rhinolophus_namuli`
+- `Rhinolophus_ruwenzorii`
+- `Rhinolophus_simulator`
+- `Rhinolophus_swinnyi`
+- `Rhinolophus_webalai`
+- `Rhinopoma_cystops`
+- `Rhinopoma_hardwickii`
+- `Rhynchocyon_chrysopygus`
+- `Rhynchocyon_cirnei`
+- `Rhynchocyon_petersi`
+- `Rhynchocyon_stuhlmanni`
+- `Rhynchocyon_udzungwensis`
+- `Rhynchogale_melleri`
+- `Rousettus_aegyptiacus`
+- `Rungwecebus_kipunji`
+- `Ruwenzorisorex_suncoides`
+- `Saccolaimus_peli`
+- `Saccostomus_campestris`
+- `Saccostomus_mearnsi`
+- `Saccostomus_umbriventer`
+- `Sauromys_petrophilus`
+- `Sciurus_granatensis`
+- `Sciurus_niger`
+- `Scotoecus_albigula`
+- `Scotoecus_albofuscus`
+- `Scotoecus_hindei`
+- `Scotoecus_hirundo`
+- `Scotonycteris_bergmansi`
+- `Scotophilus_altilis`
+- `Scotophilus_andrewreborii`
+- `Scotophilus_colias`
+- `Scotophilus_dinganii`
+- `Scotophilus_leucogaster`
+- `Scotophilus_livingstonii`
+- `Scotophilus_nigrita`
+- `Scotophilus_nigritellus`
+- `Scotophilus_nucella`
+- `Scotophilus_nux`
+- `Scotophilus_trujilloi`
+- `Scotophilus_viridis`
+- `Scutisorex_somereni`
+- `Serengetimys_pernanus`
+- `Smutsia_gigantea`
+- `Smutsia_temminckii`
+- `Sorex_monticolus`
+- `Sousa_chinensis`
+- `Sousa_plumbea`
+- `Steatomys_parvus`
+- `Steatomys_pratensis`
+- `Stenella_attenuata`
+- `Stenella_coeruleoalba`
+- `Stenella_longirostris`
+- `Steno_bredanensis`
+- `Stenonycteris_lanosa`
+- `Stochomys_longicaudatus`
+- `Suncus_aequatorius`
+- `Suncus_hututsi`
+- `Suncus_infinitesimus`
+- `Suncus_lixa`
+- `Suncus_megalurus`
+- `Suncus_murinus`
+- `Suncus_varilla`
+- `Surdisorex_norae`
+- `Surdisorex_polulus`
+- `Surdisorex_schlitteri`
+- `Sus_scrofa`
+- `Sylvisorex_granti`
+- `Sylvisorex_howelli`
+- `Sylvisorex_johnstoni`
+- `Sylvisorex_lunaris`
+- `Sylvisorex_vulcanorum`
+- `Tachyglossus_aculeatus`
+- `Tachyoryctes_splendens`
+- `Tadarida_brasiliensis`
+- `Tadarida_fulminans`
+- `Tadarida_lobata`
+- `Tadarida_teniotis`
+- `Tadarida_ventralis`
+- `Talpa_europaea`
+- `Taphozous_hamiltoni`
+- `Taphozous_hildegardeae`
+- `Taphozous_mauritianus`
+- `Taphozous_nudiventris`
+- `Taphozous_perforatus`
+- `Taterillus_congicus`
+- `Taterillus_emini`
+- `Thallomys_loringi`
+- `Thallomys_paedulcus`
+- `Thamnomys_kempi`
+- `Thamnomys_kuru`
+- `Thamnomys_venustus`
+- `Thryonomys_gregorianus`
+- `Thylogale_billardierii`
+- `Tonkinomys_daovantieni`
+- `Tragelaphus_buxtoni`
+- `Tragelaphus_derbianus`
+- `Tragelaphus_sylvaticus`
+- `Triaenops_afer`
+- `Triaenops_persicus`
+- `Trichosurus_vulpecula`
+- `Tursiops_aduncus`
+- `Uranomys_ruddi`
+- `Vansonia_rueppellii`
+- `Vulpes_rueppellii`
+- `Vulpes_vulpes`
+- `Zalophus_californianus`
+- `Zelotomys_hildegardeae`
+- `Ziphius_cavirostris`
+
+## birds (769 unresolved of 830)
+
+- `Accipiter rufiventris`
+- `Accipiter tachiro`
+- `Acrocephalus arundinaceus`
+- `Acrocephalus gracilirostris`
+- `Acrocephalus rufescens`
+- `Acrocephalus schoenobaenus`
+- `Acrocephalus scirpaceus`
+- `Agapornis pullarius`
+- `Alcedo quadribrachys`
+- `Alcedo semitorquata`
+- `Amadina fasciata`
+- `Amaurornis flavirostra`
+- `Amblyospiza albifrons`
+- `Anaplectes rubriceps`
+- `Anas capensis`
+- `Anas sparsa`
+- `Andropadus importunus`
+- `Anomalospiza imberbis`
+- `Anser anser`
+- `Anthoscopus caroli`
+- `Anthreptes orientalis`
+- `Anthreptes rectirostris`
+- `Anthus cinnamomeus`
+- `Anthus leucophrys`
+- `Apalis argentea`
+- `Apalis binotata`
+- `Apalis cinerea`
+- `Apalis flavida`
+- `Apalis jacksoni`
+- `Apalis personata`
+- `Apalis porphyrolaema`
+- `Apalis rufogularis`
+- `Apaloderma narina`
+- `Apaloderma vittatum`
+- `Apus affinis`
+- `Apus apus`
+- `Apus barbatus`
+- `Apus caffer`
+- `Aquila africana`
+- `Aquila heliaca`
+- `Aquila nipalensis`
+- `Aquila pomarina`
+- `Aquila spilogaster`
+- `Ardea melanocephala`
+- `Ardea purpurea`
+- `Ardeola ralloides`
+- `Ardeola rufiventris`
+- `Arenaria interpres`
+- `Arizelocichla kikuyuensis`
+- `Arizelocichla masukuensis`
+- `Arizelocichla milanjensis`
+- `Arizelocichla nigriceps`
+- `Arizelocichla striifacies`
+- `Asio capensis`
+- `Atimastillas flavicollis`
+- `Baeopogon indicator`
+- `Balearica pavonina`
+- `Bathmocercus rufus`
+- `Batis diops`
+- `Batis molitor`
+- `Batis perkeo`
+- `Bias musicus`
+- `Bleda syndactylus`
+- `Bocagia minuta`
+- `Bradornis microrhynchus`
+- `Bradornis pallidus`
+- `Bradypterus baboecala`
+- `Bradypterus carpalis`
+- `Bradypterus centralis`
+- `Bradypterus cinnamomeus`
+- `Bradypterus grandis`
+- `Bradypterus graueri`
+- `Bradypterus lopezi`
+- `Bubalornis niger`
+- `Bubo africanus`
+- `Bubo cinerascens`
+- `Buccanodon duchaillui`
+- `Buphagus africanus`
+- `Burhinus vermiculatus`
+- `Butastur rufipennis`
+- `Buteo auguralis`
+- `Buteo buteo`
+- `Buteo oreophilus`
+- `Bycanistes bucinator`
+- `Bycanistes subcylindricus`
+- `Cairina moschata`
+- `Calamonastes simplex`
+- `Calamonastes undosus`
+- `Calamonastides gracilirostris`
+- `Calandrella cinerea`
+- `Calendulauda africanoides`
+- `Calendulauda poecilosterna`
+- `Calidris ferruginea`
+- `Calidris minuta`
+- `Calidris temminckii`
+- `Camaroptera brachyura`
+- `Camaroptera brevicaudata`
+- `Camaroptera chloronota`
+- `Campephaga flava`
+- `Campephaga petiti`
+- `Campethera maculosa`
+- `Campethera nubica`
+- `Campethera taeniolaema`
+- `Campocolinus coqui`
+- `Caprimulgus europaeus`
+- `Caprimulgus fossii`
+- `Caprimulgus inornatus`
+- `Caprimulgus pectoralis`
+- `Caprimulgus poliocephalus`
+- `Caprimulgus vexillarius`
+- `Cecropis abyssinica`
+- `Cecropis daurica`
+- `Cecropis semirufa`
+- `Cecropis senegalensis`
+- `Centropus grillii`
+- `Centropus monachus`
+- `Centropus senegalensis`
+- `Centropus superciliosus`
+- `Cercococcyx montanus`
+- `Ceuthmochares aereus`
+- `Ceuthmochares australis`
+- `Chalcomitra amethystina`
+- `Chalcomitra hunteri`
+- `Chalcomitra rubescens`
+- `Chalcomitra senegalensis`
+- `Chamaetylas poliophrys`
+- `Charadrius asiaticus`
+- `Charadrius hiaticula`
+- `Charadrius leschenaultii`
+- `Charadrius pecuarius`
+- `Charadrius tricollaris`
+- `Chlidonias hybrida`
+- `Chlidonias leucopterus`
+- `Chlorocichla flaviventris`
+- `Chlorophoneus bocagei`
+- `Chlorophoneus multicolor`
+- `Chlorophoneus sulfureopectus`
+- `Chloropicus namaquus`
+- `Chroicocephalus genei`
+- `Chroicocephalus ridibundus`
+- `Chrysococcyx caprius`
+- `Chrysococcyx cupreus`
+- `Chrysococcyx flavigularis`
+- `Chrysococcyx klaas`
+- `Cichladusa arquata`
+- `Cichladusa guttata`
+- `Ciconia microscelis`
+- `Cinnyricinclus leucogaster`
+- `Cinnyris afer`
+- `Cinnyris bifasciatus`
+- `Cinnyris chloropygius`
+- `Cinnyris cupreus`
+- `Cinnyris erythrocercus`
+- `Cinnyris mariquensis`
+- `Cinnyris mediocris`
+- `Cinnyris nectarinioides`
+- `Cinnyris pembae`
+- `Cinnyris pulchellus`
+- `Cinnyris regius`
+- `Cinnyris reichenowi`
+- `Cinnyris stuhlmanni`
+- `Cinnyris superbus`
+- `Cinnyris tsavoensis`
+- `Cinnyris venustus`
+- `Circaetus beaudouini`
+- `Circaetus cinerascens`
+- `Circaetus cinereus`
+- `Circaetus pectoralis`
+- `Circus aeruginosus`
+- `Circus macrourus`
+- `Circus pygargus`
+- `Circus ranivorus`
+- `Cisticola aridulus`
+- `Cisticola ayresii`
+- `Cisticola brachypterus`
+- `Cisticola brunnescens`
+- `Cisticola cantans`
+- `Cisticola carruthersi`
+- `Cisticola chiniana`
+- `Cisticola chubbi`
+- `Cisticola cinereolus`
+- `Cisticola erythrops`
+- `Cisticola galactotes`
+- `Cisticola hunteri`
+- `Cisticola juncidis`
+- `Cisticola marginatus`
+- `Cisticola natalensis`
+- `Cisticola pipiens`
+- `Cisticola robustus`
+- `Cisticola troglodytes`
+- `Cisticola woosnami`
+- `Clamator glandarius`
+- `Clamator jacobinus`
+- `Clamator levaillantii`
+- `Coccopygia melanotis`
+- `Coccopygia quartinia`
+- `Colius leucocephalus`
+- `Colius striatus`
+- `Columba arquatrix`
+- `Columba iriditorques`
+- `Columba larvata`
+- `Columba livia`
+- `Coracias abyssinicus`
+- `Coracias garrulus`
+- `Coracias naevius`
+- `Coracina caesia`
+- `Coracina pectoralis`
+- `Corvinella corvina`
+- `Corvus albicollis`
+- `Corvus capensis`
+- `Corvus rhipidurus`
+- `Corvus splendens`
+- `Corythaixoides leucogaster`
+- `Corythaixoides personatus`
+- `Corythornis cristatus`
+- `Cossypha albicapillus`
+- `Cossypha archeri`
+- `Cossypha cyanocampter`
+- `Cossypha heuglini`
+- `Cossypha natalensis`
+- `Cossypha niveicapilla`
+- `Cossypha polioptera`
+- `Cossypha semirufa`
+- `Cossyphicula roberti`
+- `Coturnix coturnix`
+- `Creatophora cinerea`
+- `Crex egregia`
+- `Crinifer zonurus`
+- `Criniger calurus`
+- `Crithagra atrogularis`
+- `Crithagra buchanani`
+- `Crithagra burtoni`
+- `Crithagra capistrata`
+- `Crithagra citrinelloides`
+- `Crithagra dorsostriata`
+- `Crithagra frontalis`
+- `Crithagra hyposticta`
+- `Crithagra mozambica`
+- `Crithagra reichenowi`
+- `Crithagra striolata`
+- `Crithagra sulphurata`
+- `Cryptospiza jacksoni`
+- `Cryptospiza reichenovii`
+- `Cryptospiza shelleyi`
+- `Cuculus canorus`
+- `Cuculus clamosus`
+- `Cuculus gularis`
+- `Cuculus solitarius`
+- `Cursorius somalensis`
+- `Cursorius temminckii`
+- `Cyanomitra alinae`
+- `Cyanomitra olivacea`
+- `Cyanomitra veroxii`
+- `Cyanomitra verticalis`
+- `Cypsiurus parvus`
+- `Deleornis axillaris`
+- `Dendrocygna bicolor`
+- `Dendrocygna viduata`
+- `Dendropicos elliotii`
+- `Dendropicos fuscescens`
+- `Dendropicos goertae`
+- `Dendropicos griseocephalus`
+- `Dendropicos spodocephalus`
+- `Dessonornis caffer`
+- `Dicrurus adsimilis`
+- `Dinemellia dinemelli`
+- `Dioptrornis fischeri`
+- `Drepanorhynchus reichenowi`
+- `Dromas ardeola`
+- `Drymocichla incana`
+- `Dryoscopus angolensis`
+- `Dryoscopus cubla`
+- `Dryoscopus gambensis`
+- `Dyaphorophyia castanea`
+- `Egretta ardesiaca`
+- `Egretta dimorpha`
+- `Egretta gularis`
+- `Egretta intermedia`
+- `Elanus caeruleus`
+- `Elminia albicauda`
+- `Elminia albiventris`
+- `Elminia albonotata`
+- `Elminia longicauda`
+- `Emberiza flaviventris`
+- `Emberiza tahapisi`
+- `Eminia lepida`
+- `Empidornis semipartitus`
+- `Eremomela icteropygialis`
+- `Eremopterix leucopareia`
+- `Erythropygia hartlaubi`
+- `Erythropygia leucophrys`
+- `Erythropygia quadrivirgata`
+- `Estrilda astrild`
+- `Estrilda atricapilla`
+- `Estrilda erythronotos`
+- `Estrilda kandti`
+- `Estrilda nonnula`
+- `Estrilda paludicola`
+- `Estrilda rhodopyga`
+- `Estrilda troglodytes`
+- `Euodice cantans`
+- `Euplectes afer`
+- `Euplectes albonotatus`
+- `Euplectes ardens`
+- `Euplectes axillaris`
+- `Euplectes capensis`
+- `Euplectes franciscanus`
+- `Euplectes gierowii`
+- `Euplectes hartlaubi`
+- `Euplectes hordeaceus`
+- `Euplectes jacksoni`
+- `Euplectes nigroventris`
+- `Euplectes orix`
+- `Euplectes progne`
+- `Eupodotis senegalensis`
+- `Eurillas curvirostris`
+- `Eurillas gracilis`
+- `Eurillas latirostris`
+- `Eurillas virens`
+- `Eurocephalus ruppelli`
+- `Eurystomus glaucurus`
+- `Euschistospiza cinereovinacea`
+- `Falco ardosiaceus`
+- `Falco chicquera`
+- `Falco cuvierii`
+- `Falco naumanni`
+- `Falco rupicoloides`
+- `Falco subbuteo`
+- `Falco tinnunculus`
+- `Fulica cristata`
+- `Gallinago gallinago`
+- `Gallinago nigripennis`
+- `Gallinula chloropus`
+- `Gallus gallus`
+- `Gelochelidon nilotica`
+- `Geokichla piaggiae`
+- `Glareola nordmanni`
+- `Glareola nuchalis`
+- `Glareola pratincola`
+- `Glaucidium perlatum`
+- `Glaucidium tephronotum`
+- `Graueria vittata`
+- `Guttera pucherani`
+- `Gymnobucco bonapartei`
+- `Gymnoris pyrgita`
+- `Gypohierax angolensis`
+- `Gyps rueppellii`
+- `Halcyon albiventris`
+- `Halcyon badia`
+- `Halcyon chelicuti`
+- `Halcyon leucocephala`
+- `Halcyon malimbica`
+- `Halcyon senegalensis`
+- `Halcyon senegaloides`
+- `Hedydipna collaris`
+- `Hieraaetus ayresii`
+- `Hieraaetus pennatus`
+- `Hieraaetus wahlbergi`
+- `Himantopus himantopus`
+- `Hippolais icterina`
+- `Hirundo aethiopica`
+- `Hirundo angolensis`
+- `Hirundo rustica`
+- `Hirundo smithii`
+- `Histurgops ruficauda`
+- `Hylopsar purpureiceps`
+- `Hypargos niveoguttatus`
+- `Ichthyaetus hemprichii`
+- `Ichthyaetus ichthyaetus`
+- `Iduna natalensis`
+- `Iduna pallida`
+- `Iduna similis`
+- `Illadopsis albipectus`
+- `Illadopsis pyrrhoptera`
+- `Indicator indicator`
+- `Indicator meliphilus`
+- `Indicator minor`
+- `Irania gutturalis`
+- `Ispidina picta`
+- `Kakamega poliothorax`
+- `Kaupifalco monogrammicus`
+- `Kupeornis rufocinctus`
+- `Lagonosticta rubricata`
+- `Lagonosticta senegala`
+- `Lamprotornis chalybaeus`
+- `Lamprotornis chloropterus`
+- `Lamprotornis fischeri`
+- `Lamprotornis hildebrandti`
+- `Lamprotornis purpuroptera`
+- `Lamprotornis regius`
+- `Lamprotornis splendidus`
+- `Lamprotornis superbus`
+- `Lamprotornis unicolor`
+- `Laniarius aethiopicus`
+- `Laniarius erythrogaster`
+- `Laniarius ferrugineus`
+- `Laniarius fuelleborni`
+- `Laniarius funebris`
+- `Laniarius luehderi`
+- `Laniarius major`
+- `Laniarius mufumbiri`
+- `Laniarius poensis`
+- `Laniarius willardi`
+- `Lanius cabanisi`
+- `Lanius collaris`
+- `Lanius collurio`
+- `Lanius dorsalis`
+- `Lanius excubitoroides`
+- `Lanius humeralis`
+- `Lanius isabellinus`
+- `Lanius mackinnoni`
+- `Lanius phoenicuroides`
+- `Limosa limosa`
+- `Lissotis hartlaubii`
+- `Lissotis melanogaster`
+- `Lonchura bicolor`
+- `Lonchura cucullata`
+- `Lophoceros alboterminatus`
+- `Lophoceros camurus`
+- `Lophoceros fasciatus`
+- `Lophoceros nasutus`
+- `Lophotis gindiana`
+- `Lybius bidentatus`
+- `Lybius guifsobalito`
+- `Lybius leucocephalus`
+- `Lybius melanopterus`
+- `Macheiramphus alcinus`
+- `Macronyx ameliae`
+- `Macronyx aurantiigula`
+- `Macronyx croceus`
+- `Malaconotus blanchoti`
+- `Malaconotus lagdeni`
+- `Malimbus rubricollis`
+- `Mandingoa nitidula`
+- `Megabyas flammulatus`
+- `Megaceryle maxima`
+- `Melaenornis ardesiacus`
+- `Melaenornis edolioides`
+- `Melaenornis pammelaina`
+- `Melierax metabates`
+- `Melierax poliopterus`
+- `Melocichla mentalis`
+- `Merops albicollis`
+- `Merops apiaster`
+- `Merops bullockoides`
+- `Merops bulocki`
+- `Merops gularis`
+- `Merops hirundineus`
+- `Merops oreobates`
+- `Merops persicus`
+- `Merops pusillus`
+- `Merops superciliosus`
+- `Merops variegatus`
+- `Microcarbo africanus`
+- `Micronisus gabar`
+- `Microparra capensis`
+- `Milvus aegyptius`
+- `Mirafra hypermetra`
+- `Mirafra javanica`
+- `Monticola rufocinereus`
+- `Monticola saxatilis`
+- `Motacilla aguimp`
+- `Motacilla capensis`
+- `Motacilla clara`
+- `Motacilla flava`
+- `Muscicapa adusta`
+- `Muscicapa aquatica`
+- `Muscicapa caerulescens`
+- `Muscicapa cassini`
+- `Muscicapa comitata`
+- `Muscicapa lendu`
+- `Muscicapa striata`
+- `Musophaga rossae`
+- `Mycteria ibis`
+- `Myioparus plumbeus`
+- `Myrmecocichla aethiops`
+- `Myrmecocichla nigra`
+- `Nectarinia famosa`
+- `Nectarinia johnstoni`
+- `Nectarinia kilimensis`
+- `Nectarinia purpureiventris`
+- `Nectarinia tacazze`
+- `Neocossyphus poensis`
+- `Neocossyphus rufus`
+- `Neotis denhami`
+- `Nesocharis ansorgei`
+- `Nesocharis capistrata`
+- `Netta erythrophthalma`
+- `Nicator chloris`
+- `Nigrita canicapillus`
+- `Nigrita fusconotus`
+- `Nilaus afer`
+- `Numenius phaeopus`
+- `Nycticorax nycticorax`
+- `Odontospiza caniceps`
+- `Oena capensis`
+- `Oenanthe familiaris`
+- `Oenanthe isabellina`
+- `Oenanthe lugubris`
+- `Oenanthe oenanthe`
+- `Oenanthe pileata`
+- `Oenanthe pleschanka`
+- `Onychognathus morio`
+- `Onychognathus salvadorii`
+- `Onychognathus tenuirostris`
+- `Onychognathus walleri`
+- `Oreolais ruwenzorii`
+- `Oriolus auratus`
+- `Oriolus brachyrynchus`
+- `Oriolus larvatus`
+- `Oriolus oriolus`
+- `Oriolus percivali`
+- `Ortygornis sephaena`
+- `Otus senegalensis`
+- `Pandion haliaetus`
+- `Pardipicus caroli`
+- `Parmoptila jamesoni`
+- `Parus albiventris`
+- `Parus fasciiventer`
+- `Parus funereus`
+- `Parus leucomelas`
+- `Parus thruppi`
+- `Passer domesticus`
+- `Passer eminibey`
+- `Passer gongonensis`
+- `Passer griseus`
+- `Passer rufocinctus`
+- `Passer shelleyi`
+- `Passer suahelicus`
+- `Pavo cristatus`
+- `Pelecanus rufescens`
+- `Pentholaea arnotti`
+- `Pernis apivorus`
+- `Phalacrocorax carbo`
+- `Phoeniconaias minor`
+- `Phoenicopterus roseus`
+- `Phoeniculus bollei`
+- `Phoeniculus purpureus`
+- `Phyllastrephus cabanisi`
+- `Phyllastrephus fischeri`
+- `Phyllastrephus flavostriatus`
+- `Phyllolais pulchella`
+- `Phylloscopus laetus`
+- `Phylloscopus trochilus`
+- `Phylloscopus umbrovirens`
+- `Pinarochroa sordida`
+- `Pitta angolensis`
+- `Platalea alba`
+- `Platysteira concreta`
+- `Platysteira cyanea`
+- `Platysteira peltata`
+- `Plegadis falcinellus`
+- `Plocepasser donaldsoni`
+- `Plocepasser mahali`
+- `Plocepasser superciliosus`
+- `Ploceus alienus`
+- `Ploceus aurantius`
+- `Ploceus baglafecht`
+- `Ploceus bicolor`
+- `Ploceus bojeri`
+- `Ploceus castaneiceps`
+- `Ploceus castanops`
+- `Ploceus graueri`
+- `Ploceus insignis`
+- `Ploceus intermedius`
+- `Ploceus jacksoni`
+- `Ploceus luteolus`
+- `Ploceus melanocephalus`
+- `Ploceus melanogaster`
+- `Ploceus nigerrimus`
+- `Ploceus nigricollis`
+- `Ploceus ocularis`
+- `Ploceus pelzelni`
+- `Ploceus rubiginosus`
+- `Ploceus spekei`
+- `Ploceus subaureus`
+- `Ploceus superciliosus`
+- `Ploceus velatus`
+- `Ploceus vitellinus`
+- `Ploceus weynsi`
+- `Ploceus xanthops`
+- `Pluvialis squatarola`
+- `Poeoptera lugubris`
+- `Poeoptera sharpii`
+- `Poeoptera stuhlmanni`
+- `Pogoniulus bilineatus`
+- `Pogoniulus chrysoconus`
+- `Pogoniulus coryphaea`
+- `Pogoniulus scolopaceus`
+- `Pogoniulus subsulphureus`
+- `Pogonocichla stellata`
+- `Poicephalus meyeri`
+- `Poicephalus rufiventris`
+- `Polihierax semitorquatus`
+- `Polyboroides typus`
+- `Porphyrio alleni`
+- `Porphyrio porphyrio`
+- `Prinia bairdii`
+- `Prinia subflava`
+- `Prionops plumatus`
+- `Prionops poliolophus`
+- `Prionops retzii`
+- `Prodotiscus regulus`
+- `Psalidoprocne albiceps`
+- `Psalidoprocne pristoptera`
+- `Pseudalethe poliocephala`
+- `Pseudalethe poliophrys`
+- `Pseudhirundo griseopyga`
+- `Pseudoalcippe abyssinica`
+- `Pseudoalcippe atriceps`
+- `Pseudocalyptomena graueri`
+- `Pseudonigrita arnaudi`
+- `Pseudonigrita cabanisi`
+- `Pternistis afer`
+- `Pternistis hildebrandti`
+- `Pternistis icterorhynchus`
+- `Pternistis jacksoni`
+- `Pternistis leucoscepus`
+- `Pternistis nobilis`
+- `Pternistis rufopictus`
+- `Pternistis squamatus`
+- `Pterocles decoratus`
+- `Pterocles exustus`
+- `Pterocles gutturalis`
+- `Pterocles lichtensteinii`
+- `Ptilopsis granti`
+- `Ptilostomus afer`
+- `Ptyonoprogne fuligula`
+- `Ptyonoprogne rupestris`
+- `Pycnonotus barbatus`
+- `Pytilia melba`
+- `Quelea cardinalis`
+- `Quelea erythrops`
+- `Quelea quelea`
+- `Rallus caerulescens`
+- `Recurvirostra avosetta`
+- `Rhinopomastus cyanomelas`
+- `Rhinopomastus minor`
+- `Rhinoptilus africanus`
+- `Rhinoptilus chalcopterus`
+- `Rhinoptilus cinctus`
+- `Riparia cincta`
+- `Riparia paludicola`
+- `Riparia riparia`
+- `Rostratula benghalensis`
+- `Ruwenzorornis johnstoni`
+- `Rynchops flavirostris`
+- `Sarkidiornis melanotos`
+- `Sarothrura elegans`
+- `Sarothrura pulchra`
+- `Saxicola rubetra`
+- `Saxicola torquatus`
+- `Schistolais leucopogon`
+- `Scleroptila shelleyi`
+- `Scopus umbretta`
+- `Serinus flavivertex`
+- `Sheppardia aequatorialis`
+- `Spatula clypeata`
+- `Spatula hottentota`
+- `Spatula querquedula`
+- `Spermophaga poliogenys`
+- `Spermophaga ruficapilla`
+- `Spilopelia senegalensis`
+- `Sporopipes frontalis`
+- `Stactolaema leucotis`
+- `Stelgidillas gracilirostris`
+- `Stephanoaetus coronatus`
+- `Sternula albifrons`
+- `Stizorhina fraseri`
+- `Streptopelia capicola`
+- `Streptopelia decipiens`
+- `Streptopelia lugens`
+- `Streptopelia semitorquata`
+- `Streptopelia vinacea`
+- `Strix woodfordii`
+- `Struthio molybdophanes`
+- `Sylvia boehmi`
+- `Sylvia borin`
+- `Sylvia lugens`
+- `Sylvietta brachyura`
+- `Sylvietta leucophrys`
+- `Sylvietta virens`
+- `Sylvietta whytii`
+- `Tachybaptus ruficollis`
+- `Tachymarptis aequatorialis`
+- `Tauraco corythaix`
+- `Tauraco hartlaubi`
+- `Tauraco leucolophus`
+- `Tauraco livingstonii`
+- `Tauraco porphyreolophus`
+- `Tauraco schalowi`
+- `Tauraco schuettii`
+- `Tchagra australis`
+- `Tchagra jamesi`
+- `Tchagra senegalus`
+- `Telacanthura ussheri`
+- `Telophorus cruentus`
+- `Telophorus dohertyi`
+- `Terathopius ecaudatus`
+- `Terpsiphone rufiventer`
+- `Terpsiphone viridis`
+- `Thalasseus bengalensis`
+- `Thalasseus bergii`
+- `Thalassornis leuconotus`
+- `Thamnolaea cinnamomeiventris`
+- `Tmetothylacus tenellus`
+- `Tockus deckeni`
+- `Tockus erythrorhynchus`
+- `Tockus ruahae`
+- `Torgos tracheliotos`
+- `Trachyphonus darnaudii`
+- `Trachyphonus erythrocephalus`
+- `Trachyphonus purpuratus`
+- `Trachyphonus vaillantii`
+- `Treron calvus`
+- `Tricholaema diademata`
+- `Tricholaema lacrymosa`
+- `Tricholaema melanocephala`
+- `Trigonoceps occipitalis`
+- `Tringa erythropus`
+- `Tringa glareola`
+- `Tringa nebularia`
+- `Tringa ochropus`
+- `Tringa stagnatilis`
+- `Trochocercus cyanomelas`
+- `Turdoides hartlaubii`
+- `Turdoides hypoleuca`
+- `Turdoides jardineii`
+- `Turdoides melanops`
+- `Turdoides plebejus`
+- `Turdoides rubiginosa`
+- `Turdoides sharpei`
+- `Turdus abyssinicus`
+- `Turdus helleri`
+- `Turdus olivaceus`
+- `Turdus pelios`
+- `Turdus tephronotus`
+- `Turtur abyssinicus`
+- `Turtur afer`
+- `Turtur chalcospilos`
+- `Turtur tympanistria`
+- `Tyto alba`
+- `Upupa africana`
+- `Uraeginthus angolensis`
+- `Uraeginthus bengalus`
+- `Uraeginthus cyanocephalus`
+- `Uraeginthus ianthinogaster`
+- `Urocolius macrourus`
+- `Urolestes melanoleucus`
+- `Urorhipis rufifrons`
+- `Urosphena neumanni`
+- `Vanellus armatus`
+- `Vanellus crassirostris`
+- `Vanellus lugubris`
+- `Vanellus melanopterus`
+- `Vanellus senegallus`
+- `Vanellus spinosus`
+- `Vanellus tectus`
+- `Vidua chalybeata`
+- `Vidua fischeri`
+- `Vidua hypocherina`
+- `Vidua macroura`
+- `Vidua paradisaea`
+- `Zosterops anderssoni`
+- `Zosterops flavilateralis`
+- `Zosterops kikuyuensis`
+- `Zosterops senegalensis`
+- `Zosterops silvanus`
+- `Zosterops stuhlmanni`
+
+## fauna (872 unresolved of 875)
+
+- `Abisara neavei`
+- `Abisares depressus`
+- `Abisares viridipenne`
+- `Abudefduf sexfasciatus`
+- `Abudefduf sparoides`
+- `Acanthocephala terminalis`
+- `Acanthocercus ugandaensis`
+- `Acanthothelphusa niloticus`
+- `Acanthurus nigricauda`
+- `Acanthurus nigrofuscus`
+- `Acanthurus triostegus`
+- `Acanthurus xanthopterus`
+- `Achaea lienardi`
+- `Acherontia atropos`
+- `Acisoma trifidum`
+- `Acontia discoidea`
+- `Acraea bonasia`
+- `Acraea cabira`
+- `Acraea encedana`
+- `Acraea encedon`
+- `Acraea endoscota`
+- `Acraea insignis`
+- `Acraea jodutta`
+- `Acraea pharsalus`
+- `Acropsilus perminutus`
+- `Adolfus africanus`
+- `Adolfus jacksoni`
+- `Adolfus kibonotensis`
+- `Aenictus eugenii`
+- `Aethriamanta rezia`
+- `Afroanomalia pseudoclistopyga`
+- `Afroanthracites viridis`
+- `Afrolychas burdoi`
+- `Agama dodomae`
+- `Agama finchi`
+- `Agama lionotus`
+- `Agama mwanzae`
+- `Agoma trimenii`
+- `Agriocnemis maclachlani`
+- `Agriocnemis victoria`
+- `Agrius convolvuli`
+- `Agrotera citrina`
+- `Allocnemis nigripes`
+- `Allograpta amphotera`
+- `Altica lythri`
+- `Amauris niavius`
+- `Amauris ochlea`
+- `Amblypsilopus pallidicornis`
+- `Amegilla`
+- `Amerila vitrea`
+- `Amietia nutti`
+- `Amnirana galamensis`
+- `Amphicallia bellatrix`
+- `Amphiprion akallopisos`
+- `Amphiprion allardi`
+- `Anacridium wernerellum`
+- `Anadara antiquata`
+- `Anax speratus`
+- `Andromma deogratias`
+- `Andromma divinagraciae`
+- `Anisolabis vosseleri`
+- `Anochetus katonae`
+- `Anomis flava`
+- `Antanartia schaeneia`
+- `Anterhynchium natalense`
+- `Anthene definita`
+- `Anthene larydas`
+- `Anthene ligures`
+- `Anthia cavernosa`
+- `Apelastoneurus biadimbi`
+- `Apotmetus dilatatus`
+- `Appias sylvia`
+- `Archanara dissoluta`
+- `Aresceutica subnuda`
+- `Argiope australis`
+- `Argiope flavipalpis`
+- `Ariadne albifascia`
+- `Ariadne enotrea`
+- `Aroa discalis`
+- `Arothron meleagris`
+- `Arthroleptis stenodactylus`
+- `Asota speciosa`
+- `Aspidimorpha angolensis`
+- `Asyndetus virgatus`
+- `Atelocera serrata`
+- `Aterica galene`
+- `Atheris nitschei`
+- `Atheris squamigera`
+- `Atractaspis bibronii`
+- `Atractaspis irregularis`
+- `Auplopus mellipes`
+- `Austruca occidentalis`
+- `Azanus jesous`
+- `Azanus moriqua`
+- `Azanus natalensis`
+- `Balistapus undulatus`
+- `Baoris fatuellus`
+- `Baris stacesmithi`
+- `Batocnema africanus`
+- `Bebearia carshena`
+- `Bebearia cocalia`
+- `Belenois aurota`
+- `Belenois creona`
+- `Belenois theora`
+- `Belenois thysa`
+- `Belonogaster brevitarsa`
+- `Belonogaster juncea`
+- `Belonogaster neavei`
+- `Bematistes macaria`
+- `Bicyclus ignobilis`
+- `Bicyclus istaris`
+- `Bicyclus jefferyi`
+- `Bicyclus mollitia`
+- `Biomphalaria pfeifferi`
+- `Bipalium kewense`
+- `Bitis arietans`
+- `Blattella germanica`
+- `Boaedon capensis`
+- `Bocchoris inspersalis`
+- `Boisea fulcrata`
+- `Bothroponera talpa`
+- `Brachionus angularis`
+- `Brachionus budapestinensis`
+- `Brachionus falcatus`
+- `Brachionus plicatilis`
+- `Brachionus urceolaris`
+- `Brachypeplus planus`
+- `Brachythemis impartita`
+- `Brachythemis lacustris`
+- `Brachythemis leucosticta`
+- `Bradinopyga strachani`
+- `Broadleysaurus major`
+- `Buhoma depressiceps`
+- `Bulinus forskalii`
+- `Byblia anvatara`
+- `Byblia ilithyia`
+- `Cacyreus lingeus`
+- `Cadarena pudoraria`
+- `Calappa hepatica`
+- `Calcinus laevimanus`
+- `Calycomyza lantanae`
+- `Calyptomyrmex duhun`
+- `Camponotus acvapimensis`
+- `Camponotus caesar`
+- `Camponotus chrysurus`
+- `Camponotus etiolipes`
+- `Camponotus flavomarginatus`
+- `Camponotus maculatus`
+- `Camponotus rufoglaucus`
+- `Camponotus vividus`
+- `Cardioglossa cyaneospila`
+- `Cardisoma carnifex`
+- `Carpophilus hemipterus`
+- `Cassiopea andromeda`
+- `Catantops momboensis`
+- `Catopsilia`
+- `Catopsilia florella`
+- `Catuna crithea`
+- `Caura rufiventris`
+- `Cephalopholis argus`
+- `Cephonodes hylas`
+- `Ceratophaga vastellus`
+- `Ceratrichia flava`
+- `Ceratrichia hollandi`
+- `Ceriagrion glabrum`
+- `Ceriagrion platystigma`
+- `Ceriagrion whellani`
+- `Ceriodaphnia cornuta`
+- `Ceroplesis semitrabeata`
+- `Ceryx burtti`
+- `Chaetodera regalis`
+- `Chaetodon auriga`
+- `Chaetodon lunula`
+- `Chaetodon trifasciatus`
+- `Chaetodon xanthocephalus`
+- `Chalcostephia flavifrons`
+- `Chamaeleo dilepis`
+- `Chamaeleo gracilis`
+- `Charaxes cynthia`
+- `Charaxes varanes`
+- `Charaxes virilis`
+- `Charaxes wakefieldi`
+- `Cheilinus trilobatus`
+- `Cheilomenes lunata`
+- `Cheilomenes propinqua`
+- `Cheilomenes sulphurea`
+- `Chiasmia subcurvaria`
+- `Chiloglanis kazumbei`
+- `Chiromantis petersii`
+- `Chiromantis xerampelina`
+- `Chlidonoptera werneri`
+- `Chlorocala africana`
+- `Chloropoea boisduvalii`
+- `Chloropoea eurytus`
+- `Chloropoea lucretia`
+- `Chlorurus sordidus`
+- `Chondrorrhina specularis`
+- `Chromis fieldi`
+- `Chrysomya chloropyga`
+- `Chrysomya megacephala`
+- `Chrysops`
+- `Chrysosoma leucopogon`
+- `Chrysotoxum intermedium`
+- `Chrysotus africanus`
+- `Chrysotus arduus`
+- `Chrysotus latealatus`
+- `Cirina forda`
+- `Citrinophila erastus`
+- `Clarias gariepinus`
+- `Clarias liocephalus`
+- `Cletus ochraceus`
+- `Clitodoca fenestralis`
+- `Coeliades forestan`
+- `Coeliades keithloa`
+- `Coenobita rugosus`
+- `Coenobita violascens`
+- `Colias electo`
+- `Colotis antevippe`
+- `Colotis aurigineus`
+- `Colotis danae`
+- `Colotis euippe`
+- `Colotis evagore`
+- `Colotis hetaera`
+- `Congolacerta vauereselli`
+- `Conops flavifrons`
+- `Conus archiepiscopus`
+- `Coptodon rendalli`
+- `Cordylus tropidosternum`
+- `Coris formosa`
+- `Corythoichthys flavofasciatus`
+- `Crataraea suturalis`
+- `Crematogaster castanea`
+- `Crematogaster clariventris`
+- `Crematogaster jeanneli`
+- `Crematogaster peringueyi`
+- `Crematogaster sjostedti`
+- `Crenigomphus renei`
+- `Crocodylus niloticus`
+- `Crocothemis erythraea`
+- `Crocothemis sanguinolenta`
+- `Crotaphopeltis hotamboeia`
+- `Cryptacrus comes`
+- `Cryptoblepharus africanus`
+- `Ctenochaetus striatus`
+- `Ctenochaetus truncatus`
+- `Culcita schmideliana`
+- `Cyligramma latona`
+- `Cymothoe caenis`
+- `Cymothoe herminia`
+- `Cynandra opis`
+- `Cypholoba perspicillaris`
+- `Cyphomyrus discorhynchus`
+- `Cypraea tigris`
+- `Cyprinus carpio`
+- `Daclera punctata`
+- `Daphnis nerii`
+- `Dardanus megistos`
+- `Dasychira georgiana`
+- `Dasypeltis medici`
+- `Deckenia mitis`
+- `Delta`
+- `Delta dimidiatipenne`
+- `Dendroaspis angusticeps`
+- `Dendroaspis polylepis`
+- `Diabolocatantops axillaris`
+- `Diagrynia africana`
+- `Diaphanosoma excisum`
+- `Diaphorus rita`
+- `Dictyophorus griseus`
+- `Dilophus erythraeus`
+- `Dilophus nuptus`
+- `Dilophus vicarius`
+- `Diodon liturosus`
+- `Dioncomena ornata`
+- `Diplognatha gagates`
+- `Dipsadoboa flavida`
+- `Dispholidus typus`
+- `Dolabella auricularia`
+- `Donax faba`
+- `Dorylus affinis`
+- `Dorylus kohli`
+- `Dorylus nigricans`
+- `Dorylus wilverthi`
+- `Dotilla fenestrata`
+- `Drosophila melanogaster`
+- `Dysdercus fasciatus`
+- `Dysgonia torrida`
+- `Earias biplaga`
+- `Earias insulana`
+- `Echinometra mathaei`
+- `Echinopora hirsutissima`
+- `Ectemnius cephalotes`
+- `Enteromius cercops`
+- `Epibolus pulchripes`
+- `Epinephelus fasciatus`
+- `Epinephelus merra`
+- `Epinephelus spilotoceps`
+- `Epiphora mythimnia`
+- `Episyron histrio`
+- `Episyrphus balteatus`
+- `Erebus walkeri`
+- `Eretis lugens`
+- `Eretis umbra`
+- `Eretmocera laetissima`
+- `Eriphia smithii`
+- `Eristalinus taeniops`
+- `Eristalis arbustorum`
+- `Ethmostigmus trigonopodus`
+- `Euchloron megaera`
+- `Euchrysops malathana`
+- `Eudocima materna`
+- `Euphaedra alacris`
+- `Euphaedra imitans`
+- `Euphaedra medon`
+- `Euphaedra neophron`
+- `Euphaedra rattrayi`
+- `Euphaedra rex`
+- `Euphaedra uganda`
+- `Euproctis fasciata`
+- `Euptera kinugnana`
+- `Eurema brigitta`
+- `Eurema desjardinsii`
+- `Eurema floricola`
+- `Eurema hapale`
+- `Eurema hecabe`
+- `Eurema senegalensis`
+- `Eurrhyparodes bracteolalis`
+- `Eurytela dryope`
+- `Eurytela hiarbas`
+- `Falcatula falcatus`
+- `Falcuna orientalis`
+- `Filinia opoliensis`
+- `Fungia fungites`
+- `Gasteracantha falcicornis`
+- `Gasteracantha sanguinolenta`
+- `Glutophrissa epaphia`
+- `Goetghebueromyia paradoxa`
+- `Gomphosus caeruleus`
+- `Grallatotermes africanus`
+- `Grammodes stolida`
+- `Graphium antheus`
+- `Graphium leonidas`
+- `Grapsus tenuicrustatus`
+- `Graptostethus servus`
+- `Gronoceras cinctum`
+- `Gymnodoris ceylonica`
+- `Gymnothorax flavimarginatus`
+- `Gymnothorax griseus`
+- `Gynacantha victoriae`
+- `Gyraulus connollyi`
+- `Hadrothemis coacta`
+- `Hadrothemis defecta`
+- `Hadrothemis infesta`
+- `Halichoeres hortulanus`
+- `Halictus centrosus`
+- `Halictus ligatus`
+- `Hamanumida daedalus`
+- `Haplochromis crebridens`
+- `Haplochromis kamiranzovu`
+- `Haplochromis vittatus`
+- `Harpendyreus marungensis`
+- `Hasarius adansoni`
+- `Heliobolus spekii`
+- `Heliocopris japetus`
+- `Hemerophanes libyra`
+- `Hemidactylus mabouia`
+- `Hemigymnus fasciatus`
+- `Hemistigma albipunctum`
+- `Hemisus marmoratus`
+- `Hermetia illucens`
+- `Heteracris brevipennis`
+- `Heteropoda venatoria`
+- `Heterorrhina elegans`
+- `Hildebrandtia ornata`
+- `Hodotermes mossambicus`
+- `Holmelgonia afromontana`
+- `Holmelgonia bosnasutus`
+- `Holmelgonia disconveniens`
+- `Holothuria atra`
+- `Holothuria hilla`
+- `Hoplobatrachus occipitalis`
+- `Hottentotta ugandaensis`
+- `Hydara tenuicornis`
+- `Hydrophilus aculeatus`
+- `Hyllus argyrotoxus`
+- `Hymenia perspectalis`
+- `Hypena commixtalis`
+- `Hyperolius castaneus`
+- `Hyperolius cinnamomeoventris`
+- `Hyperolius glandicolor`
+- `Hyperolius howelli`
+- `Hyperolius hutsebauti`
+- `Hyperolius kivuensis`
+- `Hyperolius tuberculatus`
+- `Hyperolius tuberilinguis`
+- `Hyperolius viridiflavus`
+- `Hypolimnas dinarcha`
+- `Hypolimnas dubius`
+- `Hypolimnas misippus`
+- `Hypolimnas salmacis`
+- `Hypolycaena hatita`
+- `Hypolycaena philippus`
+- `Hypoponera cammerunensis`
+- `Hypoponera dulcis`
+- `Hypoponera fatiga`
+- `Hypoponera occidentalis`
+- `Hypoponera perparva`
+- `Hypoponera punctatissima`
+- `Hypoponera ragusai`
+- `Ictinogomphus ferox`
+- `Insignorthezia insignis`
+- `Isturgia deerraria`
+- `Junonia antilope`
+- `Junonia archesia`
+- `Junonia chorimene`
+- `Junonia hierta`
+- `Junonia limnoria`
+- `Junonia natalica`
+- `Junonia oenone`
+- `Junonia sinuata`
+- `Junonia sophia`
+- `Junonia stygia`
+- `Junonia terea`
+- `Junonia westermanni`
+- `Karasekia pugionata`
+- `Kassina senegalensis`
+- `Keratella cochlearis`
+- `Keratella tropica`
+- `Kheper nigroaeneus`
+- `Kinixys spekii`
+- `Kinixys zombensis`
+- `Kinyongia boehmei`
+- `Kinyongia matschiei`
+- `Kinyongia multituberculata`
+- `Kinyongia tavetana`
+- `Kinyongia tenuis`
+- `Kyphosus cinerascens`
+- `Labroides bicolor`
+- `Labroides dimidiatus`
+- `Lachnoptera ayresii`
+- `Lachnoptera iole`
+- `Laelia fracta`
+- `Lagria villosa`
+- `Lampides boeticus`
+- `Lamprophaia ablactalis`
+- `Larinopoda tera`
+- `Latastia longicaudata`
+- `Latona madagascariensis`
+- `Lecane bulla`
+- `Lepas indica`
+- `Lepella lepeletier`
+- `Lepisiota capensis`
+- `Leptoglossus gonagra`
+- `Leptomyrina hirundo`
+- `Leptopelis bocagii`
+- `Leptopelis grandiceps`
+- `Leptopelis kivuensis`
+- `Leptopelis mtoewaate`
+- `Leptosia alcesta`
+- `Leptosia nina`
+- `Leptosia nupta`
+- `Leucauge argyrescens`
+- `Leucauge auronotum`
+- `Leucauge medjensis`
+- `Leucostrophus alterhirundo`
+- `Libythea labdaca`
+- `Likoma apicalis`
+- `Limaformosa capensis`
+- `Linckia multifora`
+- `Lissachatina fulica`
+- `Lissonota`
+- `Lucilia sericata`
+- `Lycaena phlaeas`
+- `Lycophidion capense`
+- `Lygodactylus capensis`
+- `Lygodactylus keniensis`
+- `Lygodactylus mombasicus`
+- `Lygodactylus picturatus`
+- `Macroscytus brunneus`
+- `Macrotermes bellicosus`
+- `Macrotermes subhyalinus`
+- `Malacochersus tornieri`
+- `Maruca vitrata`
+- `Medetera maynei`
+- `Medetera normalis`
+- `Megaponera analis`
+- `Megaraneus gabonensis`
+- `Meiacanthus mossambicus`
+- `Melanitis leda`
+- `Melanoides tuberculata`
+- `Melanostoma mellina`
+- `Merostenus speculum`
+- `Mesocnemis singularis`
+- `Micraphe lateritia`
+- `Microcerotermes parvulus`
+- `Mimacraea krausi`
+- `Miomantis binotata`
+- `Mochlus sundevallii`
+- `Moina micrura`
+- `Monetaria annulus`
+- `Monomorium invidium`
+- `Monomorium manir`
+- `Montatheris hindii`
+- `Morphacris fasciata`
+- `Mota`
+- `Murphydrela kreagra`
+- `Murphydrela neptuna`
+- `Musca domestica`
+- `Mycalesis anynana`
+- `Mycalesis rhacotis`
+- `Mycalesis vulgaris`
+- `Mylothris agathina`
+- `Mylothris bernice`
+- `Mylothris chloris`
+- `Myrmicaria natalensis`
+- `Myrmicaria opaciventris`
+- `Naja nigricollis`
+- `Naja subfulva`
+- `Nardoa variolata`
+- `Naso brevirostris`
+- `Nausinoe geometralis`
+- `Neoitamus angusticornis`
+- `Neostylopyga rhombifolia`
+- `Nephele aequivalens`
+- `Nephele comma`
+- `Nepheronia argia`
+- `Nepheronia thalassina`
+- `Nephilingis cruentata`
+- `Nephotettix afer`
+- `Neptidopsis ophione`
+- `Neptis agouale`
+- `Neptis melicerta`
+- `Neptis nemetes`
+- `Neptis nysiades`
+- `Neptis saclava`
+- `Neptis serena`
+- `Nerita plicata`
+- `Nesciothemis farinosa`
+- `Notarcha quaternalis`
+- `Notiothemis robertsi`
+- `Novaculichthys taeniourus`
+- `Octopus cyanea`
+- `Ocymyrmex weitzeckeri`
+- `Ocypode ryderi`
+- `Odontomachus assiniensis`
+- `Odontomachus troglodytes`
+- `Odontotermes amaniensis`
+- `Odontotermes badius`
+- `Odontotermes boranicus`
+- `Odontotermes lacustris`
+- `Oecophylla longinoda`
+- `Omalus aeneus`
+- `Oncopeltus famelicus`
+- `Ophiocoma scolopendrina`
+- `Ophiomastix venosa`
+- `Ophiomyia phaseoli`
+- `Oreochromis niloticus`
+- `Oreochromis variabilis`
+- `Orthetrum austeni`
+- `Orthetrum brachiale`
+- `Orthetrum caffrum`
+- `Orthetrum camerunense`
+- `Orthetrum chrysostigma`
+- `Orthetrum hintzi`
+- `Orthetrum stemmale`
+- `Orthetrum trinacria`
+- `Orthomorpha coarctata`
+- `Oryctes monoceros`
+- `Osmodes hollandi`
+- `Ostracion cubicus`
+- `Ostracion meleagris`
+- `Ovula ovum`
+- `Pachnoda ephippiata`
+- `Pachnoda fissipuncta`
+- `Pachnoda sinuata`
+- `Pachycondyla pachyderma`
+- `Pachycondyla stigma`
+- `Pachygnatha bispiralis`
+- `Pachygnatha intermedia`
+- `Pachygnatha procincta`
+- `Pachygnatha ventricosa`
+- `Paleopragma cabellai`
+- `Palloptera ustulata`
+- `Palpita vitrealis`
+- `Palpopleura jucunda`
+- `Palpopleura lucia`
+- `Palpopleura portia`
+- `Paltothyreus tarsatus`
+- `Panaspis wahlbergii`
+- `Pandinoides cavimanus`
+- `Pandinurus exitialis`
+- `Pantala flavescens`
+- `Papilio chrapkowskii`
+- `Papilio constantinus`
+- `Papilio dardanus`
+- `Papilio echerioides`
+- `Papilio hesperus`
+- `Papilio lormieri`
+- `Papilio mackinnoni`
+- `Papilio nireus`
+- `Papilio phorcas`
+- `Papilio rex`
+- `Papilio sosia`
+- `Paracleros biguttulus`
+- `Paragomphus genei`
+- `Paraleptuca chlorophthalmus`
+- `Parancistrocerus perennis`
+- `Parapercis hexophtalma`
+- `Paraptecticus viduatus`
+- `Parasesarma guttatum`
+- `Parasesarma samawati`
+- `Paratrechina jaegerskioeldi`
+- `Parazyxomma flavicans`
+- `Pardaleodes incerta`
+- `Paropioxys jucundus`
+- `Pelomedusa subrufa`
+- `Pelusios gabonensis`
+- `Pentila pauli`
+- `Periplaneta americana`
+- `Phalanta columbina`
+- `Phalanta phalantha`
+- `Phaon iridipennis`
+- `Phasia pusilla`
+- `Pheidole aurivillii`
+- `Pheidole crassinoda`
+- `Pheidole dea`
+- `Pheidole liengmei`
+- `Pheidole megacephala`
+- `Pheidole nigeriensis`
+- `Pheidole speculifera`
+- `Pheidologeton diversus`
+- `Philematium femorale`
+- `Philothamnus bequaerti`
+- `Philothamnus heterolepidotus`
+- `Philothamnus macrops`
+- `Philothamnus punctatus`
+- `Phlugidia kisarawe`
+- `Phrynobatrachus acridoides`
+- `Phrynobatrachus auritus`
+- `Phrynobatrachus keniensis`
+- `Phrynobatrachus latifrons`
+- `Phrynobatrachus mababiensis`
+- `Phrynobatrachus natalensis`
+- `Phrynobatrachus parvulus`
+- `Phrynobatrachus scheffleri`
+- `Phrynomantis bifasciatus`
+- `Phrynoponera gabonensis`
+- `Phyllidia varicosa`
+- `Phyllocrania paradoxa`
+- `Physella acuta`
+- `Pinacopteryx eriphia`
+- `Pisilus tipuliformis`
+- `Plagiolepis alluaudi`
+- `Plationus patulus`
+- `Platycorynus dejeani`
+- `Platycypha caligata`
+- `Platythyrea cribrinodis`
+- `Plectroglyphidodon dickii`
+- `Plectroglyphidodon lacrymatus`
+- `Plexippus petersi`
+- `Poecilia reticulata`
+- `Polistes africanus`
+- `Polistes badius`
+- `Polistes fuscatus`
+- `Polistes instabilis`
+- `Pollimyrus nigricans`
+- `Polyptychoides grayii`
+- `Polyrhachis gagates`
+- `Polyrhachis schistacea`
+- `Polytoxon robustum`
+- `Pomacanthus semicirculatus`
+- `Precis octavia`
+- `Pristomyrmex africanus`
+- `Prosopalpus styla`
+- `Prosymna stuhlmanni`
+- `Protogoniomorpha parhassus`
+- `Protopterus aethiopicus`
+- `Protoreaster lincki`
+- `Psammophis mossambicus`
+- `Psammophis orientalis`
+- `Pseudagrion hageni`
+- `Pseudagrion kersteni`
+- `Pseudagrion nubicum`
+- `Pseudaphelia apollinaris`
+- `Pseudocrenilabrus multicolor`
+- `Pseudoneptis bugandensis`
+- `Psyllobora variegata`
+- `Pteredoa monosticta`
+- `Pterinochilus murinus`
+- `Pterois antennata`
+- `Pterois miles`
+- `Pteroteinon caenira`
+- `Ptychadena anchietae`
+- `Ptychadena mascareniensis`
+- `Ptychadena nilotica`
+- `Ptychadena oxyrhynchus`
+- `Ptychadena schillukorum`
+- `Pyrausta gemmiferalis`
+- `Python natalensis`
+- `Python sebae`
+- `Quamtana kitahurira`
+- `Radianthus magnifica`
+- `Radix natalensis`
+- `Rhainopomma usambaricum`
+- `Rhamphiophis rostratus`
+- `Rhampholeon boulengeri`
+- `Rhampholeon temporalis`
+- `Rhinomuraena quaesita`
+- `Rhipicephalus pulchellus`
+- `Rhynocoris segmentarius`
+- `Rhyothemis fenestrina`
+- `Rieppeleon brevicaudatus`
+- `Roduniella insipida`
+- `Ropalidia nobilis`
+- `Ropalidia unidentata`
+- `Rufoclanis numosae`
+- `Salamis anacardii`
+- `Salamis cacta`
+- `Sameodes cancellalis`
+- `Sarangesa maculata`
+- `Sarcophaga`
+- `Sarcophaga bullata`
+- `Scarus frenatus`
+- `Scarus rubroviolaceus`
+- `Sclerophrys garmani`
+- `Sclerophrys gutturalis`
+- `Sclerophrys maculata`
+- `Sclerophrys pusilla`
+- `Scutigera coleoptrata`
+- `Sepsis thoracica`
+- `Sibylla pretiosa`
+- `Sobarocephala myllolabis`
+- `Solenopsis punctaticeps`
+- `Sphaerocoris annulus`
+- `Sphaerophoria scripta`
+- `Sphex satanas`
+- `Sphex tomentosus`
+- `Sphingomorpha chlorea`
+- `Spialia diomus`
+- `Spialia spio`
+- `Spilostethus pandurus`
+- `Spirula spirula`
+- `Spoladea recurvalis`
+- `Stenichnus scutellaris`
+- `Stenochora lancinalis`
+- `Stenoschmidtia elegans`
+- `Sternocera castanea`
+- `Sternotomis variabilis`
+- `Stigmochelys pardalis`
+- `Strongylopus merumontanus`
+- `Strumigenys rukha`
+- `Sufflamen chrysopterum`
+- `Suragina bezzii`
+- `Synagris analis`
+- `Synapta maculata`
+- `Synclera traducalis`
+- `Syritta pipiens`
+- `Syrphus ribesii`
+- `Tachytrechus bracteatus`
+- `Tachytrechus tessellatus`
+- `Taenianotus triacanthus`
+- `Taeniura lymma`
+- `Tagiades flesus`
+- `Tanzanimyia ugandaensis`
+- `Technomyrmex albipes`
+- `Technomyrmex ilgi`
+- `Telchinia acerata`
+- `Telchinia bonasia`
+- `Telchinia encedon`
+- `Telchinia lycoa`
+- `Telchinia serena`
+- `Tenebrio molitor`
+- `Terastia meticulosalis`
+- `Teratoneura isabellae`
+- `Terpnistria zebrata`
+- `Tetramorium aculeatum`
+- `Tetramorium brevispinosum`
+- `Tetramorium caldarium`
+- `Tetramorium cristatum`
+- `Tetramorium delagoense`
+- `Tetramorium lucayanum`
+- `Tetramorium nodiferum`
+- `Tetramorium pinnipilum`
+- `Tetramorium pullulum`
+- `Tetramorium sericeiventre`
+- `Tetramorium snellingi`
+- `Tetraponera pumila`
+- `Tetrathemis corduliformis`
+- `Tettigoniella nigrinervis`
+- `Thalassoma hardwicke`
+- `Thalassoma hebraicum`
+- `Thalassoma lunare`
+- `Thelotornis mossambicanus`
+- `Thelotornis usambaricus`
+- `Theretra capensis`
+- `Thermocyclops emini`
+- `Thermoniphas alberici`
+- `Thinophilus indigenus`
+- `Thinophilus splendidus`
+- `Tholymis tillarga`
+- `Thomisus blandus`
+- `Thyene inflata`
+- `Thyreus nitidulus`
+- `Tirumala formosa`
+- `Tirumala petiverana`
+- `Tivela damaoides`
+- `Tomopterna marmorata`
+- `Trachylepis maculilabris`
+- `Trachylepis perrotetii`
+- `Trachylepis planifrons`
+- `Trachylepis quinquetaeniata`
+- `Trachylepis striata`
+- `Trachylepis varia`
+- `Trachylepis wahlbergii`
+- `Tramea basilaris`
+- `Trichonephila fenestrata`
+- `Trichonephila inaurata`
+- `Trichrysis inops`
+- `Tridacna maxima`
+- `Trigonodes hyppasia`
+- `Trinervitermes dispar`
+- `Trioceros deremensis`
+- `Trioceros ellioti`
+- `Trioceros hoehnelii`
+- `Trioceros johnstoni`
+- `Trioceros kinangopensis`
+- `Trioceros rudis`
+- `Trioceros werneri`
+- `Tripneustes gratilla`
+- `Trithemis annulata`
+- `Trithemis arteriosa`
+- `Trithemis hecate`
+- `Trithemis nuptialis`
+- `Tropocyclops confinis`
+- `Tropocyclops tenellus`
+- `Tubuca urvillei`
+- `Ulopeza conigeralis`
+- `Umma saphirina`
+- `Uranothauma falkensteini`
+- `Uroplectes fischeri`
+- `Urothemis assignata`
+- `Urothemis edwardsii`
+- `Utetheisa elata`
+- `Utetheisa pulchella`
+- `Vanessa cardui`
+- `Vanessula milca`
+- `Varanus albigularis`
+- `Varanus niloticus`
+- `Volucella pellucens`
+- `Xenopus borealis`
+- `Xenopus muelleri`
+- `Xenopus victorianus`
+- `Xenopus wittei`
+- `Xiphoceriana atrox`
+- `Xylocopa`
+- `Xylocopa caffra`
+- `Xylocopa flavicollis`
+- `Xylocopa flavorufa`
+- `Xylocopa inconstans`
+- `Xylocopa nigrita`
+- `Xylocopa olivacea`
+- `Xylocopa pubescens`
+- `Xylocopa virginica`
+- `Ypthima albida`
+- `Ypthimomorpha itonia`
+- `Zabalius ophthalmicus`
+- `Zanclus cornutus`
+- `Zebrasoma scopas`
+- `Zebronia phenice`
+- `Zizeeria knysna`
+- `Zizina antanossa`
+- `Zygonyx torridus`
+
+## flora (2867 unresolved of 2896)
+
+- `Abacopteris afra`
+- `Abildgaardia ovata`
+- `Abrus canescens`
+- `Abrus precatorius`
+- `Abutilon angulatum`
+- `Abutilon bidentatum`
+- `Abutilon grandiflorum`
+- `Abutilon guineense`
+- `Abutilon mauritianum`
+- `Abutilon pannosum`
+- `Acacia auriculiformis`
+- `Acacia mearnsii`
+- `Acacia melanoxylon`
+- `Acacia podalyriifolia`
+- `Acalypha echinus`
+- `Acalypha lanceolata`
+- `Acalypha manniana`
+- `Acalypha ornata`
+- `Acalypha psilostachya`
+- `Acalypha welwitschiana`
+- `Acalypha wilkesiana`
+- `Acanthopale confertiflora`
+- `Acanthophora spicifera`
+- `Acanthospermum hispidum`
+- `Acanthus eminens`
+- `Acanthus polystachyus`
+- `Acanthus ueleensis`
+- `Achyranthes aspera`
+- `Achyranthes fasciculata`
+- `Achyranthes sicula`
+- `Achyrospermum micranthum`
+- `Achyrospermum parviflorum`
+- `Achyrospermum schimperi`
+- `Acmella caulirhiza`
+- `Acroceras amplectens`
+- `Acroceras zizanioides`
+- `Acrolejeunea emergens`
+- `Actinastrum hantzschii`
+- `Actiniopteris australis`
+- `Adenia bequaertii`
+- `Adenia cissampeloides`
+- `Adenium obesum`
+- `Adenochloa adenophora`
+- `Adenochloa flacciflora`
+- `Adenochloa hymeniochila`
+- `Adenostemma mauritianum`
+- `Adiantum capillus-veneris`
+- `Adiantum patens`
+- `Adiantum philippense`
+- `Aeollanthus densiflorus`
+- `Aeollanthus pubescens`
+- `Aeollanthus repens`
+- `Aeollanthus suaveolens`
+- `Aerangis coriacea`
+- `Aerangis kirkii`
+- `Aerangis luteoalba`
+- `Aerangis ugandensis`
+- `Aerangis verdickii`
+- `Aeschynomene abyssinica`
+- `Aeschynomene americana`
+- `Aeschynomene baumii`
+- `Aeschynomene elaphroxylon`
+- `Aeschynomene indica`
+- `Aeschynomene multicaulis`
+- `Aeschynomene uniflora`
+- `Aframomum alboviolaceum`
+- `Aframomum angustifolium`
+- `Aframomum mala`
+- `Aframomum wuerthii`
+- `Afroamphica africana`
+- `Afrocanthium lactescens`
+- `Afrocarpus dawei`
+- `Afrocarpus gracilior`
+- `Afrocayratia ibuensis`
+- `Afroligusticum runssoricum`
+- `Afromorus mesozygia`
+- `Afrosciadium kerstenii`
+- `Afzelia africana`
+- `Afzelia quanzensis`
+- `Agarista salicifolia`
+- `Agathisanthemum bojeri`
+- `Agathisanthemum globosum`
+- `Agelaea pentagyna`
+- `Agelanthus sansibarensis`
+- `Agelanthus zizyphifolius`
+- `Ageratum conyzoides`
+- `Ageratum houstonianum`
+- `Aidia micrantha`
+- `Ajuga integrifolia`
+- `Alafia microstylis`
+- `Alangium chinense`
+- `Alangium salviifolium`
+- `Albizia adianthifolia`
+- `Albizia amara`
+- `Albizia antunesiana`
+- `Albizia glaberrima`
+- `Albizia grandibracteata`
+- `Albizia gummifera`
+- `Albizia petersiana`
+- `Albizia versicolor`
+- `Albuca abyssinica`
+- `Alchemilla argyrophylla`
+- `Alchemilla cryptantha`
+- `Alchemilla johnstonii`
+- `Alchemilla kiwuensis`
+- `Alchemilla pedata`
+- `Alchemilla stuhlmannii`
+- `Alchornea cordifolia`
+- `Alchornea laxiflora`
+- `Aldrovanda vesiculosa`
+- `Alectra orobanchoides`
+- `Alectra sessiliflora`
+- `Aleuritopteris farinosa`
+- `Allamanda cathartica`
+- `Alleniella platyantha`
+- `Alleniella submacrocarpa`
+- `Allophylus africanus`
+- `Allophylus chaunostachys`
+- `Allophylus ferrugineus`
+- `Allophylus pseudopaniculatus`
+- `Allophylus rubifolius`
+- `Alnus acuminata`
+- `Alocasia macrorrhizos`
+- `Aloe arborescens`
+- `Aloe bukobana`
+- `Aloe chabaudii`
+- `Aloe lateritia`
+- `Aloe volkensii`
+- `Alpinia purpurata`
+- `Alsophila dregei`
+- `Alsophila humilis`
+- `Alsophila manniana`
+- `Alsophila mossambicensis`
+- `Alstroemeria psittacina`
+- `Alternanthera pungens`
+- `Alternanthera sessilis`
+- `Alvesia clerodendroides`
+- `Amaranthus caudatus`
+- `Amaranthus graecizans`
+- `Amaranthus hybridus`
+- `Amaranthus spinosus`
+- `Amaranthus viridis`
+- `Amauropelta bergiana`
+- `Ambassa hochstetteri`
+- `Ammannia`
+- `Ammocharis tinneana`
+- `Amorphophallus stuhlmannii`
+- `Ampelopteris prolifera`
+- `Anchomanes abbreviatus`
+- `Ancistrorhynchus clandestinus`
+- `Ancistrorhynchus tenuicaulis`
+- `Ancylobothrys petersiana`
+- `Andropogon abyssinicus`
+- `Andropogon amethystinus`
+- `Andropogon canaliculatus`
+- `Andropogon eucomus`
+- `Andropogon gayanus`
+- `Andropogon perligulatus`
+- `Andropogon schirensis`
+- `Aneilema aequinoctiale`
+- `Aneilema beniniense`
+- `Aneilema spekei`
+- `Angraecopsis gracillima`
+- `Angraecum distichum`
+- `Angraecum dives`
+- `Angraecum infundibulare`
+- `Angraecum moandense`
+- `Aningeria adolfi-friederici`
+- `Anisocycla blepharosepala`
+- `Anisopappus africanus`
+- `Anisopappus oliverianus`
+- `Anisophyllea boehmii`
+- `Anisosepalum alboviolaceum`
+- `Anisosepalum humbertii`
+- `Anisostachya tenella`
+- `Ankistrodesmus`
+- `Ankistrodesmus falcatus`
+- `Ankistrodesmus fusiformis`
+- `Annickia kummerae`
+- `Annona senegalensis`
+- `Annona squamosa`
+- `Anredera cordifolia`
+- `Ansellia africana`
+- `Anthemis tigreensis`
+- `Antherotoma debilis`
+- `Antherotoma naudinii`
+- `Antherotoma phaeotricha`
+- `Anthocleista grandiflora`
+- `Anthocleista schweinfurthii`
+- `Antiaris toxicaria`
+- `Antidesma membranaceum`
+- `Antidesma rufescens`
+- `Antidesma venosum`
+- `Antidesma vogelianum`
+- `Antigonon leptopus`
+- `Antitrichia curtipendula`
+- `Antopetitia abyssinica`
+- `Antrophyopsis manniana`
+- `Apodytes dimidiata`
+- `Aponogeton abyssinicus`
+- `Araucaria cunninghamii`
+- `Archidium ohioense`
+- `Ardisiandra sibthorpioides`
+- `Ardisiandra wettsteinii`
+- `Argemone mexicana`
+- `Argemone ochroleuca`
+- `Argyrolobium rupestre`
+- `Arisaema mildbraedii`
+- `Aristea ecklonii`
+- `Aristida adoensis`
+- `Aristida hordeacea`
+- `Aristida kerstingii`
+- `Aristolochia littoralis`
+- `Artabotrys modestus`
+- `Artabotrys monteiroae`
+- `Arthraxon hispidus`
+- `Arthropteris monocarpa`
+- `Artocarpus altilis`
+- `Artocarpus heterophyllus`
+- `Arundo donax`
+- `Asclepias curassavica`
+- `Asparagus africanus`
+- `Asparagus asparagoides`
+- `Asparagus falcatus`
+- `Asparagus flagellaris`
+- `Asparagus racemosus`
+- `Aspilia africana`
+- `Aspilia ciliata`
+- `Aspilia kotschyi`
+- `Asplenium actiniopteroides`
+- `Asplenium aethiopicum`
+- `Asplenium africanum`
+- `Asplenium angolense`
+- `Asplenium anisophyllum`
+- `Asplenium buettneri`
+- `Asplenium ceii`
+- `Asplenium christii`
+- `Asplenium dregeanum`
+- `Asplenium emarginatum`
+- `Asplenium erectum`
+- `Asplenium gemmascens`
+- `Asplenium gemmiferum`
+- `Asplenium gueinzianum`
+- `Asplenium holstii`
+- `Asplenium hypomelas`
+- `Asplenium inaequilaterale`
+- `Asplenium laurentii`
+- `Asplenium lividum`
+- `Asplenium macrophlebium`
+- `Asplenium mannii`
+- `Asplenium monanthes`
+- `Asplenium pellucidum`
+- `Asplenium pocsii`
+- `Asplenium protensum`
+- `Asplenium rukaraense`
+- `Asplenium rutifolium`
+- `Asplenium sandersonii`
+- `Asplenium tenuicaudatum`
+- `Asplenium theciferum`
+- `Asplenium variabile`
+- `Asplenium warneckei`
+- `Asteranthe asterias`
+- `Asteranthe lutea`
+- `Astragalus atropilosulus`
+- `Astripomoea grantii`
+- `Astripomoea malvacea`
+- `Astropanax goetzenii`
+- `Asystasia ansellioides`
+- `Asystasia gangetica`
+- `Asystasia intrusa`
+- `Asystasia mysorensis`
+- `Asystasia mysurensis`
+- `Athrixia rosmarinifolia`
+- `Athyrium scandicinum`
+- `Austrocylindropuntia subulata`
+- `Avicennia marina`
+- `Axonopus compressus`
+- `Azima tetracantha`
+- `Azolla filiculoides`
+- `Azolla pinnata`
+- `Baccharoides adoensis`
+- `Baccharoides calvoana`
+- `Baccharoides kirungae`
+- `Baccharoides lasiopus`
+- `Balanites aegyptiaca`
+- `Balanites maughamii`
+- `Balthasaria schliebenii`
+- `Bambusa vulgaris`
+- `Baphia wollastonii`
+- `Barleria acanthoides`
+- `Barleria argentea`
+- `Barleria delamerei`
+- `Barleria eranthemoides`
+- `Barleria grandicalyx`
+- `Barleria ramulosa`
+- `Barleria ventricosa`
+- `Barringtonia racemosa`
+- `Basella alba`
+- `Basilicum polystachyon`
+- `Bauhinia petersiana`
+- `Bauhinia variegata`
+- `Begonia eminii`
+- `Begonia meyeri-johannis`
+- `Begonia oxyloba`
+- `Begonia poculifera`
+- `Begonia pulcherrima`
+- `Begonia subscutata`
+- `Begonia sutherlandii`
+- `Beilschmiedia kweo`
+- `Beilschmiedia ugandensis`
+- `Berberis holstii`
+- `Berkheya spekeana`
+- `Bersama abyssinica`
+- `Bertiera aethiopica`
+- `Berula erecta`
+- `Biancaea decapetala`
+- `Bidens alba`
+- `Bidens biternata`
+- `Bidens burundiensis`
+- `Bidens grantii`
+- `Bidens lineariloba`
+- `Bidens magnifolia`
+- `Bidens pilosa`
+- `Bidens ternata`
+- `Bidens ugandensis`
+- `Biophytum abyssinicum`
+- `Biophytum helenae`
+- `Biophytum umbraculum`
+- `Bivinia jalbertii`
+- `Blepharis buchneri`
+- `Blepharis burundiensis`
+- `Blepharis edulis`
+- `Blepharis maderaspatensis`
+- `Blepharis reekmansii`
+- `Blighia unijugata`
+- `Blitum virgatum`
+- `Blotiella natalensis`
+- `Blotiella stipitata`
+- `Boechera cobrensis`
+- `Boehmeria virgata`
+- `Boerhavia coccinea`
+- `Boerhavia diffusa`
+- `Boerhavia erecta`
+- `Boerhavia repens`
+- `Bolbitis acrostichoides`
+- `Bolbitis auriculata`
+- `Bolbitis gemmifer`
+- `Borassus aethiopum`
+- `Boscia angustifolia`
+- `Bothriochloa insculpta`
+- `Bothriochloa pertusa`
+- `Bothriocline argentea`
+- `Bothriocline globosa`
+- `Bothriocline longipes`
+- `Bothriocline ruwenzoriensis`
+- `Bothriocline ugandensis`
+- `Botryococcus braunii`
+- `Bougainvillea glabra`
+- `Bourreria petiolaris`
+- `Brachychiton acerifolius`
+- `Brachycorythis tenuior`
+- `Brachypodium flexum`
+- `Brachystegia bussei`
+- `Brachystegia spiciformis`
+- `Brachystegia utilis`
+- `Brasenia schreberi`
+- `Brassica juncea`
+- `Bridelia atroviridis`
+- `Bridelia brideliifolia`
+- `Bridelia cathartica`
+- `Bridelia micrantha`
+- `Bridelia scleroneura`
+- `Brillantaisia cicatricosa`
+- `Brillantaisia owariensis`
+- `Bromus catharticus`
+- `Broussonetia papyrifera`
+- `Brucea tenuifolia`
+- `Brugmansia suaveolens`
+- `Bryocrumia vivicolor`
+- `Bryoerythrophyllum rubrum`
+- `Bryum argenteum`
+- `Buchnera capitata`
+- `Buchnera ruwenzoriensis`
+- `Buckollia volubilis`
+- `Buddleja madagascariensis`
+- `Bulbine abyssinica`
+- `Bulbophyllum cochleatum`
+- `Bulbophyllum josephi`
+- `Bulbostylis abortiva`
+- `Bulbostylis filamentosa`
+- `Bulbostylis hensii`
+- `Bulbostylis hispidula`
+- `Bulbostylis schimperiana`
+- `Buxus obtusifolia`
+- `Cadaba farinosa`
+- `Caesalpinia pulcherrima`
+- `Cajanus cajan`
+- `Caladium bicolor`
+- `Calanthe sylvatica`
+- `Calendula arvensis`
+- `Calliandra haematocephala`
+- `Calliandra houstoniana`
+- `Calodendrum eickii`
+- `Calotropis gigantea`
+- `Calotropis procera`
+- `Calvoa orientalis`
+- `Calycosiphonia spathicalyx`
+- `Calymperes afzelii`
+- `Calymperes pallidum`
+- `Calyptocarpus vialis`
+- `Calyptrochilum christyanum`
+- `Camellia sinensis`
+- `Camptolepis ramiflora`
+- `Campylopus decaryi`
+- `Campylospermum lunzuensis`
+- `Campylospermum reticulatum`
+- `Campylospermum vogelii`
+- `Canarina eminii`
+- `Canavalia africana`
+- `Canna indica`
+- `Canthium oligocarpum`
+- `Caperonia fistulosa`
+- `Capparis erythrocarpos`
+- `Capparis sepiaria`
+- `Capparis tomentosa`
+- `Capparis viminea`
+- `Capsicum annuum`
+- `Carapa procera`
+- `Carapa wohllebenii`
+- `Cardamine obliqua`
+- `Cardamine occulta`
+- `Cardiospermum halicacabum`
+- `Carex bequaertii`
+- `Carex chlorosaccus`
+- `Carex conferta`
+- `Carex congolensis`
+- `Carex echinochloe`
+- `Carex fischeri`
+- `Carex lycurus`
+- `Carex mildbraediana`
+- `Carex petitiana`
+- `Carex runssoroensis`
+- `Carex vallis-rosetto`
+- `Carica papaya`
+- `Carissa spinarum`
+- `Carpha angustissima`
+- `Carpha eminii`
+- `Carpolobia goetzei`
+- `Cascabela thevetia`
+- `Casearia barteri`
+- `Casearia runssorica`
+- `Cassia abbreviata`
+- `Cassia afrofistula`
+- `Cassipourea congoensis`
+- `Cassipourea euryoides`
+- `Cassipourea ruwensorensis`
+- `Casuarina equisetifolia`
+- `Catharanthus roseus`
+- `Catunaregam pentandra`
+- `Catunaregam spinosa`
+- `Catunaregam taylorii`
+- `Caucanthus auriculatus`
+- `Caylusea abyssinica`
+- `Ceiba pentandra`
+- `Celosia globosa`
+- `Celosia schweinfurthiana`
+- `Celosia trigyna`
+- `Celtis africana`
+- `Celtis biondii`
+- `Celtis gomphophylla`
+- `Celtis mildbraedii`
+- `Cenchrus caudatus`
+- `Cenchrus ciliaris`
+- `Cenchrus clandestinus`
+- `Cenchrus geniculatus`
+- `Cenchrus hohenackeri`
+- `Cenchrus pedicellatus`
+- `Cenchrus ramosus`
+- `Cenchrus sphacelatus`
+- `Cenchrus unisetus`
+- `Centaurea melitensis`
+- `Centella asiatica`
+- `Centemopsis filiformis`
+- `Centemopsis trinervis`
+- `Cephaloziella vaginans`
+- `Cerastium octandrum`
+- `Ceratophyllum demersum`
+- `Ceriops tagal`
+- `Ceropegia codonoides`
+- `Ceropegia nilotica`
+- `Ceropegia racemosa`
+- `Ceropegia sordida`
+- `Cerosora argentea`
+- `Cestrum elegans`
+- `Chaetachme aristata`
+- `Chamaecrista absus`
+- `Chamaecrista kirkii`
+- `Chamaecrista mimosoides`
+- `Chamaecrista parva`
+- `Chamaecrista rotundifolia`
+- `Chassalia cristata`
+- `Chassalia discolor`
+- `Chassalia parvifolia`
+- `Chassalia subherbacea`
+- `Chassalia subochreata`
+- `Chassalia umbraticola`
+- `Cheilanthes inaequalis`
+- `Cheilanthes quadripinnata`
+- `Cheilanthes similis`
+- `Cheilanthes viridis`
+- `Cheilolejeunea trifaria`
+- `Cheilolejeunea unciloba`
+- `Chenopodiastrum murale`
+- `Chenopodium album`
+- `Chionoloma bombayense`
+- `Chionoloma tenuirostre`
+- `Chlorella minutissima`
+- `Chlorella vulgaris`
+- `Chloris barbata`
+- `Chloris gayana`
+- `Chloris halophila`
+- `Chloris pectinata`
+- `Chloris pilosa`
+- `Chloris pycnothrix`
+- `Chloris virgata`
+- `Chlorophytum andongense`
+- `Chlorophytum blepharophyllum`
+- `Chlorophytum brachystachyum`
+- `Chlorophytum cameronii`
+- `Chlorophytum comosum`
+- `Chlorophytum filipendulum`
+- `Chlorophytum subpetiolatum`
+- `Chlorophytum tuberosum`
+- `Christella hispidula`
+- `Chromolaena odorata`
+- `Chrysochloa hindsii`
+- `Chytranthus prieurianus`
+- `Cincinnobotrys oreophila`
+- `Cincinnobotrys speciosa`
+- `Cineraria deltoidea`
+- `Cirsium vulgare`
+- `Cissampelos mucronata`
+- `Cissus oliveri`
+- `Cissus polyantha`
+- `Cissus quadrangularis`
+- `Cissus rotundifolia`
+- `Cissus rubiginosa`
+- `Citropsis articulata`
+- `Citrullus lanatus`
+- `Cladium mariscus`
+- `Claopodium pellucinerve`
+- `Clappertonia ficifolia`
+- `Clausena anisata`
+- `Clematis aethusifolia`
+- `Clematis hirsuta`
+- `Clematis simensis`
+- `Clematis villosa`
+- `Clerodendrum cephalanthum`
+- `Clerodendrum formicarum`
+- `Clerodendrum fuscum`
+- `Clerodendrum johnstonii`
+- `Clerodendrum poggei`
+- `Clerodendrum rotundifolium`
+- `Clerodendrum schweinfurthii`
+- `Clerodendrum silvanum`
+- `Clerodendrum tanganyikense`
+- `Clerodendrum thomsoniae`
+- `Clerodendrum umbellatum`
+- `Cliffortia nitidula`
+- `Clinopodium abyssinicum`
+- `Clinopodium simense`
+- `Clinopodium uhligii`
+- `Clitandra cymulosa`
+- `Clitoria ternatea`
+- `Closterium acerosum`
+- `Closterium aciculare`
+- `Clutia abyssinica`
+- `Clutia paxii`
+- `Coccinia grandis`
+- `Coccinia mildbraedii`
+- `Coelastrum microporum`
+- `Coffea kivuensis`
+- `Coffea mongensis`
+- `Coffea sessiliflora`
+- `Coix lacryma-jobi`
+- `Cola greenwayi`
+- `Cola minor`
+- `Cola pseudoclavata`
+- `Cola usambarensis`
+- `Coldenia procumbens`
+- `Coleochloa microcephala`
+- `Coleus autranii`
+- `Coleus barbatus`
+- `Coleus bojeri`
+- `Coleus caninus`
+- `Coleus elliotii`
+- `Coleus eminii`
+- `Coleus erici-rosenii`
+- `Coleus goetzenii`
+- `Coleus lanuginosus`
+- `Coleus maculosus`
+- `Coleus melleri`
+- `Coleus neochilus`
+- `Coleus rhodesianum`
+- `Coleus ruandensis`
+- `Coleus succulentus`
+- `Coleus welwitschii`
+- `Coleus yemenensis`
+- `Cololejeunea lanciloba`
+- `Cololejeunea latilobula`
+- `Cololejeunea obliqua`
+- `Cololejeunea obtusifolia`
+- `Colubrina asiatica`
+- `Combretum aculeatum`
+- `Combretum adenogonium`
+- `Combretum butyrosum`
+- `Combretum collinum`
+- `Combretum constrictum`
+- `Combretum hereroense`
+- `Combretum indicum`
+- `Combretum longispicatum`
+- `Combretum molle`
+- `Combretum mossambicense`
+- `Combretum padoides`
+- `Combretum paniculatum`
+- `Combretum purpureiflorum`
+- `Combretum schumannii`
+- `Combretum zeyheri`
+- `Commelina africana`
+- `Commelina aspera`
+- `Commelina benghalensis`
+- `Commelina benghalensis`
+- `Commelina capitata`
+- `Commelina diffusa`
+- `Commelina erecta`
+- `Commelina foliacea`
+- `Commelina forskaolii`
+- `Commelina latifolia`
+- `Commelina mascarenica`
+- `Commelina nigritana`
+- `Commelina purpurea`
+- `Commelina reptans`
+- `Commelina subulata`
+- `Commicarpus pedunculosus`
+- `Commiphora`
+- `Commiphora africana`
+- `Commiphora edulis`
+- `Commiphora kua`
+- `Commiphora schimperi`
+- `Congolanthus longidens`
+- `Convolvulus farinosus`
+- `Convolvulus sagittatus`
+- `Conyza steudelii`
+- `Corchorus trilocularis`
+- `Cordia africana`
+- `Cordia faulknerae`
+- `Cordia goetzei`
+- `Cordia guineensis`
+- `Cordia monoica`
+- `Cordia quercifolia`
+- `Cordia sinensis`
+- `Cordyla africana`
+- `Cornus volkensii`
+- `Corymbia citriodora`
+- `Cosmos sulphureus`
+- `Costus spectabilis`
+- `Cotula anthemoides`
+- `Cotula australis`
+- `Couroupita guianensis`
+- `Crabbea velutina`
+- `Craibia zimmermannii`
+- `Crassocephalum crepidioides`
+- `Crassocephalum ducis-aprutii`
+- `Crassocephalum montuosum`
+- `Crassocephalum paludum`
+- `Crassocephalum rubens`
+- `Crassocephalum vitellinum`
+- `Crassula alsinoides`
+- `Crassula granvikii`
+- `Crassula schimperi`
+- `Craterispermum schweinfurthii`
+- `Craterosiphon beniensis`
+- `Craterostigma hirsutum`
+- `Craterostigma newtonii`
+- `Craterostigma plantagineum`
+- `Craterostigma pumilum`
+- `Cremaspora triflora`
+- `Crepidomanes clarenceanum`
+- `Crepidomanes melanotrichum`
+- `Crepidorhopalon goetzei`
+- `Crepidorhopalon whytei`
+- `Crinum macowanii`
+- `Crinum stuhlmannii`
+- `Crocosmia aurea`
+- `Crossandra cephalostachya`
+- `Crossandra infundibuliformis`
+- `Crossandra massaica`
+- `Crossandra nilotica`
+- `Crossandra pungens`
+- `Crossandra subacaulis`
+- `Crossandrella dusenii`
+- `Crossopteryx febrifuga`
+- `Crotalaria adenocarpoides`
+- `Crotalaria agatiflora`
+- `Crotalaria andromedifolia`
+- `Crotalaria anthyllopsis`
+- `Crotalaria axillaris`
+- `Crotalaria balbi`
+- `Crotalaria boehmii`
+- `Crotalaria brevidens`
+- `Crotalaria caudata`
+- `Crotalaria cephalotes`
+- `Crotalaria chrysochlora`
+- `Crotalaria comosa`
+- `Crotalaria cylindrocarpa`
+- `Crotalaria dewildemaniana`
+- `Crotalaria karagwensis`
+- `Crotalaria laburnifolia`
+- `Crotalaria lachnocarpoides`
+- `Crotalaria lachnophora`
+- `Crotalaria lanceolata`
+- `Crotalaria mesopontica`
+- `Crotalaria minutissima`
+- `Crotalaria ochroleuca`
+- `Crotalaria ononoides`
+- `Crotalaria pallida`
+- `Crotalaria petitiana`
+- `Crotalaria retusa`
+- `Crotalaria spartea`
+- `Crotalaria spinosa`
+- `Crotalaria subcapitata`
+- `Croton dichogamus`
+- `Croton macrostachyus`
+- `Croton pseudopulchellus`
+- `Crucigenia fenestrata`
+- `Crucigenia tetrapedia`
+- `Cryphaea jamesonii`
+- `Cryptocarya liebertiana`
+- `Cryptolepis nigrescens`
+- `Cryptolepis oblongifolia`
+- `Cryptomeria japonica`
+- `Cryptostephanus haemanthoides`
+- `Crystallopollen chloropappum`
+- `Crystallopollen serratuloides`
+- `Ctenium concinnum`
+- `Ctenium newtonii`
+- `Cucumis aculeatus`
+- `Cucumis carolinus`
+- `Cucumis dipsaceus`
+- `Cucumis ficifolius`
+- `Cucumis hirsutus`
+- `Cucumis metuliferus`
+- `Cucumis oreosyce`
+- `Cucurbita moschata`
+- `Culcasia falcifolia`
+- `Culcasia orientalis`
+- `Cuphea hyssopifolia`
+- `Cussonia arborea`
+- `Cussonia holstii`
+- `Cussonia zimmermannii`
+- `Cyanotis foecunda`
+- `Cyanotis lanata`
+- `Cyanotis repens`
+- `Cyanotis vaga`
+- `Cyanthillium cinereum`
+- `Cyanthillium stelluliferum`
+- `Cyathula cylindrica`
+- `Cyathula polycephala`
+- `Cyathula prostrata`
+- `Cyathula uncinulata`
+- `Cyclantheropsis parviflora`
+- `Cyclosorus interruptus`
+- `Cyclospermum leptophyllum`
+- `Cycnium cameronianum`
+- `Cycnium herzfeldianum`
+- `Cycnium jamesii`
+- `Cycnium tubulosum`
+- `Cylindrocolea kiaeri`
+- `Cymbopogon citratus`
+- `Cynanchum altiscandens`
+- `Cynanchum ellipticum`
+- `Cynanchum gonoloboides`
+- `Cynanchum schistoglossum`
+- `Cynanchum validum`
+- `Cynanchum viminale`
+- `Cynodon aethiopicus`
+- `Cynodon dactylon`
+- `Cynodon nlemfuensis`
+- `Cynometra lukei`
+- `Cynometra webberi`
+- `Cynorkis anacamptoides`
+- `Cynorkis usambarae`
+- `Cyperus ajax`
+- `Cyperus alatus`
+- `Cyperus albescens`
+- `Cyperus alopecuroides`
+- `Cyperus alternifolius`
+- `Cyperus amabilis`
+- `Cyperus articulatus`
+- `Cyperus ascocapensis`
+- `Cyperus aterrimus`
+- `Cyperus aureostramineus`
+- `Cyperus boreochrysocephalus`
+- `Cyperus camerunensis`
+- `Cyperus cyperoides`
+- `Cyperus denudatus`
+- `Cyperus derreilema`
+- `Cyperus dichrostachyus`
+- `Cyperus difformis`
+- `Cyperus digitatus`
+- `Cyperus distans`
+- `Cyperus dives`
+- `Cyperus dubius`
+- `Cyperus elegantulus`
+- `Cyperus esculentus`
+- `Cyperus exaltatus`
+- `Cyperus ferrugineoviridis`
+- `Cyperus flavescens`
+- `Cyperus haspan`
+- `Cyperus hemisphaericus`
+- `Cyperus hortensis`
+- `Cyperus imbricatus`
+- `Cyperus kipasensis`
+- `Cyperus latifolius`
+- `Cyperus longus`
+- `Cyperus luteus`
+- `Cyperus maculatus`
+- `Cyperus maderaspatanus`
+- `Cyperus melanostachyus`
+- `Cyperus michelianus`
+- `Cyperus microbolbos`
+- `Cyperus mundii`
+- `Cyperus nigricans`
+- `Cyperus nitidus`
+- `Cyperus pectinatus`
+- `Cyperus pelophilus`
+- `Cyperus polystachyos`
+- `Cyperus pustulatus`
+- `Cyperus richardii`
+- `Cyperus rigidifolius`
+- `Cyperus rohlfsii`
+- `Cyperus rotundus`
+- `Cyperus rubicundus`
+- `Cyperus ruwenzoriensis`
+- `Cyperus sesquiflorus`
+- `Cyperus smithianus`
+- `Cyperus sphacelatus`
+- `Cyperus tenuiculmis`
+- `Cyperus thomensis`
+- `Cyperus tomaiophyllus`
+- `Cyperus xantholepis`
+- `Cyphostemma adenocaule`
+- `Cyphostemma cyphopetalum`
+- `Cyphostemma kilimandscharicum`
+- `Cyphostemma maranguensis`
+- `Cyphostemma mildbraedii`
+- `Cyrtanthus breviflorus`
+- `Cyrtorchis arcuata`
+- `Cyrtorchis neglecta`
+- `Cyrtorchis praetermissa`
+- `Cyrtorchis ringens`
+- `Dactyloctenium aegyptium`
+- `Dactyloctenium geminatum`
+- `Dactyloctenium giganteum`
+- `Dahlia imperialis`
+- `Dahlia pinnata`
+- `Dalbergia lactea`
+- `Dalbergia melanoxylon`
+- `Dalbergia nitidula`
+- `Dalechampia scandens`
+- `Danais xanthorrhoea`
+- `Dasylepis eggelingii`
+- `Dasylepis integra`
+- `Datura stramonium`
+- `Daucus incognitus`
+- `Daucus melananthus`
+- `Davallia chaerophylloides`
+- `Deinbollia borbonica`
+- `Delonix elata`
+- `Delonix regia`
+- `Delphinium macrocentrum`
+- `Dendrocalamus hamiltonii`
+- `Dendrosenecio adnivalis`
+- `Dendrosenecio erici-rosenii`
+- `Dendrosenecio keniensis`
+- `Dendrosenecio kilimanjari`
+- `Desmodesmus communis`
+- `Desmodesmus denticulatus`
+- `Desmodesmus perforatus`
+- `Desmodium intortum`
+- `Desmodium tortuosum`
+- `Desmodium uncinatum`
+- `Dialium holtzii`
+- `Diaphananthe divitiflora`
+- `Diaphananthe odoratissima`
+- `Diaphananthe sarcophylla`
+- `Diaphananthe vesicata`
+- `Dibrachiella africana`
+- `Dicerocaryum zanguebarium`
+- `Dichaetanthera corymbosa`
+- `Dichapetalum madagascariense`
+- `Dichrocephala integrifolia`
+- `Dichrostachys cinerea`
+- `Dicliptera capitata`
+- `Dicliptera elliotii`
+- `Dicliptera laxata`
+- `Dicliptera maculata`
+- `Dicliptera paniculata`
+- `Dicoma anomala`
+- `Dicranopteris linearis`
+- `Dictyophleba lucida`
+- `Didymochlaena spinulosa`
+- `Digitaria`
+- `Digitaria abyssinica`
+- `Digitaria angolensis`
+- `Digitaria argillacea`
+- `Digitaria ciliaris`
+- `Digitaria diagonalis`
+- `Digitaria horizontalis`
+- `Digitaria longiflora`
+- `Digitaria nuda`
+- `Digitaria perrottetii`
+- `Digitaria siderograpta`
+- `Digitaria ternata`
+- `Digitaria thouarsiana`
+- `Digitaria velutina`
+- `Dinebra retroflexa`
+- `Dinophora spenneroides`
+- `Dioscorea praehensilis`
+- `Dioscorea quartiniana`
+- `Dioscorea schimperiana`
+- `Diospyros abyssinica`
+- `Diospyros consolatae`
+- `Diospyros greenwayi`
+- `Diospyros kabuyeana`
+- `Diospyros mespiliformis`
+- `Diospyros zombensis`
+- `Diplachne fusca`
+- `Diplazium cyamudongoense`
+- `Diplocyclos palmatus`
+- `Diplorhynchus condylocarpon`
+- `Disa eminii`
+- `Disa ornithantha`
+- `Disa robusta`
+- `Disa stairsii`
+- `Disa zombica`
+- `Discopodium penninervium`
+- `Disperis natascha-oppeltiae`
+- `Disperis thomensis`
+- `Dissotidendron caloneurum`
+- `Dissotis sizenandii`
+- `Distephanus divaricatus`
+- `Distimake quinquefolius`
+- `Dobera glabra`
+- `Dobera loranthifolia`
+- `Dodonaea viscosa`
+- `Dolichopentas longiflora`
+- `Dolichos oliveri`
+- `Dombeya rotundifolia`
+- `Dorstenia hildebrandtii`
+- `Dorstenia holstii`
+- `Dorstenia kameruniana`
+- `Dorstenia nyungwensis`
+- `Dorstenia psilurus`
+- `Dovyalis macrocarpa`
+- `Dracaena afromontana`
+- `Dracaena bagamoyensis`
+- `Dracaena dawei`
+- `Dracaena ellenbeckiana`
+- `Dracaena fragrans`
+- `Dracaena laxissima`
+- `Dracaena pethera`
+- `Dracaena powellii`
+- `Dracaena steudneri`
+- `Drimia altissima`
+- `Drimiopsis botryoides`
+- `Drosera burkeana`
+- `Drosera madagascariensis`
+- `Drymaria cordata`
+- `Drynaria volkensii`
+- `Dryopteris filipaleata`
+- `Dryopteris inaequalis`
+- `Dryopteris lewalleana`
+- `Dryopteris ruwenzoriensis`
+- `Dryopteris schizopaleata`
+- `Drypetes bipindensis`
+- `Drypetes gerrardii`
+- `Drypetes natalensis`
+- `Drypetes parvifolia`
+- `Drypetes usambarica`
+- `Dumortiera hirsuta`
+- `Dupineta brazzae`
+- `Duranta erecta`
+- `Dypsis lutescens`
+- `Dyschoriste multicaulis`
+- `Dyschoriste nagchana`
+- `Dyschoriste radicans`
+- `Dysphania carinata`
+- `Dysphania congolana`
+- `Dysphania procera`
+- `Dysphania schraderiana`
+- `Echinochloa colonum`
+- `Echinochloa crus-galli`
+- `Echinochloa crus-pavonis`
+- `Echinochloa frumentacea`
+- `Echinochloa obtusiflora`
+- `Echinochloa pyramidalis`
+- `Echinochloa stagnina`
+- `Echinops angustilobus`
+- `Echinops hoehnelii`
+- `Echium plantagineum`
+- `Eclipta prostrata`
+- `Edrastima angolensis`
+- `Edrastima goreensis`
+- `Eggelingia ligulifolia`
+- `Ehretia bakeri`
+- `Ekebergia benguelensis`
+- `Ekebergia capensis`
+- `Elaeis guineensis`
+- `Elaeodendron buchananii`
+- `Elaeodendron schweinfurthianum`
+- `Elaphoglossum angulatum`
+- `Elaphoglossum aubertii`
+- `Elatostema monticola`
+- `Elatostema welwitschii`
+- `Eleocharis acutangula`
+- `Eleocharis marginulata`
+- `Eleocharis variegata`
+- `Elephantopus mollis`
+- `Elephantopus scaber`
+- `Eleusine indica`
+- `Eleusine multiflora`
+- `Ellipanthus madagascariensis`
+- `Elytraria marginata`
+- `Emilia abyssinica`
+- `Emilia coccinea`
+- `Emilia discifolia`
+- `Encephalartos hildebrandtii`
+- `Endostemon tenuiflorus`
+- `Englerina woodfordioides`
+- `Ensete ventricosum`
+- `Entada abyssinica`
+- `Entandrophragma excelsum`
+- `Entodon dregeanus`
+- `Entodon vulcanicus`
+- `Epilobium hirsutum`
+- `Epilobium stereophyllum`
+- `Epipactis africana`
+- `Epipremnum aureum`
+- `Epistemma assianum`
+- `Epistemma neuerburgii`
+- `Epistemma rupestre`
+- `Equilabium equisetiforme`
+- `Equilabium flaccidum`
+- `Equilabium laxiflorum`
+- `Equilabium parvum`
+- `Equilabium pauciflorum`
+- `Equilabium wollastonii`
+- `Equisetum ramosissimum`
+- `Eragrostis aethiopica`
+- `Eragrostis chapelieri`
+- `Eragrostis ciliaris`
+- `Eragrostis curvula`
+- `Eragrostis cylindriflora`
+- `Eragrostis exasperata`
+- `Eragrostis heteromera`
+- `Eragrostis hispida`
+- `Eragrostis mollior`
+- `Eragrostis olivacea`
+- `Eragrostis paniciformis`
+- `Eragrostis patens`
+- `Eragrostis pilosa`
+- `Eragrostis schweinfurthii`
+- `Eragrostis superba`
+- `Eragrostis tenella`
+- `Eragrostis turgida`
+- `Eremomastax speciosa`
+- `Eremosphaera gigas`
+- `Erianthemum dregei`
+- `Erica arborea`
+- `Erica benguelensis`
+- `Erica kingaensis`
+- `Erica silvatica`
+- `Erigeron bonariensis`
+- `Erigeron karvinskianus`
+- `Erigeron sumatrensis`
+- `Eriocaulon schimperi`
+- `Eriochloa parvispiculata`
+- `Eriosema chrysadenium`
+- `Eriosema glomeratum`
+- `Eriosema laurentii`
+- `Eriosema lebrunii`
+- `Eriosema montanum`
+- `Eriosema psoraleoides`
+- `Eriosema scioanum`
+- `Eriosema shirense`
+- `Erythranthe suksdorfii`
+- `Erythrina abyssinica`
+- `Erythrina sacleuxii`
+- `Erythrococca atrovirens`
+- `Erythrococca bongensis`
+- `Erythrococca fischeri`
+- `Erythrococca kirkii`
+- `Erythrococca pubescens`
+- `Erythrococca trichogyne`
+- `Erythrophleum suaveolens`
+- `Erythroxylum fischeri`
+- `Eschenbachia subscaposa`
+- `Eschenbachia tigrensis`
+- `Ethulia vernonioides`
+- `Etlingera elatior`
+- `Euadenia eminens`
+- `Eucalyptus leucoxylon`
+- `Euclea divinorum`
+- `Eugenia bukobensis`
+- `Eugenia capensis`
+- `Eulophia caricifolia`
+- `Eulophia cristata`
+- `Eulophia galeoloides`
+- `Eulophia guineensis`
+- `Eulophia horsfallii`
+- `Eulophia maculata`
+- `Eulophia streptopetala`
+- `Eumachia abrupta`
+- `Euphorbia abyssinica`
+- `Euphorbia bussei`
+- `Euphorbia candelabrum`
+- `Euphorbia cotinifolia`
+- `Euphorbia cryptospinosa`
+- `Euphorbia graminea`
+- `Euphorbia heterophylla`
+- `Euphorbia hirta`
+- `Euphorbia hyssopifolia`
+- `Euphorbia inaequilatera`
+- `Euphorbia indica`
+- `Euphorbia ingens`
+- `Euphorbia milii`
+- `Euphorbia murielii`
+- `Euphorbia prostrata`
+- `Euphorbia roseana`
+- `Euphorbia schimperiana`
+- `Euphorbia schinzii`
+- `Euphorbia tanaensis`
+- `Euphorbia teke`
+- `Euphorbia tirucalli`
+- `Euploca ovalifolia`
+- `Euploca strigosa`
+- `Eureiandra fasciculata`
+- `Euryops brownei`
+- `Euryops dacrydioides`
+- `Eustachys paspaloides`
+- `Evolvulus alsinoides`
+- `Exochaenium pumilum`
+- `Exotheca abyssinica`
+- `Fabronia abyssinica`
+- `Fabronia bizotii`
+- `Fabronia claviramea`
+- `Fabronia pilifera`
+- `Fadogia ancylantha`
+- `Fadogia elskensii`
+- `Fadogia triphylla`
+- `Fagopyrum esculentum`
+- `Faidherbia albida`
+- `Falkia canescens`
+- `Faroa acuminata`
+- `Faurea rochetiana`
+- `Faurea saligna`
+- `Felicia muricata`
+- `Feliciotis alata`
+- `Feliciotis pterocaulos`
+- `Feliciotis ruandensis`
+- `Festuca abyssinica`
+- `Ficalhoa laurifolia`
+- `Ficus`
+- `Ficus asperifolia`
+- `Ficus bubu`
+- `Ficus bussei`
+- `Ficus conraui`
+- `Ficus craterostoma`
+- `Ficus elastica`
+- `Ficus exasperata`
+- `Ficus ingens`
+- `Ficus mucuso`
+- `Ficus natalensis`
+- `Ficus salicifolia`
+- `Ficus sur`
+- `Ficus thonningii`
+- `Ficus vallis-choudae`
+- `Ficus verruculosa`
+- `Ficus vogeliana`
+- `Fimbristylis bisumbellata`
+- `Fimbristylis complanata`
+- `Fimbristylis dichotoma`
+- `Fissidens androgynus`
+- `Fissidens unipapillosus`
+- `Fissidens zollingeri`
+- `Flacourtia indica`
+- `Flagellaria guineensis`
+- `Flaveria trinervia`
+- `Flemingia grahamiana`
+- `Floscopa africana`
+- `Floscopa glomerata`
+- `Flueggea virosa`
+- `Frullania depressa`
+- `Frullania ericoides`
+- `Frullanoides tristis`
+- `Fuirena ciliaris`
+- `Fuirena pachyrrhiza`
+- `Fuirena pubescens`
+- `Fuirena stricta`
+- `Fuirena umbellata`
+- `Galiniera saxifraga`
+- `Galinsoga parviflora`
+- `Galinsoga quadriradiata`
+- `Galium aparinoides`
+- `Galium bussei`
+- `Galium ossirwaense`
+- `Galium scioanum`
+- `Galium spurium`
+- `Gambeya gorungosana`
+- `Gamochaeta purpurea`
+- `Garcinia livingstonei`
+- `Garcinia tanzaniensis`
+- `Gardenia imperialis`
+- `Gardenia transvenulosa`
+- `Gardenia vogelii`
+- `Gardenia volkensii`
+- `Geophila herbacea`
+- `Geophila obvallata`
+- `Geophila repens`
+- `Geranium aculeolatum`
+- `Geranium arabicum`
+- `Gerbera viridifolia`
+- `Gerrardanthus lobatus`
+- `Girardinia bullosa`
+- `Gisekia pharnaceoides`
+- `Gladiolus dalenii`
+- `Gladiolus gregarius`
+- `Glinus lotoides`
+- `Glinus oppositifolius`
+- `Gliricidia sepium`
+- `Gloriosa superba`
+- `Glyphaea brevis`
+- `Gmelina philippensis`
+- `Gnaphalium unionis`
+- `Gnidia eminii`
+- `Gnidia kraussiana`
+- `Gnidia stenophylla`
+- `Gomphocarpus kaessneri`
+- `Gomphocarpus physocarpus`
+- `Gomphocarpus semilunatus`
+- `Gomphocarpus stenophyllus`
+- `Gomphrena celosioides`
+- `Gonatopus boivinii`
+- `Gorteria beguinotii`
+- `Gouania longispicata`
+- `Grammitis kyimbilensis`
+- `Grandidiera boivinii`
+- `Grangea maderaspatana`
+- `Gravesia pulchra`
+- `Greenwayodendron suaveolens`
+- `Grevillea robusta`
+- `Grewia bicolor`
+- `Grewia densa`
+- `Grewia flavescens`
+- `Grewia forbesii`
+- `Grewia glandulosa`
+- `Grewia holstii`
+- `Grewia kakothamnos`
+- `Grewia lilacina`
+- `Grewia microcarpa`
+- `Grewia mollis`
+- `Grewia occidentalis`
+- `Grewia plagiophylla`
+- `Grewia similis`
+- `Grewia stuhlmannii`
+- `Grewia tenax`
+- `Grewia truncata`
+- `Grewia villosa`
+- `Grimmia obtusolinealis`
+- `Grona adscendens`
+- `Grona barbata`
+- `Grona hirta`
+- `Grona ramosissima`
+- `Grona setigera`
+- `Grona triflora`
+- `Guettarda speciosa`
+- `Guilandina bonduc`
+- `Guilleminea densa`
+- `Guizotia scabra`
+- `Gutenbergia cordifolia`
+- `Gutenbergia leiocarpa`
+- `Gutenbergia rueppellii`
+- `Guyonia ciliata`
+- `Gymnanthemum amygdalinum`
+- `Gymnanthemum auriculiferum`
+- `Gymnanthemum myrianthum`
+- `Gymnosphaera schliebenii`
+- `Gymnosporia acuminata`
+- `Gymnosporia gracilipes`
+- `Gymnosporia gracilis`
+- `Gymnosporia heterophylla`
+- `Gymnosporia senegalensis`
+- `Gymnosporia undata`
+- `Gynandropsis gynandra`
+- `Gynura scandens`
+- `Gyrocarpus americanus`
+- `Habenaria huillensis`
+- `Habenaria zambesina`
+- `Hackelochloa granularis`
+- `Hagenia abyssinica`
+- `Haplocarpha rueppelii`
+- `Haplocoelum foliolosum`
+- `Haplocoelum inoploeum`
+- `Haplopteris guineensis`
+- `Haplopteris reekmansii`
+- `Haplosciadium abyssinicum`
+- `Harpachne schimperi`
+- `Harpagocarpus snowdenii`
+- `Harrisonia abyssinica`
+- `Harungana madagascariensis`
+- `Harungana montana`
+- `Harveya tanzanica`
+- `Haumaniastrum caeruleum`
+- `Haumaniastrum villosum`
+- `Hebenstretia angolensis`
+- `Hedbergia abyssinica`
+- `Hedythyrsus thamnoideus`
+- `Heinsia zanzibarica`
+- `Helichrysum argyranthum`
+- `Helichrysum cymosum`
+- `Helichrysum formosissimum`
+- `Helichrysum forskahlii`
+- `Helichrysum globosum`
+- `Helichrysum longiramum`
+- `Helichrysum luteoalbum`
+- `Helichrysum mechowianum`
+- `Helichrysum newii`
+- `Helichrysum schimperi`
+- `Helichrysum stuhlmannii`
+- `Helichrysum tillandsiifolium`
+- `Helicodontium guineense`
+- `Helicodontium lanceolatum`
+- `Heliconia collinsiana`
+- `Heliconia rostrata`
+- `Heliotropium longiflorum`
+- `Heliotropium pectinatum`
+- `Heliotropium steudneri`
+- `Heliotropium subulatum`
+- `Heliotropium supinum`
+- `Heliotropium zeylanicum`
+- `Hemarthria altissima`
+- `Heteromorpha arborescens`
+- `Heteropogon contortus`
+- `Hewittia malabarica`
+- `Hexasepalum sarmentosum`
+- `Hibiscus aponeurus`
+- `Hibiscus calyphyllus`
+- `Hibiscus cannabinus`
+- `Hibiscus diversifolius`
+- `Hibiscus flavifolius`
+- `Hibiscus meyeri`
+- `Hibiscus micranthus`
+- `Hibiscus panduriformis`
+- `Hibiscus pycnostemon`
+- `Hibiscus rosa-sinensis`
+- `Hibiscus schizopetalus`
+- `Hibiscus vitifolius`
+- `Hijmania alta`
+- `Hilleria latifolia`
+- `Hirpicium diffusum`
+- `Histiopteris incisa`
+- `Hoffmannanthus abbotianus`
+- `Hoslundia opposita`
+- `Hubera verdcourtii`
+- `Humularia reekmansii`
+- `Hunteria zeylanica`
+- `Hydnora sinandevu`
+- `Hydrocotyle mannii`
+- `Hydrocotyle ranunculoides`
+- `Hydrocotyle sibthorpioides`
+- `Hygrophila auriculata`
+- `Hygrophila uliginosa`
+- `Hylodesmum repandum`
+- `Hymenasplenium obscurum`
+- `Hymenasplenium unilaterale`
+- `Hymenocardia acida`
+- `Hymenocoleus hirsutus`
+- `Hymenodictyon floribundum`
+- `Hymenophyllum kuhnii`
+- `Hymenophyllum sibthorpioides`
+- `Hymenophyllum splendidum`
+- `Hymenophyllum triangulare`
+- `Hymenostylium recurvirostrum`
+- `Hyparrhenia collina`
+- `Hyparrhenia cymbaria`
+- `Hyparrhenia diplandra`
+- `Hyparrhenia figariana`
+- `Hyparrhenia filipendula`
+- `Hyparrhenia gazensis`
+- `Hyparrhenia madaropoda`
+- `Hyparrhenia newtonii`
+- `Hyparrhenia pilgeriana`
+- `Hyparrhenia rudis`
+- `Hyparrhenia rufa`
+- `Hypericophyllum elatum`
+- `Hypericum humbertii`
+- `Hypericum revolutum`
+- `Hypericum scioanum`
+- `Hyphaene compressa`
+- `Hyphaene coriacea`
+- `Hyphaene petersiana`
+- `Hypochaeris glabra`
+- `Hypoestes aristata`
+- `Hypoestes forskaolii`
+- `Hypoestes triflora`
+- `Hypolepis sparsisora`
+- `Hypolytrum heteromorphum`
+- `Hypoxis angustifolia`
+- `Hypoxis kilimanjarica`
+- `Hyptis lanceolata`
+- `Ilex mitis`
+- `Imbribryum alpinum`
+- `Impatiens bequaertii`
+- `Impatiens bombycina`
+- `Impatiens briartii`
+- `Impatiens burtonii`
+- `Impatiens bururiensis`
+- `Impatiens cinnabarina`
+- `Impatiens gesneroidea`
+- `Impatiens hochstetteri`
+- `Impatiens irvingii`
+- `Impatiens keilii`
+- `Impatiens kilimanjari`
+- `Impatiens kivuensis`
+- `Impatiens lutzmannii`
+- `Impatiens meruensis`
+- `Impatiens ndovu`
+- `Impatiens niamniamensis`
+- `Impatiens noli-tangere`
+- `Impatiens nyungwensis`
+- `Impatiens pallide-rosea`
+- `Impatiens pseudoviola`
+- `Impatiens purpureoviolacea`
+- `Impatiens runssorensis`
+- `Impatiens sodenii`
+- `Impatiens stuhlmannii`
+- `Impatiens usambarensis`
+- `Impatiens walleriana`
+- `Imperata cylindrica`
+- `Indigofera arrecta`
+- `Indigofera atriceps`
+- `Indigofera brevicalyx`
+- `Indigofera colutea`
+- `Indigofera congesta`
+- `Indigofera congolensis`
+- `Indigofera drepanocarpa`
+- `Indigofera emarginella`
+- `Indigofera garckeana`
+- `Indigofera hirsuta`
+- `Indigofera longibarbata`
+- `Indigofera microcalyx`
+- `Indigofera microcarpa`
+- `Indigofera monantha`
+- `Indigofera paracapitata`
+- `Indigofera podocarpa`
+- `Indigofera pulchra`
+- `Indigofera roseocaerulea`
+- `Indigofera schimperi`
+- `Indigofera simplicifolia`
+- `Indigofera spicata`
+- `Indigofera spinosa`
+- `Indigofera subulata`
+- `Indigofera tinctoria`
+- `Indigofera trita`
+- `Indigofera volkensii`
+- `Indigofera zenkeri`
+- `Iochroma arborescens`
+- `Iodes usambarensis`
+- `Ipomoea aquatica`
+- `Ipomoea barteri`
+- `Ipomoea batatas`
+- `Ipomoea biflora`
+- `Ipomoea cairica`
+- `Ipomoea coptica`
+- `Ipomoea eriocarpa`
+- `Ipomoea heterotricha`
+- `Ipomoea hildebrandtii`
+- `Ipomoea indica`
+- `Ipomoea involucrata`
+- `Ipomoea macrosiphon`
+- `Ipomoea mauritiana`
+- `Ipomoea mombassana`
+- `Ipomoea obscura`
+- `Ipomoea pes-caprae`
+- `Ipomoea purpurea`
+- `Ipomoea rubens`
+- `Ipomoea sinensis`
+- `Ipomoea wightii`
+- `Isachne mauritiana`
+- `Ischaemum afrum`
+- `Ischaemum rugosum`
+- `Isoberlinia angolensis`
+- `Isoberlinia scheffleri`
+- `Isoberlinia tomentosa`
+- `Isodon ramosissimus`
+- `Isoglossa laxa`
+- `Isoglossa vulcanicola`
+- `Isolepis fluitans`
+- `Isolepis setacea`
+- `Isolona cauliflora`
+- `Isolona heinsenii`
+- `Isolona linearis`
+- `Isopterygium mbangae`
+- `Ixora burundiensis`
+- `Ixora coccinea`
+- `Jacaranda mimosifolia`
+- `Jasminum fluminense`
+- `Jasminum grandiflorum`
+- `Jasminum pauciflorum`
+- `Jasminum streptopus`
+- `Jateorhiza palmata`
+- `Jeffreycia hildebrandtii`
+- `Julbernardia globiflora`
+- `Juncus oxycarpus`
+- `Justicia`
+- `Justicia amanda`
+- `Justicia asystasioides`
+- `Justicia betonica`
+- `Justicia brandegeeana`
+- `Justicia diclipteroides`
+- `Justicia engleriana`
+- `Justicia exigua`
+- `Justicia extensa`
+- `Justicia flava`
+- `Justicia francoiseana`
+- `Justicia gendarussa`
+- `Justicia grandis`
+- `Justicia ladanoides`
+- `Justicia matammensis`
+- `Justicia scandens`
+- `Justicia schimperiana`
+- `Justicia striata`
+- `Justicia unyorensis`
+- `Kabuyea hostifolia`
+- `Kalanchoe auriculata`
+- `Kalanchoe beharensis`
+- `Kalanchoe citrina`
+- `Kalanchoe delagoensis`
+- `Kalanchoe densiflora`
+- `Kalanchoe fedtschenkoi`
+- `Kalanchoe glaucescens`
+- `Kalanchoe lanceolata`
+- `Kalanchoe lateritia`
+- `Kedrostis gijef`
+- `Kedrostis leloja`
+- `Kedrostis pseudogijef`
+- `Keetia gueinzii`
+- `Keetia venosa`
+- `Keetia zanzibarica`
+- `Kenyacanthus ndorensis`
+- `Khaya anthotheca`
+- `Kirchneriella lunaris`
+- `Kirchneriella obesa`
+- `Kleinia petraea`
+- `Kleinia polycotoma`
+- `Kniphofia bequaertii`
+- `Kniphofia grantii`
+- `Kniphofia thomsonii`
+- `Kniphofia vandeweghei`
+- `Kohautia coccinea`
+- `Kosteletzkya adoensis`
+- `Kotschya aeschynomenoides`
+- `Kotschya africana`
+- `Kotschya strigosa`
+- `Kylicanthe rohrii`
+- `Lactuca attenuata`
+- `Lactuca glandulifera`
+- `Lactuca inermis`
+- `Lactuca serriola`
+- `Lagenaria abyssinica`
+- `Lagenaria rufa`
+- `Lagenaria siceraria`
+- `Lagenaria sphaerica`
+- `Lagerheimia longiseta`
+- `Lagerheimia subsalsa`
+- `Laggera alata`
+- `Lampropappus turbinellus`
+- `Lamprothamnus zanguebaricus`
+- `Landolphia buchananii`
+- `Landolphia kirkii`
+- `Landolphia parvifolia`
+- `Lankesteria alba`
+- `Lankesteria elegans`
+- `Lannea barteri`
+- `Lannea fulva`
+- `Lannea schweinfurthii`
+- `Lantana camara`
+- `Lantana trifolia`
+- `Laportea aestuans`
+- `Laportea alatipes`
+- `Lasianthus batangensis`
+- `Lasianthus kilimandscharicus`
+- `Lasiodiscus mildbraedii`
+- `Lasiodiscus pervillei`
+- `Launaea cornuta`
+- `Laurembergia repens`
+- `Laurembergia tetrandra`
+- `Lawsonia inermis`
+- `Lecaniodiscus fraxinifolius`
+- `Ledebouria edulis`
+- `Leea guineensis`
+- `Leersia hexandra`
+- `Lemna gibba`
+- `Leonotis nepetifolia`
+- `Lepidagathis andersoniana`
+- `Lepidium didymum`
+- `Lepidotrichilia volkensii`
+- `Lepidotrichilia volkensii`
+- `Lepisanthes senegalensis`
+- `Lepisorus excavatus`
+- `Leplaea mayombensis`
+- `Leptactina arborescens`
+- `Leptactina benguelensis`
+- `Leptactina platyphylla`
+- `Leptaspis zeylanica`
+- `Leptaulus holstii`
+- `Leptochloa caerulescens`
+- `Leptodon smithii`
+- `Leptodontium pungens`
+- `Leptodontium viticulosoides`
+- `Leptodontium wallisii`
+- `Leptonychia mildbraedii`
+- `Leptonychia semlikensis`
+- `Leptonychia usambarensis`
+- `Lethocolea congesta`
+- `Leucas alluaudii`
+- `Leucas deflexa`
+- `Leucas grandis`
+- `Leucas martinicensis`
+- `Leucas menthifolia`
+- `Leucas oligocephala`
+- `Leucas urundensis`
+- `Leucophanes molleri`
+- `Levierella neckeroides`
+- `Lewinskya arborescens`
+- `Lewinskya firma`
+- `Limnophyton angolense`
+- `Lindackeria bukobensis`
+- `Lindackeria schweinfurthii`
+- `Lindernia parviflora`
+- `Linderniella wilmsii`
+- `Linzia glabra`
+- `Linzia infundibularis`
+- `Linzia ituriensis`
+- `Lipotriche pungens`
+- `Lipotriche scandens`
+- `Lippia javanica`
+- `Lippia kituiensis`
+- `Listia angolensis`
+- `Lobelia baumannii`
+- `Lobelia bequaertii`
+- `Lobelia deckenii`
+- `Lobelia flaccida`
+- `Lobelia giberroa`
+- `Lobelia gregoriana`
+- `Lobelia hartlaubii`
+- `Lobelia holstii`
+- `Lobelia mildbraedii`
+- `Lobelia minutula`
+- `Lobelia petiolata`
+- `Lobelia stuhlmannii`
+- `Lobelia telekii`
+- `Lobelia wollastonii`
+- `Loeseneriella africana`
+- `Lolium multiflorum`
+- `Lolium perenne`
+- `Lomaridium attenuatum`
+- `Lomariocycas tabularis`
+- `Lonicera japonica`
+- `Lopholejeunea subfusca`
+- `Lotus becquetii`
+- `Lotus corniculatus`
+- `Loudetia arundinacea`
+- `Loudetia kagerensis`
+- `Loudetia phragmitoides`
+- `Loudetia simplex`
+- `Lovoa trichilioides`
+- `Loxogramme abyssinica`
+- `Loxogramme lanceolata`
+- `Ludia mauritiana`
+- `Ludwigia abyssinica`
+- `Ludwigia adscendens`
+- `Ludwigia hyssopifolia`
+- `Luffa aegyptiaca`
+- `Lunularia cruciata`
+- `Luzula abyssinica`
+- `Luzula johnstonii`
+- `Lycium shawii`
+- `Lycopodium clavatum`
+- `Lygodium microphyllum`
+- `Lysimachia angustiloba`
+- `Lysimachia djalonis`
+- `Lysimachia ruhmeriana`
+- `Lysimachia serpens`
+- `Lythrum rotundifolium`
+- `Macadamia integrifolia`
+- `Macaranga indica`
+- `Macaranga kilimandscharica`
+- `Macaranga monandra`
+- `Macrocoma abyssinica`
+- `Macromitrium orthostichum`
+- `Macromitrium sulcatum`
+- `Macrotyloma oliganthum`
+- `Maerua angolensis`
+- `Maerua calantha`
+- `Maerua decumbens`
+- `Maerua denhardtiorum`
+- `Maerua kaessneri`
+- `Maerua kirkii`
+- `Maerua oblongifolia`
+- `Maerua subcordata`
+- `Maerua triphylla`
+- `Maesa lanceolata`
+- `Maesopsis eminii`
+- `Majidea zanguebarica`
+- `Mallotus oppositifolius`
+- `Malva verticillata`
+- `Malvastrum coromandelianum`
+- `Malvaviscus penduliflorus`
+- `Mammea usambarensis`
+- `Manihot esculenta`
+- `Manilkara mochisia`
+- `Manilkara sansibarensis`
+- `Marantochloa leucantha`
+- `Marchantia debilis`
+- `Margaritaria discoidea`
+- `Markhamia lutea`
+- `Markhamia obtusifolia`
+- `Massularia acuminata`
+- `Medicago laciniata`
+- `Medicago lupulina`
+- `Medinilla engleri`
+- `Medinilla mannii`
+- `Megalochlamys trinervia`
+- `Megathyrsus maximus`
+- `Melastomastrum capitatum`
+- `Melhania velutina`
+- `Melinis repens`
+- `Mellera lobulata`
+- `Melochia melissifolia`
+- `Melpomene flabelliformis`
+- `Memecylon myrtilloides`
+- `Memecylon verruculosum`
+- `Mendoncia gilgiana`
+- `Menisorus pauciflorus`
+- `Mentha aquatica`
+- `Mentha spicata`
+- `Merremia emarginata`
+- `Mesanthemum radicans`
+- `Mesogyne insignis`
+- `Mesosphaerum suaveolens`
+- `Meyna tetraphylla`
+- `Mezoneuron angolense`
+- `Micrargeria filiformis`
+- `Microcharis asparagoides`
+- `Microcharis butayei`
+- `Microchloa kunthii`
+- `Microcoelia globulosa`
+- `Microcos calymmatosepala`
+- `Microglossa pyrifolia`
+- `Microglossa pyrrhopappa`
+- `Microgramma mauritiana`
+- `Micromeria biflora`
+- `Micromeria imbricata`
+- `Microsorum punctatum`
+- `Microsorum scolopendria`
+- `Mikania chenopodifolia`
+- `Mildbraedia carpinifolia`
+- `Milicia excelsa`
+- `Millettia usaramensis`
+- `Mimosa diplotricha`
+- `Mimosa pigra`
+- `Mimosa pudica`
+- `Mimulopsis alpina`
+- `Mimulopsis arborescens`
+- `Mimulopsis solmsii`
+- `Mimusops fruticosa`
+- `Mimusops kummel`
+- `Mimusops obtusifolia`
+- `Mirabilis jalapa`
+- `Mischogyne iddii`
+- `Mitracarpus hirtus`
+- `Mitragyna stipulosa`
+- `Mitrasacmopsis quadrivalvis`
+- `Momordica boivinii`
+- `Momordica cardiospermoides`
+- `Momordica charantia`
+- `Momordica cissoides`
+- `Momordica foetida`
+- `Momordica rostrata`
+- `Momordica trifoliolata`
+- `Monactinus simplex`
+- `Monanthotaxis fornicata`
+- `Monanthotaxis trichocarpa`
+- `Monechma subsessile`
+- `Monocymbium ceresiiforme`
+- `Monodora grandidieri`
+- `Monodora junodii`
+- `Monodora myristica`
+- `Monopsis stellarioides`
+- `Monoraphidium contortum`
+- `Monoraphidium convolutum`
+- `Monoraphidium irregulare`
+- `Monoraphidium minutum`
+- `Monothecium aristatum`
+- `Monothecium glandulosum`
+- `Monsonia angustifolia`
+- `Monstera deliciosa`
+- `Montanoa bipinnatifida`
+- `Morella salicifolia`
+- `Morinda citrifolia`
+- `Moringa oleifera`
+- `Morus alba`
+- `Mostuea brunonis`
+- `Multidentia crassa`
+- `Mundulea sericea`
+- `Muntingia calabura`
+- `Murdannia simplex`
+- `Musanga cecropioides`
+- `Musanga leo-errerae`
+- `Mussaenda arcuata`
+- `Mussaenda microdonta`
+- `Mussaenda monticola`
+- `Mwasumbia alba`
+- `Myrianthus holstii`
+- `Myristica fragrans`
+- `Myrothamnus flabellifolius`
+- `Myrsine africana`
+- `Myrsine melanophloeos`
+- `Mystroxylon aethiopicum`
+- `Nageia wallichiana`
+- `Nasturtium officinale`
+- `Neoboutonia macrocalyx`
+- `Neocussonia lukwangulensis`
+- `Neonotonia wightii`
+- `Neorautanenia mitis`
+- `Nepeta azurea`
+- `Nephelium lappaceum`
+- `Nephrangis filiformis`
+- `Nephrolepis biserrata`
+- `Nephrolepis undulata`
+- `Nerium oleander`
+- `Nerophila senegambiensis`
+- `Nesogordonia holtzii`
+- `Neuracanthus tephrophyllus`
+- `Neurotheca loeselioides`
+- `Newtonia buchananii`
+- `Newtonia hildebrandtii`
+- `Nicandra physalodes`
+- `Nicoteba betonica`
+- `Nicoteba fittonioides`
+- `Nicotiana glauca`
+- `Nidorella aegyptiaca`
+- `Noronhia mildbraedii`
+- `Nothosaerva brachiata`
+- `Nothovernonia purpurea`
+- `Nuxia floribunda`
+- `Nymphaea lotus`
+- `Nymphaea nouchali`
+- `Nymphaea stuhlmannii`
+- `Nymphoides senegalensis`
+- `Nymphoides thunbergiana`
+- `Obetia radula`
+- `Ochna atropurpurea`
+- `Ochna bracteosa`
+- `Ochna holstii`
+- `Ochna kirkii`
+- `Ochna oxyphylla`
+- `Ochna polyneura`
+- `Ochna puberula`
+- `Ochna schweinfurthiana`
+- `Ochna thomasiana`
+- `Ocimum americanum`
+- `Ocimum basilicum`
+- `Ocimum filamentosum`
+- `Ocimum gratissimum`
+- `Ocimum lamiifolium`
+- `Ocimum obovatum`
+- `Ocotea kenyensis`
+- `Octoblepharum albidum`
+- `Odyendyea klaineana`
+- `Oenothera tetraptera`
+- `Oldeania alpina`
+- `Oldenlandia affinis`
+- `Oldenlandia corymbosa`
+- `Oldenlandia duemmeri`
+- `Oldenlandia echinulosa`
+- `Oldenlandia fastigiata`
+- `Oldenlandia herbacea`
+- `Oldenlandia lancifolia`
+- `Oldenlandia monanthos`
+- `Oldenlandia rosulata`
+- `Olea capensis`
+- `Olea europaea`
+- `Oleandra distenta`
+- `Olyra latifolia`
+- `Oncoba spinosa`
+- `Oocystis borgei`
+- `Ophrypetalum odoratum`
+- `Opilia amentacea`
+- `Oplismenus burmanni`
+- `Oplismenus hirtellus`
+- `Oplismenus undulatifolius`
+- `Opuntia dillenii`
+- `Opuntia engelmannii`
+- `Opuntia ficus-indica`
+- `Opuntia monacantha`
+- `Opuntia retrorsa`
+- `Opuntia stricta`
+- `Orbivestus karaguensis`
+- `Ormocarpum kirkii`
+- `Ormocarpum sennoides`
+- `Ormocarpum trichocarpum`
+- `Orobanche minor`
+- `Orthosiphon rubicundus`
+- `Orthosiphon thymiflorus`
+- `Orthostichidium pentastichum`
+- `Oryza barthii`
+- `Oryza glaberrima`
+- `Oryza longistaminata`
+- `Oryza sativa`
+- `Osmunda acuta`
+- `Osteospermum moniliferum`
+- `Osyris lanceolata`
+- `Otiophora lebruniana`
+- `Otiophora pauciflora`
+- `Otiophora pycnostachys`
+- `Otiophora scabra`
+- `Otomeria elatior`
+- `Ottelia ulvifolia`
+- `Ouret lanata`
+- `Oxalis corniculata`
+- `Oxalis latifolia`
+- `Oxyanthus speciosus`
+- `Oxyanthus troupinii`
+- `Oxyanthus unilocularis`
+- `Oxyanthus zanguebaricus`
+- `Oxygonum sinuatum`
+- `Oxygonum stuhlmannii`
+- `Oxystelma bornouense`
+- `Oxytenanthera abyssinica`
+- `Palhinhaea cernua`
+- `Palisota mannii`
+- `Panicum atrosanguineum`
+- `Panicum brevifolium`
+- `Panicum chionachne`
+- `Panicum coloratum`
+- `Panicum deustum`
+- `Panicum eickii`
+- `Panicum hirtum`
+- `Panicum hochstetteri`
+- `Panicum humile`
+- `Panicum hygrocharis`
+- `Panicum issongense`
+- `Panicum maximum`
+- `Panicum monticola`
+- `Panicum pansum`
+- `Panicum phragmitoides`
+- `Panicum pusillum`
+- `Panicum repens`
+- `Panicum subalbidum`
+- `Panicum trichocladum`
+- `Pappea capensis`
+- `Paracynoglossum lanceolatum`
+- `Parietaria debilis`
+- `Parinari curatellifolia`
+- `Parinari excelsa`
+- `Parkia filicoidea`
+- `Parkinsonia aculeata`
+- `Parochetus africanus`
+- `Parthenium hysterophorus`
+- `Paspalum conjugatum`
+- `Paspalum dilatatum`
+- `Paspalum scrobiculatum`
+- `Paspalum vaginatum`
+- `Passiflora foetida`
+- `Passiflora subpeltata`
+- `Paullinia pinnata`
+- `Pauridiantha paucinervis`
+- `Pavetta abyssinica`
+- `Pavetta ankolensis`
+- `Pavetta bagshawei`
+- `Pavetta crebrifolia`
+- `Pavetta molundensis`
+- `Pavetta schumanniana`
+- `Pavetta sphaerobotrys`
+- `Pavetta ternifolia`
+- `Pavetta ternifolia`
+- `Pavetta urundensis`
+- `Pavonia burchellii`
+- `Pavonia urens`
+- `Peddiea fischeri`
+- `Peddiea rapaneoides`
+- `Peddiea subcordata`
+- `Pediastrum duplex`
+- `Pelargonium multibracteatum`
+- `Pelargonium quinquelobatum`
+- `Pelazoneuron kunthii`
+- `Pelekium chenagonii`
+- `Pellaea angulosa`
+- `Pellaea doniana`
+- `Pellaea pectiniformis`
+- `Pemphis acidula`
+- `Pentadesma reyndersii`
+- `Pentameris borussica`
+- `Pentanisia ouranogyne`
+- `Pentanisia prunelloides`
+- `Pentarhopalopilia umbellulata`
+- `Pentas lanceolata`
+- `Pentas zanzibarica`
+- `Pentodon pentandrus`
+- `Peperomia abyssinica`
+- `Peperomia bangroana`
+- `Peperomia fernandopoiana`
+- `Peperomia leptostachya`
+- `Peperomia molleri`
+- `Peperomia retusa`
+- `Peperomia rotundifolia`
+- `Peperomia tetraphylla`
+- `Peponium vogelii`
+- `Pergularia daemia`
+- `Pericopsis angolensis`
+- `Perotis patens`
+- `Perotis vaginata`
+- `Persicaria capitata`
+- `Persicaria decipiens`
+- `Persicaria madagascariensis`
+- `Persicaria nepalensis`
+- `Persicaria pulchra`
+- `Persicaria senegalensis`
+- `Persicaria setosula`
+- `Persicaria strigosa`
+- `Phacelia pulchella`
+- `Phalaris arundinacea`
+- `Phaulopsis imbricata`
+- `Philenoptera bussei`
+- `Philenoptera eriocalyx`
+- `Philenoptera violacea`
+- `Phlegmariurus dacrydioides`
+- `Phlegmariurus holstii`
+- `Phlegmariurus ophioglossoides`
+- `Phlegmariurus saururus`
+- `Phragmanthera dschallensis`
+- `Phragmanthera usuiensis`
+- `Phragmites mauritianus`
+- `Phyla nodiflora`
+- `Phyllanthus amarus`
+- `Phyllanthus fischeri`
+- `Phyllanthus harrisii`
+- `Phyllanthus inflatus`
+- `Phyllanthus leucanthus`
+- `Phyllanthus niruroides`
+- `Phyllanthus nummulariifolius`
+- `Phyllanthus paxii`
+- `Phyllanthus reticulatus`
+- `Phyllanthus sepialis`
+- `Phyllanthus somalensis`
+- `Phyllanthus tenellus`
+- `Phyllanthus ukagurensis`
+- `Physalis angulata`
+- `Physalis peruviana`
+- `Phytolacca dioica`
+- `Phytolacca dodecandra`
+- `Phytolacca icosandra`
+- `Pilea bambuseti`
+- `Pilea johnstonii`
+- `Pilea microphylla`
+- `Pilea rivularis`
+- `Pilea tetraphylla`
+- `Piliostigma thonningii`
+- `Piloselloides hirsuta`
+- `Piper capense`
+- `Piper guineense`
+- `Piper umbellatum`
+- `Pithecellobium dulce`
+- `Pittosporum viridiflorum`
+- `Pityrogramma calomelanos`
+- `Plantago lanceolata`
+- `Plantago major`
+- `Plantago palmata`
+- `Platostoma denticulatum`
+- `Platostoma montanum`
+- `Platostoma rotundifolium`
+- `Platycerium elephantotis`
+- `Pleopeltis macrocarpa`
+- `Pleroma urvilleanum`
+- `Pluchea dioscorides`
+- `Pluchea dioscoridis`
+- `Pluchea ovalis`
+- `Pluchea sordida`
+- `Plumbago auriculata`
+- `Plumbago zeylanica`
+- `Plumeria obtusa`
+- `Plumeria rubra`
+- `Poa annua`
+- `Poa schimperiana`
+- `Podangis dactyloceras`
+- `Podocarpus latifolius`
+- `Podocarpus milanjianus`
+- `Pohlia afrocruda`
+- `Polhillides velutina`
+- `Pollia condensata`
+- `Pollia mannii`
+- `Pollichia campestris`
+- `Polyalthia longifolia`
+- `Polycarpaea corymbosa`
+- `Polycarpaea eriantha`
+- `Polycarpaea repens`
+- `Polygala albida`
+- `Polygala bakeriana`
+- `Polygala capillaris`
+- `Polygala engleri`
+- `Polygala melilotoides`
+- `Polygala persicariifolia`
+- `Polygala petitiana`
+- `Polygala ruwenzoriensis`
+- `Polygala sphenoptera`
+- `Polygala spicata`
+- `Polygonum aviculare`
+- `Polyphlebium diaphanum`
+- `Polypogon monspeliensis`
+- `Polyscias fulva`
+- `Polyscias kikuyuensis`
+- `Polysphaeria multiflora`
+- `Polysphaeria parvifolia`
+- `Polystachya aconitiflora`
+- `Polystachya bifida`
+- `Polystachya caespitifica`
+- `Polystachya cultriformis`
+- `Polystachya dewanckeliana`
+- `Polystachya disticha`
+- `Polystachya fallax`
+- `Polystachya leonardiana`
+- `Polystachya longiscapa`
+- `Polystachya modesta`
+- `Polystachya subdiphylla`
+- `Polystachya transvaalensis`
+- `Polystichum transvaalense`
+- `Polytrichum commune`
+- `Pontederia cordata`
+- `Populus ilicifolia`
+- `Porpax cupuligera`
+- `Porpax repens`
+- `Porphyrostemma grantii`
+- `Portulaca grandiflora`
+- `Portulaca oleracea`
+- `Portulaca quadrifida`
+- `Potamogeton nodosus`
+- `Potamogeton schweinfurthii`
+- `Praxelis clematidea`
+- `Premna hildebrandtii`
+- `Premna resinosa`
+- `Premna velutina`
+- `Prioria msoo`
+- `Prosopis juliflora`
+- `Protea gaguedi`
+- `Protea madiensis`
+- `Pseudarthria hookeri`
+- `Pseudechinolaena polystachya`
+- `Pseuderanthemum ludovicianum`
+- `Pseuderanthemum subviscosum`
+- `Pseuderanthemum usambarensis`
+- `Pseudoeriosema borianii`
+- `Pseudomussaenda flava`
+- `Pseudopediastrum boryanum`
+- `Pseudosopubia hildebrandtii`
+- `Pseudospondias microcarpa`
+- `Psiadia punctulata`
+- `Psidium cattleianum`
+- `Psorospermum febrifugum`
+- `Psychotria articulata`
+- `Psychotria capensis`
+- `Psychotria ceratoloba`
+- `Psychotria cryptogrammata`
+- `Psychotria ealaensis`
+- `Psychotria globiceps`
+- `Psychotria goetzei`
+- `Psychotria heterosticta`
+- `Psychotria laxithyrsa`
+- `Psychotria lebrunii`
+- `Psychotria mahonii`
+- `Psychotria mildbraedii`
+- `Psychotria peduncularis`
+- `Psychotria punctata`
+- `Psychotria sublyrata`
+- `Psychotria tanganyicensis`
+- `Psychotria usambarensis`
+- `Psydrax parviflorus`
+- `Psydrax polhillii`
+- `Psydrax schimperianus`
+- `Pteridium aquilinum`
+- `Pteris auquieri`
+- `Pteris catoptera`
+- `Pteris dentata`
+- `Pteris mkomaziensis`
+- `Pteris pteridioides`
+- `Pteris usambarensis`
+- `Pteris vittata`
+- `Pterolobium stellatum`
+- `Pterygota mildbraedii`
+- `Ptisana africana`
+- `Ptychanthus africanus`
+- `Punica granatum`
+- `Pycnosphaera buchananii`
+- `Pyrenacantha kaurabassana`
+- `Pyrostegia venusta`
+- `Rangaeris muscicola`
+- `Ranunculus multifidus`
+- `Raphanus raphanistrum`
+- `Raphidiocystis phyllocalyx`
+- `Rauvolfia mombasiana`
+- `Rauvolfia volkensii`
+- `Rawsonia lucida`
+- `Rhabdotosperma brevipedicellata`
+- `Rhamnus prinoides`
+- `Rhamnus staddo`
+- `Rhaphiolepis bibas`
+- `Rhaphiostylis beninensis`
+- `Rhipidoglossum arbonnieri`
+- `Rhipidoglossum bilobatum`
+- `Rhipidoglossum brachyceras`
+- `Rhipidoglossum burttii`
+- `Rhipidoglossum delepierreanum`
+- `Rhipidoglossum densiflorum`
+- `Rhipidoglossum eggelingii`
+- `Rhipidoglossum kamerunense`
+- `Rhipidoglossum microphyllum`
+- `Rhipidoglossum ovale`
+- `Rhipidoglossum rutilum`
+- `Rhipidoglossum ugandense`
+- `Rhipsalis baccifera`
+- `Rhizofabronia perpilosa`
+- `Rhizofabronia persoonii`
+- `Rhizophora mucronata`
+- `Rhodopentas bussei`
+- `Rhoicissus revoilii`
+- `Rhoicissus tridentata`
+- `Rhynchosia ferruginea`
+- `Rhynchosia minima`
+- `Rhynchosia resinosa`
+- `Rhynchosia sublobata`
+- `Rhynchosia velutina`
+- `Rhynchosia viscosa`
+- `Rhynchospora angolensis`
+- `Rhynchospora candida`
+- `Rhynchospora corymbosa`
+- `Rhynchospora gracillima`
+- `Rhytachne rottboellioides`
+- `Rhytidium rugosum`
+- `Riccardia chamedryfolia`
+- `Riccardia longispica`
+- `Riccardia saccatiflora`
+- `Richardia brasiliensis`
+- `Richardia scabra`
+- `Ricinus communis`
+- `Rinorea angustifolia`
+- `Rinorea beniensis`
+- `Rinorea brachypetala`
+- `Rinorea elliptica`
+- `Rinorea ferruginea`
+- `Rinorea ilicifolia`
+- `Rinorea oblongifolia`
+- `Rinorea tshingandaensis`
+- `Riocreuxia polyantha`
+- `Ritchiea albersii`
+- `Ritchiea capparoides`
+- `Rivina humilis`
+- `Romulea congoensis`
+- `Romulea fischeri`
+- `Rorippa cryptantha`
+- `Rorippa micrantha`
+- `Rorippa nudiuscula`
+- `Rosettea trothae`
+- `Rotheca makanjana`
+- `Rotheca microphylla`
+- `Rotheca myricoides`
+- `Rothmannia engleriana`
+- `Rothmannia macrosiphon`
+- `Rothmannia whitfieldii`
+- `Rottboellia cochinchinensis`
+- `Rottboellia purpurascens`
+- `Rourea coccinea`
+- `Rourea orientalis`
+- `Rourea thomsonii`
+- `Rubia cordifolia`
+- `Rubus apetalus`
+- `Rubus kirungensis`
+- `Rubus pinnatus`
+- `Rubus rosifolius`
+- `Rubus runssorensis`
+- `Rubus volkensii`
+- `Ruellia patula`
+- `Ruellia simplex`
+- `Rumex abyssinicus`
+- `Rumex bequaertii`
+- `Rumex nepalensis`
+- `Rumex usambarensis`
+- `Russelia equisetiformis`
+- `Rutidea orientalis`
+- `Rutidea smithii`
+- `Rytigynia acuminatissima`
+- `Rytigynia bagshawei`
+- `Rytigynia bridsoniae`
+- `Rytigynia bugoyensis`
+- `Rytigynia dubiosa`
+- `Rytigynia kigeziensis`
+- `Rytigynia kiwuensis`
+- `Rytigynia monantha`
+- `Rytigynia uhligii`
+- `Saba comorensis`
+- `Sabicea becquetii`
+- `Sacciolepis africana`
+- `Saintpauliopsis lebrunii`
+- `Salacia elegans`
+- `Salacia madagascariensis`
+- `Salacia stuhlmanniana`
+- `Salix mucronata`
+- `Salvadora persica`
+- `Salvia coccinea`
+- `Salvia merjamie`
+- `Salvia nilotica`
+- `Salvinia molesta`
+- `Sanchezia parvibracteata`
+- `Sanicula elata`
+- `Sanrafaelia ruffonammari`
+- `Sansevieria arborescens`
+- `Sarcophrynium schweinfurthianum`
+- `Sarcophyte piriei`
+- `Sarcorrhiza epiphytica`
+- `Sarga versicolor`
+- `Satyrium breve`
+- `Satyrium crassicaule`
+- `Satyrium sceptrum`
+- `Satyrium trinerve`
+- `Sauvagesia africana`
+- `Sauvagesia erecta`
+- `Scabiosa columbaria`
+- `Scadoxus cyrtanthiflorus`
+- `Scadoxus multiflorus`
+- `Scaevola plumieri`
+- `Scaevola taccada`
+- `Scenedesmus apiculatus`
+- `Scenedesmus obtusus`
+- `Scepocarpus hypselodendron`
+- `Scepocarpus rigidus`
+- `Scepocarpus trinervis`
+- `Schiffneriolejeunea polycarpa`
+- `Schizozygia coffaeoides`
+- `Schizozygia coffeoides`
+- `Schkuhria pinnata`
+- `Schlechterina mitostemmatoides`
+- `Schlotheimia ferruginea`
+- `Schlotheimia percuspidata`
+- `Schoenoplectiella corymbosa`
+- `Schrebera alata`
+- `Schrebera trichoclada`
+- `Schroederia setigera`
+- `Schwetschkea fabronioides`
+- `Scleria achtenii`
+- `Scleria catophylla`
+- `Scleria iostephana`
+- `Scleria nyasensis`
+- `Sclerochiton vogelii`
+- `Scolopia rhamniphylla`
+- `Scoparia dulcis`
+- `Scorodophloeus fischeri`
+- `Scutia myrtina`
+- `Searsia anchietae`
+- `Searsia crenulata`
+- `Searsia pyroides`
+- `Searsia ruspolii`
+- `Sebaea brachyphylla`
+- `Secamone schweinfurthii`
+- `Sechium edule`
+- `Securidaca longepedunculata`
+- `Securidaca longipedunculata`
+- `Securidaca welwitschii`
+- `Sedum crassularia`
+- `Sedum ruwenzoriense`
+- `Selaginella goudotiana`
+- `Selaginella kraussiana`
+- `Selaginella tenerrima`
+- `Selenastrum bibraianum`
+- `Selenicereus anthonyanus`
+- `Senecio cyaneus`
+- `Senecio deltoideus`
+- `Senecio madagascariensis`
+- `Senecio maranguensis`
+- `Senecio sabinjoensis`
+- `Senecio schweinfurthii`
+- `Senecio subsessilis`
+- `Senecio transmarinus`
+- `Senegalia ataxacantha`
+- `Senegalia brevispica`
+- `Senegalia mellifera`
+- `Senegalia montigena`
+- `Senegalia polyacantha`
+- `Senegalia rovumae`
+- `Senegalia tanganyikensis`
+- `Senna alata`
+- `Senna bicapsularis`
+- `Senna didymobotrya`
+- `Senna hirsuta`
+- `Senna multiglandulosa`
+- `Senna obtusifolia`
+- `Senna occidentalis`
+- `Senna septemtrionalis`
+- `Senna siamea`
+- `Senna singueana`
+- `Senna spectabilis`
+- `Sericanthe burundensis`
+- `Sericostachys scandens`
+- `Sesamum angolense`
+- `Sesamum angustifolium`
+- `Sesbania hepperi`
+- `Sesbania keniensis`
+- `Sesbania macrantha`
+- `Sesbania sesban`
+- `Setaria barbata`
+- `Setaria geminata`
+- `Setaria homonyma`
+- `Setaria longiseta`
+- `Setaria megaphylla`
+- `Setaria obtusifolia`
+- `Setaria parviflora`
+- `Setaria pumila`
+- `Setaria restioidea`
+- `Setaria sphacelata`
+- `Setaria verticillata`
+- `Shirakiopsis elliptica`
+- `Sida acuta`
+- `Sida alba`
+- `Sida cordifolia`
+- `Sida rhombifolia`
+- `Sida schimperiana`
+- `Sida tenuicarpa`
+- `Sida ulmifolia`
+- `Sideroxylon inerme`
+- `Sieruela hirta`
+- `Sieruela monophylla`
+- `Sieruela rubella`
+- `Sieruela rutidosperma`
+- `Sieruela strigosa`
+- `Silene gallica`
+- `Silene kiwuensis`
+- `Siphonochilus aethiopicus`
+- `Siphonochilus kirkii`
+- `Sisymbrium officinale`
+- `Smilax anceps`
+- `Solandra maxima`
+- `Solanecio cydoniifolius`
+- `Solanecio kanzibiensis`
+- `Solanecio mannii`
+- `Solanum aculeastrum`
+- `Solanum aculeatissimum`
+- `Solanum americanum`
+- `Solanum anguivi`
+- `Solanum arundo`
+- `Solanum betaceum`
+- `Solanum campylacanthum`
+- `Solanum cerasiferum`
+- `Solanum chrysotrichum`
+- `Solanum dasyphyllum`
+- `Solanum dennekense`
+- `Solanum incanum`
+- `Solanum linnaeanum`
+- `Solanum mauritianum`
+- `Solanum nigrum`
+- `Solanum robustum`
+- `Solanum seaforthianum`
+- `Solanum sisymbriifolium`
+- `Solanum tarderemotum`
+- `Solanum terminale`
+- `Solanum torvum`
+- `Solanum violaceum`
+- `Solanum wrightii`
+- `Solenangis clavata`
+- `Solenostoma confertissimum`
+- `Sonchus luxurians`
+- `Sonchus oleraceus`
+- `Sonneratia alba`
+- `Sopubia ramosa`
+- `Sorghum arundinaceum`
+- `Sorghum bicolor`
+- `Sorindeia madagascariensis`
+- `Spathodea campanulata`
+- `Spergula arvensis`
+- `Spermacoce dibrachiata`
+- `Spermacoce ocymoides`
+- `Spermacoce princeae`
+- `Spermacoce pusilla`
+- `Spermacoce senensis`
+- `Spermacoce sphaerostigma`
+- `Sphaeranthus africanus`
+- `Sphaeranthus kirkii`
+- `Sphaeranthus suaveolens`
+- `Sphaeranthus ukambensis`
+- `Sphaerocoryne gracilis`
+- `Sphagneticola trilobata`
+- `Sphyrarhynchus brevilobus`
+- `Spirostachys venenifera`
+- `Sporobolus helvolus`
+- `Sporobolus paniculatus`
+- `Sporobolus pilifer`
+- `Sporobolus pyramidalis`
+- `Sporobolus sanguineus`
+- `Sporobolus tenuissimus`
+- `Spragueanella rhamnifolia`
+- `Spruceanthus abbreviatus`
+- `Spruceanthus floreus`
+- `Stachys aculeolata`
+- `Stachytarpheta indica`
+- `Stachytarpheta urticifolia`
+- `Stanfieldiella imperforata`
+- `Stapfiella claoxyloides`
+- `Stathmostelma rhacodes`
+- `Staudtia kamerunensis`
+- `Staurastrum anatinum`
+- `Staurastrum gracile`
+- `Staurastrum longiradiatum`
+- `Staurastrum paradoxum`
+- `Stauridium tetras`
+- `Steganotaenia araliacea`
+- `Stellaria mannii`
+- `Stellaria sennii`
+- `Stenandriopsis afromontana`
+- `Stenandriopsis guineensis`
+- `Stenandriopsis warneckei`
+- `Stenotaphrum dimidiatum`
+- `Stephania abyssinica`
+- `Sterculia appendiculata`
+- `Sterculia appendiculata`
+- `Sterculia quinqueloba`
+- `Sterculia rhynchocarpa`
+- `Sterculia tragacantha`
+- `Sticherus flagellaris`
+- `Stichococcus bacillaris`
+- `Stictocardia beraviensis`
+- `Stomatanthes africanus`
+- `Streptocarpus burttianus`
+- `Streptocarpus glandulosissimus`
+- `Streptocarpus kirkii`
+- `Streptocarpus montanus`
+- `Streptocarpus schliebenii`
+- `Strombosia scheffleri`
+- `Strophanthus courmontii`
+- `Strophanthus eminii`
+- `Struchium sparganophorum`
+- `Struthiola thomsonii`
+- `Strychnos decussata`
+- `Strychnos innocua`
+- `Strychnos scheffleri`
+- `Strychnos usambarensis`
+- `Stuhlmannia moavi`
+- `Stylosanthes fruticosa`
+- `Subularia monticola`
+- `Suregada zanzibariensis`
+- `Swertia brownii`
+- `Swertia eminii`
+- `Swertia erosula`
+- `Swertia macrosepala`
+- `Swertia usambarensis`
+- `Syagrus romanzoffiana`
+- `Symphonia globulifera`
+- `Synaptolepis kirkii`
+- `Syngonanthus wahlbergii`
+- `Synsepalum msolo`
+- `Synsepalum stipulatum`
+- `Syntrichia cavallii`
+- `Syrrhopodon africanus`
+- `Syrrhopodon asper`
+- `Syrrhopodon gardneri`
+- `Syrrhopodon gaudichaudii`
+- `Syrrhopodon incompletus`
+- `Syrrhopodon lamprocarpus`
+- `Syzygium cordatum`
+- `Syzygium cumini`
+- `Syzygium guineense`
+- `Syzygium malaccense`
+- `Syzygium parvifolium`
+- `Syzygium subcordatum`
+- `Tabernaemontana columbiensis`
+- `Tabernaemontana elegans`
+- `Tabernaemontana stapfiana`
+- `Tabernaemontana ventricosa`
+- `Tacazzea apiculata`
+- `Tacca leontopetaloides`
+- `Tagetes minuta`
+- `Talinum fruticosum`
+- `Talinum paniculatum`
+- `Talinum portulacifolium`
+- `Tanacetum cinerariifolium`
+- `Tapura fischeri`
+- `Taraxacum officinale`
+- `Tarchonanthus camphoratus`
+- `Tarenna pavettoides`
+- `Tecoma stans`
+- `Tecomaria capensis`
+- `Tephrosia aequilata`
+- `Tephrosia argyrotricha`
+- `Tephrosia elata`
+- `Tephrosia lepida`
+- `Tephrosia linearis`
+- `Tephrosia micrantha`
+- `Tephrosia nana`
+- `Tephrosia obovata`
+- `Tephrosia pumila`
+- `Tephrosia purpurea`
+- `Tephrosia reptans`
+- `Tephrosia rhodesica`
+- `Tephrosia vogelii`
+- `Teramnus labialis`
+- `Teramnus repens`
+- `Terminalia brevipes`
+- `Terminalia catappa`
+- `Terminalia macroptera`
+- `Terminalia mollis`
+- `Terminalia neotaliala`
+- `Terminalia sambesiaca`
+- `Terminalia sericea`
+- `Terminalia spinosa`
+- `Terminalia stuhlmannii`
+- `Ternstroemia polypetala`
+- `Tessmannia martiniana`
+- `Tetradenia riparia`
+- `Tetradesmus lagerheimii`
+- `Tetraedron trigonum`
+- `Tetraplodon mnioides`
+- `Tetrorchidium didymostemon`
+- `Thalassodendron ciliatum`
+- `Thalictrum rhynchocarpum`
+- `Thecacoris lucida`
+- `Thelepogon elegans`
+- `Thelypteris confluens`
+- `Thespesia danis`
+- `Thespesia garckeana`
+- `Thilachium africanum`
+- `Thonningia sanguinea`
+- `Thunbergia alata`
+- `Thunbergia erecta`
+- `Thunbergia fischeri`
+- `Thunbergia laurifolia`
+- `Thunbergia mildbraediana`
+- `Thunbergianthus ruwenzoriensis`
+- `Thylachium thomasii`
+- `Thysananthus auriculatus`
+- `Tiliacora funifera`
+- `Tillandsia usneoides`
+- `Tinnea aethiopica`
+- `Tinospora caffra`
+- `Tinospora oblongifolia`
+- `Tithonia diversifolia`
+- `Tithonia rotundifolia`
+- `Toona sinensis`
+- `Torenia thouarsii`
+- `Tortella humilis`
+- `Trachelium caeruleum`
+- `Trachypogon spicatus`
+- `Tradescantia pallida`
+- `Tradescantia spathacea`
+- `Tradescantia zebrina`
+- `Tragia furialis`
+- `Trema orientale`
+- `Trematodon paradoxus`
+- `Trianthema ceratosepalum`
+- `Triaspis macropteron`
+- `Tribulus terrestris`
+- `Tricalysia bagshawei`
+- `Tricalysia elegans`
+- `Tricalysia vanroechoudtii`
+- `Trichanthecium gracilicaule`
+- `Trichanthecium nervatum`
+- `Trichanthecium parvifolium`
+- `Trichaulax mwasumbii`
+- `Tricherpodium beccarii`
+- `Trichilia dregeana`
+- `Trichilia emetica`
+- `Trichilia rubescens`
+- `Trichocladus ellipticus`
+- `Trichocladus goetzei`
+- `Trichodesma zeylanicum`
+- `Trichopteryx elegantula`
+- `Trichoscypha lucens`
+- `Trichosteleum debettei`
+- `Trichosteleum pervilleanum`
+- `Trichostomopsis umbrosa`
+- `Triclisia sacleuxii`
+- `Tridactyle anthomaniaca`
+- `Tridactyle bicaudata`
+- `Tridactyle eggelingii`
+- `Tridactyle filifolia`
+- `Tridactyle gentilii`
+- `Tridactyle nanne-ritzkae`
+- `Tridactyle nigrescens`
+- `Tridactyle phaeocephala`
+- `Tridactyle scottellii`
+- `Tridactyle tridentata`
+- `Tridax procumbens`
+- `Trifolium baccarinii`
+- `Trifolium repens`
+- `Trifolium rueppellianum`
+- `Trifolium semipilosum`
+- `Trifolium usambarense`
+- `Trimezia steyermarkii`
+- `Trisetopsis elongata`
+- `Tristachya superba`
+- `Tritonia laxifolia`
+- `Triumfetta annua`
+- `Triumfetta brachyceras`
+- `Triumfetta cordifolia`
+- `Triumfetta rhomboidea`
+- `Triumfetta tomentosa`
+- `Tropaeolum majus`
+- `Turraea holstii`
+- `Turraea mombassana`
+- `Turraea vogelioides`
+- `Tylosema fassoglense`
+- `Typha domingensis`
+- `Typha latifolia`
+- `Uapaca kirkiana`
+- `Uapaca mole`
+- `Uapaca nitida`
+- `Uapaca sansibarica`
+- `Urelytrum digitatum`
+- `Urena lobata`
+- `Urochloa comata`
+- `Urochloa deflexa`
+- `Urochloa dictyoneura`
+- `Urochloa eminii`
+- `Urochloa jubata`
+- `Urochloa leersioides`
+- `Urochloa reptans`
+- `Urochloa sclerochlaena`
+- `Urochloa setigera`
+- `Urochloa subquadripara`
+- `Urochloa trichopus`
+- `Urochloa villosa`
+- `Urogentias ulugurensis`
+- `Urtica massaica`
+- `Utricularia andongensis`
+- `Utricularia gibba`
+- `Utricularia reflexa`
+- `Utricularia stellaris`
+- `Utricularia troupinii`
+- `Uvaria acuminata`
+- `Uvaria angolensis`
+- `Uvaria faulknerae`
+- `Uvaria kirkii`
+- `Uvaria leptocladon`
+- `Uvaria lucida`
+- `Uvaria pandensis`
+- `Uvariodendron gorgonis`
+- `Uvariodendron kirkii`
+- `Uvariodendron mbagoi`
+- `Uvariodendron oligocarpum`
+- `Uvariodendron pycnophyllum`
+- `Uvariodendron usambarense`
+- `Uvariopsis lovettiana`
+- `Vaccinium stanleyi`
+- `Vachellia abyssinica`
+- `Vachellia gerrardii`
+- `Vachellia hockii`
+- `Vachellia kirkii`
+- `Vachellia nilotica`
+- `Vachellia robusta`
+- `Vachellia sieberiana`
+- `Vachellia zanzibarica`
+- `Vandellia diffusa`
+- `Vandellia subracemosa`
+- `Vangueria discolor`
+- `Vangueria infausta`
+- `Vangueria madagascariensis`
+- `Vanilla roscheri`
+- `Venturiella schimperi`
+- `Vepris amaniensis`
+- `Vepris nobilis`
+- `Vepris simplicifolia`
+- `Verbascum thapsus`
+- `Verbena bonariensis`
+- `Verbena officinalis`
+- `Vernonia brachycalyx`
+- `Vernonia galamensis`
+- `Vernonia miombicola`
+- `Vernoniastrum aemulans`
+- `Vernoniastrum nestor`
+- `Vernoniastrum ugandense`
+- `Veronica abyssinica`
+- `Veronica anagallis-aquatica`
+- `Veronica glandulosa`
+- `Vicia eriocarpa`
+- `Vigna comosa`
+- `Vigna luteola`
+- `Vigna oblongifolia`
+- `Vigna parkeri`
+- `Vigna racemosa`
+- `Vigna subterranea`
+- `Vigna unguiculata`
+- `Vigna vexillata`
+- `Vincetoxicum anomalum`
+- `Vincetoxicum heterophyllum`
+- `Viola abyssinica`
+- `Viola eminii`
+- `Virectaria major`
+- `Viscum bagshawei`
+- `Viscum tenue`
+- `Vitex madiensis`
+- `Vitex mombassae`
+- `Volkameria acerbiana`
+- `Vossia cuspidata`
+- `Wahlenbergia napiformis`
+- `Wahlenbergia pulchella`
+- `Waltheria indica`
+- `Warneckea bequaertii`
+- `Warneckea erubescens`
+- `Warneckea jasminoides`
+- `Whitfieldia orientalis`
+- `Willea crucifera`
+- `Wissadula periplocifolia`
+- `Withania somnifera`
+- `Xanthium spinosum`
+- `Xanthium strumarium`
+- `Xanthosoma sagittifolium`
+- `Xenostegia tridentata`
+- `Ximenia americana`
+- `Xylopia aethiopica`
+- `Xylopia gracilipes`
+- `Xylopia parviflora`
+- `Xymalos monospora`
+- `Xyris angularis`
+- `Xyris capensis`
+- `Xyris congensis`
+- `Xyris ednae`
+- `Ypsilopus amaniensis`
+- `Zaleya pentandra`
+- `Zamioculcas zamiifolia`
+- `Zantedeschia aethiopica`
+- `Zanthoxylum chalybaeum`
+- `Zanthoxylum deremense`
+- `Zanthoxylum mildbraedii`
+- `Zehneria oligosperma`
+- `Zehneria pallidinervia`
+- `Zehneria scabra`
+- `Zenkerella egregia`
+- `Zeuxine elongata`
+- `Ziziphus abyssinica`
+- `Ziziphus mucronata`
+- `Ziziphus pubescens`
+- `Zornia glochidiata`
+- `Zornia pratensis`
+- `Zornia setosa`
+- `Zygodon elatus`
+- `Zygodon erosus`
+- `Zygodon fragilifolius`
+- `Zygodon oeneus`
+- `Zygodon robustus`
+- `Zygodon seriatus`
