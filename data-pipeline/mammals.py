@@ -19,23 +19,23 @@ def now(): return datetime.now(timezone.utc).isoformat()
 def get(url,params=None):
  global _LAST_GBIF_REQUEST
  last=None
- for attempt in range(6):
+ for attempt in range(4):
   wait=0.3-(time.monotonic()-_LAST_GBIF_REQUEST)
   if wait>0:time.sleep(wait)
   try:
-   r=GBIF_SESSION.get(url,params=params,timeout=(20,120),headers=HEAD)
+   r=GBIF_SESSION.get(url,params=params,timeout=(8,30),headers=HEAD)
    _LAST_GBIF_REQUEST=time.monotonic()
    if r.status_code==429 or 500<=r.status_code<=599:
     retry=r.headers.get("Retry-After")
-    delay=min(90,float(retry)) if retry and retry.isdigit() else min(60,3*(2**attempt))
-    if attempt==5:r.raise_for_status()
+    delay=min(90,float(retry)) if retry and retry.isdigit() else min(12,3*(2**attempt))
+    if attempt==3:r.raise_for_status()
     time.sleep(delay);continue
    r.raise_for_status()
    return r.json()
   except requests.RequestException as exc:
    last=exc
-   if attempt==5:break
-   time.sleep(min(60,3*(2**attempt)))
+   if attempt==3:break
+   time.sleep(min(12,3*(2**attempt)))
  raise last
 def source(db,title,url,licence):
  db.execute("INSERT OR IGNORE INTO sources(title,url,licence,retrieved_at) VALUES(?,?,?,?)",(title,url,licence,now()))
@@ -52,7 +52,7 @@ def download_mdd(cache):
  cache=Path(cache);cache.mkdir(parents=True,exist_ok=True);dest=cache/MDD_FILE
  if dest.exists() and hashlib.md5(dest.read_bytes(),usedforsecurity=False).hexdigest()==MDD_MD5:return dest
  dest.unlink(missing_ok=True);tmp=dest.with_suffix(".part");h=hashlib.md5(usedforsecurity=False)
- with requests.get(MDD_URL,stream=True,timeout=180,headers=HEAD) as r:
+ with requests.get(MDD_URL,stream=True,timeout=(8,30),headers=HEAD) as r:
   r.raise_for_status()
   with tmp.open("wb") as f:
    for chunk in r.iter_content(1024*1024):
