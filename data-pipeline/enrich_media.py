@@ -18,16 +18,16 @@ def get_json(url, params=None):
     if path.exists():
         try: return json.loads(path.read_text())
         except Exception: path.unlink(missing_ok=True)
-    for attempt in range(5):
+    for attempt in range(4):
         try:
-            r = SESSION.get(url, params=params, timeout=25)
+            r = SESSION.get(url, params=params, timeout=(8,30))
             if r.status_code in (429, 500, 502, 503, 504): raise requests.HTTPError(str(r.status_code))
             r.raise_for_status()
             data = r.json()
             CACHE.mkdir(parents=True, exist_ok=True); path.write_text(json.dumps(data))
             return data
         except Exception:
-            if attempt == 4: return {}
+            if attempt == 3: return {}
             time.sleep(2 ** attempt)
     return {}
 def norm_license(value):

@@ -33,20 +33,20 @@ def cached_json(url,params=None):
     if not hasattr(LOCAL,"session"):
         LOCAL.session=requests.Session()
         LOCAL.session.headers.update({"User-Agent":"EA-Nature-Guide/1.0 (https://github.com/irpa2412-bit/EA-Nature-Guide)"})
-    for attempt in range(6):
+    for attempt in range(4):
         try:
-            r=LOCAL.session.get(url,params=params,timeout=(10,60))
+            r=LOCAL.session.get(url,params=params,timeout=(8,30))
             if r.status_code in (408,425,429) or r.status_code>=500: raise requests.HTTPError(response=r)
             r.raise_for_status(); data=r.json()
             path.parent.mkdir(parents=True,exist_ok=True)
             tmp=path.with_suffix(".tmp");tmp.write_text(json.dumps(data,ensure_ascii=False),encoding="utf-8");tmp.replace(path)
             return data
         except (requests.RequestException,ValueError) as exc:
-            if attempt==5:
+            if attempt==3:
                 print("WARNING lookup failed:",full,clean(exc)[:180]);return {}
             retry=getattr(getattr(exc,"response",None),"headers",{}).get("Retry-After","")
             try: wait=float(retry)
-            except (TypeError,ValueError): wait=min(30,2**attempt)+random.random()
+            except (TypeError,ValueError): wait=min(12,2**attempt)+random.random()
             time.sleep(wait)
     return {}
 
@@ -76,16 +76,16 @@ def ioc_index():
     path=CACHE/"ioc-world-bird-list.zip"
     if not path.exists():
         if not hasattr(LOCAL,"session"):LOCAL.session=requests.Session()
-        for attempt in range(6):
+        for attempt in range(4):
             try:
-                response=LOCAL.session.get(url,timeout=90)
+                response=LOCAL.session.get(url,timeout=(8,30))
                 if response.status_code in (408,425,429) or response.status_code>=500:raise requests.HTTPError(response=response)
                 response.raise_for_status()
                 temp=path.with_suffix(".part");temp.write_bytes(response.content);temp.replace(path)
                 break
             except requests.RequestException as exc:
-                if attempt==5:print("WARNING IOC archive unavailable:",clean(exc));return result
-                time.sleep(min(30,2**attempt)+random.random())
+                if attempt==3:print("WARNING IOC archive unavailable:",clean(exc));return result
+                time.sleep(min(12,2**attempt)+random.random())
     try:
         with zipfile.ZipFile(path) as archive:
             members={}
@@ -163,11 +163,13 @@ def inat_names(scientific,languages=("en","sw")):
     taxon=next((row for row in taxa if key(row.get("name"))==key(scientific)),None)
     if not taxon:return []
     result=[]
-    for language in requested:
-        detail=cached_json("https://api.inaturalist.org/v1/taxa/"+str(taxon["id"]),{"locale":language})
+    english=clean(taxon.get("preferred_common_name"))
+    if "en" in requested and english:result.append((english,"en","https://www.inaturalist.org/taxa/"+str(taxon["id"])))
+    if "sw" in requested:
+        detail=cached_json("https://api.inaturalist.org/v1/taxa/"+str(taxon["id"]),{"locale":"sw"})
         row=detail.get("results",[{}])[0] if isinstance(detail,dict) and detail.get("results") else detail
         name=clean(row.get("preferred_common_name")) if isinstance(row,dict) else ""
-        if name:result.append((name,language,"https://www.inaturalist.org/taxa/"+str(taxon["id"])))
+        if name:result.append((name,"sw","https://www.inaturalist.org/taxa/"+str(taxon["id"])))
     return result
 
 
@@ -246,6 +248,7 @@ CHECKPOINT_COUNT={}
 def checkpoint(category,obj,force=False):
     CHECKPOINT_COUNT[category]=CHECKPOINT_COUNT.get(category,0)+1
     if force or CHECKPOINT_COUNT[category]%25==0:
+        write(Path(".cache/vernacular/progress")/(category+".json"),obj,True)
         write(Path("data/categories")/(category+".json"),obj)
         write(Path("app/public/data/categories")/(category+".json"),obj,True)
 
@@ -276,10 +279,25 @@ def main():
     for category in CATEGORIES:
         path=Path("data/categories")/(category+".json")
         obj=json.loads(path.read_text(encoding="utf-8"))
+        progress_path=Path(".cache/vernacular/progress")/(category+".json")
+        restored=False
+        if progress_path.is_file():
+            try:
+                progress=json.loads(progress_path.read_text(encoding="utf-8"))
+                old={(key(row.get("scientific_name")),str(row.get("gbif_key") or "")):row for row in progress.get("records",[]) if isinstance(row,dict)}
+                current={(key(row.get("scientific_name")),str(row.get("gbif_key") or "")) for row in obj.get("records",[]) if isinstance(row,dict)}
+                if current and current==set(old):
+                    restored=True
+                    for row in obj.get("records",[]):
+                        saved=old.get((key(row.get("scientific_name")),str(row.get("gbif_key") or "")))
+                        if saved is not None and isinstance(saved.get("names"),list):row["names"]=saved["names"]
+            except (OSError,ValueError,TypeError):
+                pass
         all_data[category]=obj
         records_by_category[category]=[row for row in obj.get("records",[]) if isinstance(row,dict)]
         for record in records_by_category[category]:
-            record["names"]=[]
+            if not restored:record["names"]=[]
+            if not isinstance(record.get("names"),list):record["names"]=[]
             if category=="mammals" and mdd.get(key(record.get("scientific_name"))):
                 add(record["names"],mdd[key(record.get("scientific_name"))],"en","Mammal Diversity Database v2.5","https://zenodo.org/records/21654811")
             if category=="birds" and IOC.get(key(record.get("scientific_name"))):
@@ -298,7 +316,8 @@ def main():
                 except Exception:rows=[]
                 apply_gbif(record["names"],rows,record.get("gbif_key"))
                 finalize_record(record,category)
-                checkpoint(category,obj,True)
+                checkpoint(category,obj)
+        checkpoint(category,obj,True)
 
     # 2. Wikidata: bulk SPARQL only for species still missing English or Swahili.
     unresolved=[record for category in CATEGORIES for record in records_by_category[category] if missing_languages(record.get("names",[]))]
