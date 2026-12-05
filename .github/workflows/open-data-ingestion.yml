@@ -192,13 +192,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p docs
-          cat > docs/MEDIA_COVERAGE.md <<'EOF'
-STATUS: NOT RUN
-
-# Open-licensed media coverage
-
-Media enrichment was skipped for this run.
-EOF
+          printf '%s\\n' 'STATUS: NOT RUN' '' '# Open-licensed media coverage' '' 'Media enrichment was skipped for this run.' > docs/MEDIA_COVERAGE.md
       - name: Upload generated category packs and quality reports
         timeout-minutes: 10
         if: always()
