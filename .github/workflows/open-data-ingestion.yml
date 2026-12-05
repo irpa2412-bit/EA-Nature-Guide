@@ -142,7 +142,7 @@ jobs:
           done
       - name: PRIORITY 1 — Add common names from taxonomic sources
         if: github.event_name != 'push'
-        timeout-minutes: 180
+        timeout-minutes: 150
         shell: bash
         run: |
           set -Eeuo pipefail
