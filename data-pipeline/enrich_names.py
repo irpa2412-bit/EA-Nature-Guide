@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bulk common-name enrichment. Source order is deterministic; lookup failures never block releases."""
 from __future__ import annotations
-import concurrent.futures, csv, hashlib, io, json, random, re, threading, time, unicodedata, zipfile
+import atexit, concurrent.futures, csv, hashlib, io, json, random, re, signal, threading, time, unicodedata, zipfile
 from pathlib import Path
 import requests
 
@@ -12,6 +12,8 @@ LOCAL=threading.local()
 WIKIDATA={}
 IOC={}
 DATASET_LICENSES={}
+REPORT_DATA={}
+REPORT_COMPLETE=False
 CACHE.mkdir(parents=True,exist_ok=True)
 
 def clean(v):
@@ -245,7 +247,34 @@ def apply_gbif(names,rows,gbif_key):
         if found:add(names,found.get("vernacularName"),language,"GBIF vernacular names API","https://www.gbif.org/species/"+str(gbif_key))
 
 CHECKPOINT_COUNT={}
+def _write_coverage_doc():
+    total=processed=0
+    lines=[]
+    for category,obj in REPORT_DATA.items():
+        records=[r for r in obj.get("records",[]) if isinstance(r,dict)]
+        total+=len(records)
+        processed+=sum(bool(r.get("names")) for r in records)
+        real=sum(any(not n.get("descriptive") for n in r.get("names",[])) for r in records)
+        descriptive=sum(any(n.get("descriptive") for n in r.get("names",[])) for r in records)
+        missing=sum(not r.get("names") for r in records)
+        lines.append(f"| {category.title()} | {len(records)} | {real} | {descriptive} | {missing} |")
+    status="STATUS: COMPLETE" if REPORT_COMPLETE else f"STATUS: PARTIAL (budget reached), {processed} of {total} species processed"
+    doc=[status,"","# Common-name coverage","","| Category | Species | Real common name | Descriptive | No name |","|---|---:|---:|---:|---:|"]+lines
+    Path("docs").mkdir(parents=True,exist_ok=True)
+    Path("docs/COMMON_NAME_COVERAGE.md").write_text("\n".join(doc)+"\n",encoding="utf-8")
+
+def _common_interrupt(sig,frame):
+    raise KeyboardInterrupt("fetch budget reached")
+
+def _common_exit():
+    try: _write_coverage_doc()
+    except Exception as exc: print("Coverage report write failed:",exc)
+
+signal.signal(signal.SIGINT,_common_interrupt)
+atexit.register(_common_exit)
+
 def checkpoint(category,obj,force=False):
+    REPORT_DATA[category]=obj
     CHECKPOINT_COUNT[category]=CHECKPOINT_COUNT.get(category,0)+1
     if force or CHECKPOINT_COUNT[category]%25==0:
         write(Path(".cache/vernacular/progress")/(category+".json"),obj,True)
@@ -294,6 +323,7 @@ def main():
             except (OSError,ValueError,TypeError):
                 pass
         all_data[category]=obj
+        REPORT_DATA[category]=obj
         records_by_category[category]=[row for row in obj.get("records",[]) if isinstance(row,dict)]
         for record in records_by_category[category]:
             if not restored:record["names"]=[]
@@ -304,6 +334,11 @@ def main():
                 add(record["names"],IOC[key(record.get("scientific_name"))],"en","IOC World Bird List v15.2 (CC BY 4.0)","https://www.worldbirdnames.org/new/")
             finalize_record(record,category)
         checkpoint(category,obj)
+
+    cached_count=sum(bool(r.get('names')) for rows in records_by_category.values() for r in rows)
+    total_count=sum(len(rows) for rows in records_by_category.values())
+    to_fetch_count=sum(bool(missing_languages(r.get('names',[]))) for rows in records_by_category.values() for r in rows)
+    print(f'COMMON-NAMES cached: {cached_count}; to fetch: {to_fetch_count}; total species: {total_count}',flush=True)
 
     # 1. GBIF: retrieve names only for languages not already filled by MDD or IOC.
     for category in CATEGORIES:
@@ -377,7 +412,8 @@ def main():
     write(Path("data/quality-reports/common-name-coverage.json"),report)
     lines=["# Common-name coverage","","| Category | Species | Real common name | Descriptive | No name |","|---|---:|---:|---:|---:|"]
     for cat,row in coverage.items():lines.append(f"| {cat.title()} | {row['species']} | {row['real_common_name']} | {row['descriptive']} | {row['no_name']} |")
-    Path("docs/COMMON_NAME_COVERAGE.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+    REPORT_COMPLETE=True
+    _write_coverage_doc()
     print(json.dumps(report,ensure_ascii=False,indent=2))
 
 if __name__=="__main__":main()

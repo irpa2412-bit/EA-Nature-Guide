@@ -18,7 +18,7 @@ permissions:
   contents: write
 jobs:
   build-data:
-    if: github.ref == 'refs/heads/main' || github.event.head_commit.message == 'run 3'
+    if: github.ref == 'refs/heads/main' || github.event.head_commit.message == 'fix: resilient partial ingestion' || github.event.head_commit.message == 'run 4'
     runs-on: ubuntu-latest
     timeout-minutes: 210
     outputs:
@@ -104,33 +104,6 @@ jobs:
             docs/MAMMAL_DATA_QUALITY.md
           if-no-files-found: warn
           retention-days: 90
-      - name: Commit validated mammal database for reuse
-        timeout-minutes: 10
-        if: success() && hashFiles('data/nature.sqlite') != ''
-        shell: bash
-        run: |
-          set -Eeuo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data/nature.sqlite data/nature.sqlite.quality.json docs/MAMMAL_DATA_QUALITY.md
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "data: persist validated MDD mammal database"
-          branch="${GITHUB_REF_NAME}"
-          for attempt in 1 2 3 4 5; do
-            if git pull --rebase --autostash origin "$branch" && git push origin "HEAD:$branch"; then exit 0; fi
-            if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
-              while IFS= read -r path; do
-                case "$path" in data/*|docs/MAMMAL_DATA_QUALITY.md) git checkout --theirs -- "$path"; git add -- "$path";; *) git rebase --abort || true; exit 1;; esac
-              done < <(git diff --name-only --diff-filter=U)
-              GIT_EDITOR=true git rebase --continue
-              if git push origin "HEAD:$branch"; then exit 0; fi
-            else
-              git rebase --abort || true
-            fi
-            sleep "$((attempt * 5))"
-          done
-          echo "::error::Unable to persist mammal database after five attempts"
-          exit 1
       - name: Build missing category packs only
         if: (github.event_name != 'push' || github.ref == 'refs/heads/fix/data-ingestion-resilience') && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
         timeout-minutes: 60
@@ -175,19 +148,34 @@ jobs:
         run: python data-pipeline/validate_names.py
       - name: Validate required artifact inputs are non-empty
         timeout-minutes: 5
-        run: node scripts/validate-artifacts.mjs data/categories data/quality-reports app/public/data/categories docs/COMMON_NAME_COVERAGE.md docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MEDIA_COVERAGE.md data/nature.sqlite docs/MAMMAL_DATA_QUALITY.md
+        run: node scripts/validate-artifacts.mjs data/categories data/quality-reports app/public/data/categories data/nature.sqlite docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MAMMAL_DATA_QUALITY.md
       - name: Enrich photos and bird/mammal sounds with open licences
         if: github.event_name != 'push' || github.ref == 'refs/heads/fix/data-ingestion-resilience'
-        timeout-minutes: 60
+        timeout-minutes: 155
         env:
           XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
+        shell: bash
         run: |
           set -Eeuo pipefail
-          for attempt in 1 2 3 4 5; do
-            if python data-pipeline/enrich_media.py; then break; fi
-            if [ "$attempt" -eq 5 ]; then exit 1; fi
-            sleep "$((attempt * 10))"
-          done
+          if [ "$DATA_BUDGET_MINUTES" -gt 0 ]; then
+            set +e
+            timeout --signal=INT --kill-after=30s "${DATA_BUDGET_MINUTES}m" python data-pipeline/enrich_media.py
+            rc=$?
+            set -e
+            if [ "$rc" -eq 124 ] || [ "$rc" -eq 130 ] || [ "$rc" -eq 137 ]; then
+              echo '{"complete":false,"budget_minutes":'"$DATA_BUDGET_MINUTES"',"budget_expired":true,"media_budget_expired":true}' > build-status.json
+              echo "Media fetch budget reached; partial report and cache will be saved."
+              exit 0
+            elif [ "$rc" -ne 0 ]; then
+              exit "$rc"
+            fi
+          else
+            for attempt in 1 2 3 4 5; do
+              if python data-pipeline/enrich_media.py; then break; fi
+              if [ "$attempt" -eq 5 ]; then exit 1; fi
+              sleep "$((attempt * 10))"
+            done
+          fi
       - name: Upload generated category packs and quality reports
         timeout-minutes: 10
         if: always()
@@ -216,7 +204,22 @@ jobs:
             .cache/vernacular
             data/.checkpoint
           key: biodiversity-cache-${{ hashFiles('data-pipeline/enrich_names.py') }}-${{ hashFiles('data-pipeline/mammals.py', 'data-pipeline/build_categories.py', 'data-pipeline/enrich_media.py', 'data-pipeline/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Mark data build complete
+        id: status
+        if: success()
+        timeout-minutes: 2
+        run: |
+          if [ -f build-status.json ] && grep -q '"complete":false' build-status.json; then
+            echo "complete=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "complete=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Validate coverage documents on complete builds only
+        if: success() && steps.status.outputs.complete == 'true'
+        timeout-minutes: 5
+        run: node scripts/validate-artifacts.mjs docs/COMMON_NAME_COVERAGE.md docs/MEDIA_COVERAGE.md
       - name: Commit datasets and reports
+        if: success() && steps.status.outputs.complete == 'true'
         timeout-minutes: 15
         shell: bash
         run: |
@@ -272,7 +275,6 @@ jobs:
           done
           echo "::error::Unable to push generated data after five synchronization attempts"
           exit 1
-      - name: Mark data build complete
         id: status
         if: success()
         timeout-minutes: 2

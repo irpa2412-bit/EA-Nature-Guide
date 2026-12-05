@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Enrich category packs with links to openly licensed media; never downloads media files."""
 from __future__ import annotations
-import argparse, concurrent.futures, json, os, re, time
+import argparse, atexit, concurrent.futures, json, os, re, signal, time
 from pathlib import Path
 from urllib.parse import quote
 import requests
@@ -12,6 +12,24 @@ ALLOWED = {"CC0", "CC-BY", "CC-BY-SA"}
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "EA-Nature-Guide/1.0 (open biodiversity education; contact: irpa.or.tz)"})
 CACHE = Path(".cache/media")
+MEDIA_TOTAL=0
+MEDIA_PROCESSED=0
+MEDIA_COMPLETE=False
+MEDIA_PACKS=[]
+def _media_exit_report():
+    for path,public,pack in MEDIA_PACKS:
+        payload=json.dumps(pack,ensure_ascii=False,separators=(',',':'))+'\n'
+        path.parent.mkdir(parents=True,exist_ok=True);path.write_text(payload)
+        public.parent.mkdir(parents=True,exist_ok=True);public.write_text(payload)
+    if not MEDIA_COMPLETE:
+        Path('docs').mkdir(parents=True,exist_ok=True)
+        text='STATUS: PARTIAL (budget reached), '+str(MEDIA_PROCESSED)+' of '+str(MEDIA_TOTAL)+' species processed\n\n# Open-licensed media coverage\n\nPartial media enrichment; resumable cache retained.\n'
+        Path('docs/MEDIA_COVERAGE.md').write_text(text,encoding='utf-8')
+def _media_interrupt(sig,frame):
+    raise KeyboardInterrupt('media fetch budget reached')
+signal.signal(signal.SIGINT,_media_interrupt)
+atexit.register(_media_exit_report)
+
 def get_json(url, params=None):
     key = re.sub(r"[^a-zA-Z0-9]+", "_", url + json.dumps(params or {}, sort_keys=True))[:180] + ".json"
     path = CACHE / key
@@ -138,6 +156,7 @@ def gbif_media(key, kind):
             if len(out)>=5:return out
     return out
 def enrich(species, category):
+    global MEDIA_PROCESSED
     name=species.get("scientific_name","")
     photos=[]; seen=set()
     for existing in species.get("photos",[]) or []:
@@ -164,15 +183,24 @@ def enrich(species, category):
                 lic=norm_license(rec.get("lic")); author=rec.get("rec") or rec.get("aut")
                 if lic and author:sounds.append({"url":rec.get("file"),"licence":lic,"creator":author,"attribution":f"{author} · {lic} · Xeno-canto","source_url":rec.get("sono") or "https://xeno-canto.org"})
     species["sounds"]=[dict(x,recording_type="field recording") for x in sounds if x.get("url") and x.get("licence") in ALLOWED and x.get("creator") and x.get("source_url")][:5]
+    MEDIA_PROCESSED += 1
     return species
 def main():
+    global MEDIA_TOTAL, MEDIA_COMPLETE
+    signal.signal(signal.SIGINT,_media_interrupt)
     ap=argparse.ArgumentParser();ap.add_argument("--root",default=str(ROOT));ap.add_argument("--limit",type=int,default=0);args=ap.parse_args()
     root=Path(args.root);coverage={}
+    MEDIA_TOTAL=sum(len(json.loads((root/'data/categories'/(c+'.json')).read_text()).get('records',[])) for c in CATEGORIES if (root/'data/categories'/(c+'.json')).exists())
+    cached=sum(bool(x.get('photos') or x.get('sounds')) for c in CATEGORIES if (root/'data/categories'/(c+'.json')).exists() for x in json.loads((root/'data/categories'/(c+'.json')).read_text()).get('records',[]))
+    to_fetch=MEDIA_TOTAL-cached
+    print('MEDIA cached: '+str(cached)+'; to fetch: '+str(to_fetch)+'; total species: '+str(MEDIA_TOTAL),flush=True)
     for category in CATEGORIES:
         path=root/"data/categories"/f"{category}.json"
         if not path.exists():continue
         pack=json.loads(path.read_text()); records=pack.get("records",[])
         selected=records[:args.limit] if args.limit else records
+        public=root/'app/public/data/categories'/f'{category}.json'
+        MEDIA_PACKS.append((path,public,pack))
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
             list(pool.map(lambda item:enrich(item,category),selected))
         pack["records"]=records
@@ -193,10 +221,11 @@ def main():
             "species_without_sounds":sum(not bool(x.get("sounds")) for x in records)
         }
         print(f"{category}: {coverage[category]}")
+    MEDIA_COMPLETE=True
     report={"categories":coverage,"total_species":sum(x["species"] for x in coverage.values()),"total_species_with_photos":sum(x["species_with_photos"] for x in coverage.values()),"total_photo_items":sum(x["photo_items"] for x in coverage.values()),"total_species_with_sounds":sum(x["species_with_sounds"] for x in coverage.values()),"total_sound_items":sum(x["sound_items"] for x in coverage.values()),"allowed_licences":sorted(ALLOWED)}
     quality=root/"data/quality-reports";quality.mkdir(parents=True,exist_ok=True)
     (quality/"media-coverage.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n")
-    lines=["# Open-licensed media coverage","", "| Category | Species | With photos | Photo items | With sounds | Sound items | No photo |","|---|---:|---:|---:|---:|---:|---:|"]
+    lines=["STATUS: COMPLETE","","# Open-licensed media coverage","", "| Category | Species | With photos | Photo items | With sounds | Sound items | No photo |","|---|---:|---:|---:|---:|---:|---:|"]
     for cat,v in coverage.items():lines.append(f"| {cat.title()} | {v['species']} | {v['species_with_photos']} | {v['photo_items']} | {v['species_with_sounds']} | {v['sound_items']} | {v['species_without_photos']} |")
     lines += ["","Allowed media licences: CC0, CC-BY and CC-BY-SA only. Each item retains its creator, licence and source URL. Media files are not downloaded into the repository."]
     docs=root/"docs";docs.mkdir(parents=True,exist_ok=True);(docs/"MEDIA_COVERAGE.md").write_text("\n".join(lines)+"\n")
