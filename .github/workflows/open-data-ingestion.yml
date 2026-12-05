@@ -1,48 +1,53 @@
 name: Open biodiversity data ingestion
 on:
-  workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - 'data-pipeline/mammals.py'
-      - 'data-pipeline/build_categories.py'
-      - 'data-pipeline/enrich_media.py'
-      - 'data-pipeline/enrich_names.py'
-      - 'data-pipeline/validate_names.py'
-      - 'data-pipeline/requirements.txt'
-      - 'data-pipeline/schema.sql'
-      - '.github/workflows/open-data-ingestion.yml'
-      - '.github/workflows/four-category-validation.yml'
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+    inputs:
+      budget_minutes:
+        description: Minutes of fresh fetching before progress is saved
+        default: '150'
+        required: false
+concurrency:
+  group: data-ingestion-${{ github.event_name }}
+  cancel-in-progress: false
 permissions:
   contents: write
-concurrency:
-  group: ingestion-${{ github.run_id }}
-  cancel-in-progress: false
 jobs:
   build-data:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 210
+    outputs:
+      complete: ${{ steps.status.outputs.complete }}
     steps:
       - uses: actions/checkout@v4
+        timeout-minutes: 5
         with:
           fetch-depth: 0
       - uses: actions/setup-python@v5
+        timeout-minutes: 5
         with:
           python-version: '3.12'
-      - name: Restore MDD and GBIF response caches
+      - name: Restore MDD, GBIF, media and resumable checkpoint caches
         uses: actions/cache/restore@v4
+        timeout-minutes: 5
         with:
           path: |
             .cache/mdd
             .cache/gbif
             .cache/media
             .cache/vernacular
+            data/.checkpoint
           key: biodiversity-cache-${{ hashFiles('data-pipeline/enrich_names.py') }}-${{ hashFiles('data-pipeline/mammals.py', 'data-pipeline/build_categories.py', 'data-pipeline/enrich_media.py', 'data-pipeline/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             biodiversity-cache-${{ hashFiles('data-pipeline/enrich_names.py') }}-
       - name: Install Python dependencies
+        timeout-minutes: 10
         run: pip install -r data-pipeline/requirements.txt
       - name: Download MDD with retry and byte-range resume
+        timeout-minutes: 15
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -56,6 +61,7 @@ jobs:
             mv "$part" "$file"
           fi
       - name: Reuse committed mammal database or ingest with retry
+        timeout-minutes: 60
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -70,6 +76,7 @@ jobs:
             done
           fi
       - name: Upload mammal database immediately after generation
+        timeout-minutes: 5
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -81,6 +88,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 90
       - name: Commit validated mammal database for reuse
+        timeout-minutes: 10
         if: success() && hashFiles('data/nature.sqlite') != ''
         shell: bash
         run: |
@@ -107,6 +115,7 @@ jobs:
           echo "::error::Unable to persist mammal database after five attempts"
           exit 1
       - name: Build missing category packs only
+        timeout-minutes: 60
         if: ${{ hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '' }}
         shell: bash
         run: |
@@ -118,6 +127,7 @@ jobs:
             attempt=$((attempt + 1))
           done
       - name: PRIORITY 1 — Add common names from taxonomic sources
+        timeout-minutes: 180
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -130,8 +140,18 @@ jobs:
             sleep "$((attempt * 20))"
           done
       - name: Check malformed and duplicate common names only
+        timeout-minutes: 10
         run: python data-pipeline/validate_names.py
+      - name: Validate required artifact inputs are non-empty
+        timeout-minutes: 5
+        run: node scripts/validate-artifacts.mjs data/categories data/quality-reports app/public/data/categories docs/COMMON_NAME_COVERAGE.md docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MEDIA_COVERAGE.md data/nature.sqlite docs/MAMMAL_DATA_QUALITY.md
+      - name: Mark data build complete
+        id: status
+        if: success()
+        timeout-minutes: 2
+        run: echo "complete=true" >> "$GITHUB_OUTPUT"
       - name: Enrich photos and bird/mammal sounds with open licences
+        timeout-minutes: 60
         env:
           XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
         run: |
@@ -142,6 +162,7 @@ jobs:
             sleep "$((attempt * 10))"
           done
       - name: Upload generated category packs and quality reports
+        timeout-minutes: 10
         if: always()
         uses: actions/upload-artifact@v4
         with:
@@ -156,7 +177,8 @@ jobs:
             docs/MEDIA_COVERAGE.md
           if-no-files-found: warn
           retention-days: 90
-      - name: Save MDD and GBIF response caches
+      - name: Save MDD, GBIF and resumable checkpoints
+        timeout-minutes: 10
         if: always()
         uses: actions/cache/save@v4
         with:
@@ -165,8 +187,10 @@ jobs:
             .cache/gbif
             .cache/media
             .cache/vernacular
+            data/.checkpoint
           key: biodiversity-cache-${{ hashFiles('data-pipeline/enrich_names.py') }}-${{ hashFiles('data-pipeline/mammals.py', 'data-pipeline/build_categories.py', 'data-pipeline/enrich_media.py', 'data-pipeline/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Commit datasets and reports
+        timeout-minutes: 15
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -224,6 +248,7 @@ jobs:
 
   validate:
     needs: build-data
+    if: needs.build-data.outputs.complete == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -295,19 +320,27 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        timeout-minutes: 5
       - uses: actions/setup-node@v4
+        timeout-minutes: 5
         with:
           node-version: 22
       - name: Generate lockfile for clean install
+        timeout-minutes: 5
         run: npm install --package-lock-only
         working-directory: app
       - run: npm ci
+        timeout-minutes: 10
         working-directory: app
       - run: npm run build
+        timeout-minutes: 10
         working-directory: app
       - uses: actions/configure-pages@v5
+        timeout-minutes: 5
       - uses: actions/upload-pages-artifact@v3
+        timeout-minutes: 5
         with:
           path: app/dist
       - id: deployment
         uses: actions/deploy-pages@v4
+        timeout-minutes: 10
