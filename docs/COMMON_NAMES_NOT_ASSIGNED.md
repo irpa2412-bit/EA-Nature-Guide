@@ -1443,7 +1443,7 @@ These species remain blank because no established English common name could be a
 - `Zosterops silvanus` — not confident of an established English name
 - `Zosterops stuhlmanni` — not confident of an established English name
 
-## fauna (872 unresolved of 875)
+## fauna (864 unresolved of 875)
 
 - `Abisara neavei` — not confident of an established English name
 - `Abisares depressus` — not confident of an established English name
@@ -1458,7 +1458,6 @@ These species remain blank because no established English common name could be a
 - `Acanthurus triostegus` — not confident of an established English name
 - `Acanthurus xanthopterus` — not confident of an established English name
 - `Achaea lienardi` — not confident of an established English name
-- `Acherontia atropos` — not confident of an established English name
 - `Acisoma trifidum` — not confident of an established English name
 - `Acontia discoidea` — not confident of an established English name
 - `Acraea bonasia` — not confident of an established English name
@@ -1481,11 +1480,9 @@ These species remain blank because no established English common name could be a
 - `Agama dodomae` — not confident of an established English name
 - `Agama finchi` — not confident of an established English name
 - `Agama lionotus` — not confident of an established English name
-- `Agama mwanzae` — not confident of an established English name
 - `Agoma trimenii` — not confident of an established English name
 - `Agriocnemis maclachlani` — not confident of an established English name
 - `Agriocnemis victoria` — not confident of an established English name
-- `Agrius convolvuli` — not confident of an established English name
 - `Agrotera citrina` — not confident of an established English name
 - `Allocnemis nigripes` — not confident of an established English name
 - `Allograpta amphotera` — not confident of an established English name
@@ -1498,8 +1495,6 @@ These species remain blank because no established English common name could be a
 - `Amietia nutti` — not confident of an established English name
 - `Amnirana galamensis` — not confident of an established English name
 - `Amphicallia bellatrix` — not confident of an established English name
-- `Amphiprion akallopisos` — not confident of an established English name
-- `Amphiprion allardi` — not confident of an established English name
 - `Anacridium wernerellum` — not confident of an established English name
 - `Anadara antiquata` — not confident of an established English name
 - `Anax speratus` — not confident of an established English name
@@ -1524,7 +1519,6 @@ These species remain blank because no established English common name could be a
 - `Ariadne albifascia` — not confident of an established English name
 - `Ariadne enotrea` — not confident of an established English name
 - `Aroa discalis` — not confident of an established English name
-- `Arothron meleagris` — not confident of an established English name
 - `Arthroleptis stenodactylus` — not confident of an established English name
 - `Asota speciosa` — not confident of an established English name
 - `Aspidimorpha angolensis` — not confident of an established English name
@@ -1532,8 +1526,6 @@ These species remain blank because no established English common name could be a
 - `Atelocera serrata` — not confident of an established English name
 - `Aterica galene` — not confident of an established English name
 - `Atheris nitschei` — not confident of an established English name
-- `Atheris squamigera` — not confident of an established English name
-- `Atractaspis bibronii` — not confident of an established English name
 - `Atractaspis irregularis` — not confident of an established English name
 - `Auplopus mellipes` — not confident of an established English name
 - `Austruca occidentalis` — not confident of an established English name

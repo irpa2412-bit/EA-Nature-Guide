@@ -226,7 +226,15 @@
       "Schistocerca gregaria": "Desert locust",
       "Aedes aegypti": "Yellow fever mosquito",
       "Anopheles gambiae": "African malaria mosquito",
-      "Locusta migratoria": "Migratory locust"
+      "Locusta migratoria": "Migratory locust",
+      "Acherontia atropos": "Death's-head hawkmoth",
+      "Agrius convolvuli": "Convolvulus hawk-moth",
+      "Agama mwanzae": "Mwanza flat-headed rock agama",
+      "Amphiprion akallopisos": "Skunk clownfish",
+      "Amphiprion allardi": "Allard's clownfish",
+      "Atheris squamigera": "Green bush viper",
+      "Atractaspis bibronii": "Bibron's stiletto snake",
+      "Arothron meleagris": "Guineafowl puffer"
     },
     "flora": {
       "Adansonia digitata": "African baobab",
