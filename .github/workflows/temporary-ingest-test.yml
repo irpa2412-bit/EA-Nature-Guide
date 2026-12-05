@@ -1,0 +1,11 @@
+name: TEMP - remove before merge
+on:
+  push:
+    branches: [fix/data-ingestion-resilience]
+    paths: ['.github/ingest-trigger.txt']
+permissions:
+  contents: write
+jobs:
+  run-ingestion:
+    uses: ./.github/workflows/open-data-ingestion.yml
+    secrets: inherit
