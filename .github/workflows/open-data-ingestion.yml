@@ -1,7 +1,10 @@
 name: Open biodiversity data ingestion
 on:
+  # TEMP - remove before merge
   push:
-    branches: [main]
+    branches: [main, fix/partial-run-validation]
+    paths:
+      - '.github/ingest-trigger.txt'
   schedule:
     - cron: '17 2 * * *'
   workflow_dispatch:
@@ -49,7 +52,9 @@ jobs:
       - name: Set fetch budget
         timeout-minutes: 2
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
+          if [ "${{ github.ref }}" = "refs/heads/fix/partial-run-validation" ]; then
+            echo "DATA_BUDGET_MINUTES=20" >> "$GITHUB_ENV"
+          elif [ "${{ github.event_name }}" = "push" ]; then
             echo "DATA_BUDGET_MINUTES=0" >> "$GITHUB_ENV"
           else
             echo "DATA_BUDGET_MINUTES=${{ inputs.budget_minutes || 150 }}" >> "$GITHUB_ENV"
@@ -128,9 +133,8 @@ jobs:
           echo "::error::Unable to persist mammal database after five attempts"
           exit 1
       - name: Build missing category packs only
-        if: github.event_name != 'push' && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
+        if: (github.event_name != 'push' || github.ref == 'refs/heads/fix/partial-run-validation') && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
         timeout-minutes: 60
-        if: ${{ hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '' }}
         shell: bash
         run: |
           set -Eeuo pipefail
@@ -141,37 +145,55 @@ jobs:
             attempt=$((attempt + 1))
           done
       - name: PRIORITY 1 — Add common names from taxonomic sources
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || github.ref == 'refs/heads/fix/partial-run-validation'
         timeout-minutes: 150
         shell: bash
         run: |
           set -Eeuo pipefail
-          for attempt in 1 2 3; do
-            if python data-pipeline/enrich_names.py; then exit 0; fi
-            if [ "$attempt" -eq 3 ]; then
-              echo "::error::Common-name enrichment failed after three attempts"
-              exit 1
-            fi
-            sleep "$((attempt * 20))"
-          done
+          set +e
+          timeout --signal=INT --kill-after=30s "${DATA_BUDGET_MINUTES}m" python data-pipeline/enrich_names.py
+          rc=$?
+          set -e
+          if [ "$rc" -eq 124 ] || [ "$rc" -eq 130 ] || [ "$rc" -eq 137 ]; then
+            echo '{"complete":false,"budget_minutes":'"$DATA_BUDGET_MINUTES"',"budget_expired":true}' > build-status.json
+            echo "Common-name budget reached; partial coverage document written."
+            exit 0
+          elif [ "$rc" -ne 0 ]; then
+            echo "::error::Common-name enrichment failed with exit $rc"
+            exit "$rc"
+          fi
       - name: Check malformed and duplicate common names only
         timeout-minutes: 10
         run: python data-pipeline/validate_names.py
       - name: Validate required artifact inputs are non-empty
         timeout-minutes: 5
-        run: node scripts/validate-artifacts.mjs data/categories data/quality-reports app/public/data/categories docs/COMMON_NAME_COVERAGE.md docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MEDIA_COVERAGE.md data/nature.sqlite docs/MAMMAL_DATA_QUALITY.md
+        run: node scripts/validate-artifacts.mjs data/categories data/quality-reports app/public/data/categories data/nature.sqlite docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MAMMAL_DATA_QUALITY.md
       - name: Enrich photos and bird/mammal sounds with open licences
-        if: github.event_name != 'push'
+        id: media
+        if: github.event_name != 'push' || github.ref == 'refs/heads/fix/partial-run-validation'
         timeout-minutes: 60
         env:
           XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
         run: |
           set -Eeuo pipefail
-          for attempt in 1 2 3 4 5; do
-            if python data-pipeline/enrich_media.py; then break; fi
-            if [ "$attempt" -eq 5 ]; then exit 1; fi
-            sleep "$((attempt * 10))"
-          done
+          set +e
+          timeout --signal=INT --kill-after=30s "${DATA_BUDGET_MINUTES}m" python data-pipeline/enrich_media.py
+          rc=$?
+          set -e
+          if [ "$rc" -eq 124 ] || [ "$rc" -eq 130 ] || [ "$rc" -eq 137 ]; then
+            echo '{"complete":false,"budget_minutes":'"$DATA_BUDGET_MINUTES"',"budget_expired":true}' > build-status.json
+            echo "Media budget reached; partial coverage document written."
+            exit 0
+          elif [ "$rc" -ne 0 ]; then
+            echo "::error::Media enrichment failed with exit $rc"
+            exit "$rc"
+          fi
+      - name: Write media coverage when media enrichment is skipped
+        if: steps.media.outcome == 'skipped'
+        shell: bash
+        run: |
+          mkdir -p docs
+          printf '%s\\n' 'STATUS: NOT RUN' '' '# Open-licensed media coverage' '' 'Media enrichment was skipped for this run.' > docs/MEDIA_COVERAGE.md
       - name: Upload generated category packs and quality reports
         timeout-minutes: 10
         if: always()
@@ -200,7 +222,24 @@ jobs:
             .cache/vernacular
             data/.checkpoint
           key: biodiversity-cache-${{ hashFiles('data-pipeline/enrich_names.py') }}-${{ hashFiles('data-pipeline/mammals.py', 'data-pipeline/build_categories.py', 'data-pipeline/enrich_media.py', 'data-pipeline/requirements.txt') }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Mark data build complete
+        id: status
+        if: success()
+        timeout-minutes: 2
+        run: |
+          if [ -f build-status.json ] && grep -q '"complete":false' build-status.json; then
+            echo "complete=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "complete=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Validate coverage documents on complete builds only
+        if: steps.status.outputs.complete == 'true'
+        timeout-minutes: 5
+        run: node scripts/validate-artifacts.mjs docs/COMMON_NAME_COVERAGE.md docs/MEDIA_COVERAGE.md
+
       - name: Commit datasets and reports
+        if: steps.status.outputs.complete == 'true'
         timeout-minutes: 15
         shell: bash
         run: |
@@ -256,11 +295,6 @@ jobs:
           done
           echo "::error::Unable to push generated data after five synchronization attempts"
           exit 1
-      - name: Mark data build complete
-        id: status
-        if: success()
-        timeout-minutes: 2
-        run: echo "complete=true" >> "$GITHUB_OUTPUT"
 
   validate:
     needs: build-data
