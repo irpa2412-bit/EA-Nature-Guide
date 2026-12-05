@@ -150,14 +150,18 @@ jobs:
         shell: bash
         run: |
           set -Eeuo pipefail
-          for attempt in 1 2 3; do
-            if python data-pipeline/enrich_names.py; then exit 0; fi
-            if [ "$attempt" -eq 3 ]; then
-              echo "::error::Common-name enrichment failed after three attempts"
-              exit 1
-            fi
-            sleep "$((attempt * 20))"
-          done
+          set +e
+          timeout --signal=INT --kill-after=30s "${DATA_BUDGET_MINUTES}m" python data-pipeline/enrich_names.py
+          rc=$?
+          set -e
+          if [ "$rc" -eq 124 ] || [ "$rc" -eq 130 ] || [ "$rc" -eq 137 ]; then
+            echo '{"complete":false,"budget_minutes":'"$DATA_BUDGET_MINUTES"',"budget_expired":true}' > build-status.json
+            echo "Common-name budget reached; partial coverage document written."
+            exit 0
+          elif [ "$rc" -ne 0 ]; then
+            echo "::error::Common-name enrichment failed with exit $rc"
+            exit "$rc"
+          fi
       - name: Check malformed and duplicate common names only
         timeout-minutes: 10
         run: python data-pipeline/validate_names.py
@@ -172,17 +176,30 @@ jobs:
           XENO_CANTO_API_KEY: ${{ secrets.XENO_CANTO_API_KEY }}
         run: |
           set -Eeuo pipefail
-          for attempt in 1 2 3 4 5; do
-            if python data-pipeline/enrich_media.py; then break; fi
-            if [ "$attempt" -eq 5 ]; then exit 1; fi
-            sleep "$((attempt * 10))"
-          done
+          set +e
+          timeout --signal=INT --kill-after=30s "${DATA_BUDGET_MINUTES}m" python data-pipeline/enrich_media.py
+          rc=$?
+          set -e
+          if [ "$rc" -eq 124 ] || [ "$rc" -eq 130 ] || [ "$rc" -eq 137 ]; then
+            echo '{"complete":false,"budget_minutes":'"$DATA_BUDGET_MINUTES"',"budget_expired":true}' > build-status.json
+            echo "Media budget reached; partial coverage document written."
+            exit 0
+          elif [ "$rc" -ne 0 ]; then
+            echo "::error::Media enrichment failed with exit $rc"
+            exit "$rc"
+          fi
       - name: Write media coverage when media enrichment is skipped
         if: steps.media.outcome == 'skipped'
         shell: bash
         run: |
           mkdir -p docs
-          printf '%s\\n' 'STATUS: NOT RUN' '' '# Open-licensed media coverage' '' 'Media enrichment was skipped for this run.' > docs/MEDIA_COVERAGE.md
+          cat > docs/MEDIA_COVERAGE.md <<'EOF'
+STATUS: NOT RUN
+
+# Open-licensed media coverage
+
+Media enrichment was skipped for this run.
+EOF
       - name: Upload generated category packs and quality reports
         timeout-minutes: 10
         if: always()
