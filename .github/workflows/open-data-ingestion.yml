@@ -4,7 +4,7 @@ on:
   # the feature-branch job is gated on this exact changed path below.
   push:
     branches: [main, fix/data-ingestion-resilience]
-    paths: ['**']
+    paths: ['**', '.github/ingest-trigger.txt']
   schedule:
     - cron: '17 2 * * *'
   workflow_dispatch:
