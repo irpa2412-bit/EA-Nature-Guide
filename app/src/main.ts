@@ -15,7 +15,7 @@ let active='mammals',pack:Pack|null=null,query='',selected:Species|null=null,vis
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]||c));
 const primary=(x:Species)=>primaryCommonName(x,'en');
 const hasCommonName=(x:Species)=>hasVerifiedCommonName(x);
-const displayTitle=(x:Species)=>hasCommonName(x)?'<strong>'+esc(verifiedCommonNames(x).en)+'</strong>':'<strong><em>'+esc(x.scientific_name.replaceAll('_',' '))+'</em></strong><small class="no-common-name">No common name recorded</small>;
+const displayTitle=(x:Species)=>hasCommonName(x)?'<strong>'+esc(verifiedCommonNames(x).en)+'</strong>':'<strong><em>'+esc(x.scientific_name.replaceAll('_',' '))+'</em></strong><small class="no-common-name">No common name recorded</small>';
 const visiblePhotos=(x:Species)=>(x.photos||[]).filter(m=>m.visual_match?.status!=='outside_top5' && !m.taxon_match_status?.startsWith('failed_'));
 const photoMatchLabel=(m:Media)=>m.taxon_match_status?.startsWith('exact_')||m.visual_match?.status==='top1'?'Verified match':'Match unconfirmed';
 const occurrenceCount=(x:Species)=>Number((x as Species&{occurrence_count?:number;gbif_occurrence_count?:number}).occurrence_count||(x as Species&{gbif_occurrence_count?:number}).gbif_occurrence_count||x.sources?.length||0);
