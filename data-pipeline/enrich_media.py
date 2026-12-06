@@ -134,7 +134,7 @@ def gbif_media(key, kind):
         for m in row.get("media",[]):
             lic=norm_license(m.get("license")); author=m.get("creator") or m.get("publisher"); url=m.get("identifier")
             if lic and author and url:
-                out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · GBIF","source_url":m.get("references") or f"https://www.gbif.org/occurrence/{row.get('key')}","taxon_match_status":"exact_gbif_species_key","taxon_match_value":str(key)})
+                out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · GBIF","source_url":m.get("references") or f"https://www.gbif.org/occurrence/{row.get('key')}","taxon_match_status":"exact_gbif_species_key","taxon_match_value":str(key),"gbif_species_key":row.get("speciesKey"),"gbif_occurrence_key":row.get("key")})
             if len(out)>=5:return out
     return out
 def enrich(species, category):
