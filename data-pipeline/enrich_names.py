@@ -245,7 +245,7 @@ def gbif_vernacular_provenance(row,gbif_key):
     dataset_key=usage.get("datasetKey")
     dataset=cached_json("https://api.gbif.org/v1/dataset/"+str(dataset_key)) if dataset_key else {}
     raw=clean(dataset.get("license"))
-    licence={"CC0_1_0":"CC0","CC_BY_4_0":"CC-BY-4.0","CC0":"CC0","CC-BY-4.0":"CC-BY-4.0"}.get(raw)
+    licence="CC0" if raw in ("CC0_1_0","CC0") or "publicdomain/zero/1.0" in raw.lower() else ("CC-BY-4.0" if raw in ("CC_BY_4_0","CC-BY-4.0") or "/licenses/by/4.0" in raw.lower() else None)
     if not licence:return None
     source=clean(row.get("source")) or "GBIF Backbone Taxonomy vernacular name"
     url="https://www.gbif.org/dataset/"+str(dataset_key) if dataset_key else "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"
