@@ -3,6 +3,7 @@
 import json,re,unicodedata
 from pathlib import Path
 CATEGORIES=("mammals","birds","fauna","flora")
+ALLOWED_LICENCES={"CC0","CC-BY","CC-BY-4.0","CC-BY-SA","CC-BY-SA-4.0","CC-BY-3.0","CC-BY-SA-3.0","Public Domain"}
 def norm(v):
     return "".join(c for c in unicodedata.normalize("NFD",str(v or "")).casefold() if unicodedata.category(c)!="Mn")
 def main():
@@ -21,7 +22,7 @@ def main():
             for n in names:
                 if not isinstance(n,dict): errors.append(f"{category}[{i}]: name entry must be an object");continue
                 value=str(n.get("name") or "").strip();language=str(n.get("language") or "").strip().lower()
-                if not value or not re.fullmatch(r"[a-z]{2,3}",language) or not str(n.get("source") or "").strip() or not str(n.get("source_url") or "").startswith("https://") or not isinstance(n.get("descriptive"),bool):
+                if not value or not re.fullmatch(r"[a-z]{2,3}",language) or not str(n.get("source") or "").strip() or not str(n.get("source_url") or "").startswith("https://") or not isinstance(n.get("descriptive"),bool) or n.get("licence") not in ALLOWED_LICENCES or n.get("manual") is True:
                     errors.append(f"{category}[{i}]: malformed name entry")
                 k=(norm(value),language)
                 if k in seen: errors.append(f"{category}[{i}]: duplicate name {value!r} ({language})")
