@@ -1,6 +1,6 @@
 import './style.css';
 import {matchesSearch} from './search';
-import {displayCommonName,hasVerifiedCommonName,primaryCommonName,verifiedCommonNames,verifiedCommonNameSearchFields} from './common-names';
+import {displayCommonName,hasVerifiedCommonName,verifiedCommonNames,verifiedCommonNameSearchFields} from './common-names';
 import {initSightings,getLocalSightingSpecies,openCameraSearch} from './sightings';
 import {downloadIdentificationPack,deleteIdentificationPack,identificationInstalled,identificationManifest,identificationEvaluation} from './identification';
 
@@ -13,7 +13,6 @@ const categories=[{id:'mammals',label:'Mammals',sub:'Wild mammals'},{id:'birds',
 const root=document.querySelector<HTMLDivElement>('#app');if(!root)throw new Error('Application root #app is missing');
 let active='mammals',pack:Pack|null=null,query='',selected:Species|null=null,visibleLimit=120,cameraSearchResults:Species[]|null=null;
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]||c));
-const primary=(x:Species)=>primaryCommonName(x,'en');
 const hasCommonName=(x:Species)=>hasVerifiedCommonName(x);
 const displayTitle=(x:Species)=>hasCommonName(x)?'<strong>'+esc(verifiedCommonNames(x).en)+'</strong>':'<strong><em>'+esc(x.scientific_name.replaceAll('_',' '))+'</em></strong><small class="no-common-name">No common name recorded</small>';
 const visiblePhotos=(x:Species)=>(x.photos||[]).filter(m=>m.visual_match?.status!=='outside_top5' && !m.taxon_match_status?.startsWith('failed_'));
