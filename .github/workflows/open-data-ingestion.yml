@@ -54,13 +54,13 @@ jobs:
       - name: Set fetch budget
         timeout-minutes: 2
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then
-            echo "DATA_BUDGET_MINUTES=0" >> "$GITHUB_ENV"
+          if [ "${{ github.event_name }}" = "push" ] && [ "${{ github.ref }}" = "refs/heads/main" ]; then
+            echo "DATA_BUDGET_MINUTES=150" >> "$GITHUB_ENV"
           else
             echo "DATA_BUDGET_MINUTES=${{ inputs.budget_minutes || 150 }}" >> "$GITHUB_ENV"
           fi
       - name: Download MDD with retry and byte-range resume
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || github.ref == 'refs/heads/main'
         timeout-minutes: 15
         shell: bash
         run: |
@@ -106,7 +106,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 90
       - name: Build missing category packs only
-        if: (github.event_name != 'push' || github.ref == 'refs/heads/fix/partial-run-validation') && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
+        if: (github.event_name != 'push' || github.ref == 'refs/heads/main') && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
         timeout-minutes: 60
         shell: bash
         run: |
@@ -118,7 +118,7 @@ jobs:
             attempt=$((attempt + 1))
           done
       - name: PRIORITY 1 — Add common names from taxonomic sources
-        if: github.event_name != 'push' || github.ref == 'refs/heads/fix/partial-run-validation'
+        if: github.event_name != 'push' || github.ref == 'refs/heads/main'
         timeout-minutes: 150
         shell: bash
         run: |
