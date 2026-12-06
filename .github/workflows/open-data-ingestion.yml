@@ -24,6 +24,8 @@ jobs:
     timeout-minutes: 210
     outputs:
       complete: ${{ steps.status.outputs.complete }}
+      integrity: ${{ steps.integrity.outputs.passed }}
+      data_committed: ${{ steps.dataset_commit.outputs.committed }}
     steps:
       - uses: actions/checkout@v4
         timeout-minutes: 5
@@ -52,9 +54,7 @@ jobs:
       - name: Set fetch budget
         timeout-minutes: 2
         run: |
-          if [ "${{ github.ref }}" = "refs/heads/fix/partial-run-validation" ]; then
-            echo "DATA_BUDGET_MINUTES=20" >> "$GITHUB_ENV"
-          elif [ "${{ github.event_name }}" = "push" ]; then
+          if [ "${{ github.event_name }}" = "push" ]; then
             echo "DATA_BUDGET_MINUTES=0" >> "$GITHUB_ENV"
           else
             echo "DATA_BUDGET_MINUTES=${{ inputs.budget_minutes || 150 }}" >> "$GITHUB_ENV"
@@ -105,33 +105,6 @@ jobs:
             docs/MAMMAL_DATA_QUALITY.md
           if-no-files-found: warn
           retention-days: 90
-      - name: Commit validated mammal database for reuse
-        timeout-minutes: 10
-        if: success() && hashFiles('data/nature.sqlite') != ''
-        shell: bash
-        run: |
-          set -Eeuo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data/nature.sqlite data/nature.sqlite.quality.json docs/MAMMAL_DATA_QUALITY.md
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "data: persist validated MDD mammal database"
-          branch="${GITHUB_REF_NAME}"
-          for attempt in 1 2 3 4 5; do
-            if git pull --rebase --autostash origin "$branch" && git push origin "HEAD:$branch"; then exit 0; fi
-            if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
-              while IFS= read -r path; do
-                case "$path" in data/*|docs/MAMMAL_DATA_QUALITY.md) git checkout --theirs -- "$path"; git add -- "$path";; *) git rebase --abort || true; exit 1;; esac
-              done < <(git diff --name-only --diff-filter=U)
-              GIT_EDITOR=true git rebase --continue
-              if git push origin "HEAD:$branch"; then exit 0; fi
-            else
-              git rebase --abort || true
-            fi
-            sleep "$((attempt * 5))"
-          done
-          echo "::error::Unable to persist mammal database after five attempts"
-          exit 1
       - name: Build missing category packs only
         if: (github.event_name != 'push' || github.ref == 'refs/heads/fix/partial-run-validation') && (hashFiles('data/categories/mammals.json') == '' || hashFiles('data/categories/birds.json') == '' || hashFiles('data/categories/fauna.json') == '' || hashFiles('data/categories/flora.json') == '')
         timeout-minutes: 60
@@ -194,6 +167,18 @@ jobs:
         run: |
           mkdir -p docs
           printf '%s\\n' 'STATUS: NOT RUN' '' '# Open-licensed media coverage' '' 'Media enrichment was skipped for this run.' > docs/MEDIA_COVERAGE.md
+      - name: Consolidated data integrity gate for partial and complete builds
+        id: integrity
+        if: success()
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          python data-pipeline/validate_names.py
+          python data-pipeline/validate_categories.py
+          python data-pipeline/validate_media_pwa.py
+          echo "passed=true" >> "$GITHUB_OUTPUT"
+
       - name: Upload generated category packs and quality reports
         timeout-minutes: 10
         if: always()
@@ -239,7 +224,8 @@ jobs:
         run: node scripts/validate-artifacts.mjs docs/COMMON_NAME_COVERAGE.md docs/MEDIA_COVERAGE.md
 
       - name: Commit datasets and reports
-        if: steps.status.outputs.complete == 'true'
+        id: dataset_commit
+        if: success() && steps.integrity.outputs.passed == 'true'
         timeout-minutes: 15
         shell: bash
         run: |
@@ -250,9 +236,11 @@ jobs:
           git add data/categories app/public/data/categories data/quality-reports docs/MAMMAL_DATA_QUALITY.md docs/FOUR_CATEGORY_DATA_QUALITY.md docs/MEDIA_COVERAGE.md docs/COMMON_NAME_COVERAGE.md
           if git diff --cached --quiet; then
             echo "No dataset changes."
+            echo "committed=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git commit -m "data: refresh open-licensed East African nature catalogues"
+          echo "committed=true" >> "$GITHUB_OUTPUT"
           branch="${GITHUB_REF_NAME}"
           for attempt in 1 2 3 4 5; do
             echo "Synchronizing generated data (attempt $attempt/5)"
@@ -298,7 +286,7 @@ jobs:
 
   validate:
     needs: build-data
-    if: needs.build-data.outputs.complete == 'true'
+    if: needs.build-data.outputs.integrity == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -358,7 +346,7 @@ jobs:
           echo "All consolidated checks passed." >> "$GITHUB_STEP_SUMMARY"
 
   deploy:
-    if: github.ref == 'refs/heads/main' && needs.build-data.outputs.complete == 'true'
+    if: github.ref == 'refs/heads/main' && needs.build-data.outputs.data_committed == 'true' && needs.validate.result == 'success'
     runs-on: ubuntu-latest
     needs: [build-data, validate]
     permissions:
