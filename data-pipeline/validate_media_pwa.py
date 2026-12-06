@@ -49,7 +49,7 @@ if dist.exists():
 main_ts=(ROOT/"app/src/main.ts").read_text(encoding="utf-8")
 style=(ROOT/"app/src/style.css").read_text(encoding="utf-8")
 if "matchesSearch(query,[x.scientific_name,...verifiedCommonNameSearchFields(x)])" not in main_ts: errors.append("catalogue search does not index scientific and verified English/Swahili common names")
-if "hasVerifiedCommonName" not in main_ts or "primaryCommonName" not in main_ts: errors.append("catalogue presentation does not enforce verified common-name provenance")
+if "hasVerifiedCommonName" not in main_ts or "verifiedCommonNames" not in main_ts or "primaryCommonName" not in main_ts: errors.append("catalogue presentation does not enforce verified common-name provenance")
 if "function visibleRecords(){if(cameraSearchResults)return cameraSearchResults.filter(searchMatches)" not in main_ts: errors.append("catalogue must show species records even when common-name enrichment is incomplete")
 if "Common name unavailable" in main_ts or "Common name not verified" in main_ts: errors.append("catalogue must not replace a specimen name with a verification-status label")
 if "photoEvidence(p)" not in main_ts or "photoEvidence(m)" not in main_ts: errors.append("species photo captions must disclose photo-to-taxon evidence status")
