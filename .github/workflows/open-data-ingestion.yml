@@ -21,7 +21,7 @@ permissions:
 jobs:
   build-data:
     runs-on: ubuntu-latest
-    timeout-minutes: 210
+    timeout-minutes: 240
     outputs:
       complete: ${{ steps.status.outputs.complete }}
       integrity: ${{ steps.integrity.outputs.passed }}
