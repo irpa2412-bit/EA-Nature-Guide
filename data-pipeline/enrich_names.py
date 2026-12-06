@@ -6,7 +6,7 @@ from pathlib import Path
 import requests
 
 CATEGORIES=("mammals","birds","fauna","flora")
-OPEN={"CC0-1.0","CC-BY-4.0","CC-BY-SA-4.0"}
+OPEN={"CC0","CC0-1.0","CC-BY","CC-BY-4.0","CC-BY-SA","CC-BY-SA-4.0"}
 CACHE=Path(".cache/vernacular")
 LOCAL=threading.local()
 WIKIDATA={}
@@ -50,12 +50,12 @@ def cached_json(url,params=None):
             time.sleep(wait)
     return {}
 
-def add(out,name,language,source,url,descriptive=False):
+def add(out,name,language,source,url,descriptive=False,licence=None):
     name=clean(name);language=lang(language)
-    if not name or not re.fullmatch(r"[a-z]{2,3}",language or ""):return
+    if not name or not re.fullmatch(r"[a-z]{2,3}",language or "") or licence not in OPEN or not str(url or "").startswith("https://"):return
     normalized="".join(c for c in unicodedata.normalize("NFD",name).casefold() if unicodedata.category(c)!="Mn")
     if any(x.get("language")==language for x in out):return
-    out.append({"name":name,"language":language,"source":source,"source_url":url,"licence":None,"primary":False,"descriptive":bool(descriptive)})
+    out.append({"name":name,"language":language,"source":source,"source_url":url,"licence":licence,"primary":False,"descriptive":bool(descriptive)})
 
 def mdd_index():
     """Read MDD v2.5's curated English common name."""
@@ -225,6 +225,7 @@ def missing_languages(names):
 
 def finalize_record(record,category):
     names=record.setdefault("names",[])
+    names[:]=[row for row in names if isinstance(row,dict) and clean(row.get("name")) and lang(row.get("language")) in ("en","sw") and clean(row.get("source")) and str(row.get("source_url") or "").startswith("https://") and row.get("licence") in OPEN and row.get("manual") is not True]
     for row in names:row["primary"]=False
     for language in ("en","sw"):
         row=next((x for x in names if x.get("language")==language),None)
@@ -238,11 +239,25 @@ def finalize_record(record,category):
     record.pop("name_source_errors",None)
     return record
 
+def gbif_vernacular_provenance(row,gbif_key):
+    source_key=row.get("sourceTaxonKey") or gbif_key
+    usage=cached_json("https://api.gbif.org/v1/species/"+str(source_key)) if source_key else {}
+    dataset_key=usage.get("datasetKey")
+    dataset=cached_json("https://api.gbif.org/v1/dataset/"+str(dataset_key)) if dataset_key else {}
+    raw=clean(dataset.get("license"))
+    licence="CC0" if raw in ("CC0_1_0","CC0") or "publicdomain/zero/1.0" in raw.lower() else ("CC-BY-4.0" if raw in ("CC_BY_4_0","CC-BY-4.0") or "/licenses/by/4.0" in raw.lower() else None)
+    if not licence:return None
+    source=clean(row.get("source")) or "GBIF Backbone Taxonomy vernacular name"
+    url="https://www.gbif.org/dataset/"+str(dataset_key) if dataset_key else "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"
+    return source+" (via GBIF vernacular names API)",url,licence
+
 def apply_gbif(names,rows,gbif_key):
     for language in ("en","sw"):
         if any(row.get("language")==language for row in names):continue
         found=next((row for row in rows if lang(row.get("language"))==language and clean(row.get("vernacularName"))),None)
-        if found:add(names,found.get("vernacularName"),language,"GBIF vernacular names API","https://www.gbif.org/species/"+str(gbif_key))
+        if found:
+            provenance=gbif_vernacular_provenance(found,gbif_key)
+            if provenance:add(names,found.get("vernacularName"),language,provenance[0],provenance[1],licence=provenance[2])
 
 CHECKPOINT_COUNT={}
 def checkpoint(category,obj,force=False):
@@ -312,12 +327,9 @@ def _main():
             if not restored:record["names"]=[]
             if not isinstance(record.get("names"),list):record["names"]=[]
             if category=="mammals" and mdd.get(key(record.get("scientific_name"))):
-                add(record["names"],mdd[key(record.get("scientific_name"))],"en","Mammal Diversity Database v2.5","https://zenodo.org/records/21654811")
+                add(record["names"],mdd[key(record.get("scientific_name"))],"en","Mammal Diversity Database v2.5","https://zenodo.org/records/21654811",licence="CC-BY-4.0")
             if category=="birds" and IOC.get(key(record.get("scientific_name"))):
-                add(record["names"],IOC[key(record.get("scientific_name"))],"en","IOC World Bird List v15.2 (CC BY 4.0)","https://www.worldbirdnames.org/new/")
-            manual_name=manual_overrides.get(category,{}).get(clean(record.get("scientific_name")).replace("_"," "))
-            if manual_name and not any(row.get("language")=="en" for row in record["names"]):
-                record["names"].append({"name":manual_name,"language":"en","source":"Manual editorial common-name assignment","licence":None,"primary":True,"descriptive":False,"manual":True})
+                add(record["names"],IOC[key(record.get("scientific_name"))],"en","IOC World Bird List v15.2","https://www.worldbirdnames.org/new/",licence="CC-BY-4.0")
             finalize_record(record,category)
         checkpoint(category,obj)
 
@@ -347,7 +359,7 @@ def _main():
         for record in records_by_category[category]:
             for name,language,url in wikidata.get(key(record.get("scientific_name")),[]):
                 if language in missing_languages(record["names"]):
-                    add(record["names"],name,language,"Wikidata labels and aliases",url)
+                    add(record["names"],name,language,"Wikidata labels and aliases",url,licence="CC0")
             finalize_record(record,category)
             checkpoint(category,obj)
         checkpoint(category,obj,True)
@@ -365,17 +377,6 @@ def _main():
                     if language in missing_languages(record["names"]):
                         add(record["names"],name,language,"iNaturalist taxa API",url)
                 finalize_record(record,category)
-                checkpoint(category,obj)
-        checkpoint(category,obj,True)
-
-    # 4. Only completely unnamed species receive descriptive genus or group labels.
-    genus_cache={}
-    for category in CATEGORIES:
-        obj=all_data[category]
-        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-            futures={pool.submit(add_fallback,record,category,genus_cache):record for record in records_by_category[category] if not record.get("names")}
-            for future in concurrent.futures.as_completed(futures):
-                future.result()
                 checkpoint(category,obj)
         checkpoint(category,obj,True)
 

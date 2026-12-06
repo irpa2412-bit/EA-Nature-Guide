@@ -24,8 +24,9 @@ function entries(species: CommonNameSpecies): CommonNameRecord[] {
   return (species.names ?? []).filter((entry): entry is CommonNameRecord =>
     Boolean(entry && typeof entry.name === 'string' && entry.name.trim() &&
       normalizedLanguage(entry.language) !== null &&
-      (entry.manual === true || (typeof entry.source === 'string' && entry.source.trim() &&
-      typeof entry.source_url === 'string' && /^https:\/\//i.test(entry.source_url)))),
+      (typeof entry.source === 'string' && entry.source.trim() &&
+      typeof entry.source_url === 'string' && /^https:\/\//i.test(entry.source_url) &&
+      typeof entry.licence === 'string' && ['CC0','CC-BY','CC-BY-4.0','CC-BY-SA','CC-BY-SA-4.0','CC-BY-3.0','CC-BY-SA-3.0','Public Domain'].includes(entry.licence.trim()))),
   );
 }
 export function displayCommonName(record: CommonNameRecord): string {

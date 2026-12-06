@@ -129,12 +129,12 @@ def gbif_media(key, kind):
         # GBIF taxonKey searches may include related/descendant records. Only
         # retain occurrence media whose accepted taxon key is this exact taxon.
         accepted_key=row.get("acceptedTaxonKey")
-        if str(accepted_key or "") != str(key):
+        if str(row.get("speciesKey") or "") != str(key):
             continue
         for m in row.get("media",[]):
             lic=norm_license(m.get("license")); author=m.get("creator") or m.get("publisher"); url=m.get("identifier")
             if lic and author and url:
-                out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · GBIF","source_url":m.get("references") or f"https://www.gbif.org/occurrence/{row.get('key')}","taxon_match_status":"exact_gbif_accepted_taxon_key","taxon_match_value":str(key)})
+                out.append({"url":url,"licence":lic,"creator":author,"attribution":f"{author} · {lic} · GBIF","source_url":m.get("references") or f"https://www.gbif.org/occurrence/{row.get('key')}","taxon_match_status":"exact_gbif_species_key","taxon_match_value":str(key),"gbif_species_key":row.get("speciesKey"),"gbif_occurrence_key":row.get("key")})
             if len(out)>=5:return out
     return out
 def enrich(species, category):
@@ -142,7 +142,7 @@ def enrich(species, category):
     photos=[]; seen=set()
     for existing in species.get("photos",[]) or []:
         lic=norm_license(existing.get("licence"))
-        if existing.get("url") and lic in ALLOWED and existing.get("creator") and existing.get("source_url"):
+        if existing.get("url") and lic in ALLOWED and existing.get("creator") and existing.get("source_url") and (str(existing.get("taxon_match_status","")).startswith("exact_") or (existing.get("visual_match") or {}).get("status")=="top1") and (existing.get("visual_match") or {}).get("status")!="outside_top5":
             existing["licence"]=lic; photos.append(dict(existing,taxon_match_status=existing.get("taxon_match_status","legacy_unverified"))); seen.add(existing["url"])
             if len(photos)>=5: break
     sources=() if len(photos)>=5 else (gbif_media(species.get("gbif_key"),"photo"), commons_media(name), wikidata_commons(name), inat_media(name))

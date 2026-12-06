@@ -7,33 +7,26 @@ class CommonNameTests(unittest.TestCase):
  def test_language_aliases(self):
   self.assertEqual(module.lang("eng"),"en");self.assertEqual(module.lang("swa"),"sw")
  def test_duplicate_names_are_not_added(self):
-  rows=[];module.add(rows,"Lion","en","GBIF","https://www.gbif.org/species/1");module.add(rows,"lion","en","iNat","https://www.inaturalist.org/taxa/1")
+  rows=[];module.add(rows,"Lion","en","GBIF","https://www.gbif.org/species/1",licence="CC-BY-4.0");module.add(rows,"lion","en","iNat","https://www.inaturalist.org/taxa/1",licence="CC-BY-4.0")
   self.assertEqual(len(rows),1)
  def test_descriptive_flag_is_stored(self):
-  rows=[];module.add(rows,"Acacia (Acacia tortilis)","en","GBIF genus","https://www.gbif.org/species/1",True)
+  rows=[];module.add(rows,"Acacia (Acacia tortilis)","en","GBIF genus","https://www.gbif.org/species/1",True,licence="CC-BY-4.0")
   self.assertTrue(rows[0]["descriptive"])
  def test_ioc_precedes_gbif_for_birds(self):
-  names=[];module.add(names,"Indian Peafowl","en","IOC World Bird List","https://www.worldbirdnames.org/new/")
+  names=[];module.add(names,"Indian Peafowl","en","IOC World Bird List","https://www.worldbirdnames.org/new/",licence="CC-BY-4.0")
   module.apply_gbif(names,[{"vernacularName":"Peacock","language":"eng"}],1)
   self.assertEqual(names[0]["name"],"Indian Peafowl")
- def test_missing_source_name_uses_plain_descriptive_group_fallback(self):
-  old_genus,old_group=module.genus_label,module.group_label
-  try:
-   module.genus_label=lambda r,c:("Acacia",(None,None,None,None))
-   module.group_label=lambda r,c:"Tree"
-   record={"scientific_name":"Acacia_tortilis","genus":"Acacia","names":[]}
-   module.add_fallback(record,"flora",{})
-   self.assertTrue(record["names"][0]["descriptive"])
-   self.assertEqual("Tree",record["names"][0]["name"])
-  finally:module.genus_label,module.group_label=old_genus,old_group
- def test_genus_fallback_keeps_species_name_and_language(self):
+ def test_missing_source_name_does_not_receive_invented_group_fallback(self):
+  record={"scientific_name":"Acacia_tortilis","genus":"Acacia","names":[]}
+  module.add_fallback(record,"flora",{})
+  self.assertEqual(record["names"],[])
+ def test_genus_fallback_without_explicit_licence_is_not_published(self):
   old_genus=module.genus_label
   try:
    module.genus_label=lambda r,c:("Acacia",("Whistling thorn","en","GBIF genus vernacular names API","https://www.gbif.org/species/123"))
    record={"scientific_name":"Acacia_tortilis","genus":"Acacia","names":[]}
    module.add_fallback(record,"flora",{})
-   self.assertEqual(record["names"][0]["name"],"Whistling thorn (Acacia tortilis)")
-   self.assertTrue(record["names"][0]["descriptive"])
+   self.assertEqual(record["names"],[])
   finally:module.genus_label=old_genus
 
  def test_mdd_main_common_name_is_loaded(self):

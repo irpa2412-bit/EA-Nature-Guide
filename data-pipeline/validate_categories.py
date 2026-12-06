@@ -41,6 +41,7 @@ def main():
    try:
     p_obj=json.loads(public.read_text(encoding="utf-8"))
     if p_obj.get("record_count")!=len(records):errors.append(cat+": public offline pack count differs")
+    if p_obj.get("records")!=records:errors.append(cat+": public offline pack records differ from generated source; stale or incomplete names/media would otherwise ship")
    except Exception as e:errors.append(cat+": invalid public offline JSON: "+str(e))
   summary[cat]={"records":len(records),"photos":sum(len(x.get("photos",[])) for x in records),"source_or_licence_gaps":sum(not x.get("sources") or not x.get("licences") or not x.get("attribution") for x in records)}
  print(json.dumps({"summary":summary,"failures":errors},indent=2))

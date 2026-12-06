@@ -44,18 +44,18 @@ class PhotoTaxonEvidenceTests(unittest.TestCase):
         finally:
             module.get_json = original
 
-    def test_gbif_occurrence_photos_require_exact_accepted_taxon_key(self):
+    def test_gbif_occurrence_photos_require_exact_species_key(self):
         original = module.get_json
         try:
             module.get_json = lambda url, params=None: {"results": [
-                {"key": 1, "taxonKey": 100, "acceptedTaxonKey": 100,
+                {"key": 1, "taxonKey": 100, "acceptedTaxonKey": 100, "speciesKey": 100,
                  "media": [{"license": "CC-BY-4.0", "creator": "A", "identifier": "https://example.org/a.jpg"}]},
-                {"key": 2, "taxonKey": 101, "acceptedTaxonKey": 101,
+                {"key": 2, "taxonKey": 101, "acceptedTaxonKey": 101, "speciesKey": 101,
                  "media": [{"license": "CC-BY-4.0", "creator": "B", "identifier": "https://example.org/b.jpg"}]},
             ]}
             photos = module.gbif_media(100, "photo")
             self.assertEqual(len(photos), 1)
-            self.assertEqual(photos[0]["taxon_match_status"], "exact_gbif_accepted_taxon_key")
+            self.assertEqual(photos[0]["taxon_match_status"], "exact_gbif_species_key")
         finally:
             module.get_json = original
 
