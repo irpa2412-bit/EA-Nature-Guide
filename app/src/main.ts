@@ -1,6 +1,6 @@
 import './style.css';
 import {matchesSearch} from './search';
-import {displayCommonName,hasVerifiedCommonName,verifiedCommonNames,verifiedCommonNameSearchFields} from './common-names';
+import {displayCommonName,hasVerifiedCommonName,primaryCommonName,verifiedCommonNames,verifiedCommonNameSearchFields} from './common-names';
 import {initSightings,getLocalSightingSpecies,openCameraSearch} from './sightings';
 import {downloadIdentificationPack,deleteIdentificationPack,identificationInstalled,identificationManifest,identificationEvaluation} from './identification';
 
@@ -14,7 +14,7 @@ const root=document.querySelector<HTMLDivElement>('#app');if(!root)throw new Err
 let active='mammals',pack:Pack|null=null,query='',selected:Species|null=null,visibleLimit=120,cameraSearchResults:Species[]|null=null;
 const esc=(s:unknown)=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]||c));
 const hasCommonName=(x:Species)=>hasVerifiedCommonName(x);
-const displayTitle=(x:Species)=>hasCommonName(x)?'<strong>'+esc(verifiedCommonNames(x).en)+'</strong>':'<strong><em>'+esc(x.scientific_name.replaceAll('_',' '))+'</em></strong><small class="no-common-name">No common name recorded</small>';
+const displayTitle=(x:Species)=>{const names=verifiedCommonNames(x);const english=primaryCommonName(x,'en');return names.en?'<strong>'+esc(english)+'</strong>':'<strong><em>'+esc(x.scientific_name.replaceAll('_',' '))+'</em></strong>'+(hasCommonName(x)?'':'<small class="no-common-name">No common name recorded</small>');};
 const visiblePhotos=(x:Species)=>(x.photos||[]).filter(m=>m.visual_match?.status!=='outside_top5' && !m.taxon_match_status?.startsWith('failed_'));
 const photoMatchLabel=(m:Media)=>m.taxon_match_status?.startsWith('exact_')||m.visual_match?.status==='top1'?'Verified match':'Match unconfirmed';
 const occurrenceCount=(x:Species)=>Number((x as Species&{occurrence_count?:number;gbif_occurrence_count?:number}).occurrence_count||(x as Species&{gbif_occurrence_count?:number}).gbif_occurrence_count||x.sources?.length||0);
