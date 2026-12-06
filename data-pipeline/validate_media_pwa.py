@@ -19,6 +19,10 @@ for category in ("mammals","birds","fauna","flora"):
                     missing=[k for k in ("licence","creator","source_url") if not item.get(k)]
                     if missing: errors.append(f"{rel}/{category}[{i}].{kind}[{j}] missing {','.join(missing)}")
                     if item.get("licence") not in allowed: errors.append(f"{rel}/{category}[{i}].{kind}[{j}] disallowed licence {item.get('licence')!r}")
+                    if kind=="photos" and (item.get("visual_match") or {}).get("status")=="outside_top5": errors.append(f"{rel}/{category}[{i}].photos[{j}] failed BioCLIP match must be removed")
+                    if kind=="photos" and str(item.get("taxon_match_status","")).startswith("failed_"): errors.append(f"{rel}/{category}[{i}].photos[{j}] failed taxon match must be removed")
+                    if kind=="photos" and item.get("taxon_match_status")=="exact_gbif_species_key":
+                        if str(item.get("gbif_species_key") or "") != str(sp.get("gbif_key") or ""): errors.append(f"{rel}/{category}[{i}].photos[{j}] GBIF speciesKey does not equal species gbif_key")
                     if not str(item.get("source_url","")).startswith(("http://","https://")): errors.append(f"{rel}/{category}[{i}].{kind}[{j}] invalid source URL")
                 if kind=="photos": photos+=len(items)
                 else: sounds+=len(items)
