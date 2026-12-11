@@ -24,6 +24,8 @@
     "@capacitor/android": "^7.4.3",
     "@capacitor/core": "^7.4.3",
     "fflate": "^0.8.2",
-    "onnxruntime-web": "^1.21.0"
+    "onnxruntime-web": "^1.21.0",
+    "@capacitor/camera": "^7.0.1",
+    "@capacitor/app-launcher": "^7.0.1"
   }
 }
