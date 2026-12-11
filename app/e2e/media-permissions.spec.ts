@@ -2,7 +2,8 @@ import { test, expect } from '@playwright/test';
 const gif = Buffer.from('R0lGODdhAQABAIEAAHigWgAAAAAAAAAAACwAAAAAAQABAAAIBAABBAQAOw==', 'base64');
 async function openIdentify(page: import('@playwright/test').Page) {
   await page.goto('./');
-  await page.getByRole('button', { name: 'Continue in browser' }).click();
+  const continueButton = page.getByRole('button', { name: 'Continue in browser' });
+  if (await continueButton.isVisible().catch(() => false)) await continueButton.click();
   await page.getByRole('button', { name: /Identify a species/i }).click();
 }
 test('permission screen appears once and Not now leaves catalogue search working', async ({ page, context }) => {
