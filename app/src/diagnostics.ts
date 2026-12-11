@@ -1,10 +1,10 @@
 import { Capacitor } from '@capacitor/core';
 import { Camera } from '@capacitor/camera';
-import { registerSW } from 'virtual:pwa-register';
+declare const __APP_BUILD__: string;
 
 const APP_VERSION = '0.1.0';
-const BUILD = '324';
-const CACHE_PREFIX = 'ea-nature-guide-v324';
+const BUILD = __APP_BUILD__;
+const CACHE_PREFIX = 'ea-nature-guide-v' + BUILD;
 const recentErrors: string[] = [];
 function recordError(value: unknown) {
   const message = value instanceof Error ? value.name + ': ' + value.message : String(value);
@@ -61,9 +61,28 @@ async function showDiagnostics() {
 const observer = new MutationObserver(installDiagnosticsButton);
 observer.observe(document.documentElement,{childList:true,subtree:true});
 installDiagnosticsButton();
-const updateSW = registerSW({ immediate:true, onNeedRefresh() {
-  if (document.querySelector('#update-available')) return;
-  const banner=document.createElement('aside'); banner.id='update-available'; banner.textContent='New version available - tap to update';
-  Object.assign(banner.style,{position:'fixed',zIndex:'9999',left:'1rem',right:'1rem',bottom:'1rem',padding:'1rem',borderRadius:'1rem',background:'#244b37',color:'#fff',fontWeight:'700',textAlign:'center',boxShadow:'0 4px 20px #0004',cursor:'pointer'});
-  banner.addEventListener('click',()=>void updateSW(true)); document.body.append(banner);
-}});
+async function watchForServiceWorkerUpdate() {
+  if (!('serviceWorker' in navigator)) return;
+  const registration = await navigator.serviceWorker.getRegistration().catch(() => undefined);
+  if (!registration) return;
+  const showUpdate = () => {
+    if (document.querySelector('#update-available')) return;
+    const banner=document.createElement('aside'); banner.id='update-available'; banner.textContent='New version available - tap to update';
+    Object.assign(banner.style,{position:'fixed',zIndex:'9999',left:'1rem',right:'1rem',bottom:'1rem',padding:'1rem',borderRadius:'1rem',background:'#244b37',color:'#fff',fontWeight:'700',textAlign:'center',boxShadow:'0 4px 20px #0004',cursor:'pointer'});
+    banner.addEventListener('click',()=>{
+      const waiting = registration.waiting;
+      if (!waiting) return;
+      navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload(),{once:true});
+      waiting.postMessage({type:'SKIP_WAITING'});
+    });
+    document.body.append(banner);
+  };
+  if (registration.waiting && navigator.serviceWorker.controller) showUpdate();
+  registration.addEventListener('updatefound',()=>{
+    const installing=registration.installing;
+    installing?.addEventListener('statechange',()=>{
+      if (installing.state==='installed' && navigator.serviceWorker.controller) showUpdate();
+    });
+  });
+}
+void watchForServiceWorkerUpdate().catch(recordError);
