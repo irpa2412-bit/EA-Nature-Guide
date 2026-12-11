@@ -48,6 +48,10 @@ jobs:
         with:
           packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
           accept-android-sdk-licenses: true
+      - name: Rebuild relative asset paths for the Android WebView
+        run: npm run build
+        env:
+          CAPACITOR_BUILD: 'true'
       - name: Generate Android project and validate permissions
         run: |
           npx cap add android
