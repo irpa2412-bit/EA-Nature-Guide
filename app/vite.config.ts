@@ -18,13 +18,17 @@ export default defineConfig({
       ]
     },
     workbox: {
+      cacheId:'ea-nature-guide-v324',
+      cleanupOutdatedCaches:true,
+      skipWaiting:true,
+      clientsClaim:true,
       maximumFileSizeToCacheInBytes:50*1024*1024,
       globPatterns:['**/*.{js,css,html,svg,webmanifest}'],
       navigateFallback:'index.html',
       navigateFallbackDenylist:[/^\/(?:EA-Nature-Guide\/)?data\//],
       runtimeCaching:[
-        {urlPattern:/^https:\/\/api\.gbif\.org\//,handler:'NetworkFirst',options:{cacheName:'gbif-api',networkTimeoutSeconds:4,expiration:{maxEntries:100,maxAgeSeconds:86400}}},
-        {urlPattern:/\.(?:jpg|jpeg|png|webp|ogg|oga|mp3|wav|flac)(?:\?.*)?$/i,handler:'CacheFirst',options:{cacheName:'nature-media-on-demand',expiration:{maxEntries:100,maxAgeSeconds:2592000},cacheableResponse:{statuses:[0,200]}}}
+        {urlPattern:/^https:\/\/api\.gbif\.org\//,handler:'NetworkFirst',options:{cacheName:'ea-nature-gbif-api-v324',networkTimeoutSeconds:4,expiration:{maxEntries:100,maxAgeSeconds:86400}}},
+        {urlPattern:/\.(?:jpg|jpeg|png|webp|ogg|oga|mp3|wav|flac)(?:\?.*)?$/i,handler:'CacheFirst',options:{cacheName:'ea-nature-media-v324',expiration:{maxEntries:100,maxAgeSeconds:2592000},cacheableResponse:{statuses:[0,200]}}}
       ]
     }
   })]
