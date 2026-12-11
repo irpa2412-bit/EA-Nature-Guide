@@ -57,7 +57,7 @@ jobs:
           npx cap add android
           npx cap sync android
           node scripts/patch-android-manifest.mjs
-          node tests/android-manifest.test.mjs
+          node scripts/verify-android-manifest.mjs
       - name: Build Android debug APK in consolidated validation run
         run: |
           cd android
