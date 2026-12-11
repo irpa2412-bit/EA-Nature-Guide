@@ -21,7 +21,7 @@ export default defineConfig({
     workbox: {
       cacheId:'ea-nature-guide-v' + (process.env.GITHUB_RUN_NUMBER || 'local'),
       cleanupOutdatedCaches:true,
-      skipWaiting:true,
+      skipWaiting:false,
       clientsClaim:true,
       maximumFileSizeToCacheInBytes:50*1024*1024,
       globPatterns:['**/*.{js,css,html,svg,webmanifest}'],
