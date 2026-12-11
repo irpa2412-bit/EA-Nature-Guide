@@ -38,6 +38,14 @@ async function diagnosticSnapshot() {
   ].join('\n');
 }
 function installDiagnosticsButton() {
+  const settingsPanel = document.querySelector<HTMLElement>('#camera-access-settings');
+  const settingsActions = settingsPanel?.querySelector<HTMLElement>('.capture-actions');
+  if (settingsActions && !settingsActions.querySelector('#settings-diagnostics-button')) {
+    const settingsButton = document.createElement('button');
+    settingsButton.id = 'settings-diagnostics-button'; settingsButton.type = 'button'; settingsButton.textContent = 'Diagnostics';
+    settingsButton.addEventListener('click', () => { void showDiagnostics(); });
+    settingsActions.append(settingsButton);
+  }
   const toolbar = document.querySelector<HTMLElement>('.toolbar');
   if (!toolbar || toolbar.querySelector('#diagnostics-button')) return;
   const button = document.createElement('button');
@@ -61,6 +69,13 @@ async function showDiagnostics() {
 const observer = new MutationObserver(installDiagnosticsButton);
 observer.observe(document.documentElement,{childList:true,subtree:true});
 installDiagnosticsButton();
+async function cleanOldRuntimeCaches() {
+  const current = ['ea-nature-gbif-api-v' + BUILD, 'ea-nature-media-v' + BUILD];
+  const names = await caches.keys();
+  await Promise.all(names.filter(name =>
+    (name.startsWith('ea-nature-gbif-api-v') || name.startsWith('ea-nature-media-v')) && !current.includes(name)
+  ).map(name => caches.delete(name)));
+}
 async function watchForServiceWorkerUpdate() {
   if (!('serviceWorker' in navigator)) return;
   const registration = await navigator.serviceWorker.getRegistration().catch(() => undefined);
@@ -85,4 +100,5 @@ async function watchForServiceWorkerUpdate() {
     });
   });
 }
+void cleanOldRuntimeCaches().catch(recordError);
 void watchForServiceWorkerUpdate().catch(recordError);
