@@ -78,7 +78,7 @@ async function cleanOldRuntimeCaches() {
 }
 async function watchForServiceWorkerUpdate() {
   if (!('serviceWorker' in navigator)) return;
-  const registration = await navigator.serviceWorker.getRegistration().catch(() => undefined);
+  const registration = await navigator.serviceWorker.ready.catch(() => undefined);
   if (!registration) return;
   const showUpdate = () => {
     if (document.querySelector('#update-available')) return;
