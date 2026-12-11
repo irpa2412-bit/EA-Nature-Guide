@@ -4,4 +4,8 @@ const xml = readFileSync(new URL('../android/app/src/main/AndroidManifest.xml', 
 assert.match(xml, /android:name="android\.permission\.CAMERA"/);
 assert.match(xml, /android:name="android\.permission\.READ_EXTERNAL_STORAGE"\s+android:maxSdkVersion="32"/);
 assert.match(xml, /CAMERA_PERMISSION_RATIONALE/);
+const plugin = readFileSync(new URL('../android/app/src/main/java/org/irpa/eanatureguide/AppSettingsPlugin.java', import.meta.url), 'utf8');
+const activity = readFileSync(new URL('../android/app/src/main/java/org/irpa/eanatureguide/MainActivity.java', import.meta.url), 'utf8');
+assert.match(plugin, /Settings\.ACTION_APPLICATION_DETAILS_SETTINGS/);
+assert.match(activity, /AppSettingsPlugin\.class/);
 console.log('Android manifest CAMERA, legacy storage maxSdkVersion and rationale metadata verified.');

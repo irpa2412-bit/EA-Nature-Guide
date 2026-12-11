@@ -1,7 +1,8 @@
 import { AppLauncher } from '@capacitor/app-launcher';
-import { Capacitor } from '@capacitor/core';
+import { Capacitor, registerPlugin } from '@capacitor/core';
 import { Camera, CameraResultType, CameraSource } from '@capacitor/camera';
 
+const AndroidAppSettings = registerPlugin<{ openSettings: () => Promise<void> }>('AppSettings');
 const CHOICE_KEY = 'ea-nature-media-consent-v1';
 const CAMERA_ERROR_KEY = 'ea-nature-camera-error-v1';
 
@@ -81,7 +82,7 @@ export async function pickNativePhotos(): Promise<File[]> {
 
 export async function openCameraSystemSettings(): Promise<void> {
   if (Capacitor.getPlatform() === 'android') {
-    await AppLauncher.openUrl({ url: 'package:org.irpa.eanatureguide' });
+    await AndroidAppSettings.openSettings();
   } else if (Capacitor.getPlatform() === 'ios') {
     await AppLauncher.openUrl({ url: 'app-settings:' });
   }
