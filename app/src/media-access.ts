@@ -12,7 +12,7 @@ export function mediaConsentSaved(): boolean {
 export function cameraPermissionNotice(): string {
   try {
     const reason = localStorage.getItem(CAMERA_ERROR_KEY);
-    if (reason === 'denied') return 'Camera access is blocked. In your browser, open this site’s settings, choose Permissions or Site settings, switch Camera to Allow, then reload the guide. Choose from gallery still works.';
+    if (reason === 'denied') return Capacitor.isNativePlatform() ? 'Camera permission is denied. If you chose “Don’t ask again”, open the app’s system settings and allow Camera. Gallery selection remains available.' : 'Camera access is blocked. In your browser, open this site’s settings, choose Permissions or Site settings, switch Camera to Allow, then reload the guide. Choose from gallery still works.';
     if (reason) return 'The camera could not be opened. Check this site’s camera permission in your browser settings. Choose from gallery still works.';
   } catch {}
   return '';
@@ -23,7 +23,9 @@ async function requestCameraAccess(): Promise<void> {
     if (Capacitor.isNativePlatform()) {
       const current = await Camera.checkPermissions();
       if (current.camera !== 'granted' || current.photos !== 'granted') {
-        await Camera.requestPermissions({ permissions: ['camera', 'photos'] });
+        const requested = await Camera.requestPermissions({ permissions: ['camera', 'photos'] });
+        if (requested.camera !== 'granted') { try { localStorage.setItem(CAMERA_ERROR_KEY, 'denied'); } catch {} }
+        else { try { localStorage.removeItem(CAMERA_ERROR_KEY); } catch {} }
       }
       try { localStorage.removeItem(CAMERA_ERROR_KEY); } catch {}
       return;
@@ -92,11 +94,10 @@ export function showCameraAccessSettings(): void {
   panel.innerHTML = '<div class="capture-head"><h2>Camera and photo access</h2><button id="media-settings-close" type="button">Close</button></div><p id="media-settings-status">Checking this device’s permission status…</p><div class="capture-actions"><button id="media-ask-again" type="button">Ask again</button><button id="media-open-settings" type="button">Open app settings</button></div><p class="hint">Your guide and species search continue to work if camera access is not allowed. Gallery selection remains available.</p>';
   document.body.append(panel);
   panel.querySelector('#media-settings-close')?.addEventListener('click', () => panel.remove());
-  panel.querySelector('#media-ask-again')?.addEventListener('click', () => {
+  panel.querySelector('#media-ask-again')?.addEventListener('click', async () => {
     try { localStorage.removeItem(CHOICE_KEY); } catch {}
-    panel.remove();
-    const target = document.querySelector<HTMLElement>('#sightings-root') || document.querySelector<HTMLElement>('#app')!;
-    showMediaPermissionScreen(target, () => { if (target.id === 'sightings-root') target.innerHTML = ''; });
+    await requestCameraAccess();
+    if (status) status.textContent = cameraPermissionNotice() || 'Permission request completed. Camera and photo access can be changed in your device settings.';
   });
   panel.querySelector('#media-open-settings')?.addEventListener('click', async () => {
     try { await openCameraSystemSettings(); } catch {}
