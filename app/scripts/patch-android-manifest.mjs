@@ -22,9 +22,9 @@ writeFileSync(manifestPath, xml);
 
 const gradlePath = resolve('android/app/build.gradle');
 let gradle = readFileSync(gradlePath, 'utf8');
-if (!/versionCode\\s+\\d+/.test(gradle) || !/versionName\\s+[\"'][^\"']+[\"']/.test(gradle)) throw new Error('Android app build.gradle is missing versionCode/versionName');
-gradle = gradle.replace(/versionCode\\s+\\d+/, 'versionCode ' + buildNumber);
-gradle = gradle.replace(/versionName\\s+[\"'][^\"']+[\"']/, 'versionName \"' + buildVersion + '\"');
+if (!/versionCode\s+\d+/.test(gradle) || !/versionName\s+[\"'][^\"']+[\"']/.test(gradle)) throw new Error('Android app build.gradle is missing versionCode/versionName');
+gradle = gradle.replace(/versionCode\s+\d+/, 'versionCode ' + buildNumber);
+gradle = gradle.replace(/versionName\s+[\"'][^\"']+[\"']/, 'versionName \"' + buildVersion + '\"');
 writeFileSync(gradlePath, gradle);
 
 const javaDir = resolve('android/app/src/main/java/org/irpa/eanatureguide');
