@@ -22,7 +22,7 @@ async function diagnosticSnapshot() {
   } catch (error) { permissionState = 'error: ' + describeError(error); }
   let checkPermissions = 'not run';
   let cameraPlugin = false;
-  try { cameraPlugin = Boolean(Camera && typeof Camera.checkPermissions === 'function'); if (cameraPlugin) checkPermissions = JSON.stringify(await Camera.checkPermissions()); }
+  try { cameraPlugin = Capacitor.isPluginAvailable('Camera') || Boolean(Camera && typeof Camera.checkPermissions === 'function'); if (cameraPlugin) checkPermissions = JSON.stringify(await Camera.checkPermissions()); }
   catch (error) { checkPermissions = describeError(error); }
   const cachesFound = await caches.keys().catch(() => []);
   return [
