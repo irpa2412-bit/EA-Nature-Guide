@@ -3,7 +3,7 @@ import { VitePWA } from 'vite-plugin-pwa';
 export default defineConfig({
   base: process.env.CAPACITOR_BUILD ? './' : (process.env.GITHUB_ACTIONS ? '/EA-Nature-Guide/' : '/'),
   plugins: [VitePWA({
-    registerType: 'autoUpdate',
+    registerType: 'prompt',
     includeAssets: ['favicon.svg','icon-192.png','icon-512.png','maskable-512.png','apple-touch-icon.png','download.html'],
     manifest: {
       id: './', name:'East Africa Nature Guide', short_name:'EA Nature',
