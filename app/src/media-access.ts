@@ -97,6 +97,8 @@ export function showCameraAccessSettings(): void {
   panel.innerHTML = '<div class="capture-head"><h2>Camera and photo access</h2><button id="media-settings-close" type="button">Close</button></div><p id="media-settings-status">Checking this device’s permission status…</p><div class="capture-actions"><button id="media-ask-again" type="button">Ask again</button><button id="media-open-settings" type="button">Open app settings</button></div><p class="hint">Your guide and species search continue to work if camera access is not allowed. Gallery selection remains available.</p>';
   document.body.append(panel);
   const status = panel.querySelector<HTMLElement>('#media-settings-status');
+  const openSettingsButton = panel.querySelector<HTMLButtonElement>('#media-open-settings');
+  if (!Capacitor.isNativePlatform() && openSettingsButton) openSettingsButton.hidden = true;
   panel.querySelector('#media-settings-close')?.addEventListener('click', () => panel.remove());
   panel.querySelector('#media-ask-again')?.addEventListener('click', async () => {
     try { localStorage.removeItem(CHOICE_KEY); } catch {}
