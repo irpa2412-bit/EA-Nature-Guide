@@ -63,7 +63,7 @@ describe('East Africa field guide',()=>{
   const s=readFileSync(new URL('../vite.config.ts',import.meta.url),'utf8');
   expect(s).toContain('manifest:');expect(s).toContain('icon-192.png');expect(s).toContain('icon-512.png');
   expect(s).toContain('maskable-512.png');expect(s).toContain("navigateFallback:'index.html'");expect(s).toContain('EA-Nature-Guide\\/');
-  expect(s).toContain('nature-media-on-demand');
+  expect(s).toContain('ea-nature-media-v'); expect(s).toContain('cleanupOutdatedCaches:true'); expect(s).toContain('skipWaiting:true'); expect(s).toContain('clientsClaim:true');
  });
  it('shows all species records and uses a plain label instead of a scientific-name fallback',()=>{
   const s=source();expect(s).toContain("label:'Insects and other animals'");expect(s).toContain("label:'Plants'");
