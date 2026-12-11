@@ -50,8 +50,3 @@ test('a denied browser camera displays site-settings help while gallery remains 
   await expect(page.getByRole('button', { name: 'Choose from gallery' })).toBeVisible();
 });
 
-test('generated Android manifest requests CAMERA', async () => {
-  const { readFileSync } = await import('node:fs');
-  const manifest = readFileSync(new URL('../android/app/src/main/AndroidManifest.xml', import.meta.url), 'utf8');
-  expect(manifest).toContain('android.permission.CAMERA');
-});

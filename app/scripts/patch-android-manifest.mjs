@@ -10,8 +10,9 @@ if (!xml.includes('android:name="' + permission + '"')) {
 if (!xml.includes('android.permission.READ_EXTERNAL_STORAGE')) {
   xml = xml.replace('<application', '  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />\n  <application');
 }
-xml = xml.replace(/(<application\\b[^>]*>)/, '$1\\n    <meta-data android:name=\"org.irpa.eanatureguide.CAMERA_PERMISSION_RATIONALE\" android:value=\"Camera access is used only when you choose Take photo or identify a species. Photos are stored on this device.\" />');\nwriteFileSync(manifestPath, xml);
-if (!xml.includes('android.permission.CAMERA') || !xml.includes('android:maxSdkVersion="32"')) {
+xml = xml.replace(/(<application\b[^>]*>)/, '$1\n    <meta-data android:name="org.irpa.eanatureguide.CAMERA_PERMISSION_RATIONALE" android:value="Camera access is used only when you choose Take photo or identify a species. Photos are stored on this device." />');
+writeFileSync(manifestPath, xml);
+if (!xml.includes('android.permission.CAMERA') || !xml.includes('android:maxSdkVersion="32"') || !xml.includes('CAMERA_PERMISSION_RATIONALE')) {
   throw new Error('Android manifest permission patch did not apply');
 }
-console.log('Android camera permission and legacy maxSdkVersion=32 photo permission verified.');
+console.log('Android camera permission, rationale and legacy maxSdkVersion=32 photo permission verified.');
