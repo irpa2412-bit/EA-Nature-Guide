@@ -53,9 +53,9 @@ jobs:
         run: |
           set -Eeuo pipefail
           APK=android/app/build/outputs/apk/debug/app-debug.apk
-          AAPT=\"$ANDROID_HOME/build-tools/35.0.0/aapt\"
-          \"$AAPT\" dump permissions \"$APK\" | tee /tmp/ea-nature-apk-permissions.txt
-          grep -q \"android.permission.CAMERA\" /tmp/ea-nature-apk-permissions.txt
+          AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt"
+          "$AAPT" dump permissions "$APK" | tee /tmp/ea-nature-apk-permissions.txt
+          grep -q "android.permission.CAMERA" /tmp/ea-nature-apk-permissions.txt
       - name: Stage APK
         id: apk
         run: |
