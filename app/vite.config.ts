@@ -26,7 +26,8 @@ export default defineConfig({
       maximumFileSizeToCacheInBytes:50*1024*1024,
       globPatterns:['**/*.{js,css,html,svg,webmanifest}'],
       navigateFallback:'index.html',
-      navigateFallbackDenylist:[/^\/(?:EA-Nature-Guide\/)?data\//],
+      navigateFallbackDenylist:[/^\\/(?:EA-Nature-Guide\\/)?data\\//,/^\\/(?:EA-Nature-Guide\\/)?phone-test\\.html$/],
+      globIgnores:['phone-test.html'],
       runtimeCaching:[
         {urlPattern:/^https:\/\/api\.gbif\.org\//,handler:'NetworkFirst',options:{cacheName:'ea-nature-gbif-api-v' + (process.env.GITHUB_RUN_NUMBER || 'local'),networkTimeoutSeconds:4,expiration:{maxEntries:100,maxAgeSeconds:86400}}},
         {urlPattern:/\.(?:jpg|jpeg|png|webp|ogg|oga|mp3|wav|flac)(?:\?.*)?$/i,handler:'CacheFirst',options:{cacheName:'ea-nature-media-v' + (process.env.GITHUB_RUN_NUMBER || 'local'),expiration:{maxEntries:100,maxAgeSeconds:2592000},cacheableResponse:{statuses:[0,200]}}}
