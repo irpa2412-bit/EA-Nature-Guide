@@ -16,7 +16,7 @@ export function cameraPermissionNotice(): string {
     if (reason === 'denied') return Capacitor.isNativePlatform()
       ? 'Camera permission is denied. If you chose “Don’t ask again”, open the app’s system settings and allow Camera. Gallery selection remains available.'
       : 'Camera access is blocked. In your browser, open this site’s settings, choose Permissions or Site settings, switch Camera to Allow, then reload the guide. Choose from gallery still works.';
-    if (reason) return 'The camera could not be opened. Check this site’s camera permission in your browser settings. Choose from gallery still works.';
+    if (reason) return 'Camera access is blocked or unavailable. In your browser, open this site’s settings, choose Permissions or Site settings, switch Camera to Allow, then reload the guide. Choose from gallery still works.';
   } catch {}
   return '';
 }

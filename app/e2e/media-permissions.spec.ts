@@ -34,6 +34,7 @@ test('gallery accepts two photos and both enter the identification flow', async 
 test('a denied browser camera displays site-settings help while gallery remains available', async ({ page, context }) => {
   const cdp = await context.newCDPSession(page);
   await cdp.send('Browser.setPermission', { permission: { name: 'camera' }, setting: 'denied', origin: 'http://127.0.0.1:4173' });
+  await page.addInitScript(() => { Object.defineProperty(navigator, 'mediaDevices', { configurable: true, value: { getUserMedia: async () => { throw new DOMException('Permission denied', 'NotAllowedError'); } } }); });
   await openIdentify(page);
   await page.getByRole('button', { name: /Allow/i }).click();
   await expect(page.getByText(/Camera access is blocked/i)).toBeVisible();
