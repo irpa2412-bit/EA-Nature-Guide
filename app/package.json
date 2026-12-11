@@ -9,8 +9,7 @@
     "preview": "vite preview --host 0.0.0.0",
     "lint": "tsc --noEmit",
     "test": "vitest run",
-    "cap:sync": "cap sync",
-    "test:e2e": "playwright test"
+    "cap:sync": "cap sync"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
@@ -19,15 +18,12 @@
     "vitest": "^2.1.8",
     "vite-plugin-pwa": "^0.21.1",
     "@capacitor/cli": "^7.4.3",
-    "@resvg/resvg-js": "^2.6.2",
-    "@playwright/test": "^1.56.0"
+    "@resvg/resvg-js": "^2.6.2"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.3",
     "@capacitor/core": "^7.4.3",
     "fflate": "^0.8.2",
-    "onnxruntime-web": "^1.21.0",
-    "@capacitor/camera": "^7.0.1",
-    "@capacitor/app-launcher": "^7.0.1"
+    "onnxruntime-web": "^1.21.0"
   }
 }

@@ -21,7 +21,7 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
-      - name: Lighthouse PWA audit against the built /EA-Nature-Guide/ app
+      - name: Install Playwright Chromium\n        run: npx playwright install --with-deps chromium\n      - name: Browser camera and gallery permission tests\n        run: npm run test:e2e\n      - name: Lighthouse PWA audit against the built /EA-Nature-Guide/ app
         shell: bash
         run: |
           set -Eeuo pipefail
